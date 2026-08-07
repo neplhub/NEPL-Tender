@@ -1018,6 +1018,9 @@ class Spec:
         # filter -- the price book holds what it holds -- but a row priced on
         # another make has to say so.
         self.stated_make = None
+        # The front-plate material this line's block asks for, where it is not
+        # the plain plate the book carries.
+        self.plate_spec = None
         self.fittings = (0, 0, 0, 0, 0)
         self.notes = []
         self.confidence = 0
@@ -2124,6 +2127,29 @@ def _selftest():
     _rg = build_spec("8.4.2", "25 mm - 16 SWG thick", section_type=MATERIAL_PIPE)
     _rg.answer_pipe("GI")
     chk("rigid conduit keeps its fittings", _rg.fittings, (0, 1, 0, 0, 1))
+
+    # --- the MAKE and the FRONT PLATE the BOQ asks for -----------------------
+    chk("make read", stated_make("Make :- Wipro North West "), "WIPRO NORTH WEST")
+    chk("make read, several", stated_make("Make - Polycab / Avocab / KEI"),
+        "POLYCAB / AVOCAB / KEI")
+    # "Reputed" states no preference, so there is nothing to flag against.
+    chk("a placeholder is not a make", stated_make("Make - Reputed"), None)
+    chk("an ordinary line states no make", stated_make("2 Module"), None)
+    # A make belongs to its SECTION -- 8.2.1.1 and 8.2.3 are both inside 8.2.
+    chk("section of a deep line", section_key("8.2.1.1"), "8.2")
+    chk("section of a box line", section_key("8.2.3"), "8.2")
+    chk("next section", section_key("8.3.1"), "8.3")
+    chk("a lettered line has no section", section_key("a"), None)
+    # The plate finish must sit BESIDE the words front plate. This heading also
+    # says "Without GI back box", and a presence test read that GI as the plate.
+    chk("SS plate read",
+        plate_spec("Clean Room Type With SS (304) Front Plate - Without GI back "
+                   "box"), "SS")
+    chk("a GI back box is not a plate finish",
+        plate_spec("Non Clean Room Type - Without GI Back Box"), None)
+    chk("a plain plate states no finish",
+        plate_spec("1 No. 6/16 A modular switch with press fit type front "
+                   "plate"), None)
 
     # A SWITCH BOARD named as a route endpoint is a destination, not the item.
     _rt = _rt_pre

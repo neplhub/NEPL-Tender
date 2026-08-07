@@ -434,6 +434,20 @@ def price_row(spec, table, profile):
                      f"-- CONFIRM the make is acceptable")
             row.cap(90, None)
 
+    # -- THE FRONT PLATE the BOQ asked for. Same reasoning as the make above: the
+    # loaded Legrand folios carry the Classic White plate only, so a clean-room
+    # line calling for SS (304) is quoted on the white one and says so. A steel
+    # plate is a different product at a different price, and 100TPM has 500 of
+    # these boards -- an invisible substitution there is real money.
+    if spec.plate_spec and any(
+            r for r in row.parts_used
+            if r and (r.role or "").startswith("PLATE_")):
+        row.note(f"the BOQ asks for a {spec.plate_spec} front plate and the "
+                 f"price book carries only the standard white one; priced on "
+                 f"the standard plate -- CONFIRM, a {spec.plate_spec} plate is "
+                 f"a different part at a different price")
+        row.cap(90, None)
+
     if row.problems:
         row.status = "REVIEW"
     return row

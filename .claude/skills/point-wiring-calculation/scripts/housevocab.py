@@ -12,6 +12,8 @@ says so, so nobody mistakes our phrasing for theirs.
 """
 from __future__ import annotations
 
+import re
+
 # role -> (Category, Sub-category, Description) exactly as rev02 prints them,
 # INCLUDING its double spaces ("1m  plate", "3m  plate") -- that is their file.
 VOCAB = {
@@ -65,7 +67,17 @@ def _fallback_desc(role):
         fam, size = role.rsplit("_", 1)
         return f"{size} Sqmm"
     if role.startswith("PIPE_"):
-        return f"25mm conduit ({role.split('_', 1)[1]})"
+        # THE SIZE IN THE TEXT MUST BE THE SIZE IN THE ROLE. A conduit LINE
+        # carries its own size (`PIPE_HMS_19`), and the hardcoded 25 -- correct
+        # back when one job had one conduit size -- printed "25mm conduit
+        # (HMS_19)" on the master price list: a 19 mm pipe described as 25 mm,
+        # on the sheet the estimator approves and orders from. The role knows
+        # its own size; read it rather than restating a default beside it.
+        grade = role.split("_", 1)[1]
+        m = re.match(r"(.+?)_(\d+)$", grade)
+        if m:
+            return f"{m.group(2)}mm conduit ({m.group(1)})"
+        return f"25mm conduit ({grade})"
     m = {"PLATE": "plate", "BOX": "metal box"}
     head, _, tail = role.partition("_")
     if head in m and tail.endswith("M"):
@@ -115,6 +127,11 @@ def _selftest():
     chk("box 1M", describe("BOX_1M")[2], "1/2m metalbox")
     chk("plate 1M double space", describe("PLATE_1M")[2], "1m  plate")
     chk("MS conduit", describe("PIPE_MS")[2], "25mm conduit (MS)")
+    # A conduit LINE carries its own size, and the text must agree with it.
+    chk("19mm conduit says 19", describe("PIPE_HMS_19")[2], "19mm conduit (HMS)")
+    chk("25mm conduit says 25", describe("PIPE_GI_25")[2], "25mm conduit (GI)")
+    chk("flexible keeps its grade",
+        describe("PIPE_FLEX_PVC_25")[2], "25mm conduit (FLEX_PVC)")
     chk("wire 2.5 FRLS", describe("WIRE_FR_LSH_2.5")[2], "2.5 Sqmm")
     chk("wire 2.5 FRLS sub", describe("WIRE_FR_LSH_2.5")[1], "FRLS wire")
     chk("wire 2.5 FR sub", describe("WIRE_FR_2.5")[1], "FR wire")

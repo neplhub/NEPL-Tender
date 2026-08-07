@@ -220,6 +220,7 @@ def walk_specs(lines, conduit_grade=None, wire_family=None):
     # the section changed -- see `PL.section_key`.
     section_make = None
     section_no = None
+    section_plate = None
     scope = PL.ScopeRules()
     out = []
     for rec in lines:
@@ -317,6 +318,12 @@ def walk_specs(lines, conduit_grade=None, wire_family=None):
             # paragraph BELOW it and "8.1.1 Point Wiring for LDB & ELDB" is a
             # sub-heading naming none, so the clear threw away the MS the BOQ had
             # just stated and put the question back on all three point lines.
+            # The plate material resets at EVERY heading, unlike the make: 8.2.1
+            # ("Non Clean Room Type") and 8.2.2 ("Clean Room Type With SS (304)
+            # Front Plate") are two blocks of the same section, so the section
+            # number cannot separate them and only the heading can.
+            if heading:
+                section_plate = PL.plate_spec(desc)
             hp, hp_basis = PL.heading_pipe(desc)
             if hp:
                 section_pipe, section_pipe_basis = hp, hp_basis
@@ -333,6 +340,7 @@ def walk_specs(lines, conduit_grade=None, wire_family=None):
                              section_family=section_family, scope=scope,
                              section_type=section_type)
         spec.stated_make = section_make
+        spec.plate_spec = section_plate
         if spec.pipe_unanswered and section_pipe:
             # THIS section's heading named the pipe. Preferred over the job-wide
             # scope and over the job profile's answer, because it is the most
