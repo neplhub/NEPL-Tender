@@ -29,6 +29,7 @@ from openpyxl.utils import get_column_letter as L
 
 import housevocab as HV
 import pointcalc as PC
+import pointlib as PL
 
 # --- the WORKING grid: the team's own header text, cell for cell --------------
 # Kept byte-identical to their row 18 -- INCLUDING the embedded newlines and the
@@ -708,7 +709,14 @@ def row_formulas(r, row, cellmap, spec):
     pipe = cellmap.get(spec.pipe_role)
 
     if wire and n:
-        for src, tot in (("C", "D"), ("E", "F"), ("G", "H")):
+        # WIRE BY THE METRE IS ONE CONDUCTOR. The three columns are a POINT's
+        # phase, neutral and earth pulled down one run; a wire line's quantity is
+        # already the total metres of single-core wire, so filling all three
+        # trebles it. `price_row` computes it the same way -- the written formula
+        # and the computed value must express the same arithmetic.
+        pairs = ((("C", "D"),) if spec.point_type == PL.MATERIAL_WIRE
+                 else (("C", "D"), ("E", "F"), ("G", "H")))
+        for src, tot in pairs:
             out[src] = f"={cellmap.get(spec.earth_role, wire) if src == 'G' else wire}"
             out[tot] = f"={src}{r}*{_fmt_qty(n)}"
         out["I"] = f"=D{r}+F{r}+H{r}"
@@ -753,10 +761,10 @@ def row_formulas(r, row, cellmap, spec):
     # fittings but no wire -- had every component priced and NO TOTAL, which
     # reads as free rather than as costed. A leg that does not apply is not a
     # leg that is missing.
-    zt = [c for c in ("V", "Q", "K") if c in out]
+    zt = [c for c in ("V", "Q", "K") if out.get(c) is not None]
     if zt:
         out["Z"] = "=" + "+".join(f"{c}{r}" for c in zt)
-    at = [c for c in ("X", "S", "M") if c in out]
+    at = [c for c in ("X", "S", "M") if out.get(c) is not None]
     if at:
         out["AA"] = "=" + "+".join([f"Y{r}"] + [f"{c}{r}" for c in at])
         # Blank labour -> blank total: "not costed yet" must not read as "free".
@@ -774,9 +782,16 @@ def row_formulas(r, row, cellmap, spec):
         out["AQ"] = f"=AO{r}-(AO{r}*AP{r})"
         out["AR"] = row["AR"]
         out["AS"] = f"=AQ{r}+(AQ{r}*AR{r})"  # MARGIN ALWAYS, on the purchase rate
-        if "V" in out:
-            out["AT"] = f"=AQ{r}+V{r}+Q{r}+K{r}"
-            out["AU"] = f"=X{r}+S{r}+M{r}+Y{r}+AS{r}"
+        # Sum the legs the row HAS, exactly as Z and AA above already do. A
+        # board-only line has a switch block and no run, so requiring the pipe
+        # leg left it with no line total -- and AU is what the BOQ quantity
+        # multiplies. Mirrors `price_row`; the two must express the same sum.
+        tt = [ck for ck in ("AQ", "V", "Q", "K") if out.get(ck) is not None]
+        if tt:
+            out["AT"] = "=" + "+".join(f"{ck}{r}" for ck in tt)
+        ut = [ck for ck in ("X", "S", "M", "Y", "AS") if out.get(ck) is not None]
+        if ut:
+            out["AU"] = "=" + "+".join(f"{ck}{r}" for ck in ut)
             out["AV"] = f'=IF(AC{r}="","",AC{r}+AU{r})'
     return out
 

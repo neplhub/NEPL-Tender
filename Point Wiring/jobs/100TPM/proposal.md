@@ -26,12 +26,12 @@
 | 14 | Switch 16A | 16A - Switch - 1 Way - with Indicator - 1 Module | LEGRAND | 679211 | 100% | only classic white switch matching 16A, 1 WAY, INDICATOR at 1M |
 | 15 | Switch 16A 2Way | 16A - Switch - 2 Way - 1 Module | LEGRAND | 679210 | 100% | only classic white switch matching 16A, 2 WAY at 1M |
 | 16 | Pipe Flex Gi 19 | - | - | **REVIEW** | 0% | no 19 mm galvanized steel flexible conduit in the book (tried PGIFC 19, PGIFC19) |
-| 17 | Pipe Flex Gi 25 | Galvanized Steel Flexible Conduit Pipe, 25 mm | PRECISION | PGIFC 25 | 100% | 25 mm galvanized steel flexible conduit, code PGIFC 25 |
-| 18 | Pipe Flex Pvc 19 | - | - | **REVIEW** | 0% | no 19 mm corrugated PVC flexible conduit in the book (tried PCCL 19) |
-| 19 | Pipe Flex Pvc 25 | Corrugated Flexible Conduit (Pvc), 25 mm | PRECISION | PCCL 25 | 90% | 25 mm corrugated PVC flexible conduit, code PCCL 25; the book also prints PCFC 25, PCWR 25 at this size -- a different flexible range, CONFIRM |
-| 20 | Pipe Gi 19 | - | - | **REVIEW** | 0% | no 19 mm G.I. conduit pipe in the book (tried PGIC 19) |
-| 21 | Pipe Gi 25 | G.I. Conduit Pipe, 25 mm | PRECISION | PGIC 25 | 100% | 25 mm G.I. conduit pipe, code PGIC 25 |
-| 22 | Pipe Hms 19 | Round Conduit Pvc Pipe (Socketed) - Hms, 19 mm | PRECISION | PRCS 19H | 100% | 19 mm HMS PVC conduit, code PRCS19H |
+| 17 | Pipe Flex Pvc 19 | - | - | **REVIEW** | 0% | no 19 mm corrugated PVC flexible conduit in the book (tried PCCL 19) |
+| 18 | Pipe Gi 19 | - | - | **REVIEW** | 0% | no 19 mm G.I. conduit pipe in the book (tried PGIC 19) |
+| 19 | Pipe Hms 19 | Round Conduit Pvc Pipe (Socketed) - Hms, 19 mm | PRECISION | PRCS 19H | 100% | 19 mm HMS PVC conduit, code PRCS19H |
+| 20 | Pipe Flex Gi 25 | Galvanized Steel Flexible Conduit Pipe, 25 mm | PRECISION | PGIFC 25 | 100% | 25 mm galvanized steel flexible conduit, code PGIFC 25 |
+| 21 | Pipe Flex Pvc 25 | Corrugated Flexible Conduit (Pvc), 25 mm | PRECISION | PCCL 25 | 90% | 25 mm corrugated PVC flexible conduit, code PCCL 25; the book also prints PCFC 25, PCWR 25 at this size -- a different flexible range, CONFIRM |
+| 22 | Pipe Gi 25 | G.I. Conduit Pipe, 25 mm | PRECISION | PGIC 25 | 100% | 25 mm G.I. conduit pipe, code PGIC 25 |
 | 23 | Pipe Hms 25 | Round Conduit Pvc Pipe (Socketed) - Hms, 25 mm | PRECISION | PRCS 25H | 100% | 25 mm HMS PVC conduit, code PRCS25H |
 | 24 | Pipe Ms | M.S. Conduit Pipe, 25 mm | PRECISION | PMSC 25 | 100% | 25 mm M.S. conduit pipe, code PMSC 25 |
 | 25 | Saddle | Space Bar Saddle, 25 mm | PRECISION | PRBS 25 | 100% | 25 mm saddle, code PRBS 25 |
@@ -49,5 +49,5 @@
 - **SOCKET_25A** -- the price book prices no a 25 A socket -- Legrand's Myrius range prints 6 A, 6/16 A and 16 A sockets only, so there is no 25 A part to quote. The nearest is the 16 A 3-pin (679226); it is NOT the same rating and is not substituted.
 - **PIPE_FLEX_GI_19** -- no 19 mm galvanized steel flexible conduit in the book (tried PGIFC 19, PGIFC19).
 - **PIPE_FLEX_PVC_19** -- no 19 mm corrugated PVC flexible conduit in the book (tried PCCL 19).
-- **PIPE_FLEX_PVC_25** -- 25 mm corrugated PVC flexible conduit, code PCCL 25; the book also prints PCFC 25, PCWR 25 at this size -- a different flexible range, CONFIRM. Other candidates: PCFC 25, PCWR 25.
 - **PIPE_GI_19** -- no 19 mm G.I. conduit pipe in the book (tried PGIC 19).
+- **PIPE_FLEX_PVC_25** -- 25 mm corrugated PVC flexible conduit, code PCCL 25; the book also prints PCFC 25, PCWR 25 at this size -- a different flexible range, CONFIRM. Other candidates: PCFC 25, PCWR 25.

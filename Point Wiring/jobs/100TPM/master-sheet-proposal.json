@@ -112,7 +112,7 @@
       "code": null,
       "description": null,
       "make": null,
-      "action": "Pricelist",
+      "action": "Vendor Inquiry",
       "confidence": 0,
       "remark": "the price book prices no a 25 A DP modular MCB -- the loaded Legrand folios (Myrius 234-241) carry no MCBs at all. Raise a vendor inquiry or ingest the MCB folio",
       "alternates": []
@@ -132,7 +132,7 @@
       "code": null,
       "description": null,
       "make": null,
-      "action": "Pricelist",
+      "action": "Vendor Inquiry",
       "confidence": 0,
       "remark": "the price book prices no a 25 A socket -- Legrand's Myrius range prints 6 A, 6/16 A and 16 A sockets only, so there is no 25 A part to quote. The nearest is the 16 A 3-pin (679226); it is NOT the same rating and is not substituted",
       "alternates": []
@@ -162,9 +162,39 @@
       "code": null,
       "description": null,
       "make": null,
-      "action": "Pricelist",
+      "action": "Vendor Inquiry",
       "confidence": 0,
       "remark": "no 19 mm galvanized steel flexible conduit in the book (tried PGIFC 19, PGIFC19)",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_FLEX_PVC_19",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Vendor Inquiry",
+      "confidence": 0,
+      "remark": "no 19 mm corrugated PVC flexible conduit in the book (tried PCCL 19)",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_GI_19",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Vendor Inquiry",
+      "confidence": 0,
+      "remark": "no 19 mm G.I. conduit pipe in the book (tried PGIC 19)",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_HMS_19",
+      "code": "PRCS 19H",
+      "description": "Round Conduit Pvc Pipe (Socketed) - Hms, 19 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "19 mm HMS PVC conduit, code PRCS19H",
       "alternates": []
     },
     {
@@ -175,16 +205,6 @@
       "action": "Pricelist",
       "confidence": 100,
       "remark": "25 mm galvanized steel flexible conduit, code PGIFC 25",
-      "alternates": []
-    },
-    {
-      "role": "PIPE_FLEX_PVC_19",
-      "code": null,
-      "description": null,
-      "make": null,
-      "action": "Pricelist",
-      "confidence": 0,
-      "remark": "no 19 mm corrugated PVC flexible conduit in the book (tried PCCL 19)",
       "alternates": []
     },
     {
@@ -201,16 +221,6 @@
       ]
     },
     {
-      "role": "PIPE_GI_19",
-      "code": null,
-      "description": null,
-      "make": null,
-      "action": "Pricelist",
-      "confidence": 0,
-      "remark": "no 19 mm G.I. conduit pipe in the book (tried PGIC 19)",
-      "alternates": []
-    },
-    {
       "role": "PIPE_GI_25",
       "code": "PGIC 25",
       "description": "G.I. Conduit Pipe, 25 mm",
@@ -218,16 +228,6 @@
       "action": "Pricelist",
       "confidence": 100,
       "remark": "25 mm G.I. conduit pipe, code PGIC 25",
-      "alternates": []
-    },
-    {
-      "role": "PIPE_HMS_19",
-      "code": "PRCS 19H",
-      "description": "Round Conduit Pvc Pipe (Socketed) - Hms, 19 mm",
-      "make": "PRECISION",
-      "action": "Pricelist",
-      "confidence": 100,
-      "remark": "19 mm HMS PVC conduit, code PRCS19H",
       "alternates": []
     },
     {

@@ -270,17 +270,37 @@ def price_row(spec, table, profile):
         else:
             erate = wrate
     if wrate is not None and n and erate is not None:
-        c["C"] = c["E"] = wrate
-        c["G"] = erate
-        c["D"] = c["F"] = wrate * n
-        c["H"] = erate * n
-        # I MUST equal the written formula `=D+F+H`. Multiplying by a conductor
-        # count instead silently disagrees with the sheet the moment a line is
-        # not the usual three conductors.
-        c["I"] = c["D"] + c["F"] + c["H"]
-        if spec.conductors != 3:
-            row.note(f"description states {spec.conductors} conductors; the grid "
-                     f"has three conductor columns, so it is priced as three")
+        if spec.point_type == PL.MATERIAL_WIRE:
+            # WIRE SOLD BY THE METRE IS ONE CONDUCTOR, NOT THREE.
+            #
+            # The three conductor columns exist because a POINT pulls a phase, a
+            # neutral and an earth down one run, so its metres are counted once
+            # and paid for three times. A wire LINE is the opposite: the BOQ's
+            # quantity is already the total metres of single-core wire to be
+            # supplied. 100TPM 8.3.2 is 7,970 m written that way, and filling all
+            # three columns priced it as 23,910 m -- 606,000 rupees of wire that
+            # nobody ordered, on a row that read 85% OK.
+            #
+            # Only the phase column is written, so `=D+F+H` still holds with F
+            # and H genuinely empty.
+            c["C"] = wrate
+            c["D"] = wrate * n
+            c["I"] = c["D"]
+            row.note(f"wire by the metre: ONE conductor, not three -- the BOQ's "
+                     f"quantity is already the total metres of single-core wire")
+        else:
+            c["C"] = c["E"] = wrate
+            c["G"] = erate
+            c["D"] = c["F"] = wrate * n
+            c["H"] = erate * n
+            # I MUST equal the written formula `=D+F+H`. Multiplying by a conductor
+            # count instead silently disagrees with the sheet the moment a line is
+            # not the usual three conductors.
+            c["I"] = c["D"] + c["F"] + c["H"]
+            if spec.conductors != 3:
+                row.note(f"description states {spec.conductors} conductors; the "
+                         f"grid has three conductor columns, so it is priced as "
+                         f"three")
         c["J"] = profile.get(ln, "wire_purchase_disc")
         c["L"] = profile.get(ln, "wire_sell_margin")
         c["K"] = c["I"] - c["I"] * c["J"]
@@ -355,10 +375,18 @@ def price_row(spec, table, profile):
         row.note("khilli/patti/tape " + why)
         if why.endswith("CONFIRM"):
             row.cap(90, "the sundries lumpsum was not stated for this job")
-    if all(k in c for k in ("V", "Q", "K")):
-        c["Z"] = c["V"] + c["Q"] + c["K"]
-    if all(k in c for k in ("X", "S", "M")):
-        c["AA"] = c["Y"] + c["X"] + c["S"] + c["M"]     # lumpsum ALWAYS included
+    # SUM THE LEGS THIS ROW ACTUALLY HAS -- the same rule `row_formulas` already
+    # applies, and it has to be the same here or the computed value and the
+    # formula written beside it disagree. Demanding all three legs left every
+    # schedule-BOQ line with a priced component and NO TOTAL: 7,970 m of wire and
+    # 1,650 m of conduit each carried its own rate and summed to nothing, which
+    # reads as free rather than as costed.
+    zt = [k for k in ("V", "Q", "K") if k in c]
+    if zt:
+        c["Z"] = sum(c[k] for k in zt)
+    at = [k for k in ("X", "S", "M") if k in c]
+    if at:
+        c["AA"] = c.get("Y", 0.0) + sum(c[k] for k in at)  # lumpsum ALWAYS in
     # Labour is a project input. The cell is left BLANK and AD/AV are still wired
     # to it, so typing a labour figure completes the totals with no recalculation
     # of anything else.
@@ -402,10 +430,23 @@ def price_row(spec, table, profile):
         row.note("switches: " + ", ".join(sw_parts))
 
     # -- STEP 8: the totals with switches.
-    if all(k in c for k in ("AQ", "V", "Q", "K")):
-        c["AT"] = c["AQ"] + c["V"] + c["Q"] + c["K"]
-    if all(k in c for k in ("X", "S", "M", "AS")):
-        c["AU"] = c["X"] + c["S"] + c["M"] + c["Y"] + c["AS"]
+    # Same rule again, one row down. A BOARD-ONLY line has a switch block and
+    # nothing else, so demanding the wire and pipe legs left 1,500 of 100TPM's
+    # boards with their devices, plate and margin all priced and no line total
+    # at all -- and AU is the column the quantity multiplies.
+    # THE SWITCH LEG IS WHAT MAKES THESE COLUMNS MEAN ANYTHING -- they are headed
+    # "with switches", and the team leaves all three EMPTY on a line that has no
+    # switch (their L-1&2 sub-mains row). Summing whatever was present filled
+    # them on every such line and disagreed with their own sheet in three cells.
+    #
+    # But within a row that DOES have a switch, sum the legs it has: a board-only
+    # line is a switch block and nothing else, and requiring the wire and pipe
+    # legs left 1,500 of 100TPM's boards with no line total at all -- and AU is
+    # the column the BOQ quantity multiplies.
+    if "AQ" in c:
+        c["AT"] = sum(c[k] for k in ("AQ", "V", "Q", "K") if k in c)
+    if "AS" in c:
+        c["AU"] = sum(c[k] for k in ("X", "S", "M", "Y", "AS") if k in c)
         if "AC" in c:
             c["AV"] = c["AC"] + c["AU"]
 

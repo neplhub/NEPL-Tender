@@ -83,7 +83,15 @@ def to_json(boq, bookpath, picks, od=25, tab=None, xlsx=None):
             "code": p.code,
             "description": p.description,
             "make": p.make,
-            "action": ("Vendor Inquiry" if getattr(p, "vendor", False)
+            # A ROLE WITH NO PART IS NOT A PRICELIST ROW. "Pricelist" beside an
+            # empty code and an empty MRP reads as *the list gave us this and it
+            # is free*, which is the one thing every blank in this system is
+            # supposed to avoid. The price book genuinely has no 25 A socket and
+            # no modular MCB, so those rows are a vendor enquiry until someone
+            # sources them -- and saying so is what puts them in front of the
+            # estimator instead of leaving them looking priced.
+            "action": ("Vendor Inquiry"
+                       if getattr(p, "vendor", False) or p.rec is None
                        else "Pricelist"),
             "confidence": p.confidence,
             "remark": p.reason,

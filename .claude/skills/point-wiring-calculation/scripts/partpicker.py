@@ -149,8 +149,18 @@ class Pick:
 
     @property
     def action_label(self):
-        """The team's own `Action` wording: what kind of price this will be."""
-        return "Vendor Inquiry" if getattr(self, "vendor", False) else "Pricelist"
+        """The team's own `Action` wording: what kind of price this will be.
+
+        A ROLE WITH NO PART IS NOT A PRICELIST ROW. "Pricelist" printed beside an
+        empty Code and an empty MRP reads as *the list gave us this, and it costs
+        nothing* -- the one reading every blank in this system exists to prevent.
+        The book genuinely prices no 25 A socket, no modular MCB and no 19 mm GI
+        pipe, so those are a vendor enquiry until somebody sources them, and the
+        Action column is where the estimator sees that.
+        """
+        if getattr(self, "vendor", False) or self.rec is None:
+            return "Vendor Inquiry"
+        return "Pricelist"
 
     @property
     def needs_decision(self):

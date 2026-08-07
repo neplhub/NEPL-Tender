@@ -445,7 +445,7 @@ the empty cell so typing a figure completes them.
 - labour left blank for the project -- AD/AV are wired to it
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
 - the BOQ asks for a SS front plate and the price book carries only the standard white one; priced on the standard plate -- CONFIRM, a SS plate is a different part at a different price
-- **REVIEW:** switch kit: the price book prices no a 25 A DP modular MCB -- the loaded Legrand folios (Myrius 234-241) carry no MCBs at all. Raise a vendor inquiry or ingest the MCB folio
+- **REVIEW:** switch kit: MCB_DP_25A has no price list and no vendor rate was supplied -- raise a vendor inquiry
 
 ### 8.2.2.11 - MULTI_GANG (row 44)
 
@@ -459,8 +459,8 @@ the empty cell so typing a figure completes them.
 - labour left blank for the project -- AD/AV are wired to it
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
 - the BOQ asks for a SS front plate and the price book carries only the standard white one; priced on the standard plate -- CONFIRM, a SS plate is a different part at a different price
-- **REVIEW:** switch kit: the price book prices no a 25 A DP modular MCB -- the loaded Legrand folios (Myrius 234-241) carry no MCBs at all. Raise a vendor inquiry or ingest the MCB folio
-- **REVIEW:** switch kit: the price book prices no a 25 A socket -- Legrand's Myrius range prints 6 A, 6/16 A and 16 A sockets only, so there is no 25 A part to quote. The nearest is the 16 A 3-pin (679226); it is NOT the same rating and is not substituted
+- **REVIEW:** switch kit: MCB_DP_25A has no price list and no vendor rate was supplied -- raise a vendor inquiry
+- **REVIEW:** switch kit: SOCKET_25A has no price list and no vendor rate was supplied -- raise a vendor inquiry
 
 ### 8.2.2.12 - MULTI_GANG (row 45)
 
@@ -474,7 +474,7 @@ the empty cell so typing a figure completes them.
 - labour left blank for the project -- AD/AV are wired to it
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
 - the BOQ asks for a SS front plate and the price book carries only the standard white one; priced on the standard plate -- CONFIRM, a SS plate is a different part at a different price
-- **REVIEW:** switch kit: the price book prices no a 25 A socket -- Legrand's Myrius range prints 6 A, 6/16 A and 16 A sockets only, so there is no 25 A part to quote. The nearest is the 16 A 3-pin (679226); it is NOT the same rating and is not substituted
+- **REVIEW:** switch kit: SOCKET_25A has no price list and no vendor rate was supplied -- raise a vendor inquiry
 
 ### 8.2.2.13 - MULTI_GANG (row 46)
 
@@ -551,6 +551,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a wire line buys no pipe, so none is asked for
 - wire by the metre -- no switch, plate or box on this line
 - wire only -- the conduit and its fittings are priced on their own lines
+- wire by the metre: ONE conductor, not three -- the BOQ's quantity is already the total metres of single-core wire
 - wire WSFFFN…L11X57 @ 48.0556/m x 1 m x 3 (HAVELLS, LIST_INCL_GST)
 - fittings: 
 - khilli/patti/tape lumpsum 15 for a point -- house default, not stated for this job; CONFIRM
@@ -566,6 +567,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a wire line buys no pipe, so none is asked for
 - wire by the metre -- no switch, plate or box on this line
 - wire only -- the conduit and its fittings are priced on their own lines
+- wire by the metre: ONE conductor, not three -- the BOQ's quantity is already the total metres of single-core wire
 - wire WSFFFN…L12X57 @ 76.0833/m x 1 m x 3 (HAVELLS, LIST_INCL_GST)
 - fittings: 
 - khilli/patti/tape lumpsum 15 for a point -- house default, not stated for this job; CONFIRM
@@ -581,6 +583,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a wire line buys no pipe, so none is asked for
 - wire by the metre -- no switch, plate or box on this line
 - wire only -- the conduit and its fittings are priced on their own lines
+- wire by the metre: ONE conductor, not three -- the BOQ's quantity is already the total metres of single-core wire
 - wire WSFFFN…L14X07 @ 117.2500/m x 1 m x 3 (HAVELLS, LIST_INCL_GST)
 - fittings: 
 - khilli/patti/tape lumpsum 15 for a point -- house default, not stated for this job; CONFIRM
@@ -601,7 +604,7 @@ the empty cell so typing a figure completes them.
 - fittings: 1x PRBS 25 @ 10, 1x PRCB 251L @ 31.75
 - khilli/patti/tape lumpsum 15 for a mains run -- house default, not stated for this job; CONFIRM
 - labour left blank for the project -- AD/AV are wired to it
-- **REVIEW:** conduit: no 19 mm G.I. conduit pipe in the book (tried PGIC 19)
+- **REVIEW:** conduit: PIPE_GI_19 has no price list and no vendor rate was supplied -- raise a vendor inquiry
 
 ### 8.4.2 - MATERIAL_PIPE (row 62)
 
@@ -634,7 +637,7 @@ the empty cell so typing a figure completes them.
 - fittings: 
 - khilli/patti/tape lumpsum 15 for a mains run -- house default, not stated for this job; CONFIRM
 - labour left blank for the project -- AD/AV are wired to it
-- **REVIEW:** conduit: no 19 mm galvanized steel flexible conduit in the book (tried PGIFC 19, PGIFC19)
+- **REVIEW:** conduit: PIPE_FLEX_GI_19 has no price list and no vendor rate was supplied -- raise a vendor inquiry
 
 ### 8.5.2 - MATERIAL_PIPE (row 65)
 
@@ -700,7 +703,7 @@ the empty cell so typing a figure completes them.
 - fittings: 
 - khilli/patti/tape lumpsum 15 for a mains run -- house default, not stated for this job; CONFIRM
 - labour left blank for the project -- AD/AV are wired to it
-- **REVIEW:** conduit: no 19 mm corrugated PVC flexible conduit in the book (tried PCCL 19)
+- **REVIEW:** conduit: PIPE_FLEX_PVC_19 has no price list and no vendor rate was supplied -- raise a vendor inquiry
 
 ### 8.7.2 - MATERIAL_PIPE (row 74)
 
@@ -721,8 +724,8 @@ the empty cell so typing a figure completes them.
 
 ## Rate-table problems
 
-- MCB_DP_25A: the price book prices no a 25 A DP modular MCB -- the loaded Legrand folios (Myrius 234-241) carry no MCBs at all. Raise a vendor inquiry or ingest the MCB folio
-- SOCKET_25A: the price book prices no a 25 A socket -- Legrand's Myrius range prints 6 A, 6/16 A and 16 A sockets only, so there is no 25 A part to quote. The nearest is the 16 A 3-pin (679226); it is NOT the same rating and is not substituted
-- PIPE_FLEX_GI_19: no 19 mm galvanized steel flexible conduit in the book (tried PGIFC 19, PGIFC19)
-- PIPE_FLEX_PVC_19: no 19 mm corrugated PVC flexible conduit in the book (tried PCCL 19)
-- PIPE_GI_19: no 19 mm G.I. conduit pipe in the book (tried PGIC 19)
+- MCB_DP_25A: MCB_DP_25A has no price list and no vendor rate was supplied -- raise a vendor inquiry
+- SOCKET_25A: SOCKET_25A has no price list and no vendor rate was supplied -- raise a vendor inquiry
+- PIPE_FLEX_GI_19: PIPE_FLEX_GI_19 has no price list and no vendor rate was supplied -- raise a vendor inquiry
+- PIPE_FLEX_PVC_19: PIPE_FLEX_PVC_19 has no price list and no vendor rate was supplied -- raise a vendor inquiry
+- PIPE_GI_19: PIPE_GI_19 has no price list and no vendor rate was supplied -- raise a vendor inquiry
