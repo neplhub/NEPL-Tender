@@ -786,11 +786,15 @@ def row_formulas(r, row, cellmap, spec):
         # board-only line has a switch block and no run, so requiring the pipe
         # leg left it with no line total -- and AU is what the BOQ quantity
         # multiplies. Mirrors `price_row`; the two must express the same sum.
+        # Guarded on the SWITCH leg, and then summing the legs the row has --
+        # mirrors `price_row`, which the "computed must equal the written
+        # formula" rule requires. The team leaves these three empty on a line
+        # with no switch, and a board-only line has nothing BUT a switch.
         tt = [ck for ck in ("AQ", "V", "Q", "K") if out.get(ck) is not None]
-        if tt:
-            out["AT"] = "=" + "+".join(f"{ck}{r}" for ck in tt)
         ut = [ck for ck in ("X", "S", "M", "Y", "AS") if out.get(ck) is not None]
-        if ut:
+        if "AQ" in out:
+            out["AT"] = "=" + "+".join(f"{ck}{r}" for ck in tt)
+        if "AS" in out:
             out["AU"] = "=" + "+".join(f"{ck}{r}" for ck in ut)
             out["AV"] = f'=IF(AC{r}="","",AC{r}+AU{r})'
     return out

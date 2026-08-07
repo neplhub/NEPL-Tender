@@ -32,61 +32,61 @@ the empty cell so typing a figure completes them.
 | row 15 | - | | N/A | | | |
 | row 16 | - | | N/A | | | |
 | 8.2.1 | - | | N/A | | | |
-| 8.2.1.1 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.2 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.3 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.4 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.5 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.6 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.7 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.8 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.9 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.10 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.11 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.17 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.1.18 | MULTI_GANG | board only | OK | 80% |  |  |
+| 8.2.1.1 | MULTI_GANG | board only | OK | 80% | 0.00 | 386.64 |
+| 8.2.1.2 | MULTI_GANG | board only | OK | 80% | 0.00 | 644.76 |
+| 8.2.1.3 | MULTI_GANG | board only | OK | 80% | 0.00 | 905.04 |
+| 8.2.1.4 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,175.04 |
+| 8.2.1.5 | MULTI_GANG | board only | OK | 80% | 0.00 | 459.00 |
+| 8.2.1.6 | MULTI_GANG | board only | OK | 80% | 0.00 | 803.52 |
+| 8.2.1.7 | MULTI_GANG | board only | OK | 80% | 0.00 | 719.28 |
+| 8.2.1.8 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,176.12 |
+| 8.2.1.9 | MULTI_GANG | board only | OK | 80% | 0.00 | 989.28 |
+| 8.2.1.10 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,428.84 |
+| 8.2.1.11 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,123.20 |
+| 8.2.1.17 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,393.20 |
+| 8.2.1.18 | MULTI_GANG | board only | OK | 80% | 0.00 | 2,516.40 |
 | 8.2.2 | - | | N/A | | | |
-| 8.2.2.1 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.2.2 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.2.3 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.2.4 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.2.5 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.2.6 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.2.7 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.2.8 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.2.9 | MULTI_GANG | board only | OK | 80% |  |  |
-| 8.2.2.10 | MULTI_GANG | board only | REVIEW | 80% |  |  |
-| 8.2.2.11 | MULTI_GANG | board only | REVIEW | 80% |  |  |
-| 8.2.2.12 | MULTI_GANG | board only | REVIEW | 80% |  |  |
-| 8.2.2.13 | MULTI_GANG | board only | OK | 80% |  |  |
+| 8.2.2.1 | MULTI_GANG | board only | OK | 80% | 0.00 | 386.64 |
+| 8.2.2.2 | MULTI_GANG | board only | OK | 80% | 0.00 | 644.76 |
+| 8.2.2.3 | MULTI_GANG | board only | OK | 80% | 0.00 | 905.04 |
+| 8.2.2.4 | MULTI_GANG | board only | OK | 80% | 0.00 | 459.00 |
+| 8.2.2.5 | MULTI_GANG | board only | OK | 80% | 0.00 | 803.52 |
+| 8.2.2.6 | MULTI_GANG | board only | OK | 80% | 0.00 | 719.28 |
+| 8.2.2.7 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,176.12 |
+| 8.2.2.8 | MULTI_GANG | board only | OK | 80% | 0.00 | 989.28 |
+| 8.2.2.9 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,428.84 |
+| 8.2.2.10 | MULTI_GANG | board only | REVIEW | 80% | 0.00 |  |
+| 8.2.2.11 | MULTI_GANG | board only | REVIEW | 80% | 0.00 |  |
+| 8.2.2.12 | MULTI_GANG | board only | REVIEW | 80% | 0.00 |  |
+| 8.2.2.13 | MULTI_GANG | board only | OK | 80% | 0.00 | 629.64 |
 | 8.2.3 | - | | N/A | | | |
 | row 48 | - | | N/A | | | |
-| 8.2.3.1 | MATERIAL_BOX | board only | OK | 90% |  |  |
-| 8.2.3.2 | MATERIAL_BOX | board only | OK | 90% |  |  |
-| 8.2.3.3 | MATERIAL_BOX | board only | OK | 90% |  |  |
-| 8.2.3.4 | MATERIAL_BOX | board only | OK | 90% |  |  |
+| 8.2.3.1 | MATERIAL_BOX | board only | OK | 90% | 0.00 | 91.80 |
+| 8.2.3.2 | MATERIAL_BOX | board only | OK | 90% | 0.00 | 91.80 |
+| 8.2.3.3 | MATERIAL_BOX | board only | OK | 90% | 0.00 | 122.04 |
+| 8.2.3.4 | MATERIAL_BOX | board only | OK | 90% | 0.00 | 193.32 |
 | 8.3 | - | | N/A | | | |
 | row 55 | - | | N/A | | | |
 | row 56 | - | | N/A | | | |
-| 8.3.1 | MATERIAL_WIRE | 1 m | OK | 85% |  |  |
-| 8.3.2 | MATERIAL_WIRE | 1 m | OK | 85% |  |  |
-| 8.3.3 | MATERIAL_WIRE | 1 m | OK | 85% |  |  |
+| 8.3.1 | MATERIAL_WIRE | 1 m | OK | 85% | 42.25 |  |
+| 8.3.2 | MATERIAL_WIRE | 1 m | OK | 85% | 58.14 |  |
+| 8.3.3 | MATERIAL_WIRE | 1 m | OK | 85% | 81.48 |  |
 | 8.4 | - | | N/A | | | |
 | row 62 | - | | N/A | | | |
-| 8.4.1 | MATERIAL_PIPE | 1 m | REVIEW | 90% |  |  |
-| 8.4.2 | MATERIAL_PIPE | 1 m | OK | 90% |  |  |
+| 8.4.1 | MATERIAL_PIPE | 1 m | REVIEW | 90% | 71.36 |  |
+| 8.4.2 | MATERIAL_PIPE | 1 m | OK | 90% | 503.36 |  |
 | 8.5 | - | | N/A | | | |
-| 8.5.1 | MATERIAL_PIPE | 1 m | REVIEW | 90% |  |  |
-| 8.5.2 | MATERIAL_PIPE | 1 m | OK | 90% |  |  |
+| 8.5.1 | MATERIAL_PIPE | 1 m | REVIEW | 90% | 15.00 |  |
+| 8.5.2 | MATERIAL_PIPE | 1 m | OK | 90% | 159.11 |  |
 | 8.6 | - | | N/A | | | |
 | row 71 | - | | N/A | | | |
 | row 72 | - | | N/A | | | |
-| 8.6.1 | MATERIAL_PIPE | 1 m | OK | 90% |  |  |
-| 8.6.2 | MATERIAL_PIPE | 1 m | OK | 90% |  |  |
+| 8.6.1 | MATERIAL_PIPE | 1 m | OK | 90% | 117.60 |  |
+| 8.6.2 | MATERIAL_PIPE | 1 m | OK | 90% | 134.14 |  |
 | 8.7 | - | | N/A | | | |
 | row 77 | - | | N/A | | | |
-| 8.7.1 | MATERIAL_PIPE | 1 m | REVIEW | 90% |  |  |
-| 8.7.2 | MATERIAL_PIPE | 1 m | OK | 90% |  |  |
+| 8.7.1 | MATERIAL_PIPE | 1 m | REVIEW | 90% | 15.00 |  |
+| 8.7.2 | MATERIAL_PIPE | 1 m | OK | 90% | 50.10 |  |
 
 ## Basis, line by line
 

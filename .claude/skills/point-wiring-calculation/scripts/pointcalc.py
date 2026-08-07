@@ -361,6 +361,17 @@ def price_row(spec, table, profile):
     if missing:
         for m in missing:
             row.problem(f"fittings: {m}")
+    elif not any(q for _r, q in want):
+        # NO FITTINGS WANTED IS NOT ZERO FITTINGS COSTING ZERO. This branch used
+        # to run unconditionally, so a row that asks for none -- a board, a coil
+        # of wire, a length of flexible conduit -- got T = V = X = 0.00, and that
+        # zero then propagated: AA summed a leg the row does not have and came
+        # out 0.00, so 8.2.2.11 (whose 25 A MCB and 25 A socket the book cannot
+        # price at all) reported a line total of ZERO instead of REVIEW.
+        #
+        # "Not priced" reading as "free" is the one failure every blank in this
+        # engine exists to prevent, and here it was arriving through a total.
+        row.note("no conduit fittings on this line")
     else:
         c["T"] = total
         c["U"] = profile.get(ln, "access_purchase_disc")
