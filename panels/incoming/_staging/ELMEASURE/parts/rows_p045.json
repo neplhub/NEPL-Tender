@@ -1,0 +1,22 @@
+[
+  {"model":"ACEY1CO125","description":"EY 125 Accessory - Auxiliary/Trip Alarm Contact, 1C/O","mrp":790,"family":"EY 125 Accessories","source_page":45},
+  {"model":"SRE0125Y415V","description":"EY 125 Accessory - Shunt Release, Short Rated 110/240/415V AC","mrp":1180,"family":"EY 125 Accessories","source_page":45},
+  {"model":"UVE0125Y240V","description":"EY 125 Accessory - Under Voltage Release, 240V AC","mrp":null,"family":"EY 125 Accessories","source_page":45,"notes":"Price on request (*)"},
+  {"model":"STE3U100D","description":"EY 125 Accessory - Spreader Terminals, 3 Pole (upto 100A), Set of 6","mrp":430,"family":"EY 125 Accessories","source_page":45},
+  {"model":"STE4U100D","description":"EY 125 Accessory - Spreader Terminals, 4 Pole (upto 100A), Set of 8","mrp":640,"family":"EY 125 Accessories","source_page":45},
+  {"model":"DROMEY125U","description":"EY 125 Accessory - Rotary Handle, Direct ROM","mrp":null,"family":"EY 125 Accessories","source_page":45,"notes":"Price on request (*)"},
+  {"model":"EROMEY125U","description":"EY 125 Accessory - Rotary Handle, Extended ROM","mrp":1780,"family":"EY 125 Accessories","source_page":45},
+  {"model":"ACEU1CO250","description":"EY 250 Accessory - Auxiliary Contact, 1 C/O - Right","mrp":620,"family":"EY 250 Accessories","source_page":45},
+  {"model":"ACEU2CO250","description":"EY 250 Accessory - Auxiliary Contact, 2 C/O - Right","mrp":980,"family":"EY 250 Accessories","source_page":45},
+  {"model":"TACEU1CO250","description":"EY 250 Accessory - Trip Alarm Contact, 1 C/O - Right","mrp":620,"family":"EY 250 Accessories","source_page":45},
+  {"model":"TACEU2CO250","description":"EY 250 Accessory - Trip Alarm Contact, 2 C/O - Right","mrp":1010,"family":"EY 250 Accessories","source_page":45},
+  {"model":"ATCEU1CO250","description":"EY 250 Accessory - Auxiliary + Trip Alarm Contact, 1 C/O + 1C/O - Right","mrp":980,"family":"EY 250 Accessories","source_page":45},
+  {"model":"SREU250CD24V","description":"EY 250 Accessory - Shunt Release, 24V DC - Left","mrp":null,"family":"EY 250 Accessories","source_page":45,"notes":"Price on request (*)"},
+  {"model":"SREU250C110V","description":"EY 250 Accessory - Shunt Release, 110V AC - Left","mrp":null,"family":"EY 250 Accessories","source_page":45,"notes":"Price on request (*)"},
+  {"model":"SREU250C415V","description":"EY 250 Accessory - Shunt Release, 240/415V AC - Left","mrp":1040,"family":"EY 250 Accessories","source_page":45},
+  {"model":"UVEU250C240V","description":"EY 250 Accessory - Under Voltage Release, 240V AC - Left","mrp":3230,"family":"EY 250 Accessories","source_page":45},
+  {"model":"STEN3250","description":"EY 250 Accessory - Spreader Terminals, EY 250 - 3 Pole, Set of 6","mrp":1520,"family":"EY 250 Accessories","source_page":45},
+  {"model":"STEN4250","description":"EY 250 Accessory - Spreader Terminals, EY 250 - 4 Pole, Set of 8","mrp":2150,"family":"EY 250 Accessories","source_page":45},
+  {"model":"DROMEU250C","description":"EY 250 Accessory - Rotary Handle, Direct ROM","mrp":null,"family":"EY 250 Accessories","source_page":45,"notes":"Price on request (*)"},
+  {"model":"EROMEU250C","description":"EY 250 Accessory - Rotary Handle, Extended ROM","mrp":1530,"family":"EY 250 Accessories","source_page":45}
+]

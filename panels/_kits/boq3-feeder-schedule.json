@@ -1,0 +1,219 @@
+{
+  "project": "SHESH ENVIRO",
+  "source": "CLIENT DETAIL/SHESH ENVIRO_PCC_APFC_PANEL (2).pdf - a 12-page component-level BOM",
+  "panels": [
+    {
+      "name": "PCC PANEL",
+      "archetype": "PCC-metered",
+      "params": {
+        "fault_level_ka": [
+          {
+            "role": "incomer",
+            "min_a": 3000,
+            "ka": 65
+          },
+          {
+            "role": "incomer",
+            "max_a": 2999,
+            "ka": 50
+          },
+          {
+            "role": "outgoing",
+            "min_a": 700,
+            "ka": 50
+          },
+          {
+            "role": "outgoing",
+            "max_a": 630,
+            "ka": 36
+          }
+        ],
+        "release_type": "TM",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "TOP"
+      },
+      "feeders": [
+        {
+          "role": "incomer",
+          "device": "ACB",
+          "rating_a": 4000,
+          "poles": 4,
+          "qty": 1,
+          "names": [
+            "MAIN INCOMER"
+          ],
+          "spec": "4000A 4P 65kA Frame Size: 2 EDO ACB, Release: UW-MTX1.5G (LSING + Current Metering), Type: U-Power Omega"
+        },
+        {
+          "role": "incomer",
+          "device": "ACB",
+          "rating_a": 2500,
+          "poles": 4,
+          "qty": 1,
+          "subtitle": "DG RATING UP TO 1000KVA",
+          "names": [
+            "DG I/C"
+          ],
+          "spec": "2500A 4P 50kA Frame Size: 2 EDO ACB, Release: UW-MTX1.5G (LSING + Current Metering), Type: U-Power Omega"
+        },
+        {
+          "role": "outgoing",
+          "device": "ACB",
+          "rating_a": 1600,
+          "poles": 4,
+          "qty": 1,
+          "names": [
+            "Stripper",
+            "MEE",
+            "ATFD",
+            "Cooling tower"
+          ],
+          "spec": "1600A 4P 50kA Frame Size: 1 MDO ACB, Release: UW-MTX1.5G (LSING + Current Metering), Type: U-Power Omega"
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 800,
+          "poles": 4,
+          "qty": 3,
+          "subtitle": "SPARE & APFC",
+          "names": [
+            "APFC",
+            "SPARE",
+            "SPARE"
+          ],
+          "spec": "800 A, 4P, 50KA, MCCB WITH With Microprocessor Release - ETS 2"
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 630,
+          "poles": 4,
+          "qty": 1,
+          "names": [
+            "BOILER"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 500,
+          "poles": 4,
+          "qty": 2,
+          "names": [
+            "SPARE",
+            "SPARE"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 400,
+          "poles": 4,
+          "qty": 1,
+          "names": [
+            "SPRAY DRYER"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 250,
+          "poles": 4,
+          "qty": 3,
+          "names": [
+            "UTILITY",
+            "SPARE",
+            "SPARE"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 125,
+          "poles": 4,
+          "qty": 2,
+          "names": [
+            "SPARE",
+            "SPARE"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCB",
+          "rating_a": 63,
+          "poles": 4,
+          "qty": 3,
+          "names": [
+            "HAG.",
+            "SPARE",
+            "SPARE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "APFC PANEL",
+      "archetype": "APFC",
+      "params": {
+        "fault_level_ka": [
+          {
+            "role": "incomer",
+            "ka": 50
+          },
+          {
+            "role": "outgoing",
+            "ka": 36
+          }
+        ],
+        "release_type": "TM",
+        "capacitor_family": "detuned-525",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "TOP"
+      },
+      "feeders": [
+        {
+          "role": "incomer",
+          "device": "MCCB",
+          "rating_a": 800,
+          "poles": 3,
+          "qty": 1,
+          "names": [
+            "I/C"
+          ],
+          "spec": "800 A, TP, 50KA, MCCB WITH With Microprocessor Release - ETS 2"
+        },
+        {
+          "role": "outgoing",
+          "device": "APFC",
+          "kvar": 510,
+          "_note": "stage qtys are the CLIENT's BOM. The reference costing tab prices the 100 kVAr block at qty 4 (=710 kVAr) against its own stated 510 - a real error we do not reproduce.",
+          "stages": [
+            {
+              "kvar": 5,
+              "qty": 4
+            },
+            {
+              "kvar": 10,
+              "qty": 4
+            },
+            {
+              "kvar": 25,
+              "qty": 4
+            },
+            {
+              "kvar": 50,
+              "qty": 3
+            },
+            {
+              "kvar": 100,
+              "qty": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

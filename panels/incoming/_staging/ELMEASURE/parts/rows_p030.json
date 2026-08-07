@@ -1,0 +1,22 @@
+[
+  {"model": "AT01FUE00040", "description": "ATeSL 63A - 40A/4 Pole ATS - Universal (LED Controller)", "mrp": 28750, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT01FUE00063", "description": "ATeSL 63A - 63A/4 Pole ATS - Universal (LED Controller)", "mrp": 29900, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT02FUE00100", "description": "ATeSL 125A - 100A/4 Pole ATS - Universal (LED Controller)", "mrp": 32200, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT02FUE00125", "description": "ATeSL 125A - 125A/4 Pole ATS - Universal (LED Controller)", "mrp": 34500, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT03FUE00160", "description": "ATeSL 160A - 160A/4 Pole ATS - Universal (LED Controller)", "mrp": 60050, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT04FUE00200", "description": "ATeSL 250A - 200A/4 Pole ATS - Universal (LED Controller)", "mrp": 65400, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT04FUE00250", "description": "ATeSL 250A - 250A/4 Pole ATS - Universal (LED Controller)", "mrp": 73900, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT05FUE00315", "description": "ATeSL 630A - 315A/4 Pole ATS - Universal (LED Controller)", "mrp": 102900, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT05FUE00400", "description": "ATeSL 630A - 400A/4 Pole ATS - Universal (LED Controller)", "mrp": 114350, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT05FUE00630", "description": "ATeSL 630A - 630A/4 Pole ATS - Universal (LED Controller)", "mrp": 116300, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT06FUE00800", "description": "ATeSL 800A - 800A/4 Pole ATS - Universal (LED Controller)", "mrp": 264000, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT06FUE01000", "description": "ATeSL 1000A - 1000A/4 Pole ATS - Universal (LED Controller)", "mrp": 288000, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT06FUE01250", "description": "ATeSL 1250A - 1250A/4 Pole ATS - Universal (LED Controller)", "mrp": 309000, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT06FUE01600", "description": "ATeSL 1600A - 1600A/4 Pole ATS - Universal (LED Controller)", "mrp": 362650, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT07FUE02000", "description": "ATeSL 2000A - 2000A/4 Pole ATS - Universal (LED Controller)", "mrp": 648000, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT07FUE02500", "description": "ATeSL 2500A - 2500A/4 Pole ATS - Universal (LED Controller)", "mrp": 720000, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "AT07FUE03200", "description": "ATeSL 3200A - 3200A/4 Pole ATS - Universal (LED Controller)", "mrp": 864000, "family": "ATeSL - Universal LED Display + In-built Controller", "source_page": 30},
+  {"model": "RS485ATMOD01", "description": "RS485 - Module - Plug-in Module, RS485", "mrp": 3000, "family": "Plug-in RS485 Module", "source_page": 30},
+  {"model": "EDU050S10", "description": "ATeSL-EDU - Extended Display Unit of Motorized ATS", "mrp": 5500, "family": "ATeSL-EDU Extended Display Unit", "source_page": 30},
+  {"model": "ACCRO0000655", "description": "ACC - Hanging CT accessory for ATeSL", "mrp": 1350, "family": "ATeSL-EDU Extended Display Unit", "source_page": 30}
+]

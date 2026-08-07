@@ -1,0 +1,14 @@
+[
+  {"model": "ESP021PN40", "description": "SPD Type 2, 440V, Imax 40kA, 1P+N", "mrp": null, "family": "SPD Surge Protection Devices - 440V (Common + Differential Mode)", "source_page": 64, "notes": "MRP printed '*' = Price on request"},
+  {"model": "ESP023PN40", "description": "SPD Type 2, 440V, Imax 40kA, 3P+N", "mrp": null, "family": "SPD Surge Protection Devices - 440V (Common + Differential Mode)", "source_page": 64, "notes": "MRP printed '*' = Price on request"},
+  {"model": "ESP021PN70", "description": "SPD Type 2, 440V, Imax 70kA, 1P+N", "mrp": null, "family": "SPD Surge Protection Devices - 440V (Common + Differential Mode)", "source_page": 64, "notes": "MRP printed '*' = Price on request"},
+  {"model": "ESP023PN70", "description": "SPD Type 2, 440V, Imax 70kA, 3P+N", "mrp": null, "family": "SPD Surge Protection Devices - 440V (Common + Differential Mode)", "source_page": 64, "notes": "MRP printed '*' = Price on request"},
+  {"model": "ESP121PN50", "description": "SPD Type 1+2, Iimp 12.5kA, 440V, Imax 50kA, 1P+N", "mrp": null, "family": "SPD Surge Protection Devices - 440V (Common + Differential Mode)", "source_page": 64, "notes": "MRP printed '*' = Price on request"},
+  {"model": "ESP123PN50", "description": "SPD Type 1+2, Iimp 12.5kA, 440V, Imax 50kA, 3P+N", "mrp": null, "family": "SPD Surge Protection Devices - 440V (Common + Differential Mode)", "source_page": 64, "notes": "MRP printed '*' = Price on request"},
+  {"model": "ESC021PN40", "description": "SPD Cartridge for ESP021PN40", "mrp": null, "family": "SPD Cartridges", "source_page": 64, "notes": "MRP printed '*' = Price on request"},
+  {"model": "ESC023PN40", "description": "SPD Cartridge for ESP023PN40", "mrp": null, "family": "SPD Cartridges", "source_page": 64, "notes": "MRP printed '*' = Price on request"},
+  {"model": "ESC021PN70", "description": "SPD Cartridge for ESP021PN70", "mrp": null, "family": "SPD Cartridges", "source_page": 64, "notes": "MRP printed '*' = Price on request"},
+  {"model": "ESC023PN70", "description": "SPD Cartridge for ESP023PN70", "mrp": null, "family": "SPD Cartridges", "source_page": 64, "notes": "MRP printed '*' = Price on request"},
+  {"model": "ESC121PN50", "description": "SPD Cartridge for ESP121PN50", "mrp": null, "family": "SPD Cartridges", "source_page": 64, "notes": "MRP printed '*' = Price on request"},
+  {"model": "ESC123PN50", "description": "SPD Cartridge for ESP123PN50", "mrp": null, "family": "SPD Cartridges", "source_page": 64, "notes": "MRP printed '*' = Price on request"}
+]

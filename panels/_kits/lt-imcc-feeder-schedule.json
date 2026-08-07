@@ -1,0 +1,65 @@
+{
+  "project": "ACUTAAS CHEMICAL - BLOCK-03 DARO EXPANSION IMCC",
+  "source": "CLIENT DETAIL/01.BOM for Block-03 IMCC.XLSX (design-team ABB BOM + panel LAYOUT): incomer ACB (E2.2N 1000 frame, written '400A' - the team costed a 1000A TP ACB variant and a 400A TP MCCB variant, FINAL = MCCB by team choice); O/G 15KW VFD x8, 5.5KW DOL x4, 15KW S/D x1, 63A MCCB x2; CONTROL X'MER 2 KVA; COMMON ACCESSORIES FOR IMCC (SMPS/Ethernet). Both variants regenerated, each validated against its own tab.",
+  "panels": [
+    {
+      "name": "IMCC-MCCB",
+      "archetype": "IMCC-DT",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": null},
+          {"role": "outgoing", "ka": null}
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "AL",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 400, "poles": 3,
+         "qty": 1, "names": ["team variant: 400A TP MCCB in place of the client's ACB"]},
+        {"role": "incomer", "device": "CONTROL_TRANSFORMER", "kva": 2, "qty": 1,
+         "title": "CONTROL X'MER : 2 KVA", "names": []},
+        {"role": "outgoing", "device": "VFD", "kw": 15, "qty": 8,
+         "title": "15KW VFD FEEDER",
+         "names": ["heavy duty VFD with Ethernet comm., XT2H Ekip M-I motor protection"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "kw": 5.5, "qty": 4, "title": "5.5KW DOL STARTER",
+         "names": ["MPCB MS132 + UMC100.3 IMCC module"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "kw": 15, "qty": 1, "title": "15KW S/D STARTER", "names": []},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 63, "poles": 4,
+         "qty": 2, "names": []}
+      ]
+    },
+    {
+      "name": "IMCC-ACB",
+      "archetype": "IMCC-DT",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": null},
+          {"role": "outgoing", "ka": null}
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "AL",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "ACB", "rating_a": 1000, "poles": 3,
+         "qty": 1, "title": "1000A TP ACB",
+         "names": ["client BOM: E2.2N 1000 EDO Ekip Touch LSIG (written '400A')"]},
+        {"role": "incomer", "device": "CONTROL_TRANSFORMER", "kva": 2, "qty": 1,
+         "title": "CONTROL X'MER : 2 KVA", "names": []},
+        {"role": "outgoing", "device": "VFD", "kw": 15, "qty": 8,
+         "title": "15KW VFD FEEDER", "names": []},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "kw": 5.5, "qty": 4, "title": "5.5KW DOL STARTER", "names": []},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "kw": 15, "qty": 1, "title": "15KW S/D STARTER", "names": []},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 63, "poles": 3,
+         "qty": 2, "title": "63A MCCB", "names": []}
+      ]
+    }
+  ]
+}

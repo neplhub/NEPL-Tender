@@ -1,0 +1,10 @@
+[
+  {"model": "2ATF3F4", "description": "Twin Actuator, Double Flush w/o IO Mark, Green/Red", "mrp": 189, "family": "TWIN ACTUATORS", "source_page": 9},
+  {"model": "2ATF8F2", "description": "Twin Actuator, Double Flush w/o IO Mark, Yellow/Black", "mrp": 189, "family": "TWIN ACTUATORS", "source_page": 9},
+  {"model": "2ATF3F4(IO)", "description": "Twin Actuator, Double Flush with IO Mark, Green/Red", "mrp": 189, "family": "TWIN ACTUATORS", "source_page": 9},
+  {"model": "2ATF8F2(IO)", "description": "Twin Actuator, Double Flush with IO Mark, Yellow/Black", "mrp": 189, "family": "TWIN ACTUATORS", "source_page": 9},
+  {"model": "2ATF3P4", "description": "Twin Actuator, 1 Flush 1 Projecting w/o IO Mark, Green/Red", "mrp": 189, "family": "TWIN ACTUATORS", "source_page": 9},
+  {"model": "2ATF8P2", "description": "Twin Actuator, 1 Flush 1 Projecting w/o IO Mark, Yellow/Black", "mrp": 189, "family": "TWIN ACTUATORS", "source_page": 9},
+  {"model": "2ATF3P4(IO)", "description": "Twin Actuator, 1 Flush 1 Projecting with IO Mark, Green/Red", "mrp": 189, "family": "TWIN ACTUATORS", "source_page": 9},
+  {"model": "2ATF8P2(IO)", "description": "Twin Actuator, 1 Flush 1 Projecting with IO Mark, Yellow/Black", "mrp": 189, "family": "TWIN ACTUATORS", "source_page": 9}
+]

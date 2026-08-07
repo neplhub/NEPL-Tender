@@ -1,0 +1,17 @@
+[
+  {"model": "P2PLB1LB(S)", "description": "Pilot Light with LED Bulb BA9S, White LED Bulb / White Lens", "mrp": 461, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLB3LB", "description": "Pilot Light with LED Bulb BA9S, Green LED Bulb / Green Lens", "mrp": 233, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLB4LB", "description": "Pilot Light with LED Bulb BA9S, Red LED Bulb / Red Lens", "mrp": 233, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLB5LB", "description": "Pilot Light with LED Bulb BA9S, Amber LED Bulb / Amber Lens", "mrp": 233, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLB6LB", "description": "Pilot Light with LED Bulb BA9S, Blue LED Bulb / Blue Lens", "mrp": 493, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLB7LB(S)", "description": "Pilot Light with LED Bulb BA9S, White LED Bulb / Clear Lens", "mrp": 461, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLB8LB", "description": "Pilot Light with LED Bulb BA9S, Yellow LED Bulb / Yellow Lens", "mrp": 233, "family": "PILOT LIGHTS", "source_page": 33},
+
+  {"model": "P2PLBT1LB(S) XXX / YY", "description": "Pilot Light LED Bulb, Connection with Transformer, White LED Bulb / White Lens (XXX=Primary Voltage, YY=Secondary Voltage)", "mrp": 774, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLBT3LB XXX / YY", "description": "Pilot Light LED Bulb, Connection with Transformer, Green LED Bulb / Green Lens (XXX=Primary Voltage, YY=Secondary Voltage)", "mrp": 551, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLBT4LB XXX / YY", "description": "Pilot Light LED Bulb, Connection with Transformer, Red LED Bulb / Red Lens (XXX=Primary Voltage, YY=Secondary Voltage)", "mrp": 551, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLBT5LB XXX / YY", "description": "Pilot Light LED Bulb, Connection with Transformer, Amber LED Bulb / Amber Lens (XXX=Primary Voltage, YY=Secondary Voltage)", "mrp": 551, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLBT6LB XXX / YY", "description": "Pilot Light LED Bulb, Connection with Transformer, Blue LED Bulb / Blue Lens (XXX=Primary Voltage, YY=Secondary Voltage)", "mrp": 806, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLBT7LB(S) XXX / YY", "description": "Pilot Light LED Bulb, Connection with Transformer, White LED Bulb / Clear Lens (XXX=Primary Voltage, YY=Secondary Voltage)", "mrp": 774, "family": "PILOT LIGHTS", "source_page": 33},
+  {"model": "P2PLBT8LB XXX / YY", "description": "Pilot Light LED Bulb, Connection with Transformer, Yellow LED Bulb / Yellow Lens (XXX=Primary Voltage, YY=Secondary Voltage)", "mrp": 551, "family": "PILOT LIGHTS", "source_page": 33}
+]

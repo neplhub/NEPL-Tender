@@ -1,0 +1,210 @@
+{
+  "project": "DHIPL VASAI SITE IT PANEL",
+  "source": "CLIENT DETAIL/WhatsApp Image 2026-05-22 at 2.07.40 PM (1).jpeg - a photo of a 17-line feeder schedule",
+  "panels": [
+    {
+      "name": "COMMON AREA PANEL - 1",
+      "archetype": "distribution-plain",
+      "params": {
+        "fault_level_ka": [
+          {
+            "role": "incomer",
+            "ka": 36
+          },
+          {
+            "role": "outgoing",
+            "ka": 25
+          }
+        ],
+        "release_type": "TM",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM",
+        "capacitor_family": "plain-440"
+      },
+      "feeders": [
+        {
+          "role": "incomer",
+          "device": "MCCB",
+          "rating_a": 320,
+          "poles": 4,
+          "qty": 1,
+          "names": [
+            "Incomer"
+          ]
+        },
+        {
+          "role": "incomer",
+          "device": "ATS",
+          "rating_a": 320,
+          "poles": 4,
+          "qty": 1,
+          "names": [
+            "Incomer ATS"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 125,
+          "poles": 4,
+          "qty": 5,
+          "names": [
+            "Ventilation Panel",
+            "STP-Panel",
+            "Restorant-4Th FL",
+            "SPARE",
+            "SPARE"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCB",
+          "rating_a": 63,
+          "poles": 4,
+          "qty": 14,
+          "names": [
+            "LIFT-1",
+            "Lift-2",
+            "Escalator-1",
+            "Escalator-2",
+            "Escalator-3",
+            "Staircase-LDB-1",
+            "Pressurisation Fan - Staircase",
+            "Pressurisation Fan - Fire Shaft",
+            "Stack Prking Panel-1",
+            "Server Room DB",
+            "SPARE",
+            "SPARE",
+            "SPARE",
+            "SPARE"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "APFC",
+          "kvar": 115,
+          "stages": [
+            {
+              "kvar": 5,
+              "qty": 1
+            },
+            {
+              "kvar": 10,
+              "qty": 1
+            },
+            {
+              "kvar": 25,
+              "qty": 2
+            },
+            {
+              "kvar": 50,
+              "qty": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "COMMON AREA PANEL - 2",
+      "archetype": "distribution-plain",
+      "params": {
+        "fault_level_ka": [
+          {
+            "role": "incomer",
+            "ka": 25
+          },
+          {
+            "role": "outgoing",
+            "ka": 25
+          }
+        ],
+        "release_type": "TM",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM",
+        "capacitor_family": "plain-440"
+      },
+      "feeders": [
+        {
+          "role": "incomer",
+          "device": "MCCB",
+          "rating_a": 250,
+          "poles": 4,
+          "qty": 1,
+          "names": [
+            "Incomer"
+          ]
+        },
+        {
+          "role": "incomer",
+          "device": "ATS",
+          "rating_a": 250,
+          "poles": 4,
+          "qty": 1,
+          "names": [
+            "Incomer ATS"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 125,
+          "poles": 4,
+          "qty": 3,
+          "names": [
+            "Plumbing Panel",
+            "SPARE",
+            "SPARE"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCB",
+          "rating_a": 63,
+          "poles": 4,
+          "qty": 14,
+          "names": [
+            "LIFT-3",
+            "Lift-4",
+            "Escalator-4",
+            "Escalator-5",
+            "Escalator-6",
+            "Basement-DB",
+            "Stack Parking Panel-2",
+            "Staircase-LDB-2",
+            "Outdoor Lighting DB",
+            "Terrace DB",
+            "SPARE",
+            "SPARE",
+            "SPARE",
+            "SPARE"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "APFC",
+          "kvar": 100,
+          "stages": [
+            {
+              "kvar": 5,
+              "qty": 1
+            },
+            {
+              "kvar": 10,
+              "qty": 2
+            },
+            {
+              "kvar": 25,
+              "qty": 1
+            },
+            {
+              "kvar": 50,
+              "qty": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

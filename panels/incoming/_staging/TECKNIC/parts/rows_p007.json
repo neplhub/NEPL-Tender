@@ -1,0 +1,14 @@
+[
+  {"model": "2AS2-2P", "description": "Selector Actuator, 2 position Latching, Black", "mrp": 284, "family": "SELECTOR ACTUATORS", "source_page": 7},
+  {"model": "2AS2E-2P", "description": "Selector Actuator, 2 position Latching, With ext. knob, Black", "mrp": 284, "family": "SELECTOR ACTUATORS", "source_page": 7},
+  {"model": "2AS2-2PSR", "description": "Selector Actuator, 2 position Momentary, Black", "mrp": 284, "family": "SELECTOR ACTUATORS", "source_page": 7},
+  {"model": "2AS2E-2PSR", "description": "Selector Actuator, 2 position Momentary, With ext. knob, Black", "mrp": 284, "family": "SELECTOR ACTUATORS", "source_page": 7},
+  {"model": "2AS2-3P", "description": "Selector Actuator, 3 position Stay Put, Black", "mrp": 284, "family": "SELECTOR ACTUATORS", "source_page": 7},
+  {"model": "2AS2E-3P", "description": "Selector Actuator, 3 position Stay Put, With ext. knob, Black", "mrp": 284, "family": "SELECTOR ACTUATORS", "source_page": 7},
+  {"model": "2AS2-3PSR", "description": "Selector Actuator, 3 position Momentary on both sides, Black", "mrp": 307, "family": "SELECTOR ACTUATORS", "source_page": 7},
+  {"model": "2AS2E-3PSR", "description": "Selector Actuator, 3 position Momentary on both sides, With ext. knob, Black", "mrp": 307, "family": "SELECTOR ACTUATORS", "source_page": 7},
+  {"model": "2AS2-3PSRR", "description": "Selector Actuator, 3 position Momentary on right, Black", "mrp": 307, "family": "SELECTOR ACTUATORS", "source_page": 7},
+  {"model": "2AS2E-3PSRR", "description": "Selector Actuator, 3 position Momentary on right, With ext. knob, Black", "mrp": 307, "family": "SELECTOR ACTUATORS", "source_page": 7},
+  {"model": "2AS2-3PSRL", "description": "Selector Actuator, 3 position Momentary on left, Black", "mrp": 307, "family": "SELECTOR ACTUATORS", "source_page": 7},
+  {"model": "2AS2E-3PSRL", "description": "Selector Actuator, 3 position Momentary on left, With ext. knob, Black", "mrp": 307, "family": "SELECTOR ACTUATORS", "source_page": 7}
+]

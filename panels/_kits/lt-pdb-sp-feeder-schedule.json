@@ -1,0 +1,33 @@
+{
+  "project": "SWINTOO MAVANI - PDB (Legrand, wall mounted)",
+  "source": "CLIENT DETAIL/WhatsApp photo of a handwritten SLD (ref 2627-1Jd/003). Make LEGRAND, wall mounted, 400A 4P MCCB incomer, ~20 outgoing ways (GF/FF/SR RAW, out door 1-6, UPS, lift light, common, spares). Fault level NOT on the sketch - 36 kA taken from the team's sheet, would be ASKED on a live job.",
+  "panels": [
+    {
+      "name": "PDB PANEL",
+      "archetype": "PDB-SP",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 36},
+          {"role": "outgoing", "ka": 36}
+        ],
+        "release_type": "TM",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Wall Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 400, "poles": 4,
+         "qty": 1, "names": []},
+        {"role": "outgoing", "device": "MCB", "rating_a": 63, "poles": 4,
+         "qty": 13, "names": ["G F RAW", "W F RAW", "F F RAW", "S R RAW",
+                              "OUT DOOR 1-6", "LM POWER", "SPARE x2"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 40, "poles": 4,
+         "qty": 5, "names": ["S R RAW", "S AC", "COMMON", "SPARE-2"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 40, "poles": 2,
+         "qty": 1, "names": ["UPS"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 32, "poles": 2,
+         "qty": 1, "names": ["LIFT LIGHT"]}
+      ]
+    }
+  ]
+}

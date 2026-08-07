@@ -1,0 +1,14 @@
+[
+  {"model":"E3N100MN0063","description":"EWAVE EN 100M Motor Protection MCCB, 63A, 50kA, 3 Pole","mrp":4910,"family":"EN 100M","source_page":52},
+  {"model":"E3N100MN0080","description":"EWAVE EN 100M Motor Protection MCCB, 80A, 50kA, 3 Pole","mrp":4950,"family":"EN 100M","source_page":52},
+  {"model":"E3N100MN0100","description":"EWAVE EN 100M Motor Protection MCCB, 100A, 50kA, 3 Pole","mrp":5030,"family":"EN 100M","source_page":52},
+  {"model":"E3N160MN0100","description":"EWAVE EN 160M Motor Protection MCCB, 100A, 50kA, 3 Pole","mrp":8460,"family":"EN 160M","source_page":52},
+  {"model":"E3N160MN0125","description":"EWAVE EN 160M Motor Protection MCCB, 125A, 50kA, 3 Pole","mrp":8460,"family":"EN 160M","source_page":52},
+  {"model":"E3N160MN0160","description":"EWAVE EN 160M Motor Protection MCCB, 160A, 50kA, 3 Pole","mrp":10120,"family":"EN 160M","source_page":52},
+  {"model":"E3N250MN0200","description":"EWAVE EN 250M Motor Protection MCCB, 200A, 50kA, 3 Pole","mrp":12880,"family":"EN 250M","source_page":52},
+  {"model":"E3N250MN0250","description":"EWAVE EN 250M Motor Protection MCCB, 250A, 50kA, 3 Pole","mrp":17650,"family":"EN 250M","source_page":52},
+  {"model":"E3N400MN0320","description":"EWAVE EN 400M Motor Protection MCCB, 320A, 50kA, 3 Pole","mrp":26530,"family":"EN 400M","source_page":52},
+  {"model":"E3N400MN0400","description":"EWAVE EN 400M Motor Protection MCCB, 400A, 50kA, 3 Pole","mrp":26850,"family":"EN 400M","source_page":52},
+  {"model":"E3N630MN0500","description":"EWAVE EN 630M Motor Protection MCCB, 500A, 50kA, 3 Pole","mrp":29640,"family":"EN 630M","source_page":52},
+  {"model":"E3N630MN0630","description":"EWAVE EN 630M Motor Protection MCCB, 630A, 50kA, 3 Pole","mrp":31050,"family":"EN 630M","source_page":52}
+]

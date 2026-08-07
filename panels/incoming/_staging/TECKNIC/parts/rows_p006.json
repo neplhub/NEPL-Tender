@@ -1,0 +1,13 @@
+[
+  {"model": "2AMLKB2", "description": "Mushroom Actuator, Latching with Key, dia 40mm, Black", "mrp": 412, "family": "MUSHROOM ACTUATORS", "source_page": 6},
+  {"model": "2AMLKB4", "description": "Mushroom Actuator, Latching with Key, dia 40mm, Red", "mrp": 412, "family": "MUSHROOM ACTUATORS", "source_page": 6},
+  {"model": "2AMLJ2", "description": "Mushroom Actuator, Latching, dia 60mm, Black", "mrp": 278, "family": "MUSHROOM ACTUATORS", "source_page": 6},
+  {"model": "2AMLJ4", "description": "Mushroom Actuator, Latching, dia 60mm, Red", "mrp": 278, "family": "MUSHROOM ACTUATORS", "source_page": 6},
+  {"model": "2AMPPJ2", "description": "Mushroom Actuator, Push-Pull, dia 60mm, Black", "mrp": 278, "family": "MUSHROOM ACTUATORS", "source_page": 6},
+  {"model": "2AMPPJ4", "description": "Mushroom Actuator, Push-Pull, dia 60mm, Red", "mrp": 278, "family": "MUSHROOM ACTUATORS", "source_page": 6},
+  {"model": "2AMJ2", "description": "Mushroom Actuator, Momentary, dia 60mm, Black", "mrp": 206, "family": "MUSHROOM ACTUATORS", "source_page": 6},
+  {"model": "2AMJ3", "description": "Mushroom Actuator, Momentary, dia 60mm, Green", "mrp": 206, "family": "MUSHROOM ACTUATORS", "source_page": 6},
+  {"model": "2AMJ4", "description": "Mushroom Actuator, Momentary, dia 60mm, Red", "mrp": 206, "family": "MUSHROOM ACTUATORS", "source_page": 6},
+  {"model": "2AMJ6", "description": "Mushroom Actuator, Momentary, dia 60mm, Blue", "mrp": 206, "family": "MUSHROOM ACTUATORS", "source_page": 6},
+  {"model": "2AMJ8", "description": "Mushroom Actuator, Momentary, dia 60mm, Yellow", "mrp": 206, "family": "MUSHROOM ACTUATORS", "source_page": 6}
+]

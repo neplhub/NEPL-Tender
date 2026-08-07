@@ -1,0 +1,44 @@
+[
+ [
+  "param",
+  "description",
+  "required",
+  "example"
+ ],
+ [
+  "fault_level_ka",
+  "Prospective short-circuit level of the panel. Sets the kA in every breaker DESCRIPTION.",
+  "YES - never guessed",
+  "25 (sub-panel) / 36 / 50 / 70 (fed by a large transformer)"
+ ],
+ [
+  "release_type",
+  "TM (thermal-magnetic) or MP (microprocessor).",
+  "YES",
+  "TM"
+ ],
+ [
+  "busbar_material",
+  "AL or CU, and the current density.",
+  "no",
+  "AL (CD-0.8)"
+ ],
+ [
+  "mounting",
+  "Floor / wall mounting.",
+  "no",
+  "Floor Mounting"
+ ],
+ [
+  "cable_entry",
+  "TOP or BOTTOM.",
+  "no",
+  "BOTTOM"
+ ],
+ [
+  "paint_shade",
+  "RAL shade for the enclosure.",
+  "no",
+  "RAL 7035"
+ ]
+]

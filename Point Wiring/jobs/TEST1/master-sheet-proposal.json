@@ -1,0 +1,141 @@
+{
+  "boq": "D:\\Agentic AI Tools\\Demos\\NE Electrical\\Point Wiring\\Inputs\\03-08-26\\Inputs\\Point Wiring Test 1.xlsx",
+  "tab": null,
+  "book": "D:\\Agentic AI Tools\\Demos\\NE Electrical\\pricing\\point-wiring-master.xlsx",
+  "xlsx": "D:\\Agentic AI Tools\\Demos\\NE Electrical\\Point Wiring\\jobs\\TEST1\\TEST1 - MASTER PRICE LIST.xlsx",
+  "conduit_od": 25,
+  "proposed_on": null,
+  "approved": false,
+  "items": [
+    {
+      "role": "BOX_1M",
+      "code": "689007",
+      "description": "Metal Flush Box - 1/2 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "box_metal_flush at 1M (module range covers it)",
+      "alternates": []
+    },
+    {
+      "role": "PLATE_1M",
+      "code": "679501",
+      "description": "Cover Plate - 1 Module - Classic White",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "cover_plate at 1M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "SWITCH_6A",
+      "code": "679200",
+      "description": "6A - Switch - 1 Way - 1 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white switch matching 6A, 1 WAY at 1M",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_MMS",
+      "code": "PRCS 25M",
+      "description": "Round Conduit Pvc Pipe (Socketed) - Mms, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm MMS PVC conduit, code PRCS25M",
+      "alternates": []
+    },
+    {
+      "role": "SADDLE",
+      "code": "PRBS 25",
+      "description": "Space Bar Saddle, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm saddle, code PRBS 25",
+      "alternates": []
+    },
+    {
+      "role": "JB_4WAY",
+      "code": "PRCB 254L",
+      "description": "Circular Box - Intersection 4 Way, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm 4-way junction box, standard depth, code PRCB 254L",
+      "alternates": []
+    },
+    {
+      "role": "BEND",
+      "code": "PRBL 25",
+      "description": "Slip Type Long Bend, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm bend, code PRBL 25 (the LONG bend -- the team's choice on both projects)",
+      "alternates": []
+    },
+    {
+      "role": "COUPLER",
+      "code": "PCR 25",
+      "description": "Coupler, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm coupler, code PCR 25",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_LSH_1.5",
+      "code": "WSFFFN\u2026L11X57",
+      "description": "Fr Lsh single core PVC insulated copper conductor 1100 V cable, 1.5 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "1.5 sq.mm FR-LSH, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_LSH_2.5",
+      "code": "WSFFFN\u2026L12X57",
+      "description": "Fr Lsh single core PVC insulated copper conductor 1100 V cable, 2.5 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "2.5 sq.mm FR-LSH, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_LSH_4",
+      "code": "WSFFFN\u2026L14X07",
+      "description": "Fr Lsh single core PVC insulated copper conductor 1100 V cable, 4.0 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "4 sq.mm FR-LSH, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_LSH_6",
+      "code": "WSFFFN\u2026L16X07",
+      "description": "Fr Lsh single core PVC insulated copper conductor 1100 V cable, 6.0 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "6 sq.mm FR-LSH, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_1",
+      "code": "WSFFDN...L11X07",
+      "description": "Fr single core PVC insulated copper conductor 1100 V cable, 1.0 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "1 sq.mm plain FR, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    }
+  ]
+}

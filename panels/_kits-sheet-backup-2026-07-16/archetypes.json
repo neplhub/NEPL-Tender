@@ -1,0 +1,50 @@
+[
+ [
+  "archetype",
+  "description",
+  "source_tabs",
+  "notes"
+ ],
+ [
+  "APFC",
+  "",
+  "BOQ3/APFC PANEL, SLD2/APFC PANEL",
+  ""
+ ],
+ [
+  "MCC",
+  "",
+  "ALLREF/MCC",
+  ""
+ ],
+ [
+  "PCC-metered",
+  "",
+  "BOQ3/PCC PANEL, SLD2/PCC PANEL",
+  ""
+ ],
+ [
+  "PDB",
+  "",
+  "ALLREF/PDB",
+  ""
+ ],
+ [
+  "distribution-plain",
+  "",
+  "BOQ1/COMMON-1, BOQ1/COMMON-2, BOQ3/MLDB, SLD2/MLDB",
+  ""
+ ],
+ [
+  "plug-socket",
+  "",
+  "BOQ2/COSTING",
+  ""
+ ],
+ [
+  "sub-panel",
+  "",
+  "SLD1/MAIN, SLD1/MAIN UPSDB, SLD1/SUB-1, SLD1/SUB-2, SLD3/ADMIN SUB LT PANEL, SLD3/HOSTEL SUB LT PANEL, SLD3/MAIN LT PANEL, SLD3/UTILITY PANEL",
+  ""
+ ]
+]

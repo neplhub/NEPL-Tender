@@ -1,0 +1,7717 @@
+[
+ {
+  "model": "416640",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 0.1-0.16 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 0.16
+ },
+ {
+  "model": "416641",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 0.16-0.25 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 0.25
+ },
+ {
+  "model": "416642",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 0.25-0.4 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 0.4
+ },
+ {
+  "model": "416643",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 0.4-0.63 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 0.63
+ },
+ {
+  "model": "416644",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 0.63-1 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 1
+ },
+ {
+  "model": "416645",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 1-1.6 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 1.6
+ },
+ {
+  "model": "416646",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 1.6-2.5 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 2.5
+ },
+ {
+  "model": "416647",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 2.5-4 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 4
+ },
+ {
+  "model": "416648",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 4-6 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 6
+ },
+ {
+  "model": "416649",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 5-8 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 8
+ },
+ {
+  "model": "416650",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 6-9 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 9
+ },
+ {
+  "model": "416651",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 7-10 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 10
+ },
+ {
+  "model": "416652",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 9-13 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 13
+ },
+ {
+  "model": "416653",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 12-18 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2600,
+  "source_page": 97,
+  "rating_a": 18
+ },
+ {
+  "model": "416654",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 16-22 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2710,
+  "source_page": 97,
+  "rating_a": 22
+ },
+ {
+  "model": "416655",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 18-25 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 2750,
+  "source_page": 97,
+  "rating_a": 25
+ },
+ {
+  "model": "416656",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 22-32 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3120,
+  "source_page": 97,
+  "rating_a": 32
+ },
+ {
+  "model": "416657",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Standard type, screw terminals, setting range 28-40 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3360,
+  "source_page": 97,
+  "rating_a": 40
+ },
+ {
+  "model": "416660",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 0.1-0.16 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3170,
+  "source_page": 97,
+  "rating_a": 0.16
+ },
+ {
+  "model": "416661",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 0.16-0.25 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3170,
+  "source_page": 97,
+  "rating_a": 0.25
+ },
+ {
+  "model": "416662",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 0.25-0.4 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3170,
+  "source_page": 97,
+  "rating_a": 0.4
+ },
+ {
+  "model": "416663",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 0.4-0.63 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3210,
+  "source_page": 97,
+  "rating_a": 0.63
+ },
+ {
+  "model": "416664",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 0.63-1 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3210,
+  "source_page": 97,
+  "rating_a": 1
+ },
+ {
+  "model": "416665",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 1-1.6 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3210,
+  "source_page": 97,
+  "rating_a": 1.6
+ },
+ {
+  "model": "416666",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 1.6-2.5 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3210,
+  "source_page": 97,
+  "rating_a": 2.5
+ },
+ {
+  "model": "416667",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 2.5-4 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3210,
+  "source_page": 97,
+  "rating_a": 4
+ },
+ {
+  "model": "416668",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 4-6 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3220,
+  "source_page": 97,
+  "rating_a": 6
+ },
+ {
+  "model": "416669",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 5-8 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3220,
+  "source_page": 97,
+  "rating_a": 8
+ },
+ {
+  "model": "416670",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 6-9 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3220,
+  "source_page": 97,
+  "rating_a": 9
+ },
+ {
+  "model": "416671",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 7-10 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3220,
+  "source_page": 97,
+  "rating_a": 10
+ },
+ {
+  "model": "416672",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 9-13 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3220,
+  "source_page": 97,
+  "rating_a": 13
+ },
+ {
+  "model": "416673",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 12-18 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3370,
+  "source_page": 97,
+  "rating_a": 18
+ },
+ {
+  "model": "416674",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 16-22 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3370,
+  "source_page": 97,
+  "rating_a": 22
+ },
+ {
+  "model": "416675",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 18-25 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 3370,
+  "source_page": 97,
+  "rating_a": 25
+ },
+ {
+  "model": "416676",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 22-32 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 4110,
+  "source_page": 97,
+  "rating_a": 32
+ },
+ {
+  "model": "416677",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 40 thermal overload relay, Differential type, screw terminals, setting range 28-40 A, for CTX3 22 and 40, Class 10A, 1NO+1NC",
+  "mrp": 4110,
+  "source_page": 97,
+  "rating_a": 40
+ },
+ {
+  "model": "416683",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 65 thermal overload relay, Standard type, screw terminals, setting range 9-13 A, for CTX3 65, Class 10A, 1NO+1NC",
+  "mrp": 5230,
+  "source_page": 97,
+  "rating_a": 13
+ },
+ {
+  "model": "416684",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 65 thermal overload relay, Standard type, screw terminals, setting range 12-18 A, for CTX3 65, Class 10A, 1NO+1NC",
+  "mrp": 5230,
+  "source_page": 97,
+  "rating_a": 18
+ },
+ {
+  "model": "416685",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 65 thermal overload relay, Standard type, screw terminals, setting range 16-22 A, for CTX3 65, Class 10A, 1NO+1NC",
+  "mrp": 5230,
+  "source_page": 97,
+  "rating_a": 22
+ },
+ {
+  "model": "416686",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 65 thermal overload relay, Standard type, screw terminals, setting range 18-25 A, for CTX3 65, Class 10A, 1NO+1NC",
+  "mrp": 5230,
+  "source_page": 97,
+  "rating_a": 25
+ },
+ {
+  "model": "416687",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 65 thermal overload relay, Standard type, screw terminals, setting range 24-36 A, for CTX3 65, Class 10A, 1NO+1NC",
+  "mrp": 5230,
+  "source_page": 97,
+  "rating_a": 36
+ },
+ {
+  "model": "416688",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 65 thermal overload relay, Standard type, screw terminals, setting range 28-40 A, for CTX3 65, Class 10A, 1NO+1NC",
+  "mrp": 5230,
+  "source_page": 97,
+  "rating_a": 40
+ },
+ {
+  "model": "416689",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 65 thermal overload relay, Standard type, screw terminals, setting range 34-50 A, for CTX3 65, Class 10A, 1NO+1NC",
+  "mrp": 5230,
+  "source_page": 97,
+  "rating_a": 50
+ },
+ {
+  "model": "416690",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 65 thermal overload relay, Standard type, screw terminals, setting range 45-65 A, for CTX3 65, Class 10A, 1NO+1NC",
+  "mrp": 5230,
+  "source_page": 97,
+  "rating_a": 65
+ },
+ {
+  "model": "416723",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 100 thermal overload relay, Standard type, screw terminals, setting range 18-25 A, for CTX3 100, Class 10A, 1NO+1NC",
+  "mrp": 8460,
+  "source_page": 97,
+  "rating_a": 25
+ },
+ {
+  "model": "416724",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 100 thermal overload relay, Standard type, screw terminals, setting range 24-36 A, for CTX3 100, Class 10A, 1NO+1NC",
+  "mrp": 8460,
+  "source_page": 97,
+  "rating_a": 36
+ },
+ {
+  "model": "416725",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 100 thermal overload relay, Standard type, screw terminals, setting range 28-40 A, for CTX3 100, Class 10A, 1NO+1NC",
+  "mrp": 8460,
+  "source_page": 97,
+  "rating_a": 40
+ },
+ {
+  "model": "416726",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 100 thermal overload relay, Standard type, screw terminals, setting range 34-50 A, for CTX3 100, Class 10A, 1NO+1NC",
+  "mrp": 8460,
+  "source_page": 97,
+  "rating_a": 50
+ },
+ {
+  "model": "416727",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 100 thermal overload relay, Standard type, screw terminals, setting range 45-65 A, for CTX3 100, Class 10A, 1NO+1NC",
+  "mrp": 8460,
+  "source_page": 97,
+  "rating_a": 65
+ },
+ {
+  "model": "416728",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 100 thermal overload relay, Standard type, screw terminals, setting range 54-75 A, for CTX3 100, Class 10A, 1NO+1NC",
+  "mrp": 8460,
+  "source_page": 97,
+  "rating_a": 75
+ },
+ {
+  "model": "416729",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 100 thermal overload relay, Standard type, screw terminals, setting range 63-85 A, for CTX3 100, Class 10A, 1NO+1NC",
+  "mrp": 8460,
+  "source_page": 97,
+  "rating_a": 85
+ },
+ {
+  "model": "416730",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 100 thermal overload relay, Standard type, screw terminals, setting range 70-95 A, for CTX3 100, Class 10A, 1NO+1NC",
+  "mrp": 8460,
+  "source_page": 97,
+  "rating_a": 95
+ },
+ {
+  "model": "416731",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 100 thermal overload relay, Standard type, screw terminals, setting range 80-100 A, for CTX3 100, Class 10A, 1NO+1NC",
+  "mrp": 8460,
+  "source_page": 97,
+  "rating_a": 100
+ },
+ {
+  "model": "416760",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 150 thermal overload relay, Standard type, screw terminals, setting range 45-65 A, for CTX3 150, Class 10A, 1NO+1NC",
+  "mrp": 12450,
+  "source_page": 97,
+  "rating_a": 65
+ },
+ {
+  "model": "416761",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 150 thermal overload relay, Standard type, screw terminals, setting range 54-75 A, for CTX3 150, Class 10A, 1NO+1NC",
+  "mrp": 12450,
+  "source_page": 97,
+  "rating_a": 75
+ },
+ {
+  "model": "416762",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 150 thermal overload relay, Standard type, screw terminals, setting range 63-85 A, for CTX3 150, Class 10A, 1NO+1NC",
+  "mrp": 12450,
+  "source_page": 97,
+  "rating_a": 85
+ },
+ {
+  "model": "416763",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 150 thermal overload relay, Standard type, screw terminals, setting range 80-105 A, for CTX3 150, Class 10A, 1NO+1NC",
+  "mrp": 12450,
+  "source_page": 97,
+  "rating_a": 105
+ },
+ {
+  "model": "416764",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 150 thermal overload relay, Standard type, screw terminals, setting range 95-130 A, for CTX3 150, Class 10A, 1NO+1NC",
+  "mrp": 12450,
+  "source_page": 97,
+  "rating_a": 130
+ },
+ {
+  "model": "416765",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 150 thermal overload relay, Standard type, screw terminals, setting range 110-150 A, for CTX3 150, Class 10A, 1NO+1NC",
+  "mrp": 12450,
+  "source_page": 97,
+  "rating_a": 150
+ },
+ {
+  "model": "416591",
+  "family": "RTX3 thermal relay",
+  "description": "Separate mounting unit for RTX3 40 up to 32 A",
+  "mrp": 970,
+  "source_page": 98
+ },
+ {
+  "model": "416592",
+  "family": "RTX3 thermal relay",
+  "description": "Separate mounting unit for RTX3 40, 40 A",
+  "mrp": 970,
+  "source_page": 98
+ },
+ {
+  "model": "416593",
+  "family": "RTX3 thermal relay",
+  "description": "Separate mounting unit for RTX3 65 with screw terminals",
+  "mrp": 1200,
+  "source_page": 98
+ },
+ {
+  "model": "416594",
+  "family": "RTX3 thermal relay",
+  "description": "Separate mounting unit for RTX3 65 with cage terminals",
+  "mrp": 1200,
+  "source_page": 98
+ },
+ {
+  "model": "416595",
+  "family": "RTX3 thermal relay",
+  "description": "Separate mounting unit for RTX3 100 with screw terminals",
+  "mrp": 1520,
+  "source_page": 98
+ },
+ {
+  "model": "416596",
+  "family": "RTX3 thermal relay",
+  "description": "Separate mounting unit for RTX3 100 with cage terminals",
+  "mrp": 1520,
+  "source_page": 98
+ },
+ {
+  "model": "416597",
+  "family": "RTX3 thermal relay",
+  "description": "Separate mounting unit for RTX3 150 with screw terminals",
+  "mrp": 2410,
+  "source_page": 98
+ },
+ {
+  "model": "416598",
+  "family": "RTX3 thermal relay",
+  "description": "Separate mounting unit for RTX3 150 with cage terminals",
+  "mrp": 2410,
+  "source_page": 98
+ },
+ {
+  "model": "416780",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 225 thermal overload relay, Differential type, screw terminals, setting range 65-100 A, for CTX3 225, Class 10A, 1NO+1NC",
+  "mrp": 16920,
+  "source_page": 98,
+  "rating_a": 100
+ },
+ {
+  "model": "416781",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 225 thermal overload relay, Differential type, screw terminals, setting range 85-125 A, for CTX3 225, Class 10A, 1NO+1NC",
+  "mrp": 16920,
+  "source_page": 98,
+  "rating_a": 125
+ },
+ {
+  "model": "416782",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 225 thermal overload relay, Differential type, screw terminals, setting range 100-160 A, for CTX3 225, Class 10A, 1NO+1NC",
+  "mrp": 18760,
+  "source_page": 98,
+  "rating_a": 160
+ },
+ {
+  "model": "416783",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 225 thermal overload relay, Differential type, screw terminals, setting range 120-185 A, for CTX3 225, Class 10A, 1NO+1NC",
+  "mrp": 18760,
+  "source_page": 98,
+  "rating_a": 185
+ },
+ {
+  "model": "416784",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 225 thermal overload relay, Differential type, screw terminals, setting range 160-240 A, for CTX3 225, Class 10A, 1NO+1NC",
+  "mrp": 19480,
+  "source_page": 98,
+  "rating_a": 240
+ },
+ {
+  "model": "416786",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 400 thermal overload relay, Differential type, screw terminals, setting range 85-125 A, for CTX3 400, Class 10A, 1NO+1NC",
+  "mrp": 24840,
+  "source_page": 98,
+  "rating_a": 125
+ },
+ {
+  "model": "416787",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 400 thermal overload relay, Differential type, screw terminals, setting range 100-160 A, for CTX3 400, Class 10A, 1NO+1NC",
+  "mrp": 24840,
+  "source_page": 98,
+  "rating_a": 160
+ },
+ {
+  "model": "416788",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 400 thermal overload relay, Differential type, screw terminals, setting range 120-185 A, for CTX3 400, Class 10A, 1NO+1NC",
+  "mrp": 24840,
+  "source_page": 98,
+  "rating_a": 185
+ },
+ {
+  "model": "416789",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 400 thermal overload relay, Differential type, screw terminals, setting range 160-240 A, for CTX3 400, Class 10A, 1NO+1NC",
+  "mrp": 24840,
+  "source_page": 98,
+  "rating_a": 240
+ },
+ {
+  "model": "416790",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 400 thermal overload relay, Differential type, screw terminals, setting range 200-330 A, for CTX3 400, Class 10A, 1NO+1NC",
+  "mrp": 24840,
+  "source_page": 98,
+  "rating_a": 330
+ },
+ {
+  "model": "416791",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 400 thermal overload relay, Differential type, screw terminals, setting range 260-400 A, for CTX3 400, Class 10A, 1NO+1NC",
+  "mrp": 24840,
+  "source_page": 98,
+  "rating_a": 400
+ },
+ {
+  "model": "416792",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 800 thermal overload relay, Differential type, screw terminals, setting range 200-300 A, for CTX3 800, Class 10A, 1NO+1NC",
+  "mrp": 38630,
+  "source_page": 98,
+  "rating_a": 300
+ },
+ {
+  "model": "416793",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 800 thermal overload relay, Differential type, screw terminals, setting range 260-400 A, for CTX3 800, Class 10A, 1NO+1NC",
+  "mrp": 38630,
+  "source_page": 98,
+  "rating_a": 400
+ },
+ {
+  "model": "416794",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 800 thermal overload relay, Differential type, screw terminals, setting range 400-630 A, for CTX3 800, Class 10A, 1NO+1NC",
+  "mrp": 38630,
+  "source_page": 98,
+  "rating_a": 630
+ },
+ {
+  "model": "416795",
+  "family": "RTX3 thermal relay",
+  "description": "RTX3 800 thermal overload relay, Differential type, screw terminals, setting range 520-800 A, for CTX3 800, Class 10A, 1NO+1NC",
+  "mrp": 38630,
+  "source_page": 98,
+  "rating_a": 800
+ },
+ {
+  "model": "416426",
+  "family": "CTX3 contactor",
+  "description": "CTX3 4-pole contactor without integrated auxiliary contact, 40 A AC-1 / 22 A AC-3, coil 230 V~, screw terminals",
+  "mrp": 4190,
+  "source_page": 98,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "230V"
+ },
+ {
+  "model": "416436",
+  "family": "CTX3 contactor",
+  "description": "CTX3 4-pole contactor without integrated auxiliary contact, 60 A AC-1 / 40 A AC-3, coil 230 V~, screw terminals",
+  "mrp": 10420,
+  "source_page": 98,
+  "rating_a": 60,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "230V"
+ },
+ {
+  "model": "416446",
+  "family": "CTX3 contactor",
+  "description": "CTX3 4-pole contactor without integrated auxiliary contact, 100 A AC-1 / 65 A AC-3, coil 230 V~, screw terminals",
+  "mrp": 17890,
+  "source_page": 98,
+  "rating_a": 100,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "230V"
+ },
+ {
+  "model": "416456",
+  "family": "CTX3 contactor",
+  "description": "CTX3 4-pole contactor without integrated auxiliary contact, 135 A AC-1 / 85 A AC-3, coil 230 V~, screw terminals",
+  "mrp": 22010,
+  "source_page": 98,
+  "rating_a": 135,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "230V"
+ },
+ {
+  "model": "416466",
+  "family": "CTX3 contactor",
+  "description": "CTX3 4-pole contactor with integrated auxiliary contacts 2NO+2NC, 165 A AC-1 / 130 A AC-3, control voltage 100-240 V~/=",
+  "mrp": 36470,
+  "source_page": 98,
+  "rating_a": 165,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "100-240 V~/="
+ },
+ {
+  "model": "416476",
+  "family": "CTX3 contactor",
+  "description": "CTX3 4-pole contactor with integrated auxiliary contacts 2NO+2NC, 250 A AC-1 / 150 A AC-3, control voltage 100-240 V~/=",
+  "mrp": 49010,
+  "source_page": 98,
+  "rating_a": 250,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "100-240 V~/="
+ },
+ {
+  "model": "416486",
+  "family": "CTX3 contactor",
+  "description": "CTX3 4-pole contactor with integrated auxiliary contacts 2NO+2NC, 330 A AC-1 / 225 A AC-3, control voltage 100-240 V~/=",
+  "mrp": 54530,
+  "source_page": 98,
+  "rating_a": 330,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "100-240 V~/="
+ },
+ {
+  "model": "416496",
+  "family": "CTX3 contactor",
+  "description": "CTX3 4-pole contactor with integrated auxiliary contacts 2NO+2NC, 420 A AC-1 / 330 A AC-3, control voltage 100-240 V~/=",
+  "mrp": 100830,
+  "source_page": 98,
+  "rating_a": 420,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "100-240 V~/="
+ },
+ {
+  "model": "416506",
+  "family": "CTX3 contactor",
+  "description": "CTX3 4-pole contactor with integrated auxiliary contacts 2NO+2NC, 500 A AC-1 / 400 A AC-3, control voltage 100-240 V~/=",
+  "mrp": 110330,
+  "source_page": 98,
+  "rating_a": 500,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "100-240 V~/="
+ },
+ {
+  "model": "416516",
+  "family": "CTX3 contactor",
+  "description": "CTX3 4-pole contactor with integrated auxiliary contacts 2NO+2NC, 750 A AC-1 / 630 A AC-3, control voltage 200-240 V~/=",
+  "mrp": 221780,
+  "source_page": 98,
+  "rating_a": 750,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "200-240 V~/="
+ },
+ {
+  "model": "416526",
+  "family": "CTX3 contactor",
+  "description": "CTX3 4-pole contactor with integrated auxiliary contacts 2NO+2NC, 900 A AC-1 / 800 A AC-3, control voltage 200-240 V~/=",
+  "mrp": 268130,
+  "source_page": 98,
+  "rating_a": 900,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "200-240 V~/="
+ },
+ {
+  "model": "416546",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 4P contactors 40 A to 60 A (AC-1), control voltage 230 V~",
+  "mrp": 2050,
+  "source_page": 98
+ },
+ {
+  "model": "416556",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 4P contactors 100 A to 135 A (AC-1), control voltage 230 V~",
+  "mrp": 2440,
+  "source_page": 98
+ },
+ {
+  "model": "416566",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 4P contactors 165 A to 330 A (AC-1), control voltage 230 V~",
+  "mrp": 12810,
+  "source_page": 98
+ },
+ {
+  "model": "416576",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 4P contactors 420 A to 500 A (AC-1), control voltage 230 V~",
+  "mrp": 23930,
+  "source_page": 98
+ },
+ {
+  "model": "416586",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 4P contactors 750 A to 900 A (AC-1), control voltage 230 V~",
+  "mrp": 35900,
+  "source_page": 98
+ },
+ {
+  "model": "416850",
+  "family": "CTX3 accessories",
+  "description": "CTX3 add-on auxiliary contact block, front mounting, 1 NO + 1 NC, Ith 16 A, for CTX3 3P 9-150 A (AC-3) and CTX3 4P 40-135 A (AC-1)",
+  "mrp": 650,
+  "source_page": 98
+ },
+ {
+  "model": "416851",
+  "family": "CTX3 accessories",
+  "description": "CTX3 add-on auxiliary contact block, front mounting, 2 NO, Ith 16 A, for CTX3 3P 9-150 A (AC-3) and CTX3 4P 40-135 A (AC-1)",
+  "mrp": 650,
+  "source_page": 98
+ },
+ {
+  "model": "416852",
+  "family": "CTX3 accessories",
+  "description": "CTX3 add-on auxiliary contact block, front mounting, 2 NC, Ith 16 A, for CTX3 3P 9-150 A (AC-3) and CTX3 4P 40-135 A (AC-1)",
+  "mrp": 650,
+  "source_page": 98
+ },
+ {
+  "model": "416853",
+  "family": "CTX3 accessories",
+  "description": "CTX3 add-on auxiliary contact block, front mounting, 4 NO, Ith 16 A, for CTX3 3P 9-150 A (AC-3) and CTX3 4P 40-135 A (AC-1)",
+  "mrp": 1030,
+  "source_page": 98
+ },
+ {
+  "model": "416854",
+  "family": "CTX3 accessories",
+  "description": "CTX3 add-on auxiliary contact block, front mounting, 3 NO + 1 NC, Ith 16 A, for CTX3 3P 9-150 A (AC-3) and CTX3 4P 40-135 A (AC-1)",
+  "mrp": 1030,
+  "source_page": 98
+ },
+ {
+  "model": "416855",
+  "family": "CTX3 accessories",
+  "description": "CTX3 add-on auxiliary contact block, front mounting, 2 NO + 2 NC, Ith 16 A, for CTX3 3P 9-150 A (AC-3) and CTX3 4P 40-135 A (AC-1)",
+  "mrp": 1030,
+  "source_page": 98
+ },
+ {
+  "model": "416856",
+  "family": "CTX3 accessories",
+  "description": "CTX3 add-on auxiliary contact block, front mounting, 1 NO + 3 NC, Ith 16 A, for CTX3 3P 9-150 A (AC-3) and CTX3 4P 40-135 A (AC-1)",
+  "mrp": 1030,
+  "source_page": 98
+ },
+ {
+  "model": "416857",
+  "family": "CTX3 accessories",
+  "description": "CTX3 add-on auxiliary contact block, front mounting, 4 NC, Ith 16 A, for CTX3 3P 9-150 A (AC-3) and CTX3 4P 40-135 A (AC-1)",
+  "mrp": 1030,
+  "source_page": 98
+ },
+ {
+  "model": "416858",
+  "family": "CTX3 accessories",
+  "description": "CTX3 add-on auxiliary contact block, side mounting 2-pole, for CTX3 3P Form 9 A to 150 A (AC-3), 1 NO + 1 NC, Ith 16 A",
+  "mrp": 1120,
+  "source_page": 98
+ },
+ {
+  "model": "416859",
+  "family": "CTX3 accessories",
+  "description": "CTX3 add-on auxiliary contact block, side mounting 2-pole, for CTX3 3P Form 185-800 A (AC-3) and CTX3 4P 165-900 A (AC-1), 1 NO + 1 NC, Ith 16 A",
+  "mrp": 1120,
+  "source_page": 98
+ },
+ {
+  "model": "416849",
+  "family": "CTX3 accessories",
+  "description": "CTX3 add-on auxiliary contact block, side mounting 2-pole, for CTX3 4P from 40 to 135 A (AC-1), 1 NO + 1 NC, Ith 16 A",
+  "mrp": 1120,
+  "source_page": 98
+ },
+ {
+  "model": "416870",
+  "family": "CTX3 accessories",
+  "description": "CTX3 time delay block, on delay 1-30 s, front mounting, 24-48 V~/=, for CTX3 3P 9-150 A",
+  "mrp": 3000,
+  "source_page": 99
+ },
+ {
+  "model": "416871",
+  "family": "CTX3 accessories",
+  "description": "CTX3 time delay block, on delay 1-30 s, front mounting, 110-230 V~, for CTX3 3P 9-150 A",
+  "mrp": 3000,
+  "source_page": 99
+ },
+ {
+  "model": "416872",
+  "family": "CTX3 accessories",
+  "description": "CTX3 time delay block, off delay 1-30 s, front mounting, 24-48 V~/=, for CTX3 3P 9-150 A",
+  "mrp": 4110,
+  "source_page": 99
+ },
+ {
+  "model": "416873",
+  "family": "CTX3 accessories",
+  "description": "CTX3 time delay block, off delay 1-30 s, front mounting, 110-230 V~, for CTX3 3P 9-150 A",
+  "mrp": 3920,
+  "source_page": 99
+ },
+ {
+  "model": "416874",
+  "family": "CTX3 accessories",
+  "description": "CTX3 capacitor switching unit AC-6b for contactors CTX3 3P 9-40 A, upto 33.3 kVAr at 440 V / 48 kVAr at 525 V",
+  "mrp": 2840,
+  "source_page": 99
+ },
+ {
+  "model": "416875",
+  "family": "CTX3 accessories",
+  "description": "CTX3 capacitor switching unit AC-6b for contactors CTX3 3P 50 and 65 A with screw terminals, upto 45.7 kVAr at 440 V / 66 kVAr at 525 V",
+  "mrp": 3870,
+  "source_page": 99
+ },
+ {
+  "model": "416876",
+  "family": "CTX3 accessories",
+  "description": "CTX3 capacitor switching unit AC-6b for contactors CTX3 3P 50 and 65 A with cage terminals, upto 45.7 kVAr at 440 V / 66 kVAr at 525 V",
+  "mrp": 4190,
+  "source_page": 99
+ },
+ {
+  "model": "416877",
+  "family": "CTX3 accessories",
+  "description": "CTX3 capacitor switching unit AC-6b for contactors CTX3 3P 75 to 100 A with screw terminals, upto 62 kVAr at 440 V / 94 kVAr at 525 V",
+  "mrp": 4190,
+  "source_page": 99
+ },
+ {
+  "model": "416879",
+  "family": "CTX3 accessories",
+  "description": "Mechanical interlock for CTX3 4P from 40 to 135 A (AC-1), horizontal mounting",
+  "mrp": 1700,
+  "source_page": 99
+ },
+ {
+  "model": "416880",
+  "family": "CTX3 accessories",
+  "description": "Mechanical interlock for CTX3 3P from 9 to 150 A, provides 2 NC contacts for electrical interlocking",
+  "mrp": 3450,
+  "source_page": 99
+ },
+ {
+  "model": "416887",
+  "family": "CTX3 accessories",
+  "description": "Mechanical interlock for CTX3 3P from 185 to 400 A and CTX3 4P from 165 to 500 A",
+  "mrp": 5980,
+  "source_page": 99
+ },
+ {
+  "model": "416888",
+  "family": "CTX3 accessories",
+  "description": "Mechanical interlock for CTX3 3P from 500 to 800 A",
+  "mrp": 8000,
+  "source_page": 99
+ },
+ {
+  "model": "416889",
+  "family": "CTX3 accessories",
+  "description": "Mechanical interlock for CTX3 4P from 750 to 900 A",
+  "mrp": 8460,
+  "source_page": 99
+ },
+ {
+  "model": "416882",
+  "family": "CTX3 accessories",
+  "description": "Wire kit for reversing between two 3P contactors, for CTX3 22",
+  "mrp": 1750,
+  "source_page": 99
+ },
+ {
+  "model": "416883",
+  "family": "CTX3 accessories",
+  "description": "Wire kit for reversing between two 3P contactors, for CTX3 40",
+  "mrp": 2360,
+  "source_page": 99
+ },
+ {
+  "model": "416884",
+  "family": "CTX3 accessories",
+  "description": "Wire kit for reversing between two 3P contactors, for CTX3 65",
+  "mrp": 2900,
+  "source_page": 99
+ },
+ {
+  "model": "416885",
+  "family": "CTX3 accessories",
+  "description": "Wire kit for reversing between two 3P contactors, for CTX3 100",
+  "mrp": 4860,
+  "source_page": 99
+ },
+ {
+  "model": "416890",
+  "family": "CTX3 accessories",
+  "description": "Box for motor starter without pushbuttons, for CTX3 22 equipped with RTX3 40 (0.1-22 A)",
+  "mrp": 4440,
+  "source_page": 100
+ },
+ {
+  "model": "416891",
+  "family": "CTX3 accessories",
+  "description": "Box for motor starter with pushbuttons, for CTX3 22 equipped with RTX3 40 (0.1-22 A)",
+  "mrp": 5440,
+  "source_page": 100
+ },
+ {
+  "model": "416895",
+  "family": "CTX3 accessories",
+  "description": "CTX3 transient voltage suppressor block, 24-48 V~/=",
+  "mrp": 860,
+  "source_page": 100,
+  "voltage": "24-48 V~/="
+ },
+ {
+  "model": "416896",
+  "family": "CTX3 accessories",
+  "description": "CTX3 transient voltage suppressor block, 100-125 V~/=",
+  "mrp": 860,
+  "source_page": 100,
+  "voltage": "100-125 V~/="
+ },
+ {
+  "model": "416897",
+  "family": "CTX3 accessories",
+  "description": "CTX3 transient voltage suppressor block, 200-240 V~/=",
+  "mrp": 860,
+  "source_page": 100,
+  "voltage": "200-240 V~/="
+ },
+ {
+  "model": "416898",
+  "family": "CTX3 accessories",
+  "description": "CTX3 transient voltage suppressor block, 380-400 V~",
+  "mrp": 860,
+  "source_page": 100,
+  "voltage": "380-400 V~"
+ },
+ {
+  "model": "416842",
+  "family": "CTX3 accessories",
+  "description": "CTX3 terminal covers for CTX3 3P from 185 to 225 A (AC-3)",
+  "mrp": 780,
+  "source_page": 100
+ },
+ {
+  "model": "416843",
+  "family": "CTX3 accessories",
+  "description": "CTX3 terminal covers for CTX3 3P from 265 to 400 A (AC-3)",
+  "mrp": 1160,
+  "source_page": 100
+ },
+ {
+  "model": "416844",
+  "family": "CTX3 accessories",
+  "description": "CTX3 terminal covers for CTX3 3P from 500 to 900 A (AC-3)",
+  "mrp": 1760,
+  "source_page": 100
+ },
+ {
+  "model": "416845",
+  "family": "CTX3 accessories",
+  "description": "CTX3 terminal covers for CTX3 4P from 165 to 330 A (AC-1)",
+  "mrp": 970,
+  "source_page": 100
+ },
+ {
+  "model": "416846",
+  "family": "CTX3 accessories",
+  "description": "CTX3 terminal covers for CTX3 4P from 420 to 500 A (AC-1)",
+  "mrp": 1480,
+  "source_page": 100
+ },
+ {
+  "model": "416847",
+  "family": "CTX3 accessories",
+  "description": "CTX3 terminal covers for CTX3 4P from 750 to 900 A (AC-1)",
+  "mrp": 2500,
+  "source_page": 100
+ },
+ {
+  "model": "416840",
+  "family": "CTX3 accessories",
+  "description": "CTX3 safety front cover for CTX3 3P from 9 to 150 A (AC-3) and CTX3 4P from 40 to 135 A (AC-1)",
+  "mrp": 50,
+  "source_page": 100
+ },
+ {
+  "model": "416841",
+  "family": "CTX3 accessories",
+  "description": "CTX3 safety front cover for CTX3 3P from 85 to 800 A (AC-3) and CTX3 4P from 165 to 900 A (AC-1)",
+  "mrp": 200,
+  "source_page": 100
+ },
+ {
+  "model": "416892",
+  "family": "CTX3 accessories",
+  "description": "Distant reset flexible cable for thermal relays, 400 mm",
+  "mrp": 1460,
+  "source_page": 100
+ },
+ {
+  "model": "416893",
+  "family": "CTX3 accessories",
+  "description": "Distant reset flexible cable for thermal relays, 500 mm",
+  "mrp": 1590,
+  "source_page": 100
+ },
+ {
+  "model": "416894",
+  "family": "CTX3 accessories",
+  "description": "Distant reset flexible cable for thermal relays, 600 mm",
+  "mrp": 1620,
+  "source_page": 100
+ },
+ {
+  "model": "416900",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 22, 24 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "24 V~"
+ },
+ {
+  "model": "416902",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 22, 48 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "48 V~"
+ },
+ {
+  "model": "416904",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 22, 110 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "110 V~"
+ },
+ {
+  "model": "416906",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 22, 230 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "230 V~"
+ },
+ {
+  "model": "416908",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 22, 380 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "380 V~"
+ },
+ {
+  "model": "416909",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 22, 415 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "415 V~"
+ },
+ {
+  "model": "416920",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 40, 24 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "24 V~"
+ },
+ {
+  "model": "416921",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 40, 24 V=",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "24 V="
+ },
+ {
+  "model": "416922",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 40, 48 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "48 V~"
+ },
+ {
+  "model": "416923",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 40, 48 V=",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "48 V="
+ },
+ {
+  "model": "416924",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 40, 110 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "110 V~"
+ },
+ {
+  "model": "416926",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 40, 230 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "230 V~"
+ },
+ {
+  "model": "416928",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 40, 380 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "380 V~"
+ },
+ {
+  "model": "416929",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 40, 415 V~",
+  "mrp": 1100,
+  "source_page": 100,
+  "voltage": "415 V~"
+ },
+ {
+  "model": "416930",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 65, 24 V~",
+  "mrp": 1690,
+  "source_page": 100,
+  "voltage": "24 V~"
+ },
+ {
+  "model": "416931",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 65, 24 V=",
+  "mrp": 1690,
+  "source_page": 100,
+  "voltage": "24 V="
+ },
+ {
+  "model": "416932",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 65, 48 V~",
+  "mrp": 1690,
+  "source_page": 100,
+  "voltage": "48 V~"
+ },
+ {
+  "model": "416933",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 65, 48 V=",
+  "mrp": 1690,
+  "source_page": 100,
+  "voltage": "48 V="
+ },
+ {
+  "model": "416934",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 65, 110 V~",
+  "mrp": 1690,
+  "source_page": 100,
+  "voltage": "110 V~"
+ },
+ {
+  "model": "416936",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 65, 230 V~",
+  "mrp": 1690,
+  "source_page": 100,
+  "voltage": "230 V~"
+ },
+ {
+  "model": "416938",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 65, 380 V~",
+  "mrp": 1690,
+  "source_page": 100,
+  "voltage": "380 V~"
+ },
+ {
+  "model": "416939",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 65, 415 V~",
+  "mrp": 1690,
+  "source_page": 100,
+  "voltage": "415 V~"
+ },
+ {
+  "model": "416940",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 100, 24 V~",
+  "mrp": 2070,
+  "source_page": 100,
+  "voltage": "24 V~"
+ },
+ {
+  "model": "416941",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 100, 24 V=",
+  "mrp": 2070,
+  "source_page": 100,
+  "voltage": "24 V="
+ },
+ {
+  "model": "416942",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 100, 48 V~",
+  "mrp": 2070,
+  "source_page": 100,
+  "voltage": "48 V~"
+ },
+ {
+  "model": "416943",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 100, 48 V=",
+  "mrp": 2070,
+  "source_page": 100,
+  "voltage": "48 V="
+ },
+ {
+  "model": "416944",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 100, 110 V~",
+  "mrp": 2070,
+  "source_page": 100,
+  "voltage": "110 V~"
+ },
+ {
+  "model": "416946",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 100, 230 V~",
+  "mrp": 2070,
+  "source_page": 100,
+  "voltage": "230 V~"
+ },
+ {
+  "model": "416948",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 100, 380 V~",
+  "mrp": 2070,
+  "source_page": 100,
+  "voltage": "380 V~"
+ },
+ {
+  "model": "416949",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 100, 415 V~",
+  "mrp": 2070,
+  "source_page": 100,
+  "voltage": "415 V~"
+ },
+ {
+  "model": "416950",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 150, 24 V~",
+  "mrp": 7820,
+  "source_page": 100,
+  "voltage": "24 V~"
+ },
+ {
+  "model": "416951",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 150, 24 V=",
+  "mrp": 7820,
+  "source_page": 100,
+  "voltage": "24 V="
+ },
+ {
+  "model": "416952",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 150, 48 V~",
+  "mrp": 7820,
+  "source_page": 100,
+  "voltage": "48 V~"
+ },
+ {
+  "model": "416953",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 150, 48 V=",
+  "mrp": 7820,
+  "source_page": 100,
+  "voltage": "48 V="
+ },
+ {
+  "model": "416956",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 150, 100-240 V~/=",
+  "mrp": 7820,
+  "source_page": 100,
+  "voltage": "100-240 V~/="
+ },
+ {
+  "model": "416959",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 150, 400-440 V~",
+  "mrp": 7820,
+  "source_page": 100,
+  "voltage": "400-440 V~"
+ },
+ {
+  "model": "416960",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 225, 24 V~/=",
+  "mrp": 11320,
+  "source_page": 101,
+  "voltage": "24 V~/="
+ },
+ {
+  "model": "416962",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 225, 48 V~/=",
+  "mrp": 11320,
+  "source_page": 101,
+  "voltage": "48 V~/="
+ },
+ {
+  "model": "416966",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 225, 100-240 V~/=",
+  "mrp": 11320,
+  "source_page": 101,
+  "voltage": "100-240 V~/="
+ },
+ {
+  "model": "416969",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 225, 400-440 V~",
+  "mrp": 11320,
+  "source_page": 101,
+  "voltage": "400-440 V~"
+ },
+ {
+  "model": "416976",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 400, 100-240 V~/=",
+  "mrp": 17020,
+  "source_page": 101,
+  "voltage": "100-240 V~/="
+ },
+ {
+  "model": "416979",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 400, 380-450 V~",
+  "mrp": 17020,
+  "source_page": 101,
+  "voltage": "380-450 V~"
+ },
+ {
+  "model": "416986",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 800, 200-240 V~/=",
+  "mrp": 37050,
+  "source_page": 101,
+  "voltage": "200-240 V~/="
+ },
+ {
+  "model": "416989",
+  "family": "CTX3 contactor",
+  "description": "Spare coil for CTX3 3P contactor CTX3 800, 380-450 V~",
+  "mrp": 37050,
+  "source_page": 101,
+  "voltage": "380-450 V~"
+ },
+ {
+  "model": "416800",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 4 NO, coil 24 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "24 V~",
+  "poles": 4
+ },
+ {
+  "model": "416801",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 4 NO, coil 24 V=, Ith 10 A",
+  "mrp": 3370,
+  "source_page": 101,
+  "voltage": "24 V=",
+  "poles": 4
+ },
+ {
+  "model": "416802",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 4 NO, coil 48 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "48 V~",
+  "poles": 4
+ },
+ {
+  "model": "416803",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 4 NO, coil 48 V=, Ith 10 A",
+  "mrp": 3370,
+  "source_page": 101,
+  "voltage": "48 V=",
+  "poles": 4
+ },
+ {
+  "model": "416804",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 4 NO, coil 110 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "110 V~",
+  "poles": 4
+ },
+ {
+  "model": "416806",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 4 NO, coil 230 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "230 V~",
+  "poles": 4
+ },
+ {
+  "model": "416809",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 4 NO, coil 415 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "415 V~",
+  "poles": 4
+ },
+ {
+  "model": "416810",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 3 NO + 1 NC, coil 24 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "24 V~",
+  "poles": 4
+ },
+ {
+  "model": "416811",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 3 NO + 1 NC, coil 24 V=, Ith 10 A",
+  "mrp": 3370,
+  "source_page": 101,
+  "voltage": "24 V=",
+  "poles": 4
+ },
+ {
+  "model": "416812",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 3 NO + 1 NC, coil 48 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "48 V~",
+  "poles": 4
+ },
+ {
+  "model": "416813",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 3 NO + 1 NC, coil 48 V=, Ith 10 A",
+  "mrp": 3370,
+  "source_page": 101,
+  "voltage": "48 V=",
+  "poles": 4
+ },
+ {
+  "model": "416814",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 3 NO + 1 NC, coil 110 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "110 V~",
+  "poles": 4
+ },
+ {
+  "model": "416816",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 3 NO + 1 NC, coil 230 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "230 V~",
+  "poles": 4
+ },
+ {
+  "model": "416819",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 3 NO + 1 NC, coil 415 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "415 V~",
+  "poles": 4
+ },
+ {
+  "model": "416820",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 2 NO + 2 NC, coil 24 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "24 V~",
+  "poles": 4
+ },
+ {
+  "model": "416821",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 2 NO + 2 NC, coil 24 V=, Ith 10 A",
+  "mrp": 3400,
+  "source_page": 101,
+  "voltage": "24 V=",
+  "poles": 4
+ },
+ {
+  "model": "416822",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 2 NO + 2 NC, coil 48 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "48 V~",
+  "poles": 4
+ },
+ {
+  "model": "416823",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 2 NO + 2 NC, coil 48 V=, Ith 10 A",
+  "mrp": 3370,
+  "source_page": 101,
+  "voltage": "48 V=",
+  "poles": 4
+ },
+ {
+  "model": "416824",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 2 NO + 2 NC, coil 110 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "110 V~",
+  "poles": 4
+ },
+ {
+  "model": "416826",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 2 NO + 2 NC, coil 230 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "230 V~",
+  "poles": 4
+ },
+ {
+  "model": "416829",
+  "family": "CTX3 control relay",
+  "description": "CTX3 auxiliary contactor / control relay, 4-pole, 2 NO + 2 NC, coil 415 V~, Ith 10 A",
+  "mrp": 2220,
+  "source_page": 101,
+  "voltage": "415 V~",
+  "poles": 4
+ },
+ {
+  "model": "417150",
+  "family": "CTX3 control relay",
+  "description": "Accessory for auxiliary contactor / control relay: add-on contact block, front mounting, 1 NO + 1 NC, high thermal current Ith 10 A",
+  "mrp": 610,
+  "source_page": 101
+ },
+ {
+  "model": "417151",
+  "family": "CTX3 control relay",
+  "description": "Accessory for auxiliary contactor / control relay: add-on contact block, front mounting, 2 NO, high thermal current Ith 10 A",
+  "mrp": 610,
+  "source_page": 101
+ },
+ {
+  "model": "417152",
+  "family": "CTX3 control relay",
+  "description": "Accessory for auxiliary contactor / control relay: add-on contact block, front mounting, 2 NC, high thermal current Ith 10 A",
+  "mrp": 610,
+  "source_page": 101
+ },
+ {
+  "model": "417153",
+  "family": "CTX3 control relay",
+  "description": "Accessory for auxiliary contactor / control relay: add-on contact block, front mounting, 4 NO, high thermal current Ith 10 A",
+  "mrp": 940,
+  "source_page": 101
+ },
+ {
+  "model": "417154",
+  "family": "CTX3 control relay",
+  "description": "Accessory for auxiliary contactor / control relay: add-on contact block, front mounting, 3 NO + 1 NC, high thermal current Ith 10 A",
+  "mrp": 940,
+  "source_page": 101
+ },
+ {
+  "model": "417155",
+  "family": "CTX3 control relay",
+  "description": "Accessory for auxiliary contactor / control relay: add-on contact block, front mounting, 2 NO + 2 NC, high thermal current Ith 10 A",
+  "mrp": 940,
+  "source_page": 101
+ },
+ {
+  "model": "417156",
+  "family": "CTX3 control relay",
+  "description": "Accessory for auxiliary contactor / control relay: add-on contact block, front mounting, 1 NO + 3 NC, high thermal current Ith 10 A",
+  "mrp": 940,
+  "source_page": 101
+ },
+ {
+  "model": "417157",
+  "family": "CTX3 control relay",
+  "description": "Accessory for auxiliary contactor / control relay: add-on contact block, front mounting, 4 NC, high thermal current Ith 10 A",
+  "mrp": 940,
+  "source_page": 101
+ },
+ {
+  "model": "417158",
+  "family": "CTX3 control relay",
+  "description": "Accessory for auxiliary contactor / control relay: add-on contact block, side mounting, 1 NO, Ith 10 A",
+  "mrp": 610,
+  "source_page": 101
+ },
+ {
+  "model": "417159",
+  "family": "CTX3 control relay",
+  "description": "Accessory for auxiliary contactor / control relay: add-on contact block, side mounting, 1 NC, Ith 10 A",
+  "mrp": 610,
+  "source_page": 101
+ },
+ {
+  "model": "417160",
+  "family": "CTX3 control relay",
+  "description": "Mechanical interlock unit for CTX3 auxiliary contactor / control relay",
+  "mrp": 980,
+  "source_page": 101
+ },
+ {
+  "model": "417170",
+  "family": "CTX3 control relay",
+  "description": "Spare coil for CTX3 auxiliary contactor / control relay, 24 V~",
+  "mrp": 1090,
+  "source_page": 101,
+  "voltage": "24 V~"
+ },
+ {
+  "model": "417171",
+  "family": "CTX3 control relay",
+  "description": "Spare coil for CTX3 auxiliary contactor / control relay, 24 V=",
+  "mrp": 1480,
+  "source_page": 101,
+  "voltage": "24 V="
+ },
+ {
+  "model": "417174",
+  "family": "CTX3 control relay",
+  "description": "Spare coil for CTX3 auxiliary contactor / control relay, 110 V~",
+  "mrp": 1090,
+  "source_page": 101,
+  "voltage": "110 V~"
+ },
+ {
+  "model": "417176",
+  "family": "CTX3 control relay",
+  "description": "Spare coil for CTX3 auxiliary contactor / control relay, 230 V~",
+  "mrp": 1090,
+  "source_page": 101,
+  "voltage": "230 V~"
+ },
+ {
+  "model": "417179",
+  "family": "CTX3 control relay",
+  "description": "Spare coil for CTX3 auxiliary contactor / control relay, 415 V~",
+  "mrp": 1090,
+  "source_page": 101,
+  "voltage": "415 V~"
+ },
+ {
+  "model": "412544",
+  "family": "CX3 contactor",
+  "description": "CX3 power contactor, 25 A 2 NO contactor, modular, IEC/EN 61095",
+  "mrp": 3260,
+  "source_page": 102,
+  "rating_a": 25,
+  "pole_variant": "2P"
+ },
+ {
+  "model": "412545",
+  "family": "CX3 contactor",
+  "description": "CX3 power contactor, 40 A 2 NO contactor, modular, IEC/EN 61095",
+  "mrp": 5560,
+  "source_page": 102,
+  "rating_a": 40,
+  "pole_variant": "2P"
+ },
+ {
+  "model": "412547",
+  "family": "CX3 contactor",
+  "description": "CX3 power contactor, 63 A 2 NO contactor, modular, IEC/EN 61095",
+  "mrp": 6470,
+  "source_page": 102,
+  "rating_a": 63,
+  "pole_variant": "2P"
+ },
+ {
+  "model": "412548",
+  "family": "CX3 contactor",
+  "description": "CX3 power contactor, 63 A 2 NC contactor, modular, IEC/EN 61095",
+  "mrp": 6470,
+  "source_page": 102,
+  "rating_a": 63,
+  "pole_variant": "2P"
+ },
+ {
+  "model": "412549",
+  "family": "CX3 contactor",
+  "description": "CX3 power contactor, 40 A 3 NO contactor, modular, IEC/EN 61095",
+  "mrp": 9300,
+  "source_page": 102,
+  "rating_a": 40,
+  "pole_variant": "3P"
+ },
+ {
+  "model": "412550",
+  "family": "CX3 contactor",
+  "description": "CX3 power contactor, 63 A 3 NO contactor, modular, IEC/EN 61095",
+  "mrp": 10500,
+  "source_page": 102,
+  "rating_a": 63,
+  "pole_variant": "3P"
+ },
+ {
+  "model": "412551",
+  "family": "CX3 contactor",
+  "description": "CX3 power contactor, 25 A 4 NO contactor, modular, IEC/EN 61095",
+  "mrp": 3840,
+  "source_page": 102,
+  "rating_a": 25,
+  "pole_variant": "4P"
+ },
+ {
+  "model": "412553",
+  "family": "CX3 contactor",
+  "description": "CX3 power contactor, 40 A 4 NO contactor, modular, IEC/EN 61095",
+  "mrp": 9810,
+  "source_page": 102,
+  "rating_a": 40,
+  "pole_variant": "4P"
+ },
+ {
+  "model": "412556",
+  "family": "CX3 contactor",
+  "description": "CX3 power contactor, 63 A 4 NO contactor, modular, IEC/EN 61095",
+  "mrp": 11610,
+  "source_page": 102,
+  "rating_a": 63,
+  "pole_variant": "4P"
+ },
+ {
+  "model": "412557",
+  "family": "CX3 contactor",
+  "description": "CX3 power contactor, 63 A 4 NC contactor, modular, IEC/EN 61095",
+  "mrp": 11720,
+  "source_page": 102,
+  "rating_a": 63,
+  "pole_variant": "4P"
+ },
+ {
+  "model": "412429",
+  "family": "CX3 contactor",
+  "description": "Signalling auxiliary for CX3 contactors: auxiliary changeover switch for 1 module contactors 16 A to 25 A",
+  "mrp": 4770,
+  "source_page": 102
+ },
+ {
+  "model": "412430",
+  "family": "CX3 contactor",
+  "description": "Signalling auxiliary for CX3 contactors: auxiliary changeover switch for 2 module contactors 25 A",
+  "mrp": 4790,
+  "source_page": 102
+ },
+ {
+  "model": "417300",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 0.02 kW, thermal release adj. 0.1-0.16 A, magnetic release 2.1 A, Icu 100 kA @415V",
+  "mrp": 5120,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417301",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 0.06 kW, thermal release adj. 0.16-0.25 A, magnetic release 3.3 A, Icu 100 kA @415V",
+  "mrp": 5120,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417302",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 0.09 kW, thermal release adj. 0.25-0.4 A, magnetic release 5.2 A, Icu 100 kA @415V",
+  "mrp": 5120,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417303",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 0.12 kW, thermal release adj. 0.4-0.63 A, magnetic release 8.2 A, Icu 100 kA @415V",
+  "mrp": 5960,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417304",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 0.18/0.25 kW, thermal release adj. 0.63-1 A, magnetic release 13 A, Icu 100 kA @415V",
+  "mrp": 5960,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417305",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 0.37/0.55 kW, thermal release adj. 1-1.6 A, magnetic release 20.8 A, Icu 100 kA @415V",
+  "mrp": 5990,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417306",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 0.75 kW, thermal release adj. 1.6-2.5 A, magnetic release 32.5 A, Icu 100 kA @415V",
+  "mrp": 6110,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417307",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 1.5 kW, thermal release adj. 2.5-4 A, magnetic release 52 A, Icu 100 kA @415V",
+  "mrp": 6210,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417308",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 2.2 kW, thermal release adj. 4-6 A, magnetic release 78 A, Icu 100 kA @415V",
+  "mrp": 6240,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417309",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 3 kW, thermal release adj. 5-8 A, magnetic release 104 A, Icu 100 kA @415V",
+  "mrp": 6240,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417310",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 4 kW, thermal release adj. 6-10 A, magnetic release 130 A, Icu 50 kA @415V",
+  "mrp": 6240,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417311",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 5.5 kW, thermal release adj. 9-13 A, magnetic release 169 A, Icu 50 kA @415V",
+  "mrp": 6300,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417312",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 7.5 kW, thermal release adj. 11-17 A, magnetic release 221 A, Icu 20 kA @415V",
+  "mrp": 7410,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 20,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417313",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 7.5 kW, thermal release adj. 14-22 A, magnetic release 286 A, Icu 15 kA @415V",
+  "mrp": 7870,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 15,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417314",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 11 kW, thermal release adj. 18-26 A, magnetic release 338 A, Icu 15 kA @415V",
+  "mrp": 8460,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 15,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417315",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32S MPCB 3P, toggle handle, motor 15 kW, thermal release adj. 22-32 A, magnetic release 416 A, Icu 15 kA @415V",
+  "mrp": 14050,
+  "source_page": 102,
+  "frame": "MPX3 32S",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 15,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417320",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 0.02 kW, thermal release adj. 0.1-0.16 A, magnetic release 2.1 A, Icu 100 kA @415V",
+  "mrp": 6320,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417321",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 0.06 kW, thermal release adj. 0.16-0.25 A, magnetic release 3.3 A, Icu 100 kA @415V",
+  "mrp": 6320,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417322",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 0.09 kW, thermal release adj. 0.25-0.4 A, magnetic release 5.2 A, Icu 100 kA @415V",
+  "mrp": 6320,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417323",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 0.12 kW, thermal release adj. 0.4-0.63 A, magnetic release 8.2 A, Icu 100 kA @415V",
+  "mrp": 6950,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417324",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 0.18/0.25 kW, thermal release adj. 0.63-1 A, magnetic release 13 A, Icu 100 kA @415V",
+  "mrp": 6950,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417325",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 0.37/0.55 kW, thermal release adj. 1-1.6 A, magnetic release 20.8 A, Icu 100 kA @415V",
+  "mrp": 6950,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417326",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 0.75 kW, thermal release adj. 1.6-2.5 A, magnetic release 32.5 A, Icu 100 kA @415V",
+  "mrp": 6950,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417327",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 1.5 kW, thermal release adj. 2.5-4 A, magnetic release 52 A, Icu 100 kA @415V",
+  "mrp": 7160,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417328",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 2.2 kW, thermal release adj. 4-6 A, magnetic release 78 A, Icu 100 kA @415V",
+  "mrp": 7190,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417329",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 3 kW, thermal release adj. 5-8 A, magnetic release 104 A, Icu 100 kA @415V",
+  "mrp": 7760,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417330",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 4 kW, thermal release adj. 6-10 A, magnetic release 130 A, Icu 100 kA @415V",
+  "mrp": 7840,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417331",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 5.5 kW, thermal release adj. 9-13 A, magnetic release 169 A, Icu 100 kA @415V",
+  "mrp": 8610,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417332",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 7.5 kW, thermal release adj. 11-17 A, magnetic release 221 A, Icu 50 kA @415V",
+  "mrp": 9220,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417333",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 7.5 kW, thermal release adj. 14-22 A, magnetic release 286 A, Icu 50 kA @415V",
+  "mrp": 10790,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417334",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 11 kW, thermal release adj. 18-26 A, magnetic release 338 A, Icu 50 kA @415V",
+  "mrp": 10880,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417335",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32H MPCB 3P, rotary handle, motor 15 kW, thermal release adj. 22-32 A, magnetic release 416 A, Icu 50 kA @415V",
+  "mrp": 16900,
+  "source_page": 103,
+  "frame": "MPX3 32H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417360",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 63H MPCB 3P, rotary handle, motor 4 kW, thermal release adj. 6-10 A, magnetic release 130 A, Icu 100 kA @415V",
+  "mrp": 16400,
+  "source_page": 103,
+  "frame": "MPX3 63H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417361",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 63H MPCB 3P, rotary handle, motor 5.5 kW, thermal release adj. 9-13 A, magnetic release 169 A, Icu 100 kA @415V",
+  "mrp": 16400,
+  "source_page": 103,
+  "frame": "MPX3 63H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417362",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 63H MPCB 3P, rotary handle, motor 7.5 kW, thermal release adj. 11-17 A, magnetic release 221 A, Icu 50 kA @415V",
+  "mrp": 16400,
+  "source_page": 103,
+  "frame": "MPX3 63H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417363",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 63H MPCB 3P, rotary handle, motor 7.5 kW, thermal release adj. 14-22 A, magnetic release 286 A, Icu 50 kA @415V",
+  "mrp": 18590,
+  "source_page": 103,
+  "frame": "MPX3 63H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417364",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 63H MPCB 3P, rotary handle, motor 11 kW, thermal release adj. 18-26 A, magnetic release 338 A, Icu 50 kA @415V",
+  "mrp": 18590,
+  "source_page": 103,
+  "frame": "MPX3 63H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417365",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 63H MPCB 3P, rotary handle, motor 15 kW, thermal release adj. 22-32 A, magnetic release 416 A, Icu 50 kA @415V",
+  "mrp": 18590,
+  "source_page": 103,
+  "frame": "MPX3 63H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417366",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 63H MPCB 3P, rotary handle, motor 18.5 kW, thermal release adj. 28-40 A, magnetic release 520 A, Icu 50 kA @415V",
+  "mrp": 20770,
+  "source_page": 103,
+  "frame": "MPX3 63H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417367",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 63H MPCB 3P, rotary handle, motor 22 kW, thermal release adj. 34-50 A, magnetic release 650 A, Icu 50 kA @415V",
+  "mrp": 25510,
+  "source_page": 103,
+  "frame": "MPX3 63H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417368",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 63H MPCB 3P, rotary handle, motor 30 kW, thermal release adj. 45-63 A, magnetic release 819 A, Icu 50 kA @415V",
+  "mrp": 27220,
+  "source_page": 103,
+  "frame": "MPX3 63H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417370",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 100H MPCB 3P, rotary handle, motor 7.5 kW, thermal release adj. 11-17 A, magnetic release 221 A, Icu 100 kA @415V",
+  "mrp": 22670,
+  "source_page": 103,
+  "frame": "MPX3 100H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417371",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 100H MPCB 3P, rotary handle, motor 7.5 kW, thermal release adj. 14-22 A, magnetic release 286 A, Icu 100 kA @415V",
+  "mrp": 22670,
+  "source_page": 103,
+  "frame": "MPX3 100H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417372",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 100H MPCB 3P, rotary handle, motor 11 kW, thermal release adj. 18-26 A, magnetic release 338 A, Icu 100 kA @415V",
+  "mrp": 26940,
+  "source_page": 103,
+  "frame": "MPX3 100H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM",
+  "notes": "price as printed - verified at 250 dpi; higher than following 15 kW row"
+ },
+ {
+  "model": "417373",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 100H MPCB 3P, rotary handle, motor 15 kW, thermal release adj. 22-32 A, magnetic release 416 A, Icu 100 kA @415V",
+  "mrp": 22670,
+  "source_page": 103,
+  "frame": "MPX3 100H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM",
+  "notes": "price as printed; non-monotonic vs 417372 (26940) - verified at 250 dpi"
+ },
+ {
+  "model": "417374",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 100H MPCB 3P, rotary handle, motor 18.5 kW, thermal release adj. 28-40 A, magnetic release 520 A, Icu 100 kA @415V",
+  "mrp": 22670,
+  "source_page": 103,
+  "frame": "MPX3 100H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM",
+  "notes": "price as printed; non-monotonic vs 417372 (26940) - verified at 250 dpi"
+ },
+ {
+  "model": "417375",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 100H MPCB 3P, rotary handle, motor 22 kW, thermal release adj. 34-50 A, magnetic release 650 A, Icu 100 kA @415V",
+  "mrp": 26940,
+  "source_page": 103,
+  "frame": "MPX3 100H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417376",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 100H MPCB 3P, rotary handle, motor 30 kW, thermal release adj. 45-63 A, magnetic release 819 A, Icu 100 kA @415V",
+  "mrp": 28250,
+  "source_page": 103,
+  "frame": "MPX3 100H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417377",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 100H MPCB 3P, rotary handle, motor 37 kW, thermal release adj. 55-75 A, magnetic release 975 A, Icu 75 kA @415V",
+  "mrp": 30360,
+  "source_page": 103,
+  "frame": "MPX3 100H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 75,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417378",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 100H MPCB 3P, rotary handle, motor 45 kW, thermal release adj. 70-90 A, magnetic release 1170 A, Icu 75 kA @415V",
+  "mrp": 30360,
+  "source_page": 103,
+  "frame": "MPX3 100H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 75,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417379",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 100H MPCB 3P, rotary handle, motor 45 kW, thermal release adj. 80-100 A, magnetic release 1300 A, Icu 75 kA @415V",
+  "mrp": 30360,
+  "source_page": 103,
+  "frame": "MPX3 100H",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 75,
+  "trip_type": "TM"
+ },
+ {
+  "model": "417340",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 0.02 kW, magnetic release 2.1 A, Icu 100 kA @415V",
+  "mrp": 5790,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417341",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 0.06 kW, magnetic release 3.3 A, Icu 100 kA @415V",
+  "mrp": 5790,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417342",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 0.09 kW, magnetic release 5.2 A, Icu 100 kA @415V",
+  "mrp": 5790,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417343",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 0.12 kW, magnetic release 8.2 A, Icu 100 kA @415V",
+  "mrp": 6450,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417344",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 0.18/0.25 kW, magnetic release 13 A, Icu 100 kA @415V",
+  "mrp": 6450,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417345",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 0.37/0.55 kW, magnetic release 20.8 A, Icu 100 kA @415V",
+  "mrp": 6450,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417346",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 0.75 kW, magnetic release 32.5 A, Icu 100 kA @415V",
+  "mrp": 6450,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417347",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 1.5 kW, magnetic release 52 A, Icu 100 kA @415V",
+  "mrp": 6540,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417348",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 2.2 kW, magnetic release 78 A, Icu 100 kA @415V",
+  "mrp": 6540,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417349",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 3 kW, magnetic release 104 A, Icu 100 kA @415V",
+  "mrp": 6540,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417350",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 4 kW, magnetic release 130 A, Icu 100 kA @415V",
+  "mrp": 6890,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417351",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 5.5 kW, magnetic release 169 A, Icu 100 kA @415V",
+  "mrp": 7330,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 100
+ },
+ {
+  "model": "417352",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 7.5 kW, magnetic release 221 A, Icu 50 kA @415V",
+  "mrp": 9430,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50
+ },
+ {
+  "model": "417353",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 7.5 kW, magnetic release 286 A, Icu 50 kA @415V",
+  "mrp": 9430,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50
+ },
+ {
+  "model": "417354",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 11 kW, magnetic release 338 A, Icu 50 kA @415V",
+  "mrp": 9430,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50
+ },
+ {
+  "model": "417355",
+  "family": "MPX3 MPCB",
+  "description": "MPX3 32MA magnetic-only MPCB 3P (no thermal release), rotary handle, motor 15 kW, magnetic release 416 A, Icu 50 kA @415V",
+  "mrp": 15590,
+  "source_page": 103,
+  "frame": "MPX3 32MA",
+  "poles": 3,
+  "pole_variant": "3P",
+  "icu_ka": 50
+ },
+ {
+  "model": "417400",
+  "family": "MPX3 accessories",
+  "description": "MPX3 auxiliary contact, 2-pole, side mounting (left side of MPCB), 1 NO + 1 NC",
+  "mrp": 1240,
+  "source_page": 103
+ },
+ {
+  "model": "417401",
+  "family": "MPX3 accessories",
+  "description": "MPX3 auxiliary contact, 2-pole, side mounting (left side of MPCB), 2 NO",
+  "mrp": 1240,
+  "source_page": 103
+ },
+ {
+  "model": "417402",
+  "family": "MPX3 accessories",
+  "description": "MPX3 auxiliary contact, 2-pole, side mounting (left side of MPCB), 2 NC",
+  "mrp": 1240,
+  "source_page": 103
+ },
+ {
+  "model": "417403",
+  "family": "MPX3 accessories",
+  "description": "MPX3 auxiliary contact, front mounting (one per MPCB), 1 NO + 1 NC",
+  "mrp": 1270,
+  "source_page": 103
+ },
+ {
+  "model": "417404",
+  "family": "MPX3 accessories",
+  "description": "MPX3 auxiliary contact, front mounting (one per MPCB), 2 NO",
+  "mrp": 1270,
+  "source_page": 103
+ },
+ {
+  "model": "417405",
+  "family": "MPX3 accessories",
+  "description": "MPX3 auxiliary contact, front mounting (one per MPCB), 2 NC",
+  "mrp": 1270,
+  "source_page": 103
+ },
+ {
+  "model": "417406",
+  "family": "MPX3 accessories",
+  "description": "MPX3 any trip alarm contact 1 NO + 1 NC, side mounting, for MPX3 32",
+  "mrp": 2010,
+  "source_page": 104
+ },
+ {
+  "model": "417408",
+  "family": "MPX3 accessories",
+  "description": "MPX3 any trip alarm contact 1 NO + 1 NC, side mounting, for MPX3 63 and 100",
+  "mrp": 2010,
+  "source_page": 104
+ },
+ {
+  "model": "417407",
+  "family": "MPX3 accessories",
+  "description": "MPX3 magnetic trip alarm contact 1 NO + 1 NC, side mounting (operates on instantaneous trip)",
+  "mrp": 2010,
+  "source_page": 104
+ },
+ {
+  "model": "417410",
+  "family": "MPX3 accessories",
+  "description": "MPX3 shunt release, right side mounting, one per MPCB, 24 V~ 50 Hz / 28 V~ 60 Hz",
+  "mrp": 3190,
+  "source_page": 104,
+  "voltage": "24 V~ 50 Hz / 28 V~ 60 Hz"
+ },
+ {
+  "model": "417411",
+  "family": "MPX3 accessories",
+  "description": "MPX3 shunt release, right side mounting, one per MPCB, 110 V~ 50 Hz / 120 V~ 60 Hz",
+  "mrp": 3190,
+  "source_page": 104,
+  "voltage": "110 V~ 50 Hz / 120 V~ 60 Hz"
+ },
+ {
+  "model": "417412",
+  "family": "MPX3 accessories",
+  "description": "MPX3 shunt release, right side mounting, one per MPCB, 220-230 V~ 50 Hz / 240-260 V~ 60 Hz",
+  "mrp": 3190,
+  "source_page": 104,
+  "voltage": "220-230 V~ 50 Hz / 240-260 V~ 60 Hz"
+ },
+ {
+  "model": "417413",
+  "family": "MPX3 accessories",
+  "description": "MPX3 shunt release, right side mounting, one per MPCB, 380-400 V~ 50 Hz / 440-460 V~ 60 Hz",
+  "mrp": 3190,
+  "source_page": 104,
+  "voltage": "380-400 V~ 50 Hz / 440-460 V~ 60 Hz"
+ },
+ {
+  "model": "417420",
+  "family": "MPX3 accessories",
+  "description": "MPX3 undervoltage release without auxiliary contact, right side mounting, 24 V~ 50 Hz / 28 V~ 60 Hz",
+  "mrp": 3190,
+  "source_page": 104,
+  "voltage": "24 V~ 50 Hz / 28 V~ 60 Hz"
+ },
+ {
+  "model": "417421",
+  "family": "MPX3 accessories",
+  "description": "MPX3 undervoltage release without auxiliary contact, right side mounting, 110 V~ 50 Hz / 120 V~ 60 Hz",
+  "mrp": 3190,
+  "source_page": 104,
+  "voltage": "110 V~ 50 Hz / 120 V~ 60 Hz"
+ },
+ {
+  "model": "417422",
+  "family": "MPX3 accessories",
+  "description": "MPX3 undervoltage release without auxiliary contact, right side mounting, 220-230 V~ 50 Hz / 240-260 V~ 60 Hz",
+  "mrp": 3190,
+  "source_page": 104,
+  "voltage": "220-230 V~ 50 Hz / 240-260 V~ 60 Hz"
+ },
+ {
+  "model": "417423",
+  "family": "MPX3 accessories",
+  "description": "MPX3 undervoltage release without auxiliary contact, right side mounting, 380-400 V~ 50 Hz / 440-460 V~ 60 Hz",
+  "mrp": 3190,
+  "source_page": 104,
+  "voltage": "380-400 V~ 50 Hz / 440-460 V~ 60 Hz"
+ },
+ {
+  "model": "417430",
+  "family": "MPX3 accessories",
+  "description": "MPX3 undervoltage release with 2 NO auxiliary contacts (cannot attach to MPX3 32S), 24 V~ 50 Hz / 28 V~ 60 Hz",
+  "mrp": 4250,
+  "source_page": 104,
+  "voltage": "24 V~ 50 Hz / 28 V~ 60 Hz"
+ },
+ {
+  "model": "417431",
+  "family": "MPX3 accessories",
+  "description": "MPX3 undervoltage release with 2 NO auxiliary contacts (cannot attach to MPX3 32S), 110 V~ 50 Hz / 120 V~ 60 Hz",
+  "mrp": 4250,
+  "source_page": 104,
+  "voltage": "110 V~ 50 Hz / 120 V~ 60 Hz"
+ },
+ {
+  "model": "417432",
+  "family": "MPX3 accessories",
+  "description": "MPX3 undervoltage release with 2 NO auxiliary contacts (cannot attach to MPX3 32S), 220-230 V~ 50 Hz / 240-260 V~ 60 Hz",
+  "mrp": 4250,
+  "source_page": 104,
+  "voltage": "220-230 V~ 50 Hz / 240-260 V~ 60 Hz"
+ },
+ {
+  "model": "417433",
+  "family": "MPX3 accessories",
+  "description": "MPX3 undervoltage release with 2 NO auxiliary contacts (cannot attach to MPX3 32S), 380-400 V~ 50 Hz / 440-460 V~ 60 Hz",
+  "mrp": 4250,
+  "source_page": 104,
+  "voltage": "380-400 V~ 50 Hz / 440-460 V~ 60 Hz"
+ },
+ {
+  "model": "417479",
+  "family": "MPX3 accessories",
+  "description": "MPX3 dial cover (sealable, protects set value), without auxiliary contact, for all types of MPX3",
+  "mrp": 140,
+  "source_page": 104
+ },
+ {
+  "model": "417440",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32S with CTX3 mini AC (connects MPX3 directly with the contactor)",
+  "mrp": 740,
+  "source_page": 104
+ },
+ {
+  "model": "417441",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32S with CTX3 mini DC (connects MPX3 directly with the contactor)",
+  "mrp": 740,
+  "source_page": 104
+ },
+ {
+  "model": "417442",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32H/32MA with CTX3 mini AC (connects MPX3 directly with the contactor)",
+  "mrp": 740,
+  "source_page": 104
+ },
+ {
+  "model": "417443",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32H/32MA with CTX3 mini DC (connects MPX3 directly with the contactor)",
+  "mrp": 740,
+  "source_page": 104
+ },
+ {
+  "model": "417448",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32S with CTX3 22 AC (connects MPX3 directly with the contactor)",
+  "mrp": 890,
+  "source_page": 104
+ },
+ {
+  "model": "417449",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32S with CTX3 22 DC (connects MPX3 directly with the contactor)",
+  "mrp": 890,
+  "source_page": 104
+ },
+ {
+  "model": "417450",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32H/32MA with CTX3 22 AC (connects MPX3 directly with the contactor)",
+  "mrp": 890,
+  "source_page": 104
+ },
+ {
+  "model": "417451",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32H/32MA with CTX3 22 DC (connects MPX3 directly with the contactor)",
+  "mrp": 890,
+  "source_page": 105
+ },
+ {
+  "model": "417452",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32S with CTX3 40 AC (connects MPX3 directly with the contactor)",
+  "mrp": 1090,
+  "source_page": 105
+ },
+ {
+  "model": "417453",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32S with CTX3 40 DC (connects MPX3 directly with the contactor)",
+  "mrp": 1090,
+  "source_page": 105
+ },
+ {
+  "model": "417454",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32H/32MA with CTX3 40 AC (connects MPX3 directly with the contactor)",
+  "mrp": 1090,
+  "source_page": 105
+ },
+ {
+  "model": "417455",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 32H/32MA with CTX3 40 DC (connects MPX3 directly with the contactor)",
+  "mrp": 1090,
+  "source_page": 105
+ },
+ {
+  "model": "417456",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 63H with CTX3 65 AC with cage type terminals (connects MPX3 directly with the contactor)",
+  "mrp": 1300,
+  "source_page": 105
+ },
+ {
+  "model": "417457",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 63H with CTX3 65 DC with cage type terminals (connects MPX3 directly with the contactor)",
+  "mrp": 1300,
+  "source_page": 105
+ },
+ {
+  "model": "417458",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 100H with CTX3 100 AC with cage type terminals (connects MPX3 directly with the contactor)",
+  "mrp": 1300,
+  "source_page": 105
+ },
+ {
+  "model": "417459",
+  "family": "MPX3 accessories",
+  "description": "Direct adaptor for MPX3 100H with CTX3 100 DC with cage type terminals (connects MPX3 directly with the contactor)",
+  "mrp": 1300,
+  "source_page": 105
+ },
+ {
+  "model": "417460",
+  "family": "MPX3 accessories",
+  "description": "Mounting unit for joining MPX3 32S/32H/32MA MPCB and CTX3 contactor",
+  "mrp": 1010,
+  "source_page": 105
+ },
+ {
+  "model": "417461",
+  "family": "MPX3 accessories",
+  "description": "Mounting unit for joining MPX3 63H MPCB and CTX3 contactor",
+  "mrp": 1850,
+  "source_page": 105
+ },
+ {
+  "model": "417462",
+  "family": "MPX3 accessories",
+  "description": "Mounting unit for joining MPX3 100H MPCB and CTX3 contactor",
+  "mrp": 2230,
+  "source_page": 105
+ },
+ {
+  "model": "417463",
+  "family": "MPX3 accessories",
+  "description": "Rotary handle for door mounting (panel door control), for MPX3 32H and 32MA",
+  "mrp": 2630,
+  "source_page": 105
+ },
+ {
+  "model": "417464",
+  "family": "MPX3 accessories",
+  "description": "Rotary handle for door mounting (panel door control), for MPX3 63H",
+  "mrp": 2630,
+  "source_page": 105
+ },
+ {
+  "model": "417465",
+  "family": "MPX3 accessories",
+  "description": "Rotary handle for door mounting (panel door control), for MPX3 100H",
+  "mrp": 3330,
+  "source_page": 105
+ },
+ {
+  "model": "417471",
+  "family": "MPX3 accessories",
+  "description": "Phase busbar for parallel connection of MPX3 32S/32H/32MA, 2 devices, rated 63 A",
+  "mrp": 1040,
+  "source_page": 105
+ },
+ {
+  "model": "417473",
+  "family": "MPX3 accessories",
+  "description": "Phase busbar for parallel connection of MPX3 32S/32H/32MA, 3 devices, rated 63 A",
+  "mrp": 2600,
+  "source_page": 105
+ },
+ {
+  "model": "417475",
+  "family": "MPX3 accessories",
+  "description": "Phase busbar for parallel connection of MPX3 32S/32H/32MA, 4 devices, rated 63 A",
+  "mrp": 2600,
+  "source_page": 105
+ },
+ {
+  "model": "417476",
+  "family": "MPX3 accessories",
+  "description": "Phase busbar for parallel connection of MPX3 32S/32H/32MA, 5 devices, rated 63 A",
+  "mrp": 2600,
+  "source_page": 105
+ },
+ {
+  "model": "417477",
+  "family": "MPX3 accessories",
+  "description": "Feeder for phase busbar, 32 A",
+  "mrp": 720,
+  "source_page": 105
+ },
+ {
+  "model": "417472",
+  "family": "MPX3 accessories",
+  "description": "Phase busbar for parallel connection of MPX3 63H, 2 devices, rated 108 A",
+  "mrp": 1850,
+  "source_page": 105
+ },
+ {
+  "model": "417474",
+  "family": "MPX3 accessories",
+  "description": "Phase busbar for parallel connection of MPX3 63H, 3 devices, rated 108 A",
+  "mrp": 2780,
+  "source_page": 105
+ },
+ {
+  "model": "417480",
+  "family": "MPX3 accessories",
+  "description": "IP65 enclosure for MPX3 32H and 32MA, yellow/red with rotary handle",
+  "mrp": 2150,
+  "source_page": 105
+ },
+ {
+  "model": "417481",
+  "family": "MPX3 accessories",
+  "description": "IP65 enclosure for MPX3 32H and 32MA, with black rotary handle",
+  "mrp": 2780,
+  "source_page": 105
+ },
+ {
+  "model": "515000",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 1 kVAr, standard duty, can type, 440 V",
+  "mrp": 410,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515001",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 2 kVAr, standard duty, can type, 440 V",
+  "mrp": 860,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515002",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 3 kVAr, standard duty, can type, 440 V",
+  "mrp": 1230,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515003",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 4 kVAr, standard duty, can type, 440 V",
+  "mrp": 1720,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515004",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 5 kVAr, standard duty, can type, 440 V",
+  "mrp": 2010,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515005",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 7.5 kVAr, standard duty, can type, 440 V",
+  "mrp": 2960,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515006",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 10 kVAr, standard duty, can type, 440 V",
+  "mrp": 3950,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515007",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 12.5 kVAr, standard duty, can type, 440 V",
+  "mrp": 4940,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515008",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 15 kVAr, standard duty, can type, 440 V",
+  "mrp": 5920,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515009",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 20 kVAr, standard duty, can type, 440 V",
+  "mrp": 7750,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515010",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 25 kVAr, standard duty, can type, 440 V",
+  "mrp": 9780,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515011",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 30 kVAr, standard duty, can type, 440 V",
+  "mrp": 11790,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515024",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 4.2 kVAr, standard duty, can type, 480 V",
+  "mrp": 3030,
+  "source_page": 107,
+  "voltage": "480V"
+ },
+ {
+  "model": "515025",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 6.9 kVAr, standard duty, can type, 480 V",
+  "mrp": 4880,
+  "source_page": 107,
+  "voltage": "480V"
+ },
+ {
+  "model": "515026",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 8.7 kVAr, standard duty, can type, 480 V",
+  "mrp": 6180,
+  "source_page": 107,
+  "voltage": "480V"
+ },
+ {
+  "model": "515027",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 10.4 kVAr, standard duty, can type, 480 V",
+  "mrp": 7430,
+  "source_page": 107,
+  "voltage": "480V"
+ },
+ {
+  "model": "515028",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 14 kVAr, standard duty, can type, 480 V",
+  "mrp": 9900,
+  "source_page": 107,
+  "voltage": "480V"
+ },
+ {
+  "model": "515029",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 17.4 kVAr, standard duty, can type, 480 V",
+  "mrp": 11720,
+  "source_page": 107,
+  "voltage": "480V"
+ },
+ {
+  "model": "515030",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 20.8 kVAr, standard duty, can type, 480 V",
+  "mrp": 13930,
+  "source_page": 107,
+  "voltage": "480V"
+ },
+ {
+  "model": "515031",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 5 kVAr, standard duty, can type, 525 V",
+  "mrp": 3600,
+  "source_page": 107,
+  "voltage": "525V"
+ },
+ {
+  "model": "515032",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 8.3 kVAr, standard duty, can type, 525 V",
+  "mrp": 6180,
+  "source_page": 107,
+  "voltage": "525V"
+ },
+ {
+  "model": "515033",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 10.4 kVAr, standard duty, can type, 525 V",
+  "mrp": 7440,
+  "source_page": 107,
+  "voltage": "525V"
+ },
+ {
+  "model": "515034",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 12.5 kVAr, standard duty, can type, 525 V",
+  "mrp": 9140,
+  "source_page": 107,
+  "voltage": "525V"
+ },
+ {
+  "model": "515035",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 16.7 kVAr, standard duty, can type, 525 V",
+  "mrp": 11540,
+  "source_page": 107,
+  "voltage": "525V"
+ },
+ {
+  "model": "515036",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 20.8 kVAr, standard duty, can type, 525 V",
+  "mrp": 14760,
+  "source_page": 107,
+  "voltage": "525V"
+ },
+ {
+  "model": "515037",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 25 kVAr, standard duty, can type, 525 V",
+  "mrp": 17280,
+  "source_page": 107,
+  "voltage": "525V"
+ },
+ {
+  "model": "515040",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 1 kVAr, standard duty, box type, 440 V",
+  "mrp": 550,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515041",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 2 kVAr, standard duty, box type, 440 V",
+  "mrp": 1100,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515042",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 3 kVAr, standard duty, box type, 440 V",
+  "mrp": 1660,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515043",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 4 kVAr, standard duty, box type, 440 V",
+  "mrp": 2210,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515044",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 5 kVAr, standard duty, box type, 440 V",
+  "mrp": 2720,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515045",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 7.5 kVAr, standard duty, box type, 440 V",
+  "mrp": 4010,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515046",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 8.33 kVAr, standard duty, box type, 440 V",
+  "mrp": 4520,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515047",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 10 kVAr, standard duty, box type, 440 V",
+  "mrp": 5350,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515048",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 12.5 kVAr, standard duty, box type, 440 V",
+  "mrp": 6690,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515049",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 15 kVAr, standard duty, box type, 440 V",
+  "mrp": 8020,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515050",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 20 kVAr, standard duty, box type, 440 V",
+  "mrp": 10500,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515051",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 25 kVAr, standard duty, box type, 440 V",
+  "mrp": 13120,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515052",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 50 kVAr, standard duty, box type, 440 V",
+  "mrp": 27250,
+  "source_page": 107,
+  "voltage": "440V"
+ },
+ {
+  "model": "515012",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 1 kVAr, heavy duty, can type, 440 V",
+  "mrp": 780,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515013",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 2 kVAr, heavy duty, can type, 440 V",
+  "mrp": 1630,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515014",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 3 kVAr, heavy duty, can type, 440 V",
+  "mrp": 2340,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515015",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 4 kVAr, heavy duty, can type, 440 V",
+  "mrp": 3250,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515016",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 5 kVAr, heavy duty, can type, 440 V",
+  "mrp": 3510,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515017",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 7.5 kVAr, heavy duty, can type, 440 V",
+  "mrp": 5270,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515018",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 10 kVAr, heavy duty, can type, 440 V",
+  "mrp": 6890,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515019",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 12.5 kVAr, heavy duty, can type, 440 V",
+  "mrp": 8620,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515020",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 15 kVAr, heavy duty, can type, 440 V",
+  "mrp": 10350,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515021",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 20 kVAr, heavy duty, can type, 440 V",
+  "mrp": 13280,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515022",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 25 kVAr, heavy duty, can type, 440 V",
+  "mrp": 16600,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515023",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 30 kVAr, heavy duty, can type, 440 V",
+  "mrp": 20010,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515053",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 5 kVAr, heavy duty, box type, 440 V",
+  "mrp": 4300,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515054",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 7.5 kVAr, heavy duty, box type, 440 V",
+  "mrp": 6280,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515055",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 8.33 kVAr, heavy duty, box type, 440 V",
+  "mrp": 6950,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515056",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 10 kVAr, heavy duty, box type, 440 V",
+  "mrp": 8370,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515057",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 12.5 kVAr, heavy duty, box type, 440 V",
+  "mrp": 10470,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515058",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 15 kVAr, heavy duty, box type, 440 V",
+  "mrp": 12560,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515059",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 20 kVAr, heavy duty, box type, 440 V",
+  "mrp": 15940,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515060",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 25 kVAr, heavy duty, box type, 440 V",
+  "mrp": 19930,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "515061",
+  "family": "Alpx3 capacitor",
+  "description": "Alpx3 resin filled capacitor, 50 kVAr, heavy duty, box type, 440 V",
+  "mrp": 39850,
+  "source_page": 108,
+  "voltage": "440V"
+ },
+ {
+  "model": "415148",
+  "family": "Reactor",
+  "description": "Detuned reactor 7% duty, 10 kVAr",
+  "mrp": 22350,
+  "source_page": 108
+ },
+ {
+  "model": "415149",
+  "family": "Reactor",
+  "description": "Detuned reactor 7% duty, 12.5 kVAr",
+  "mrp": 29270,
+  "source_page": 108
+ },
+ {
+  "model": "415150",
+  "family": "Reactor",
+  "description": "Detuned reactor 7% duty, 25 kVAr",
+  "mrp": 37260,
+  "source_page": 108
+ },
+ {
+  "model": "415151",
+  "family": "Reactor",
+  "description": "Detuned reactor 7% duty, 50 kVAr",
+  "mrp": 60610,
+  "source_page": 108
+ },
+ {
+  "model": "415152",
+  "family": "Reactor",
+  "description": "Detuned reactor 7% duty, 100 kVAr",
+  "mrp": 121400,
+  "source_page": 108
+ },
+ {
+  "model": "415153",
+  "family": "Reactor",
+  "description": "Detuned reactor 14% duty, 12.5 kVAr",
+  "mrp": 39500,
+  "source_page": 108
+ },
+ {
+  "model": "415154",
+  "family": "Reactor",
+  "description": "Detuned reactor 14% duty, 25 kVAr",
+  "mrp": 65830,
+  "source_page": 108
+ },
+ {
+  "model": "415155",
+  "family": "Reactor",
+  "description": "Detuned reactor 14% duty, 50 kVAr",
+  "mrp": 87040,
+  "source_page": 108
+ },
+ {
+  "model": "415195",
+  "family": "APFC controller",
+  "description": "Power factor controller Eco, 4 step controller",
+  "mrp": 26310,
+  "source_page": 108,
+  "notes": "price as printed; 4-step costs more than 6-step in the list"
+ },
+ {
+  "model": "415196",
+  "family": "APFC controller",
+  "description": "Power factor controller Eco, 6 step controller",
+  "mrp": 23860,
+  "source_page": 108
+ },
+ {
+  "model": "415197",
+  "family": "APFC controller",
+  "description": "Power factor controller Eco, 8 step controller",
+  "mrp": 26760,
+  "source_page": 108
+ },
+ {
+  "model": "415198",
+  "family": "APFC controller",
+  "description": "Power factor controller Eco, 12 step controller",
+  "mrp": 31820,
+  "source_page": 108
+ },
+ {
+  "model": "408580",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 0.5 A, 240/410V, 10 kA",
+  "mrp": 736,
+  "source_page": 112,
+  "rating_a": 0.5,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408581",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 1 A, 240/410V, 10 kA",
+  "mrp": 736,
+  "source_page": 112,
+  "rating_a": 1,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408583",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 2 A, 240/410V, 10 kA",
+  "mrp": 729,
+  "source_page": 112,
+  "rating_a": 2,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408584",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 3 A, 240/410V, 10 kA",
+  "mrp": 729,
+  "source_page": 112,
+  "rating_a": 3,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408585",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 4 A, 240/410V, 10 kA",
+  "mrp": 729,
+  "source_page": 112,
+  "rating_a": 4,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408587",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 6 A, 240/410V, 10 kA",
+  "mrp": 449,
+  "source_page": 112,
+  "rating_a": 6,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408590",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 10 A, 240/410V, 10 kA",
+  "mrp": 449,
+  "source_page": 112,
+  "rating_a": 10,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408592",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 16 A, 240/410V, 10 kA",
+  "mrp": 449,
+  "source_page": 112,
+  "rating_a": 16,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408593",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 20 A, 240/410V, 10 kA",
+  "mrp": 449,
+  "source_page": 112,
+  "rating_a": 20,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408594",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 25 A, 240/410V, 10 kA",
+  "mrp": 449,
+  "source_page": 112,
+  "rating_a": 25,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408595",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 32 A, 240/410V, 10 kA",
+  "mrp": 449,
+  "source_page": 112,
+  "rating_a": 32,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408596",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 40 A, 240/410V, 10 kA",
+  "mrp": 1026,
+  "source_page": 112,
+  "rating_a": 40,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408597",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 50 A, 240/410V, 10 kA",
+  "mrp": 1026,
+  "source_page": 112,
+  "rating_a": 50,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408598",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, C curve, 63 A, 240/410V, 10 kA",
+  "mrp": 1026,
+  "source_page": 112,
+  "rating_a": 63,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "C",
+  "voltage": "240/410V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408602",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 0.5 A, 240V, 10 kA",
+  "mrp": 1925,
+  "source_page": 112,
+  "rating_a": 0.5,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408603",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 1 A, 240V, 10 kA",
+  "mrp": 1925,
+  "source_page": 112,
+  "rating_a": 1,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408605",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 2 A, 240V, 10 kA",
+  "mrp": 1925,
+  "source_page": 112,
+  "rating_a": 2,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408606",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 3 A, 240V, 10 kA",
+  "mrp": 1925,
+  "source_page": 112,
+  "rating_a": 3,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408607",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 4 A, 240V, 10 kA",
+  "mrp": 1925,
+  "source_page": 112,
+  "rating_a": 4,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408609",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 6 A, 240V, 10 kA",
+  "mrp": 1362,
+  "source_page": 112,
+  "rating_a": 6,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408612",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 10 A, 240V, 10 kA",
+  "mrp": 1362,
+  "source_page": 112,
+  "rating_a": 10,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408614",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 16 A, 240V, 10 kA",
+  "mrp": 1362,
+  "source_page": 112,
+  "rating_a": 16,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408615",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 20 A, 240V, 10 kA",
+  "mrp": 1362,
+  "source_page": 112,
+  "rating_a": 20,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408616",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 25 A, 240V, 10 kA",
+  "mrp": 1362,
+  "source_page": 112,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408617",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 32 A, 240V, 10 kA",
+  "mrp": 1362,
+  "source_page": 112,
+  "rating_a": 32,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408618",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 40 A, 240V, 10 kA",
+  "mrp": 2203,
+  "source_page": 112,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408619",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 50 A, 240V, 10 kA",
+  "mrp": 2203,
+  "source_page": 112,
+  "rating_a": 50,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408620",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, C curve, 63 A, 240V, 10 kA",
+  "mrp": 2203,
+  "source_page": 112,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "C",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408621",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 0.5 A, 415V, 10 kA",
+  "mrp": 1999,
+  "source_page": 112,
+  "rating_a": 0.5,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408622",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 1 A, 415V, 10 kA",
+  "mrp": 1999,
+  "source_page": 112,
+  "rating_a": 1,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408624",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 2 A, 415V, 10 kA",
+  "mrp": 1999,
+  "source_page": 112,
+  "rating_a": 2,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408625",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 3 A, 415V, 10 kA",
+  "mrp": 1999,
+  "source_page": 112,
+  "rating_a": 3,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408626",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 4 A, 415V, 10 kA",
+  "mrp": 1999,
+  "source_page": 112,
+  "rating_a": 4,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408628",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 6 A, 415V, 10 kA",
+  "mrp": 1472,
+  "source_page": 112,
+  "rating_a": 6,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408631",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 10 A, 415V, 10 kA",
+  "mrp": 1472,
+  "source_page": 112,
+  "rating_a": 10,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408633",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 16 A, 415V, 10 kA",
+  "mrp": 1472,
+  "source_page": 112,
+  "rating_a": 16,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408634",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 20 A, 415V, 10 kA",
+  "mrp": 1472,
+  "source_page": 112,
+  "rating_a": 20,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408635",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 25 A, 415V, 10 kA",
+  "mrp": 1472,
+  "source_page": 112,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408636",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 32 A, 415V, 10 kA",
+  "mrp": 1472,
+  "source_page": 112,
+  "rating_a": 32,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408637",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 40 A, 415V, 10 kA",
+  "mrp": 2316,
+  "source_page": 112,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408638",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 50 A, 415V, 10 kA",
+  "mrp": 2316,
+  "source_page": 112,
+  "rating_a": 50,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408639",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, C curve, 63 A, 415V, 10 kA",
+  "mrp": 2316,
+  "source_page": 112,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408643",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 0.5 A, 415V, 10 kA",
+  "mrp": 2944,
+  "source_page": 112,
+  "rating_a": 0.5,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408644",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 1 A, 415V, 10 kA",
+  "mrp": 2944,
+  "source_page": 112,
+  "rating_a": 1,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408646",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 2 A, 415V, 10 kA",
+  "mrp": 2944,
+  "source_page": 112,
+  "rating_a": 2,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408647",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 3 A, 415V, 10 kA",
+  "mrp": 2944,
+  "source_page": 112,
+  "rating_a": 3,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408648",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 4 A, 415V, 10 kA",
+  "mrp": 2944,
+  "source_page": 112,
+  "rating_a": 4,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408650",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 6 A, 415V, 10 kA",
+  "mrp": 2387,
+  "source_page": 112,
+  "rating_a": 6,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408653",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 10 A, 415V, 10 kA",
+  "mrp": 2387,
+  "source_page": 112,
+  "rating_a": 10,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408655",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 16 A, 415V, 10 kA",
+  "mrp": 2387,
+  "source_page": 112,
+  "rating_a": 16,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408656",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 20 A, 415V, 10 kA",
+  "mrp": 2387,
+  "source_page": 112,
+  "rating_a": 20,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408657",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 25 A, 415V, 10 kA",
+  "mrp": 2387,
+  "source_page": 112,
+  "rating_a": 25,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408658",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 32 A, 415V, 10 kA",
+  "mrp": 2387,
+  "source_page": 112,
+  "rating_a": 32,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408659",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 40 A, 415V, 10 kA",
+  "mrp": 3623,
+  "source_page": 112,
+  "rating_a": 40,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408660",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 50 A, 415V, 10 kA",
+  "mrp": 3623,
+  "source_page": 112,
+  "rating_a": 50,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408661",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, C curve, 63 A, 415V, 10 kA",
+  "mrp": 3623,
+  "source_page": 112,
+  "rating_a": 63,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408665",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 0.5 A, 415V, 10 kA",
+  "mrp": 3735,
+  "source_page": 112,
+  "rating_a": 0.5,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408666",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 1 A, 415V, 10 kA",
+  "mrp": 3735,
+  "source_page": 112,
+  "rating_a": 1,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408668",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 2 A, 415V, 10 kA",
+  "mrp": 3735,
+  "source_page": 112,
+  "rating_a": 2,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408669",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 3 A, 415V, 10 kA",
+  "mrp": 3735,
+  "source_page": 112,
+  "rating_a": 3,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408670",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 4 A, 415V, 10 kA",
+  "mrp": 3735,
+  "source_page": 112,
+  "rating_a": 4,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408672",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 6 A, 415V, 10 kA",
+  "mrp": 3112,
+  "source_page": 112,
+  "rating_a": 6,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408675",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 10 A, 415V, 10 kA",
+  "mrp": 3112,
+  "source_page": 112,
+  "rating_a": 10,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408677",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 16 A, 415V, 10 kA",
+  "mrp": 3112,
+  "source_page": 112,
+  "rating_a": 16,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408678",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 20 A, 415V, 10 kA",
+  "mrp": 3112,
+  "source_page": 112,
+  "rating_a": 20,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408679",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 25 A, 415V, 10 kA",
+  "mrp": 3112,
+  "source_page": 112,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408680",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 32 A, 415V, 10 kA",
+  "mrp": 3112,
+  "source_page": 112,
+  "rating_a": 32,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408681",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 40 A, 415V, 10 kA",
+  "mrp": 4451,
+  "source_page": 112,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408682",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 50 A, 415V, 10 kA",
+  "mrp": 4451,
+  "source_page": 112,
+  "rating_a": 50,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408683",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, C curve, 63 A, 415V, 10 kA",
+  "mrp": 4451,
+  "source_page": 112,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408684",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 0.5 A, 415V, 10 kA",
+  "mrp": 3687,
+  "source_page": 113,
+  "rating_a": 0.5,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408685",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 1 A, 415V, 10 kA",
+  "mrp": 3687,
+  "source_page": 113,
+  "rating_a": 1,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408687",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 2 A, 415V, 10 kA",
+  "mrp": 3687,
+  "source_page": 113,
+  "rating_a": 2,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408688",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 3 A, 415V, 10 kA",
+  "mrp": 3687,
+  "source_page": 113,
+  "rating_a": 3,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408689",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 4 A, 415V, 10 kA",
+  "mrp": 3687,
+  "source_page": 113,
+  "rating_a": 4,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408691",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 6 A, 415V, 10 kA",
+  "mrp": 3243,
+  "source_page": 113,
+  "rating_a": 6,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408694",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 10 A, 415V, 10 kA",
+  "mrp": 3243,
+  "source_page": 113,
+  "rating_a": 10,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408696",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 16 A, 415V, 10 kA",
+  "mrp": 3243,
+  "source_page": 113,
+  "rating_a": 16,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408697",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 20 A, 415V, 10 kA",
+  "mrp": 3243,
+  "source_page": 113,
+  "rating_a": 20,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408698",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 25 A, 415V, 10 kA",
+  "mrp": 3243,
+  "source_page": 113,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408699",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 32 A, 415V, 10 kA",
+  "mrp": 3243,
+  "source_page": 113,
+  "rating_a": 32,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408700",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 40 A, 415V, 10 kA",
+  "mrp": 4614,
+  "source_page": 113,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408701",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 50 A, 415V, 10 kA",
+  "mrp": 4614,
+  "source_page": 113,
+  "rating_a": 50,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408702",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, C curve, 63 A, 415V, 10 kA",
+  "mrp": 4614,
+  "source_page": 113,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "C",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408706",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 0.5 A, 240/415V, 10 kA",
+  "mrp": 741,
+  "source_page": 113,
+  "rating_a": 0.5,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408707",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 1 A, 240/415V, 10 kA",
+  "mrp": 741,
+  "source_page": 113,
+  "rating_a": 1,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408709",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 2 A, 240/415V, 10 kA",
+  "mrp": 741,
+  "source_page": 113,
+  "rating_a": 2,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408710",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 3 A, 240/415V, 10 kA",
+  "mrp": 741,
+  "source_page": 113,
+  "rating_a": 3,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408711",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 4 A, 240/415V, 10 kA",
+  "mrp": 741,
+  "source_page": 113,
+  "rating_a": 4,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408712",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 6 A, 240/415V, 10 kA",
+  "mrp": 616,
+  "source_page": 113,
+  "rating_a": 6,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408714",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 10 A, 240/415V, 10 kA",
+  "mrp": 616,
+  "source_page": 113,
+  "rating_a": 10,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408716",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 16 A, 240/415V, 10 kA",
+  "mrp": 616,
+  "source_page": 113,
+  "rating_a": 16,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408717",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 20 A, 240/415V, 10 kA",
+  "mrp": 616,
+  "source_page": 113,
+  "rating_a": 20,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408718",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 25 A, 240/415V, 10 kA",
+  "mrp": 616,
+  "source_page": 113,
+  "rating_a": 25,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408719",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 32 A, 240/415V, 10 kA",
+  "mrp": 616,
+  "source_page": 113,
+  "rating_a": 32,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408720",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 40 A, 240/415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 40,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408721",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 50 A, 240/415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 50,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408722",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 1P, D curve, 63 A, 240/415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 63,
+  "poles": 1,
+  "pole_variant": "1P",
+  "curve": "D",
+  "voltage": "240/415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408726",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, D curve, 0.5 A, 240V, 10 kA",
+  "mrp": 1925,
+  "source_page": 113,
+  "rating_a": 0.5,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "D",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408727",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, D curve, 1 A, 240V, 10 kA",
+  "mrp": 1925,
+  "source_page": 113,
+  "rating_a": 1,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "D",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408729",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, D curve, 2 A, 240V, 10 kA",
+  "mrp": 1925,
+  "source_page": 113,
+  "rating_a": 2,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "D",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408730",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, D curve, 3 A, 240V, 10 kA",
+  "mrp": 1925,
+  "source_page": 113,
+  "rating_a": 3,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "D",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408731",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB SPN, D curve, 4 A, 240V, 10 kA",
+  "mrp": 1925,
+  "source_page": 113,
+  "rating_a": 4,
+  "poles": 2,
+  "pole_variant": "SPN",
+  "curve": "D",
+  "voltage": "240V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408732",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 0.5 A, 415V, 10 kA",
+  "mrp": 2017,
+  "source_page": 113,
+  "rating_a": 0.5,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408733",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 1 A, 415V, 10 kA",
+  "mrp": 2017,
+  "source_page": 113,
+  "rating_a": 1,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408735",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 2 A, 415V, 10 kA",
+  "mrp": 2017,
+  "source_page": 113,
+  "rating_a": 2,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408736",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 3 A, 415V, 10 kA",
+  "mrp": 2017,
+  "source_page": 113,
+  "rating_a": 3,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408737",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 4 A, 415V, 10 kA",
+  "mrp": 2017,
+  "source_page": 113,
+  "rating_a": 4,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408738",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 6 A, 415V, 10 kA",
+  "mrp": 1525,
+  "source_page": 113,
+  "rating_a": 6,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408740",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 10 A, 415V, 10 kA",
+  "mrp": 1525,
+  "source_page": 113,
+  "rating_a": 10,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408742",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 16 A, 415V, 10 kA",
+  "mrp": 1525,
+  "source_page": 113,
+  "rating_a": 16,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408743",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 20 A, 415V, 10 kA",
+  "mrp": 1525,
+  "source_page": 113,
+  "rating_a": 20,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408744",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 25 A, 415V, 10 kA",
+  "mrp": 1525,
+  "source_page": 113,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408745",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 32 A, 415V, 10 kA",
+  "mrp": 1525,
+  "source_page": 113,
+  "rating_a": 32,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408746",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 40 A, 415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408747",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 50 A, 415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 50,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408748",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 2P, D curve, 63 A, 415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408752",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 0.5 A, 415V, 10 kA",
+  "mrp": 3004,
+  "source_page": 113,
+  "rating_a": 0.5,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408753",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 1 A, 415V, 10 kA",
+  "mrp": 3004,
+  "source_page": 113,
+  "rating_a": 1,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408755",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 2 A, 415V, 10 kA",
+  "mrp": 3004,
+  "source_page": 113,
+  "rating_a": 2,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408756",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 3 A, 415V, 10 kA",
+  "mrp": 3004,
+  "source_page": 113,
+  "rating_a": 3,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408757",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 4 A, 415V, 10 kA",
+  "mrp": 3004,
+  "source_page": 113,
+  "rating_a": 4,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408758",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 6 A, 415V, 10 kA",
+  "mrp": 2461,
+  "source_page": 113,
+  "rating_a": 6,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408760",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 10 A, 415V, 10 kA",
+  "mrp": 2461,
+  "source_page": 113,
+  "rating_a": 10,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408762",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 16 A, 415V, 10 kA",
+  "mrp": 2461,
+  "source_page": 113,
+  "rating_a": 16,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408763",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 20 A, 415V, 10 kA",
+  "mrp": 2461,
+  "source_page": 113,
+  "rating_a": 20,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408764",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 25 A, 415V, 10 kA",
+  "mrp": 2461,
+  "source_page": 113,
+  "rating_a": 25,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408765",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 32 A, 415V, 10 kA",
+  "mrp": 2461,
+  "source_page": 113,
+  "rating_a": 32,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408766",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 40 A, 415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 40,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408767",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 50 A, 415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 50,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408768",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 3P, D curve, 63 A, 415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 63,
+  "poles": 3,
+  "pole_variant": "3P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408772",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, D curve, 0.5 A, 415V, 10 kA",
+  "mrp": 3662,
+  "source_page": 113,
+  "rating_a": 0.5,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408773",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, D curve, 1 A, 415V, 10 kA",
+  "mrp": 3662,
+  "source_page": 113,
+  "rating_a": 1,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408775",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, D curve, 2 A, 415V, 10 kA",
+  "mrp": 3662,
+  "source_page": 113,
+  "rating_a": 2,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408776",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, D curve, 3 A, 415V, 10 kA",
+  "mrp": 3662,
+  "source_page": 113,
+  "rating_a": 3,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408777",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB TPN, D curve, 4 A, 415V, 10 kA",
+  "mrp": 3662,
+  "source_page": 113,
+  "rating_a": 4,
+  "poles": 4,
+  "pole_variant": "TPN",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408778",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 0.5 A, 415V, 10 kA",
+  "mrp": 3652,
+  "source_page": 113,
+  "rating_a": 0.5,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408779",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 1 A, 415V, 10 kA",
+  "mrp": 3652,
+  "source_page": 113,
+  "rating_a": 1,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408781",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 2 A, 415V, 10 kA",
+  "mrp": 3652,
+  "source_page": 113,
+  "rating_a": 2,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408782",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 3 A, 415V, 10 kA",
+  "mrp": 3652,
+  "source_page": 113,
+  "rating_a": 3,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408783",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 4 A, 415V, 10 kA",
+  "mrp": 3652,
+  "source_page": 113,
+  "rating_a": 4,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408784",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 6 A, 415V, 10 kA",
+  "mrp": 3220,
+  "source_page": 113,
+  "rating_a": 6,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408786",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 10 A, 415V, 10 kA",
+  "mrp": 3220,
+  "source_page": 113,
+  "rating_a": 10,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408788",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 16 A, 415V, 10 kA",
+  "mrp": 3220,
+  "source_page": 113,
+  "rating_a": 16,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408789",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 20 A, 415V, 10 kA",
+  "mrp": 3220,
+  "source_page": 113,
+  "rating_a": 20,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408790",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 25 A, 415V, 10 kA",
+  "mrp": 3220,
+  "source_page": 113,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408791",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 32 A, 415V, 10 kA",
+  "mrp": 3220,
+  "source_page": 113,
+  "rating_a": 32,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408792",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 40 A, 415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408793",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 50 A, 415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 50,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408794",
+  "family": "DX3 MCB",
+  "description": "DX3 MCB 4P, D curve, 63 A, 415V, 10 kA",
+  "mrp": null,
+  "source_page": 113,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "4P",
+  "curve": "D",
+  "voltage": "415V",
+  "icu_ka": 10,
+  "notes": "Price available on request (blue-square marker in price cell)"
+ },
+ {
+  "model": "408599",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 1P, 80 A, 230V/400V, 10 kA as per IEC 60947-2",
+  "mrp": 3977,
+  "source_page": 113,
+  "rating_a": 80,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "230/400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408600",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 1P, 100 A, 230V/400V, 10 kA as per IEC 60947-2",
+  "mrp": 4352,
+  "source_page": 113,
+  "rating_a": 100,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "230/400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408601",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 1P, 125 A, 230V/400V, 10 kA as per IEC 60947-2",
+  "mrp": 4722,
+  "source_page": 113,
+  "rating_a": 125,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "230/400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408640",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 2P, 80 A, 230V/400V, 10 kA as per IEC 60947-2",
+  "mrp": 8814,
+  "source_page": 114,
+  "rating_a": 80,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "230/400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408641",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 2P, 100 A, 230V/400V, 10 kA as per IEC 60947-2",
+  "mrp": 9393,
+  "source_page": 114,
+  "rating_a": 100,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "230/400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408642",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 2P, 125 A, 230V/400V, 10 kA as per IEC 60947-2",
+  "mrp": 10228,
+  "source_page": 114,
+  "rating_a": 125,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "230/400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408662",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 3P, 80 A, 400V, 10 kA as per IEC 60947-2",
+  "mrp": 14163,
+  "source_page": 114,
+  "rating_a": 80,
+  "poles": 3,
+  "pole_variant": "3P",
+  "voltage": "400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408663",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 3P, 100 A, 400V, 10 kA as per IEC 60947-2",
+  "mrp": 15086,
+  "source_page": 114,
+  "rating_a": 100,
+  "poles": 3,
+  "pole_variant": "3P",
+  "voltage": "400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408664",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 3P, 125 A, 400V, 10 kA as per IEC 60947-2",
+  "mrp": 16581,
+  "source_page": 114,
+  "rating_a": 125,
+  "poles": 3,
+  "pole_variant": "3P",
+  "voltage": "400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408703",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 4P, 80 A, 400V, 10 kA as per IEC 60947-2",
+  "mrp": 18264,
+  "source_page": 114,
+  "rating_a": 80,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408704",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 4P, 100 A, 400V, 10 kA as per IEC 60947-2",
+  "mrp": 19030,
+  "source_page": 114,
+  "rating_a": 100,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408705",
+  "family": "DX3 MCB",
+  "description": "DX3 circuit breaker AC applications 80-125 A, 4P, 125 A, 400V, 10 kA as per IEC 60947-2",
+  "mrp": 21319,
+  "source_page": 114,
+  "rating_a": 125,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "400V",
+  "icu_ka": 10
+ },
+ {
+  "model": "408798",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 0.5 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 1095,
+  "source_page": 114,
+  "rating_a": 0.5,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408799",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 1 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 1095,
+  "source_page": 114,
+  "rating_a": 1,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408801",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 2 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 1095,
+  "source_page": 114,
+  "rating_a": 2,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408802",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 3 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 1095,
+  "source_page": 114,
+  "rating_a": 3,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408803",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 4 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 1095,
+  "source_page": 114,
+  "rating_a": 4,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408804",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 6 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 906,
+  "source_page": 114,
+  "rating_a": 6,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408806",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 10 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 906,
+  "source_page": 114,
+  "rating_a": 10,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408808",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 16 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 906,
+  "source_page": 114,
+  "rating_a": 16,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408809",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 20 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 906,
+  "source_page": 114,
+  "rating_a": 20,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408810",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 25 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 906,
+  "source_page": 114,
+  "rating_a": 25,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408811",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 32 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 915,
+  "source_page": 114,
+  "rating_a": 32,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408812",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 40 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 1210,
+  "source_page": 114,
+  "rating_a": 40,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408813",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 50 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 1210,
+  "source_page": 114,
+  "rating_a": 50,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408814",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 1P, 63 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 1210,
+  "source_page": 114,
+  "rating_a": 63,
+  "poles": 1,
+  "pole_variant": "1P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408815",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 0.5 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2284,
+  "source_page": 114,
+  "rating_a": 0.5,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408816",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 1 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2284,
+  "source_page": 114,
+  "rating_a": 1,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408818",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 2 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2284,
+  "source_page": 114,
+  "rating_a": 2,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408819",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 3 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2284,
+  "source_page": 114,
+  "rating_a": 3,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408820",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 4 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2284,
+  "source_page": 114,
+  "rating_a": 4,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408821",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 6 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2118,
+  "source_page": 114,
+  "rating_a": 6,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408823",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 10 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2118,
+  "source_page": 114,
+  "rating_a": 10,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408825",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 16 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2118,
+  "source_page": 114,
+  "rating_a": 16,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408826",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 20 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2118,
+  "source_page": 114,
+  "rating_a": 20,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408827",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 25 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2118,
+  "source_page": 114,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408828",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 32 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2118,
+  "source_page": 114,
+  "rating_a": 32,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408829",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 40 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2498,
+  "source_page": 114,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408830",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 50 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2498,
+  "source_page": 114,
+  "rating_a": 50,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408831",
+  "family": "DX3 DC MCB",
+  "description": "DX3 DC MCB, 2P, 63 A, 250V DC, 6 kA as per IEC 60947-2",
+  "mrp": 2498,
+  "source_page": 114,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "250V DC",
+  "icu_ka": 6
+ },
+ {
+  "model": "408832",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 0.5 A",
+  "mrp": 1122,
+  "source_page": 114,
+  "rating_a": 0.5,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408833",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 1 A",
+  "mrp": 1122,
+  "source_page": 114,
+  "rating_a": 1,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408834",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 1.5 A",
+  "mrp": 1122,
+  "source_page": 114,
+  "rating_a": 1.5,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408835",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 1.6 A",
+  "mrp": 1122,
+  "source_page": 114,
+  "rating_a": 1.6,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408836",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 2.5 A",
+  "mrp": 1122,
+  "source_page": 114,
+  "rating_a": 2.5,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408837",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 3 A",
+  "mrp": 821,
+  "source_page": 114,
+  "rating_a": 3,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408838",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 4 A",
+  "mrp": 821,
+  "source_page": 114,
+  "rating_a": 4,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408839",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 5 A",
+  "mrp": 998,
+  "source_page": 114,
+  "rating_a": 5,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408840",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 10 A",
+  "mrp": 998,
+  "source_page": 114,
+  "rating_a": 10,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408841",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 15 A",
+  "mrp": 998,
+  "source_page": 114,
+  "rating_a": 15,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408842",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 20 A",
+  "mrp": 998,
+  "source_page": 114,
+  "rating_a": 20,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408843",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 25 A",
+  "mrp": 998,
+  "source_page": 114,
+  "rating_a": 25,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408844",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 30 A",
+  "mrp": 1139,
+  "source_page": 114,
+  "rating_a": 30,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408845",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 35 A",
+  "mrp": 1139,
+  "source_page": 114,
+  "rating_a": 35,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408846",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 40 A",
+  "mrp": 1267,
+  "source_page": 114,
+  "rating_a": 40,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408847",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 50 A",
+  "mrp": 1267,
+  "source_page": 114,
+  "rating_a": 50,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "408848",
+  "family": "DX3 RDSO DC MCB",
+  "description": "DX3 RDSO DC MCB, single pole, 60 A",
+  "mrp": 1267,
+  "source_page": 114,
+  "rating_a": 60,
+  "poles": 1,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "406500",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 2P, 32 A, 240V, ISI marked IEC 60947-3",
+  "mrp": 780,
+  "source_page": 114,
+  "rating_a": 32,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "406501",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 2P, 40 A, 240V, ISI marked IEC 60947-3",
+  "mrp": 858,
+  "source_page": 114,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "406502",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 2P, 63 A, 240V, ISI marked IEC 60947-3",
+  "mrp": 1134,
+  "source_page": 114,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "406504",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 2P, 100 A, 240V, ISI marked IEC 60947-3",
+  "mrp": 1557,
+  "source_page": 114,
+  "rating_a": 100,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "406505",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 2P, 125 A, 240V, ISI marked IEC 60947-3",
+  "mrp": 1771,
+  "source_page": 114,
+  "rating_a": 125,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "406509",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 3P, 32 A, 415V, ISI marked IEC 60947-3",
+  "mrp": 1405,
+  "source_page": 114,
+  "rating_a": 32,
+  "poles": 3,
+  "pole_variant": "3P",
+  "voltage": "415V"
+ },
+ {
+  "model": "406510",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 3P, 40 A, 415V, ISI marked IEC 60947-3",
+  "mrp": 1507,
+  "source_page": 114,
+  "rating_a": 40,
+  "poles": 3,
+  "pole_variant": "3P",
+  "voltage": "415V"
+ },
+ {
+  "model": "406511",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 3P, 63 A, 415V, ISI marked IEC 60947-3",
+  "mrp": 1794,
+  "source_page": 114,
+  "rating_a": 63,
+  "poles": 3,
+  "pole_variant": "3P",
+  "voltage": "415V"
+ },
+ {
+  "model": "406513",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 3P, 100 A, 415V, ISI marked IEC 60947-3",
+  "mrp": 1980,
+  "source_page": 114,
+  "rating_a": 100,
+  "poles": 3,
+  "pole_variant": "3P",
+  "voltage": "415V"
+ },
+ {
+  "model": "406514",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 3P, 125 A, 415V, ISI marked IEC 60947-3",
+  "mrp": 2284,
+  "source_page": 114,
+  "rating_a": 125,
+  "poles": 3,
+  "pole_variant": "3P",
+  "voltage": "415V"
+ },
+ {
+  "model": "406518",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 4P, 32 A, 415V, ISI marked IEC 60947-3",
+  "mrp": 1541,
+  "source_page": 114,
+  "rating_a": 32,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "406519",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 4P, 40 A, 415V, ISI marked IEC 60947-3",
+  "mrp": 1914,
+  "source_page": 114,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "406520",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 4P, 63 A, 415V, ISI marked IEC 60947-3",
+  "mrp": 2111,
+  "source_page": 114,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "406522",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 4P, 100 A, 415V, ISI marked IEC 60947-3",
+  "mrp": 2551,
+  "source_page": 114,
+  "rating_a": 100,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "406523",
+  "family": "DX3 isolator",
+  "description": "DX3 isolator for AC applications, 4P, 125 A, 415V, ISI marked IEC 60947-3",
+  "mrp": 2811,
+  "source_page": 114,
+  "rating_a": 125,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411851",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 2P, 25 A, 30 mA sensitivity, 240V",
+  "mrp": 4565,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411852",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 2P, 40 A, 30 mA sensitivity, 240V",
+  "mrp": 5300,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411853",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 2P, 63 A, 30 mA sensitivity, 240V",
+  "mrp": 6515,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411856",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 2P, 25 A, 100 mA sensitivity, 240V",
+  "mrp": 5028,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411857",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 2P, 40 A, 100 mA sensitivity, 240V",
+  "mrp": 5807,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411858",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 2P, 63 A, 100 mA sensitivity, 240V",
+  "mrp": 6914,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411861",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 2P, 25 A, 300 mA sensitivity, 240V",
+  "mrp": 5114,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411862",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 2P, 40 A, 300 mA sensitivity, 240V",
+  "mrp": 6100,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411863",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 2P, 63 A, 300 mA sensitivity, 240V",
+  "mrp": 6942,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411876",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 4P, 25 A, 30 mA sensitivity, 415V",
+  "mrp": 6451,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411877",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 4P, 40 A, 30 mA sensitivity, 415V",
+  "mrp": 6613,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411878",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 4P, 63 A, 30 mA sensitivity, 415V",
+  "mrp": 7357,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411881",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 4P, 25 A, 100 mA sensitivity, 415V",
+  "mrp": 6802,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411882",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 4P, 40 A, 100 mA sensitivity, 415V",
+  "mrp": 6882,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411883",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 4P, 63 A, 100 mA sensitivity, 415V",
+  "mrp": 8094,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411886",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 4P, 25 A, 300 mA sensitivity, 415V",
+  "mrp": 7006,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411887",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 4P, 40 A, 300 mA sensitivity, 415V",
+  "mrp": 7109,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411888",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type AC, 4P, 63 A, 300 mA sensitivity, 415V",
+  "mrp": 8122,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411866",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type A-S (delayed trip), 2P, 25 A, 300 mA sensitivity, 415V",
+  "mrp": 9058,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411867",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type A-S (delayed trip), 2P, 40 A, 300 mA sensitivity, 415V",
+  "mrp": 9510,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411868",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type A-S (delayed trip), 2P, 63 A, 300 mA sensitivity, 415V",
+  "mrp": 9786,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411891",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type A-S (delayed trip), 4P, 25 A, 300 mA sensitivity, 415V",
+  "mrp": 10200,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411892",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type A-S (delayed trip), 4P, 40 A, 300 mA sensitivity, 415V",
+  "mrp": 10331,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411893",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type A-S (delayed trip), 4P, 63 A, 300 mA sensitivity, 415V",
+  "mrp": 10794,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411871",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type HPI, 2P, 25 A, 30 mA sensitivity, 240V",
+  "mrp": 9905,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411872",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type HPI, 2P, 40 A, 30 mA sensitivity, 240V",
+  "mrp": 10399,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411873",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type HPI, 2P, 63 A, 30 mA sensitivity, 240V",
+  "mrp": 10701,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411896",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type HPI, 4P, 25 A, 30 mA sensitivity, 415V",
+  "mrp": 11220,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411897",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type HPI, 4P, 40 A, 30 mA sensitivity, 415V",
+  "mrp": 11574,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411898",
+  "family": "DX3 RCCB",
+  "description": "DX3 RCCB Type HPI, 4P, 63 A, 30 mA sensitivity, 415V",
+  "mrp": 11873,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411322",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 6 A, 30 mA sensitivity, 240V",
+  "mrp": 5812,
+  "source_page": 116,
+  "rating_a": 6,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411323",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 10 A, 30 mA sensitivity, 240V",
+  "mrp": 5812,
+  "source_page": 116,
+  "rating_a": 10,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411324",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 16 A, 30 mA sensitivity, 240V",
+  "mrp": 5812,
+  "source_page": 116,
+  "rating_a": 16,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411325",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 25 A, 30 mA sensitivity, 240V",
+  "mrp": 5812,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411326",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 32 A, 30 mA sensitivity, 240V",
+  "mrp": 5812,
+  "source_page": 116,
+  "rating_a": 32,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411327",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 40 A, 30 mA sensitivity, 240V",
+  "mrp": 6983,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411328",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 63 A, 30 mA sensitivity, 240V",
+  "mrp": 8508,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411329",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 6 A, 100 mA sensitivity, 240V",
+  "mrp": 6991,
+  "source_page": 116,
+  "rating_a": 6,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411330",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 10 A, 100 mA sensitivity, 240V",
+  "mrp": 6991,
+  "source_page": 116,
+  "rating_a": 10,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411331",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 16 A, 100 mA sensitivity, 240V",
+  "mrp": 6991,
+  "source_page": 116,
+  "rating_a": 16,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411332",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 25 A, 100 mA sensitivity, 240V",
+  "mrp": 6991,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411333",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 32 A, 100 mA sensitivity, 240V",
+  "mrp": 6991,
+  "source_page": 116,
+  "rating_a": 32,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411334",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 40 A, 100 mA sensitivity, 240V",
+  "mrp": 7926,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411335",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 63 A, 100 mA sensitivity, 240V",
+  "mrp": 9147,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411336",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 16 A, 300 mA sensitivity, 240V",
+  "mrp": 7213,
+  "source_page": 116,
+  "rating_a": 16,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411337",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 25 A, 300 mA sensitivity, 240V",
+  "mrp": 7213,
+  "source_page": 116,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411338",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 32 A, 300 mA sensitivity, 240V",
+  "mrp": 7213,
+  "source_page": 116,
+  "rating_a": 32,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411339",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 40 A, 300 mA sensitivity, 240V",
+  "mrp": 8133,
+  "source_page": 116,
+  "rating_a": 40,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411340",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 2P, 63 A, 300 mA sensitivity, 240V",
+  "mrp": 9163,
+  "source_page": 116,
+  "rating_a": 63,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411365",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 16 A, 30 mA sensitivity, 415V",
+  "mrp": 7781,
+  "source_page": 117,
+  "rating_a": 16,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411366",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 25 A, 30 mA sensitivity, 415V",
+  "mrp": 7781,
+  "source_page": 117,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411367",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 32 A, 30 mA sensitivity, 415V",
+  "mrp": 7781,
+  "source_page": 117,
+  "rating_a": 32,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411368",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 40 A, 30 mA sensitivity, 415V",
+  "mrp": 8167,
+  "source_page": 117,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411369",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 63 A, 30 mA sensitivity, 415V",
+  "mrp": 9368,
+  "source_page": 117,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411370",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 16 A, 100 mA sensitivity, 415V",
+  "mrp": 8770,
+  "source_page": 117,
+  "rating_a": 16,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411371",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 25 A, 100 mA sensitivity, 415V",
+  "mrp": 8770,
+  "source_page": 117,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411372",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 32 A, 100 mA sensitivity, 415V",
+  "mrp": 8770,
+  "source_page": 117,
+  "rating_a": 32,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411373",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 40 A, 100 mA sensitivity, 415V",
+  "mrp": 9099,
+  "source_page": 117,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411374",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 63 A, 100 mA sensitivity, 415V",
+  "mrp": 10013,
+  "source_page": 117,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411375",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 16 A, 300 mA sensitivity, 415V",
+  "mrp": 9122,
+  "source_page": 117,
+  "rating_a": 16,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411376",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 25 A, 300 mA sensitivity, 415V",
+  "mrp": 9122,
+  "source_page": 117,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411377",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 32 A, 300 mA sensitivity, 415V",
+  "mrp": 9112,
+  "source_page": 117,
+  "rating_a": 32,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V",
+  "notes": "price printed 9112 while siblings are 9122 - transcribed as printed, possible misprint"
+ },
+ {
+  "model": "411378",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 40 A, 300 mA sensitivity, 415V",
+  "mrp": 9547,
+  "source_page": 117,
+  "rating_a": 40,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411379",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO assembled Type AC, 4P, 63 A, 300 mA sensitivity, 415V",
+  "mrp": 10189,
+  "source_page": 117,
+  "rating_a": 63,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411390",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 6 A, 30 mA sensitivity, 240V",
+  "mrp": 6909,
+  "source_page": 117,
+  "rating_a": 6,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411391",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 10 A, 30 mA sensitivity, 240V",
+  "mrp": 6909,
+  "source_page": 117,
+  "rating_a": 10,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411392",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 16 A, 30 mA sensitivity, 240V",
+  "mrp": 6909,
+  "source_page": 117,
+  "rating_a": 16,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411393",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 20 A, 30 mA sensitivity, 240V",
+  "mrp": 6909,
+  "source_page": 117,
+  "rating_a": 20,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411394",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 25 A, 30 mA sensitivity, 240V",
+  "mrp": 6909,
+  "source_page": 117,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411395",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 32 A, 30 mA sensitivity, 240V",
+  "mrp": 6909,
+  "source_page": 117,
+  "rating_a": 32,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411397",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 6 A, 300 mA sensitivity, 240V",
+  "mrp": 7243,
+  "source_page": 117,
+  "rating_a": 6,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411398",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 10 A, 300 mA sensitivity, 240V",
+  "mrp": 7243,
+  "source_page": 117,
+  "rating_a": 10,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411399",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 16 A, 300 mA sensitivity, 240V",
+  "mrp": 7243,
+  "source_page": 117,
+  "rating_a": 16,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411400",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 20 A, 300 mA sensitivity, 240V",
+  "mrp": 7243,
+  "source_page": 117,
+  "rating_a": 20,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411401",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 25 A, 300 mA sensitivity, 240V",
+  "mrp": 7243,
+  "source_page": 117,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411402",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact (upto 32A, 6kA) Type AC, 2P, 32 A, 300 mA sensitivity, 240V",
+  "mrp": 7243,
+  "source_page": 117,
+  "rating_a": 32,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411418",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type AC, 4P, 10 A, 30 mA sensitivity, 415V",
+  "mrp": 9440,
+  "source_page": 117,
+  "rating_a": 10,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411419",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type AC, 4P, 16 A, 30 mA sensitivity, 415V",
+  "mrp": 9440,
+  "source_page": 117,
+  "rating_a": 16,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411420",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type AC, 4P, 20 A, 30 mA sensitivity, 415V",
+  "mrp": 9440,
+  "source_page": 117,
+  "rating_a": 20,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411421",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type AC, 4P, 25 A, 30 mA sensitivity, 415V",
+  "mrp": 9440,
+  "source_page": 117,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411423",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type AC, 4P, 10 A, 300 mA sensitivity, 415V",
+  "mrp": 10846,
+  "source_page": 117,
+  "rating_a": 10,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411424",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type AC, 4P, 16 A, 300 mA sensitivity, 415V",
+  "mrp": 10846,
+  "source_page": 117,
+  "rating_a": 16,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411425",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type AC, 4P, 20 A, 300 mA sensitivity, 415V",
+  "mrp": 10846,
+  "source_page": 117,
+  "rating_a": 20,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411426",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type AC, 4P, 25 A, 300 mA sensitivity, 415V",
+  "mrp": 10846,
+  "source_page": 117,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411415",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type HPI, 2P, 25 A, 30 mA sensitivity, 240V",
+  "mrp": 13395,
+  "source_page": 117,
+  "rating_a": 25,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411416",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type HPI, 2P, 32 A, 30 mA sensitivity, 240V",
+  "mrp": 13395,
+  "source_page": 117,
+  "rating_a": 32,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "411428",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type A, 4P, 10 A, 30 mA sensitivity, 415V",
+  "mrp": 10646,
+  "source_page": 117,
+  "rating_a": 10,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411429",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type A, 4P, 16 A, 30 mA sensitivity, 415V",
+  "mrp": 10646,
+  "source_page": 117,
+  "rating_a": 16,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411430",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type A, 4P, 20 A, 30 mA sensitivity, 415V",
+  "mrp": 10646,
+  "source_page": 117,
+  "rating_a": 20,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411431",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type A, 4P, 25 A, 30 mA sensitivity, 415V",
+  "mrp": 10646,
+  "source_page": 117,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411433",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type A, 4P, 10 A, 300 mA sensitivity, 415V",
+  "mrp": 12001,
+  "source_page": 117,
+  "rating_a": 10,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411434",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type A, 4P, 16 A, 300 mA sensitivity, 415V",
+  "mrp": 12001,
+  "source_page": 117,
+  "rating_a": 16,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411435",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type A, 4P, 20 A, 300 mA sensitivity, 415V",
+  "mrp": 12001,
+  "source_page": 117,
+  "rating_a": 20,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "411436",
+  "family": "DX3 RCBO",
+  "description": "DX3 RCBO compact Type A, 4P, 25 A, 300 mA sensitivity, 415V",
+  "mrp": 12001,
+  "source_page": 117,
+  "rating_a": 25,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "410568",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 2P, 240V, Type AC, 30 mA sensitivity",
+  "mrp": 20780,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "410569",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 2P, 240V, Type AC, 100 mA sensitivity",
+  "mrp": 23433,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "410571",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 2P, 240V, Type AC, 300 mA sensitivity",
+  "mrp": 23433,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "410625",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 4P, 415V, Type AC, 30 mA sensitivity",
+  "mrp": 30967,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "410626",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 4P, 415V, Type AC, 100 mA sensitivity",
+  "mrp": 34604,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "410629",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 4P, 415V, Type AC, 300 mA sensitivity",
+  "mrp": 34604,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "410578",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 2P, 240V, Type HPI, 30 mA sensitivity",
+  "mrp": 25957,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "410579",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 2P, 240V, Type HPI, 100 mA sensitivity",
+  "mrp": 29014,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "410582",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 2P, 240V, Type HPI, 300 mA sensitivity",
+  "mrp": 29014,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 2,
+  "pole_variant": "2P",
+  "voltage": "240V"
+ },
+ {
+  "model": "410638",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 4P, 415V, Type HPI, 30 mA sensitivity",
+  "mrp": 42911,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "410639",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 4P, 415V, Type HPI, 100 mA sensitivity",
+  "mrp": 45306,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "410642",
+  "family": "DX3 RCD add-on",
+  "description": "DX3 RCD add-on module for 125 A, 4P, 415V, Type HPI, 300 mA sensitivity",
+  "mrp": 45306,
+  "source_page": 118,
+  "rating_a": 125,
+  "poles": 4,
+  "pole_variant": "4P",
+  "voltage": "415V"
+ },
+ {
+  "model": "406250",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 signalling auxiliary: auxiliary changeover switch 6 A (common for MCBs, isolators, RCCBs and RCBOs)",
+  "mrp": 1490,
+  "source_page": 118
+ },
+ {
+  "model": "406252",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 signalling auxiliary: fault signalling changeover switch 6 A",
+  "mrp": 1737,
+  "source_page": 118
+ },
+ {
+  "model": "406264",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 signalling auxiliary: changeover + fault signalling switch",
+  "mrp": 2751,
+  "source_page": 118
+ },
+ {
+  "model": "406276",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 control auxiliary: shunt release 12/48 V AC/DC",
+  "mrp": 3827,
+  "source_page": 118
+ },
+ {
+  "model": "406278",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 control auxiliary: shunt release 110/415 V AC",
+  "mrp": 3827,
+  "source_page": 118
+ },
+ {
+  "model": "406280",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 control auxiliary: undervoltage release 24/48 V AC/DC",
+  "mrp": 3259,
+  "source_page": 118
+ },
+ {
+  "model": "406282",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 control auxiliary: undervoltage release 230 V AC",
+  "mrp": 3259,
+  "source_page": 118
+ },
+ {
+  "model": "406286",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 control auxiliary: POP over voltage release",
+  "mrp": 4154,
+  "source_page": 118
+ },
+ {
+  "model": "406290",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 control auxiliary: motor control 24/48 V AC/DC, 1 module",
+  "mrp": 14975,
+  "source_page": 118
+ },
+ {
+  "model": "406291",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 control auxiliary: motor control 110/415 V AC, 1 module",
+  "mrp": 14975,
+  "source_page": 118
+ },
+ {
+  "model": "406293",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 control auxiliary: motor control 24/48 V AC/DC, 2 modules",
+  "mrp": 28193,
+  "source_page": 118
+ },
+ {
+  "model": "406295",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 control auxiliary: motor control 110/415 V AC, 2 modules",
+  "mrp": 26629,
+  "source_page": 118
+ },
+ {
+  "model": "406288",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 control auxiliary: automatic resetter, 2 modules",
+  "mrp": 19886,
+  "source_page": 118
+ },
+ {
+  "model": "406289",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 control auxiliary: automatic resetter with autotest, 2 modules",
+  "mrp": 24888,
+  "source_page": 118
+ },
+ {
+  "model": "406319",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 black rotary handle",
+  "mrp": 3110,
+  "source_page": 118
+ },
+ {
+  "model": "406320",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 yellow/red rotary handle",
+  "mrp": 3365,
+  "source_page": 118
+ },
+ {
+  "model": "406303",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 support for padlock till 63 A",
+  "mrp": 720,
+  "source_page": 118
+ },
+ {
+  "model": "406304",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 sealable screw cover for devices upto 63 A",
+  "mrp": 713,
+  "source_page": 118
+ },
+ {
+  "model": "406306",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 sealable screw cover for 80-125 A devices",
+  "mrp": 1244,
+  "source_page": 118
+ },
+ {
+  "model": "406307",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 1/2 module spacing unit",
+  "mrp": 262,
+  "source_page": 118
+ },
+ {
+  "model": "406313",
+  "family": "DX3 auxiliaries",
+  "description": "DX3 5 mm padlock",
+  "mrp": 610,
+  "source_page": 118
+ }
+]

@@ -1,0 +1,6 @@
+[
+  {"model":"2ALRM4L","description":"Integral LED (6-220V), Red; Illuminated Mushroom, Momentary","mrp":562,"family":"ILLUMINATED MUSHROOM WITH LED","source_page":15},
+  {"model":"2ALM4LB","description":"LED Bulb BA9S type, Red; Illuminated Mushroom, Momentary","mrp":562,"family":"ILLUMINATED MUSHROOM WITH LED","source_page":15,"notes":"price with LED bulb"},
+  {"model":"2ALRMPP4L","description":"Integral LED (6-220V), Red; Illuminated Mushroom, Push Pull","mrp":624,"family":"ILLUMINATED MUSHROOM WITH LED","source_page":15},
+  {"model":"2ALMPP4LB","description":"LED Bulb BA9S type, Red; Illuminated Mushroom, Push Pull","mrp":641,"family":"ILLUMINATED MUSHROOM WITH LED","source_page":15,"notes":"price with LED bulb"}
+]

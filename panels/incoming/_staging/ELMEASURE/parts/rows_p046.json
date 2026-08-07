@@ -1,0 +1,17 @@
+[
+  {"model":"ACEU1CO250","description":"EU 100B/125B Accessory - Auxiliary Contact, 1 C/O - Right","mrp":620,"family":"EU 100B/125B Accessories","source_page":46},
+  {"model":"ACEU2CO250","description":"EU 100B/125B Accessory - Auxiliary Contact, 2 C/O - Right","mrp":980,"family":"EU 100B/125B Accessories","source_page":46},
+  {"model":"TACEU1CO250","description":"EU 100B/125B Accessory - Trip Alarm Contact, 1 C/O - Right","mrp":620,"family":"EU 100B/125B Accessories","source_page":46},
+  {"model":"TACEU2CO250","description":"EU 100B/125B Accessory - Trip Alarm Contact, 2 C/O - Right","mrp":1010,"family":"EU 100B/125B Accessories","source_page":46},
+  {"model":"ATCEU1CO250","description":"EU 100B/125B Accessory - Auxiliary + Trip Alarm Contact, 1 C/O + 1C/O - Right","mrp":980,"family":"EU 100B/125B Accessories","source_page":46},
+  {"model":"SREU250CD24V","description":"EU 100B/125B Accessory - Shunt Release, 24V DC - Left","mrp":null,"family":"EU 100B/125B Accessories","source_page":46,"notes":"Price on request (*)"},
+  {"model":"SREU250C110V","description":"EU 100B/125B Accessory - Shunt Release, 110V AC - Left","mrp":null,"family":"EU 100B/125B Accessories","source_page":46,"notes":"Price on request (*)"},
+  {"model":"SREU250C415V","description":"EU 100B/125B Accessory - Shunt Release, 240/415V AC - Left","mrp":1040,"family":"EU 100B/125B Accessories","source_page":46},
+  {"model":"UVEU250C240V","description":"EU 100B/125B Accessory - Under Voltage Release, 240V AC - Left","mrp":3230,"family":"EU 100B/125B Accessories","source_page":46},
+  {"model":"STE3U100D","description":"EU 100B/125B Accessory - Spreader Terminals, EU 100B - 3 Pole, Set of 6","mrp":430,"family":"EU 100B/125B Accessories","source_page":46},
+  {"model":"STE3U125D","description":"EU 100B/125B Accessory - Spreader Terminals, EU 125B - 3 Pole, Set of 6","mrp":480,"family":"EU 100B/125B Accessories","source_page":46},
+  {"model":"STE4U100D","description":"EU 100B/125B Accessory - Spreader Terminals, EU 100B - 4 Pole, Set of 8","mrp":640,"family":"EU 100B/125B Accessories","source_page":46},
+  {"model":"STE4U125D","description":"EU 100B/125B Accessory - Spreader Terminals, EU 125B - 4 Pole, Set of 8","mrp":790,"family":"EU 100B/125B Accessories","source_page":46},
+  {"model":"DROMEN0125","description":"EU 100B/125B Accessory - Rotary Handle, Direct ROM","mrp":null,"family":"EU 100B/125B Accessories","source_page":46,"notes":"Price on request (*)"},
+  {"model":"EROMEN0125","description":"EU 100B/125B Accessory - Rotary Handle, Extended ROM","mrp":1220,"family":"EU 100B/125B Accessories","source_page":46}
+]

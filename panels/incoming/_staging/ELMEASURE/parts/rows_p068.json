@@ -1,0 +1,20 @@
+[
+  {"model": "ER2P025030", "description": "RCCB Double Pole, 25A, 30 mA sensitivity", "mrp": 3650, "family": "RCCB - DP / FP - Double Pole (DP)", "source_page": 68},
+  {"model": "ER2P025100", "description": "RCCB Double Pole, 25A, 100 mA sensitivity", "mrp": 3650, "family": "RCCB - DP / FP - Double Pole (DP)", "source_page": 68},
+  {"model": "ER2P025300", "description": "RCCB Double Pole, 25A, 300 mA sensitivity", "mrp": 3850, "family": "RCCB - DP / FP - Double Pole (DP)", "source_page": 68},
+  {"model": "ER2P040030", "description": "RCCB Double Pole, 40A, 30 mA sensitivity", "mrp": 3750, "family": "RCCB - DP / FP - Double Pole (DP)", "source_page": 68},
+  {"model": "ER2P040100", "description": "RCCB Double Pole, 40A, 100 mA sensitivity", "mrp": 3750, "family": "RCCB - DP / FP - Double Pole (DP)", "source_page": 68},
+  {"model": "ER2P040300", "description": "RCCB Double Pole, 40A, 300 mA sensitivity", "mrp": 4100, "family": "RCCB - DP / FP - Double Pole (DP)", "source_page": 68},
+  {"model": "ER2P063030", "description": "RCCB Double Pole, 63A, 30 mA sensitivity", "mrp": 5000, "family": "RCCB - DP / FP - Double Pole (DP)", "source_page": 68},
+  {"model": "ER2P063100", "description": "RCCB Double Pole, 63A, 100 mA sensitivity", "mrp": 5000, "family": "RCCB - DP / FP - Double Pole (DP)", "source_page": 68},
+  {"model": "ER2P063300", "description": "RCCB Double Pole, 63A, 300 mA sensitivity", "mrp": 5150, "family": "RCCB - DP / FP - Double Pole (DP)", "source_page": 68},
+  {"model": "ER4P025030", "description": "RCCB Four Pole, 25A, 30 mA sensitivity", "mrp": 4650, "family": "RCCB - DP / FP - Four Pole (FP)", "source_page": 68},
+  {"model": "ER4P025100", "description": "RCCB Four Pole, 25A, 100 mA sensitivity", "mrp": 4650, "family": "RCCB - DP / FP - Four Pole (FP)", "source_page": 68},
+  {"model": "ER4P025300", "description": "RCCB Four Pole, 25A, 300 mA sensitivity", "mrp": 4900, "family": "RCCB - DP / FP - Four Pole (FP)", "source_page": 68},
+  {"model": "ER4P040030", "description": "RCCB Four Pole, 40A, 30 mA sensitivity", "mrp": 4800, "family": "RCCB - DP / FP - Four Pole (FP)", "source_page": 68},
+  {"model": "ER4P040100", "description": "RCCB Four Pole, 40A, 100 mA sensitivity", "mrp": 4800, "family": "RCCB - DP / FP - Four Pole (FP)", "source_page": 68},
+  {"model": "ER4P040300", "description": "RCCB Four Pole, 40A, 300 mA sensitivity", "mrp": 5100, "family": "RCCB - DP / FP - Four Pole (FP)", "source_page": 68},
+  {"model": "ER4P063030", "description": "RCCB Four Pole, 63A, 30 mA sensitivity", "mrp": 5450, "family": "RCCB - DP / FP - Four Pole (FP)", "source_page": 68},
+  {"model": "ER4P063100", "description": "RCCB Four Pole, 63A, 100 mA sensitivity", "mrp": 5450, "family": "RCCB - DP / FP - Four Pole (FP)", "source_page": 68},
+  {"model": "ER4P063300", "description": "RCCB Four Pole, 63A, 300 mA sensitivity", "mrp": 5500, "family": "RCCB - DP / FP - Four Pole (FP)", "source_page": 68}
+]

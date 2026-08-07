@@ -1,0 +1,40 @@
+{
+  "project": "SEPPL - ADANI PLUG SOCKET PANEL",
+  "source": "CLIENT DETAIL/BOM  Plug Socket panel _ 23.12.2021.xlsx - a component-level inquiry BOM",
+  "_note": "Built from what the CLIENT asked for. The team's own costing sheet overrides them in three places (3 x 32A feeders costed as 4; LEGRAND replaced by SCHNEIDER+HENSEL; the aux contacts deleted). Those are commercial decisions, so we honour the client and note the alternative rather than silently applying it.",
+  "panels": [
+    {
+      "name": "PLUG SOCKET PANEL",
+      "archetype": "plug-socket",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 36}
+        ],
+        "release_type": "TM",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 160, "poles": 4, "qty": 1,
+         "names": ["INCOMER"],
+         "spec": "160A, FP, 36 KA, MCCB Thermal Magnetic"},
+        {"role": "outgoing", "device": "RCCB", "rating_a": 40, "poles": 4, "qty": 3,
+         "subtitle": "32A 3-PH P+S",
+         "names": ["OUTGOING-1", "OUTGOING-2", "OUTGOING-3"],
+         "spec": "40A, FP, 30mA"},
+        {"role": "outgoing", "device": "RCCB", "rating_a": 25, "poles": 2, "qty": 4,
+         "subtitle": "16A 1-PH P+S",
+         "names": ["OUTGOING-4", "OUTGOING-5", "OUTGOING-6", "OUTGOING-7"],
+         "spec": "25A, DP, 30mA"},
+        {"role": "outgoing", "device": "RCCB", "rating_a": 25, "poles": 2, "qty": 1,
+         "subtitle": "FOR OFFICE LIGHTING",
+         "names": ["OUTGOING-8"],
+         "spec": "25A, DP, 30mA"},
+        {"role": "outgoing", "device": "RCCB", "rating_a": 63, "poles": 4, "qty": 1,
+         "subtitle": "FOR MISC.",
+         "names": ["OUTGOING-9"],
+         "spec": "63A, FP, 30mA"}
+      ]
+    }
+  ]
+}

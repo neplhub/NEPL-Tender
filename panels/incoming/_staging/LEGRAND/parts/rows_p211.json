@@ -1,0 +1,5252 @@
+[
+ {
+  "model": "574994",
+  "family": "Arteor",
+  "description": "6A - Socket - with Shutter - 3 Pin - ISI - 2 Module",
+  "mrp": 864,
+  "rating_a": 6,
+  "source_page": 211
+ },
+ {
+  "model": "574964",
+  "family": "Arteor",
+  "description": "Blanking Plate - 2 Module",
+  "mrp": 146,
+  "source_page": 211
+ },
+ {
+  "model": "575700",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - White (Square, Metal Frame)",
+  "mrp": 326,
+  "source_page": 211
+ },
+ {
+  "model": "575710",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - White (Square, Metal Frame)",
+  "mrp": 344,
+  "source_page": 211
+ },
+ {
+  "model": "575720",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - White (Square, Metal Frame)",
+  "mrp": 386,
+  "source_page": 211
+ },
+ {
+  "model": "575730",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - White (Square, Metal Frame)",
+  "mrp": 404,
+  "source_page": 211
+ },
+ {
+  "model": "575740",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - White (Square, Metal Frame)",
+  "mrp": 738,
+  "source_page": 211
+ },
+ {
+  "model": "575750",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - White (Square, Metal Frame)",
+  "mrp": 820,
+  "source_page": 211
+ },
+ {
+  "model": "575760",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - White (Square, Metal Frame)",
+  "mrp": 1034,
+  "source_page": 211
+ },
+ {
+  "model": "575770",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - White (Square, Metal Frame)",
+  "mrp": 1264,
+  "source_page": 211
+ },
+ {
+  "model": "575780",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*8 Module - White (Square, Metal Frame)",
+  "mrp": 1514,
+  "source_page": 211
+ },
+ {
+  "model": "575790",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*6 Module - White (Square, Metal Frame)",
+  "mrp": 1676,
+  "source_page": 211
+ },
+ {
+  "model": "575800",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*8 Module - White (Square, Metal Frame)",
+  "mrp": 2002,
+  "source_page": 211
+ },
+ {
+  "model": "575070",
+  "family": "Arteor",
+  "description": "Cover Plate - for Shaver Socket-3 Module - White (Square, Metal Frame)",
+  "mrp": 574,
+  "source_page": 211
+ },
+ {
+  "model": "575973",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Pearl Aluminium (Square, Metal Frame)",
+  "mrp": 488,
+  "source_page": 211
+ },
+ {
+  "model": "575974",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Pearl Aluminium (Square, Metal Frame)",
+  "mrp": 506,
+  "source_page": 211
+ },
+ {
+  "model": "575975",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Pearl Aluminium (Square, Metal Frame)",
+  "mrp": 548,
+  "source_page": 211
+ },
+ {
+  "model": "575976",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Pearl Aluminium (Square, Metal Frame)",
+  "mrp": 620,
+  "source_page": 211
+ },
+ {
+  "model": "575977",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Pearl Aluminium (Square, Metal Frame)",
+  "mrp": 1068,
+  "source_page": 211
+ },
+ {
+  "model": "575978",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Pearl Aluminium (Square, Metal Frame)",
+  "mrp": 1170,
+  "source_page": 211
+ },
+ {
+  "model": "575979",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Pearl Aluminium (Square, Metal Frame)",
+  "mrp": 1492,
+  "source_page": 211
+ },
+ {
+  "model": "575980",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Pearl Aluminium (Square, Metal Frame)",
+  "mrp": 1934,
+  "source_page": 211
+ },
+ {
+  "model": "575981",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*8 Module - Pearl Aluminium (Square, Metal Frame)",
+  "mrp": 2188,
+  "source_page": 211
+ },
+ {
+  "model": "575982",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*6 Module - Pearl Aluminium (Square, Metal Frame)",
+  "mrp": 2560,
+  "source_page": 211
+ },
+ {
+  "model": "575983",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*8 Module - Pearl Aluminium (Square, Metal Frame)",
+  "mrp": 2914,
+  "source_page": 211
+ },
+ {
+  "model": "575961",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Graphite (Square, Metal Frame)",
+  "mrp": 488,
+  "source_page": 211
+ },
+ {
+  "model": "575962",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Graphite (Square, Metal Frame)",
+  "mrp": 506,
+  "source_page": 211
+ },
+ {
+  "model": "575963",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Graphite (Square, Metal Frame)",
+  "mrp": 548,
+  "source_page": 211
+ },
+ {
+  "model": "575964",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Graphite (Square, Metal Frame)",
+  "mrp": 620,
+  "source_page": 211
+ },
+ {
+  "model": "575966",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Graphite (Square, Metal Frame)",
+  "mrp": 1068,
+  "source_page": 211
+ },
+ {
+  "model": "575967",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Graphite (Square, Metal Frame)",
+  "mrp": 1170,
+  "source_page": 211
+ },
+ {
+  "model": "575968",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Graphite (Square, Metal Frame)",
+  "mrp": 1492,
+  "source_page": 211
+ },
+ {
+  "model": "575969",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Graphite (Square, Metal Frame)",
+  "mrp": 1934,
+  "source_page": 211
+ },
+ {
+  "model": "575970",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*8 Module - Graphite (Square, Metal Frame)",
+  "mrp": 2188,
+  "source_page": 211
+ },
+ {
+  "model": "575971",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*6 Module - Graphite (Square, Metal Frame)",
+  "mrp": 2560,
+  "source_page": 211
+ },
+ {
+  "model": "575972",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*8 Module - Graphite (Square, Metal Frame)",
+  "mrp": 2914,
+  "source_page": 211
+ },
+ {
+  "model": "575589",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Magnesium (Square, Metal Frame)",
+  "mrp": 488,
+  "source_page": 211
+ },
+ {
+  "model": "575590",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Magnesium (Square, Metal Frame)",
+  "mrp": 506,
+  "source_page": 211
+ },
+ {
+  "model": "575591",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Magnesium (Square, Metal Frame)",
+  "mrp": 548,
+  "source_page": 211
+ },
+ {
+  "model": "575593",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Magnesium (Square, Metal Frame)",
+  "mrp": 620,
+  "source_page": 211
+ },
+ {
+  "model": "575594",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Magnesium (Square, Metal Frame)",
+  "mrp": 1068,
+  "source_page": 211
+ },
+ {
+  "model": "575595",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Magnesium (Square, Metal Frame)",
+  "mrp": 1170,
+  "source_page": 211
+ },
+ {
+  "model": "575596",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Magnesium (Square, Metal Frame)",
+  "mrp": 1492,
+  "source_page": 211
+ },
+ {
+  "model": "575597",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Magnesium (Square, Metal Frame)",
+  "mrp": 1934,
+  "source_page": 211
+ },
+ {
+  "model": "575598",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*8 Module - Magnesium (Square, Metal Frame)",
+  "mrp": 2188,
+  "source_page": 211
+ },
+ {
+  "model": "575599",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*6 Module - Magnesium (Square, Metal Frame)",
+  "mrp": 2560,
+  "source_page": 211
+ },
+ {
+  "model": "575984",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Champagne (Square, Metal Frame)",
+  "mrp": 488,
+  "source_page": 211
+ },
+ {
+  "model": "575985",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Champagne (Square, Metal Frame)",
+  "mrp": 506,
+  "source_page": 211
+ },
+ {
+  "model": "575986",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Champagne (Square, Metal Frame)",
+  "mrp": 548,
+  "source_page": 211
+ },
+ {
+  "model": "575987",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Champagne (Square, Metal Frame)",
+  "mrp": 620,
+  "source_page": 211
+ },
+ {
+  "model": "575988",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Champagne (Square, Metal Frame)",
+  "mrp": 1068,
+  "source_page": 211
+ },
+ {
+  "model": "575989",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Champagne (Square, Metal Frame)",
+  "mrp": 1170,
+  "source_page": 211
+ },
+ {
+  "model": "575990",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Champagne (Square, Metal Frame)",
+  "mrp": 1492,
+  "source_page": 211
+ },
+ {
+  "model": "575991",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Champagne (Square, Metal Frame)",
+  "mrp": 1934,
+  "source_page": 211
+ },
+ {
+  "model": "575992",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*8 Module - Champagne (Square, Metal Frame)",
+  "mrp": 2188,
+  "source_page": 211
+ },
+ {
+  "model": "575993",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*6 Module - Champagne (Square, Metal Frame)",
+  "mrp": 2560,
+  "source_page": 211
+ },
+ {
+  "model": "575679",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Dark Bronze (Square, Metal Frame)",
+  "mrp": 488,
+  "source_page": 211
+ },
+ {
+  "model": "575680",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Dark Bronze (Square, Metal Frame)",
+  "mrp": 506,
+  "source_page": 211
+ },
+ {
+  "model": "575681",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Dark Bronze (Square, Metal Frame)",
+  "mrp": 548,
+  "source_page": 211
+ },
+ {
+  "model": "575683",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Dark Bronze (Square, Metal Frame)",
+  "mrp": 620,
+  "source_page": 212
+ },
+ {
+  "model": "575684",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Dark Bronze (Square, Metal Frame)",
+  "mrp": 1068,
+  "source_page": 212
+ },
+ {
+  "model": "575685",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Dark Bronze (Square, Metal Frame)",
+  "mrp": 1170,
+  "source_page": 212
+ },
+ {
+  "model": "575686",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Dark Bronze (Square, Metal Frame)",
+  "mrp": 1492,
+  "source_page": 212
+ },
+ {
+  "model": "575687",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Dark Bronze (Square, Metal Frame)",
+  "mrp": 1934,
+  "source_page": 212
+ },
+ {
+  "model": "575688",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*8 Module - Dark Bronze (Square, Metal Frame)",
+  "mrp": 2188,
+  "source_page": 212
+ },
+ {
+  "model": "575689",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*6 Module - Dark Bronze (Square, Metal Frame)",
+  "mrp": 2560,
+  "source_page": 212
+ },
+ {
+  "model": "575701",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 540,
+  "source_page": 212
+ },
+ {
+  "model": "575711",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 572,
+  "source_page": 212
+ },
+ {
+  "model": "575721",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 608,
+  "source_page": 212
+ },
+ {
+  "model": "575731",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 690,
+  "source_page": 212
+ },
+ {
+  "model": "575741",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 1172,
+  "source_page": 212
+ },
+ {
+  "model": "575751",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 1302,
+  "source_page": 212
+ },
+ {
+  "model": "575761",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 1652,
+  "source_page": 212
+ },
+ {
+  "model": "575771",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 2146,
+  "source_page": 212
+ },
+ {
+  "model": "575781",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*8 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 2438,
+  "source_page": 212
+ },
+ {
+  "model": "575791",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*6 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 2852,
+  "source_page": 212
+ },
+ {
+  "model": "575801",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*8 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 3236,
+  "source_page": 212
+ },
+ {
+  "model": "575071",
+  "family": "Arteor",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Pearl Aluminium (Square, Overmoulded Frame)",
+  "mrp": 920,
+  "source_page": 212
+ },
+ {
+  "model": "575702",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 540,
+  "source_page": 212
+ },
+ {
+  "model": "575712",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 572,
+  "source_page": 212
+ },
+ {
+  "model": "575722",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 608,
+  "source_page": 212
+ },
+ {
+  "model": "575732",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 690,
+  "source_page": 212
+ },
+ {
+  "model": "575742",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 1172,
+  "source_page": 212
+ },
+ {
+  "model": "575752",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 1302,
+  "source_page": 212
+ },
+ {
+  "model": "575762",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 1652,
+  "source_page": 212
+ },
+ {
+  "model": "575772",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 2146,
+  "source_page": 212
+ },
+ {
+  "model": "575782",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*8 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 2438,
+  "source_page": 212
+ },
+ {
+  "model": "575792",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*6 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 2852,
+  "source_page": 212
+ },
+ {
+  "model": "575802",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*8 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 3238,
+  "source_page": 212
+ },
+ {
+  "model": "575072",
+  "family": "Arteor",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Graphite (Square, Overmoulded Frame)",
+  "mrp": 920,
+  "source_page": 212
+ },
+ {
+  "model": "575811",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Magnesium (Square, Overmoulded Frame)",
+  "mrp": 540,
+  "source_page": 212
+ },
+ {
+  "model": "575812",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Magnesium (Square, Overmoulded Frame)",
+  "mrp": 572,
+  "source_page": 212
+ },
+ {
+  "model": "575813",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Magnesium (Square, Overmoulded Frame)",
+  "mrp": 608,
+  "source_page": 212
+ },
+ {
+  "model": "575814",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Magnesium (Square, Overmoulded Frame)",
+  "mrp": 690,
+  "source_page": 212
+ },
+ {
+  "model": "575815",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Magnesium (Square, Overmoulded Frame)",
+  "mrp": 1172,
+  "source_page": 212
+ },
+ {
+  "model": "575816",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Magnesium (Square, Overmoulded Frame)",
+  "mrp": 1302,
+  "source_page": 212
+ },
+ {
+  "model": "575817",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Magnesium (Square, Overmoulded Frame)",
+  "mrp": 1652,
+  "source_page": 212
+ },
+ {
+  "model": "575818",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Magnesium (Square, Overmoulded Frame)",
+  "mrp": 2146,
+  "source_page": 212
+ },
+ {
+  "model": "575819",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*8 Module - Magnesium (Square, Overmoulded Frame)",
+  "mrp": 2438,
+  "source_page": 212
+ },
+ {
+  "model": "575820",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*6 Module - Magnesium (Square, Overmoulded Frame)",
+  "mrp": 2852,
+  "source_page": 212
+ },
+ {
+  "model": "575821",
+  "family": "Arteor",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Magnesium (Square, Overmoulded Frame)",
+  "mrp": 924,
+  "source_page": 212
+ },
+ {
+  "model": "575822",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Champagne (Square, Overmoulded Frame)",
+  "mrp": 540,
+  "source_page": 212
+ },
+ {
+  "model": "575823",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Champagne (Square, Overmoulded Frame)",
+  "mrp": 572,
+  "source_page": 212
+ },
+ {
+  "model": "575824",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Champagne (Square, Overmoulded Frame)",
+  "mrp": 608,
+  "source_page": 212
+ },
+ {
+  "model": "575825",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Champagne (Square, Overmoulded Frame)",
+  "mrp": 690,
+  "source_page": 212
+ },
+ {
+  "model": "575826",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Champagne (Square, Overmoulded Frame)",
+  "mrp": 1172,
+  "source_page": 212
+ },
+ {
+  "model": "575827",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Champagne (Square, Overmoulded Frame)",
+  "mrp": 1302,
+  "source_page": 212
+ },
+ {
+  "model": "575828",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Champagne (Square, Overmoulded Frame)",
+  "mrp": 1652,
+  "source_page": 212
+ },
+ {
+  "model": "575829",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Champagne (Square, Overmoulded Frame)",
+  "mrp": 2146,
+  "source_page": 212
+ },
+ {
+  "model": "575830",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*8 Module - Champagne (Square, Overmoulded Frame)",
+  "mrp": 2438,
+  "source_page": 212
+ },
+ {
+  "model": "575831",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*6 Module - Champagne (Square, Overmoulded Frame)",
+  "mrp": 2852,
+  "source_page": 212
+ },
+ {
+  "model": "575832",
+  "family": "Arteor",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Champagne (Square, Overmoulded Frame)",
+  "mrp": 924,
+  "source_page": 212
+ },
+ {
+  "model": "575833",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Dark Bronze (Square, Overmoulded Frame)",
+  "mrp": 540,
+  "source_page": 213
+ },
+ {
+  "model": "575834",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Dark Bronze (Square, Overmoulded Frame)",
+  "mrp": 572,
+  "source_page": 213
+ },
+ {
+  "model": "575835",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Dark Bronze (Square, Overmoulded Frame)",
+  "mrp": 608,
+  "source_page": 213
+ },
+ {
+  "model": "575836",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Dark Bronze (Square, Overmoulded Frame)",
+  "mrp": 690,
+  "source_page": 213
+ },
+ {
+  "model": "575837",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Dark Bronze (Square, Overmoulded Frame)",
+  "mrp": 1172,
+  "source_page": 213
+ },
+ {
+  "model": "575838",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Dark Bronze (Square, Overmoulded Frame)",
+  "mrp": 1302,
+  "source_page": 213
+ },
+ {
+  "model": "575839",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Dark Bronze (Square, Overmoulded Frame)",
+  "mrp": 1652,
+  "source_page": 213
+ },
+ {
+  "model": "575840",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Dark Bronze (Square, Overmoulded Frame)",
+  "mrp": 2146,
+  "source_page": 213
+ },
+ {
+  "model": "575841",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*8 Module - Dark Bronze (Square, Overmoulded Frame)",
+  "mrp": 2438,
+  "source_page": 213
+ },
+ {
+  "model": "575842",
+  "family": "Arteor",
+  "description": "Cover Plate - 3*6 Module - Dark Bronze (Square, Overmoulded Frame)",
+  "mrp": 2852,
+  "source_page": 213
+ },
+ {
+  "model": "575843",
+  "family": "Arteor",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Dark Bronze (Square, Overmoulded Frame)",
+  "mrp": 924,
+  "source_page": 213
+ },
+ {
+  "model": "575703",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Mirror Black (Square, Overmoulded Frame)",
+  "mrp": 2756,
+  "source_page": 213
+ },
+ {
+  "model": "575713",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Mirror Black (Square, Overmoulded Frame)",
+  "mrp": 2948,
+  "source_page": 213
+ },
+ {
+  "model": "575723",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Mirror Black (Square, Overmoulded Frame)",
+  "mrp": 3158,
+  "source_page": 213
+ },
+ {
+  "model": "575733",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Mirror Black (Square, Overmoulded Frame)",
+  "mrp": 3354,
+  "source_page": 213
+ },
+ {
+  "model": "575743",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Mirror Black (Square, Overmoulded Frame)",
+  "mrp": 6106,
+  "source_page": 213
+ },
+ {
+  "model": "575753",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Mirror Black (Square, Overmoulded Frame)",
+  "mrp": 6726,
+  "source_page": 213
+ },
+ {
+  "model": "575763",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Mirror Black (Square, Overmoulded Frame)",
+  "mrp": 8524,
+  "source_page": 213
+ },
+ {
+  "model": "575773",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Mirror Black (Square, Overmoulded Frame)",
+  "mrp": 10486,
+  "source_page": 213
+ },
+ {
+  "model": "575704",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Mirror White (Square, Overmoulded Frame)",
+  "mrp": 2756,
+  "source_page": 213
+ },
+ {
+  "model": "575714",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Mirror White (Square, Overmoulded Frame)",
+  "mrp": 2948,
+  "source_page": 213
+ },
+ {
+  "model": "575724",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Mirror White (Square, Overmoulded Frame)",
+  "mrp": 3158,
+  "source_page": 213
+ },
+ {
+  "model": "575734",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Mirror White (Square, Overmoulded Frame)",
+  "mrp": 3354,
+  "source_page": 213
+ },
+ {
+  "model": "575744",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Mirror White (Square, Overmoulded Frame)",
+  "mrp": 6106,
+  "source_page": 213
+ },
+ {
+  "model": "575754",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Mirror White (Square, Overmoulded Frame)",
+  "mrp": 6726,
+  "source_page": 213
+ },
+ {
+  "model": "575764",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Mirror White (Square, Overmoulded Frame)",
+  "mrp": 8680,
+  "source_page": 213
+ },
+ {
+  "model": "575774",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Mirror White (Square, Overmoulded Frame)",
+  "mrp": 10486,
+  "source_page": 213
+ },
+ {
+  "model": "575844",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Green Apple (Square, Mirror, Overmoulded Frame)",
+  "mrp": 2756,
+  "source_page": 213
+ },
+ {
+  "model": "575845",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Green Apple (Square, Mirror, Overmoulded Frame)",
+  "mrp": 2948,
+  "source_page": 213
+ },
+ {
+  "model": "575846",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Green Apple (Square, Mirror, Overmoulded Frame)",
+  "mrp": 3158,
+  "source_page": 213
+ },
+ {
+  "model": "575847",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Green Apple (Square, Mirror, Overmoulded Frame)",
+  "mrp": 3354,
+  "source_page": 213
+ },
+ {
+  "model": "575848",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Green Apple (Square, Mirror, Overmoulded Frame)",
+  "mrp": 6106,
+  "source_page": 213
+ },
+ {
+  "model": "575849",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Green Apple (Square, Mirror, Overmoulded Frame)",
+  "mrp": 6726,
+  "source_page": 213
+ },
+ {
+  "model": "575850",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Green Apple (Square, Mirror, Overmoulded Frame)",
+  "mrp": 8678,
+  "source_page": 213
+ },
+ {
+  "model": "575851",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Green Apple (Square, Mirror, Overmoulded Frame)",
+  "mrp": 10486,
+  "source_page": 213
+ },
+ {
+  "model": "575852",
+  "family": "Arteor",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Green Apple (Square, Overmoulded Frame)",
+  "mrp": 4598,
+  "source_page": 213
+ },
+ {
+  "model": "576291",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Graphic Casual (Square, Overmoulded Frame)",
+  "mrp": 3346,
+  "source_page": 213
+ },
+ {
+  "model": "576311",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Graphic Casual (Square, Overmoulded Frame)",
+  "mrp": 3600,
+  "source_page": 213
+ },
+ {
+  "model": "576331",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Graphic Casual (Square, Overmoulded Frame)",
+  "mrp": 3868,
+  "source_page": 213
+ },
+ {
+  "model": "576351",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Graphic Casual (Square, Overmoulded Frame)",
+  "mrp": 4128,
+  "source_page": 213
+ },
+ {
+  "model": "576381",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Graphic Casual (Square, Overmoulded Frame)",
+  "mrp": 7474,
+  "source_page": 213
+ },
+ {
+  "model": "576401",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Graphic Casual (Square, Overmoulded Frame)",
+  "mrp": 8244,
+  "source_page": 213
+ },
+ {
+  "model": "575889",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Graphic Casual (Square, Overmoulded Frame)",
+  "mrp": 10380,
+  "source_page": 213
+ },
+ {
+  "model": "575890",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Graphic Casual (Square, Overmoulded Frame)",
+  "mrp": 12850,
+  "source_page": 213
+ },
+ {
+  "model": "575853",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Silver Baroque (Square, Overmoulded Frame)",
+  "mrp": 3346,
+  "source_page": 213
+ },
+ {
+  "model": "575854",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Silver Baroque (Square, Overmoulded Frame)",
+  "mrp": 3600,
+  "source_page": 213
+ },
+ {
+  "model": "575855",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Silver Baroque (Square, Overmoulded Frame)",
+  "mrp": 3868,
+  "source_page": 213
+ },
+ {
+  "model": "575856",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Silver Baroque (Square, Overmoulded Frame)",
+  "mrp": 4128,
+  "source_page": 213
+ },
+ {
+  "model": "575857",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Silver Baroque (Square, Overmoulded Frame)",
+  "mrp": 7474,
+  "source_page": 213
+ },
+ {
+  "model": "575858",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Silver Baroque (Square, Overmoulded Frame)",
+  "mrp": 8244,
+  "source_page": 214
+ },
+ {
+  "model": "575859",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Silver Baroque (Square, Overmoulded Frame)",
+  "mrp": 10380,
+  "source_page": 214
+ },
+ {
+  "model": "575860",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Silver Baroque (Square, Overmoulded Frame)",
+  "mrp": 12850,
+  "source_page": 214
+ },
+ {
+  "model": "575861",
+  "family": "Arteor",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Silver Baroque (Square, Overmoulded Frame)",
+  "mrp": 5284,
+  "source_page": 214
+ },
+ {
+  "model": "575862",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Dark Baroque (Square, Overmoulded Frame)",
+  "mrp": 3346,
+  "source_page": 214
+ },
+ {
+  "model": "575863",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Dark Baroque (Square, Overmoulded Frame)",
+  "mrp": 3600,
+  "source_page": 214
+ },
+ {
+  "model": "575864",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Dark Baroque (Square, Overmoulded Frame)",
+  "mrp": 3868,
+  "source_page": 214
+ },
+ {
+  "model": "575865",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Dark Baroque (Square, Overmoulded Frame)",
+  "mrp": 4128,
+  "source_page": 214
+ },
+ {
+  "model": "575866",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Dark Baroque (Square, Overmoulded Frame)",
+  "mrp": 7474,
+  "source_page": 214
+ },
+ {
+  "model": "575867",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Dark Baroque (Square, Overmoulded Frame)",
+  "mrp": 8244,
+  "source_page": 214
+ },
+ {
+  "model": "575868",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Dark Baroque (Square, Overmoulded Frame)",
+  "mrp": 10378,
+  "source_page": 214
+ },
+ {
+  "model": "575869",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Dark Baroque (Square, Overmoulded Frame)",
+  "mrp": 12850,
+  "source_page": 214
+ },
+ {
+  "model": "575870",
+  "family": "Arteor",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Dark Baroque (Square, Overmoulded Frame)",
+  "mrp": 5284,
+  "source_page": 214
+ },
+ {
+  "model": "576290",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Gold Brass (Square, Metal Finish, Overmoulded Frame)",
+  "mrp": 4492,
+  "source_page": 214
+ },
+ {
+  "model": "576310",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Gold Brass (Square, Metal Finish, Overmoulded Frame)",
+  "mrp": 4808,
+  "source_page": 214
+ },
+ {
+  "model": "576330",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Gold Brass (Square, Metal Finish, Overmoulded Frame)",
+  "mrp": 5172,
+  "source_page": 214
+ },
+ {
+  "model": "576350",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Gold Brass (Square, Metal Finish, Overmoulded Frame)",
+  "mrp": 5486,
+  "source_page": 214
+ },
+ {
+  "model": "576380",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Gold Brass (Square, Metal Finish, Overmoulded Frame)",
+  "mrp": 9986,
+  "source_page": 214
+ },
+ {
+  "model": "576400",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Gold Brass (Square, Metal Finish, Overmoulded Frame)",
+  "mrp": 10976,
+  "source_page": 214
+ },
+ {
+  "model": "575706",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Stainless Steel (Square, Overmoulded Frame)",
+  "mrp": 4492,
+  "source_page": 214
+ },
+ {
+  "model": "575716",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Stainless Steel (Square, Overmoulded Frame)",
+  "mrp": 4808,
+  "source_page": 214
+ },
+ {
+  "model": "575726",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Stainless Steel (Square, Overmoulded Frame)",
+  "mrp": 5172,
+  "source_page": 214
+ },
+ {
+  "model": "575736",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Stainless Steel (Square, Overmoulded Frame)",
+  "mrp": 5486,
+  "source_page": 214
+ },
+ {
+  "model": "575746",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Stainless Steel (Square, Overmoulded Frame)",
+  "mrp": 9986,
+  "source_page": 214
+ },
+ {
+  "model": "575756",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Stainless Steel (Square, Overmoulded Frame)",
+  "mrp": 10976,
+  "source_page": 214
+ },
+ {
+  "model": "575766",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Stainless Steel (Square, Overmoulded Frame)",
+  "mrp": 13878,
+  "source_page": 214
+ },
+ {
+  "model": "575776",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Stainless Steel (Square, Overmoulded Frame)",
+  "mrp": 17104,
+  "source_page": 214
+ },
+ {
+  "model": "575880",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Grey Oak (Square, Wood, Overmoulded Frame)",
+  "mrp": 2632,
+  "source_page": 214
+ },
+ {
+  "model": "575881",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Grey Oak (Square, Wood, Overmoulded Frame)",
+  "mrp": 2792,
+  "source_page": 214
+ },
+ {
+  "model": "575882",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Grey Oak (Square, Wood, Overmoulded Frame)",
+  "mrp": 3446,
+  "source_page": 214
+ },
+ {
+  "model": "575883",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Grey Oak (Square, Wood, Overmoulded Frame)",
+  "mrp": 3820,
+  "source_page": 214
+ },
+ {
+  "model": "575884",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Grey Oak (Square, Wood, Overmoulded Frame)",
+  "mrp": 5672,
+  "source_page": 214
+ },
+ {
+  "model": "575885",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Grey Oak (Square, Wood, Overmoulded Frame)",
+  "mrp": 6822,
+  "source_page": 214
+ },
+ {
+  "model": "575886",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Grey Oak (Square, Wood, Overmoulded Frame)",
+  "mrp": 8102,
+  "source_page": 214
+ },
+ {
+  "model": "575887",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Grey Oak (Square, Wood, Overmoulded Frame)",
+  "mrp": 10856,
+  "source_page": 214
+ },
+ {
+  "model": "575888",
+  "family": "Arteor",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Grey Oak (Square, Overmoulded Frame)",
+  "mrp": 3364,
+  "source_page": 214
+ },
+ {
+  "model": "575871",
+  "family": "Arteor",
+  "description": "Cover Plate - 1 Module - Cube Plate (Square, Signature, Overmoulded Frame)",
+  "mrp": 8610,
+  "source_page": 214
+ },
+ {
+  "model": "575872",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Cube Plate (Square, Signature, Overmoulded Frame)",
+  "mrp": 8764,
+  "source_page": 214
+ },
+ {
+  "model": "575873",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Cube Plate (Square, Signature, Overmoulded Frame)",
+  "mrp": 10024,
+  "source_page": 214
+ },
+ {
+  "model": "575874",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Cube Plate (Square, Signature, Overmoulded Frame)",
+  "mrp": 10358,
+  "source_page": 214
+ },
+ {
+  "model": "575875",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Cube Plate (Square, Signature, Overmoulded Frame)",
+  "mrp": 13492,
+  "source_page": 214
+ },
+ {
+  "model": "575876",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Cube Plate (Square, Signature, Overmoulded Frame)",
+  "mrp": 14158,
+  "source_page": 214
+ },
+ {
+  "model": "575877",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Cube Plate (Square, Signature, Overmoulded Frame)",
+  "mrp": 21154,
+  "source_page": 214
+ },
+ {
+  "model": "575878",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Cube Plate (Square, Signature, Overmoulded Frame)",
+  "mrp": 23434,
+  "source_page": 214
+ },
+ {
+  "model": "575879",
+  "family": "Arteor",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Cube Plate (Square, Signature, Overmoulded Frame)",
+  "mrp": 9610,
+  "source_page": 214
+ },
+ {
+  "model": "575900",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - White (Round, Metal Frame)",
+  "mrp": 498,
+  "source_page": 215
+ },
+ {
+  "model": "575910",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - White (Round, Metal Frame)",
+  "mrp": 526,
+  "source_page": 215
+ },
+ {
+  "model": "575920",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - White (Round, Metal Frame)",
+  "mrp": 554,
+  "source_page": 215
+ },
+ {
+  "model": "575930",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - White (Round, Metal Frame)",
+  "mrp": 1012,
+  "source_page": 215
+ },
+ {
+  "model": "576580",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - White (Round, Metal Frame)",
+  "mrp": 1118,
+  "source_page": 215
+ },
+ {
+  "model": "575940",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - White (Round, Metal Frame)",
+  "mrp": 1180,
+  "source_page": 215
+ },
+ {
+  "model": "575950",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - White (Round, Metal Frame)",
+  "mrp": 1720,
+  "source_page": 215
+ },
+ {
+  "model": "575793",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Pearl Aluminium (Round, Metal Frame)",
+  "mrp": 668,
+  "source_page": 215
+ },
+ {
+  "model": "575794",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Pearl Aluminium (Round, Metal Frame)",
+  "mrp": 722,
+  "source_page": 215
+ },
+ {
+  "model": "575795",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Pearl Aluminium (Round, Metal Frame)",
+  "mrp": 812,
+  "source_page": 215
+ },
+ {
+  "model": "575796",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Pearl Aluminium (Round, Metal Frame)",
+  "mrp": 1382,
+  "source_page": 215
+ },
+ {
+  "model": "575797",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Pearl Aluminium (Round, Metal Frame)",
+  "mrp": 1532,
+  "source_page": 215
+ },
+ {
+  "model": "575798",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Pearl Aluminium (Round, Metal Frame)",
+  "mrp": 1932,
+  "source_page": 215
+ },
+ {
+  "model": "575799",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Pearl Aluminium (Round, Metal Frame)",
+  "mrp": 2518,
+  "source_page": 215
+ },
+ {
+  "model": "575803",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Graphite (Round, Metal Frame)",
+  "mrp": 668,
+  "source_page": 215
+ },
+ {
+  "model": "575804",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Graphite (Round, Metal Frame)",
+  "mrp": 722,
+  "source_page": 215
+ },
+ {
+  "model": "575805",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Graphite (Round, Metal Frame)",
+  "mrp": 812,
+  "source_page": 215
+ },
+ {
+  "model": "575806",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Graphite (Round, Metal Frame)",
+  "mrp": 1376,
+  "source_page": 215
+ },
+ {
+  "model": "575807",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Graphite (Round, Metal Frame)",
+  "mrp": 1532,
+  "source_page": 215
+ },
+ {
+  "model": "575808",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Graphite (Round, Metal Frame)",
+  "mrp": 1932,
+  "source_page": 215
+ },
+ {
+  "model": "575809",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Graphite (Round, Metal Frame)",
+  "mrp": 2518,
+  "source_page": 215
+ },
+ {
+  "model": "575623",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Magnesium (Round, Metal Frame)",
+  "mrp": 668,
+  "source_page": 215
+ },
+ {
+  "model": "575624",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Magnesium (Round, Metal Frame)",
+  "mrp": 722,
+  "source_page": 215
+ },
+ {
+  "model": "575625",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Magnesium (Round, Metal Frame)",
+  "mrp": 812,
+  "source_page": 215
+ },
+ {
+  "model": "575626",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Magnesium (Round, Metal Frame)",
+  "mrp": 1376,
+  "source_page": 215
+ },
+ {
+  "model": "575627",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Magnesium (Round, Metal Frame)",
+  "mrp": 1528,
+  "source_page": 215
+ },
+ {
+  "model": "575628",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Magnesium (Round, Metal Frame)",
+  "mrp": 1932,
+  "source_page": 215
+ },
+ {
+  "model": "575629",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Magnesium (Round, Metal Frame)",
+  "mrp": 2518,
+  "source_page": 215
+ },
+ {
+  "model": "575891",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Champagne (Round, Metal Frame)",
+  "mrp": 668,
+  "source_page": 215
+ },
+ {
+  "model": "575892",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Champagne (Round, Metal Frame)",
+  "mrp": 722,
+  "source_page": 215
+ },
+ {
+  "model": "575893",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Champagne (Round, Metal Frame)",
+  "mrp": 812,
+  "source_page": 215
+ },
+ {
+  "model": "575894",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Champagne (Round, Metal Frame)",
+  "mrp": 1376,
+  "source_page": 215
+ },
+ {
+  "model": "575895",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Champagne (Round, Metal Frame)",
+  "mrp": 1532,
+  "source_page": 215
+ },
+ {
+  "model": "575896",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Champagne (Round, Metal Frame)",
+  "mrp": 1934,
+  "source_page": 215
+ },
+ {
+  "model": "575897",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Champagne (Round, Metal Frame)",
+  "mrp": 2518,
+  "source_page": 215
+ },
+ {
+  "model": "575693",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Dark Bronze (Round, Metal Frame)",
+  "mrp": 668,
+  "source_page": 215
+ },
+ {
+  "model": "575694",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Dark Bronze (Round, Metal Frame)",
+  "mrp": 722,
+  "source_page": 215
+ },
+ {
+  "model": "575695",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Dark Bronze (Round, Metal Frame)",
+  "mrp": 810,
+  "source_page": 215
+ },
+ {
+  "model": "575696",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Dark Bronze (Round, Metal Frame)",
+  "mrp": 1376,
+  "source_page": 215
+ },
+ {
+  "model": "575697",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Dark Bronze (Round, Metal Frame)",
+  "mrp": 1528,
+  "source_page": 215
+ },
+ {
+  "model": "575698",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Dark Bronze (Round, Metal Frame)",
+  "mrp": 1932,
+  "source_page": 215
+ },
+ {
+  "model": "575699",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Dark Bronze (Round, Metal Frame)",
+  "mrp": 2518,
+  "source_page": 215
+ },
+ {
+  "model": "575901",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Pearl Aluminium (Round, Overmoulded Frame)",
+  "mrp": 754,
+  "source_page": 215
+ },
+ {
+  "model": "575911",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Pearl Aluminium (Round, Overmoulded Frame)",
+  "mrp": 796,
+  "source_page": 215
+ },
+ {
+  "model": "575921",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Pearl Aluminium (Round, Overmoulded Frame)",
+  "mrp": 842,
+  "source_page": 215
+ },
+ {
+  "model": "575931",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Pearl Aluminium (Round, Overmoulded Frame)",
+  "mrp": 1532,
+  "source_page": 215
+ },
+ {
+  "model": "576581",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Pearl Aluminium (Round, Overmoulded Frame)",
+  "mrp": 1684,
+  "source_page": 215
+ },
+ {
+  "model": "575941",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Pearl Aluminium (Round, Overmoulded Frame)",
+  "mrp": 1768,
+  "source_page": 215
+ },
+ {
+  "model": "575951",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Pearl Aluminium (Round, Overmoulded Frame)",
+  "mrp": 2616,
+  "source_page": 215
+ },
+ {
+  "model": "575902",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Graphite (Round, Overmoulded Frame)",
+  "mrp": 754,
+  "source_page": 215
+ },
+ {
+  "model": "575912",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Graphite (Round, Overmoulded Frame)",
+  "mrp": 796,
+  "source_page": 215
+ },
+ {
+  "model": "575922",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Graphite (Round, Overmoulded Frame)",
+  "mrp": 842,
+  "source_page": 215
+ },
+ {
+  "model": "575932",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Graphite (Round, Overmoulded Frame)",
+  "mrp": 1532,
+  "source_page": 215
+ },
+ {
+  "model": "576582",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Graphite (Round, Overmoulded Frame)",
+  "mrp": 1684,
+  "source_page": 215
+ },
+ {
+  "model": "575942",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Graphite (Round, Overmoulded Frame)",
+  "mrp": 1768,
+  "source_page": 215
+ },
+ {
+  "model": "575952",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Graphite (Round, Overmoulded Frame)",
+  "mrp": 2616,
+  "source_page": 216
+ },
+ {
+  "model": "576841",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Magnesium (Round, Overmoulded Frame)",
+  "mrp": 754,
+  "source_page": 216
+ },
+ {
+  "model": "576842",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Magnesium (Round, Overmoulded Frame)",
+  "mrp": 796,
+  "source_page": 216
+ },
+ {
+  "model": "576843",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Magnesium (Round, Overmoulded Frame)",
+  "mrp": 842,
+  "source_page": 216
+ },
+ {
+  "model": "576844",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Magnesium (Round, Overmoulded Frame)",
+  "mrp": 1532,
+  "source_page": 216
+ },
+ {
+  "model": "576845",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Magnesium (Round, Overmoulded Frame)",
+  "mrp": 1684,
+  "source_page": 216
+ },
+ {
+  "model": "576846",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Magnesium (Round, Overmoulded Frame)",
+  "mrp": 1768,
+  "source_page": 216
+ },
+ {
+  "model": "576847",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Magnesium (Round, Overmoulded Frame)",
+  "mrp": 2616,
+  "source_page": 216
+ },
+ {
+  "model": "576848",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Champagne (Round, Overmoulded Frame)",
+  "mrp": 754,
+  "source_page": 216
+ },
+ {
+  "model": "576849",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Champagne (Round, Overmoulded Frame)",
+  "mrp": 796,
+  "source_page": 216
+ },
+ {
+  "model": "576850",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Champagne (Round, Overmoulded Frame)",
+  "mrp": 842,
+  "source_page": 216
+ },
+ {
+  "model": "576851",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Champagne (Round, Overmoulded Frame)",
+  "mrp": 1532,
+  "source_page": 216
+ },
+ {
+  "model": "576852",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Champagne (Round, Overmoulded Frame)",
+  "mrp": 1684,
+  "source_page": 216
+ },
+ {
+  "model": "576853",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Champagne (Round, Overmoulded Frame)",
+  "mrp": 1768,
+  "source_page": 216
+ },
+ {
+  "model": "576854",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Champagne (Round, Overmoulded Frame)",
+  "mrp": 2616,
+  "source_page": 216
+ },
+ {
+  "model": "576855",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Dark Bronze (Round, Overmoulded Frame)",
+  "mrp": 754,
+  "source_page": 216
+ },
+ {
+  "model": "576856",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Dark Bronze (Round, Overmoulded Frame)",
+  "mrp": 796,
+  "source_page": 216
+ },
+ {
+  "model": "576857",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Dark Bronze (Round, Overmoulded Frame)",
+  "mrp": 842,
+  "source_page": 216
+ },
+ {
+  "model": "576858",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Dark Bronze (Round, Overmoulded Frame)",
+  "mrp": 1532,
+  "source_page": 216
+ },
+ {
+  "model": "576859",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Dark Bronze (Round, Overmoulded Frame)",
+  "mrp": 1684,
+  "source_page": 216
+ },
+ {
+  "model": "576860",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Dark Bronze (Round, Overmoulded Frame)",
+  "mrp": 1768,
+  "source_page": 216
+ },
+ {
+  "model": "576861",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Dark Bronze (Round, Overmoulded Frame)",
+  "mrp": 2616,
+  "source_page": 216
+ },
+ {
+  "model": "575903",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Mirror Black (Round, Overmoulded Frame)",
+  "mrp": 3250,
+  "source_page": 216
+ },
+ {
+  "model": "575913",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Mirror Black (Round, Overmoulded Frame)",
+  "mrp": 3486,
+  "source_page": 216
+ },
+ {
+  "model": "575923",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Mirror Black (Round, Overmoulded Frame)",
+  "mrp": 3708,
+  "source_page": 216
+ },
+ {
+  "model": "575933",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Mirror Black (Round, Overmoulded Frame)",
+  "mrp": 6708,
+  "source_page": 216
+ },
+ {
+  "model": "576583",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Mirror Black (Round, Overmoulded Frame)",
+  "mrp": 7408,
+  "source_page": 216
+ },
+ {
+  "model": "575943",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Mirror Black (Round, Overmoulded Frame)",
+  "mrp": 8732,
+  "source_page": 216
+ },
+ {
+  "model": "575953",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Mirror Black (Round, Overmoulded Frame)",
+  "mrp": 11544,
+  "source_page": 216
+ },
+ {
+  "model": "575904",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Mirror White (Round, Overmoulded Frame)",
+  "mrp": 3250,
+  "source_page": 216
+ },
+ {
+  "model": "575914",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Mirror White (Round, Overmoulded Frame)",
+  "mrp": 3486,
+  "source_page": 216
+ },
+ {
+  "model": "575924",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Mirror White (Round, Overmoulded Frame)",
+  "mrp": 3708,
+  "source_page": 216
+ },
+ {
+  "model": "575934",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Mirror White (Round, Overmoulded Frame)",
+  "mrp": 6708,
+  "source_page": 216
+ },
+ {
+  "model": "576584",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Mirror White (Round, Overmoulded Frame)",
+  "mrp": 7408,
+  "source_page": 216
+ },
+ {
+  "model": "575944",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Mirror White (Round, Overmoulded Frame)",
+  "mrp": 8914,
+  "source_page": 216
+ },
+ {
+  "model": "575954",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Mirror White (Round, Overmoulded Frame)",
+  "mrp": 11544,
+  "source_page": 216
+ },
+ {
+  "model": "576862",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Green Apple (Round, Overmoulded Frame)",
+  "mrp": 3250,
+  "source_page": 216
+ },
+ {
+  "model": "576863",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Green Apple (Round, Overmoulded Frame)",
+  "mrp": 3486,
+  "source_page": 216
+ },
+ {
+  "model": "576864",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Green Apple (Round, Overmoulded Frame)",
+  "mrp": 3708,
+  "source_page": 216
+ },
+ {
+  "model": "576865",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Green Apple (Round, Overmoulded Frame)",
+  "mrp": 6706,
+  "source_page": 216
+ },
+ {
+  "model": "576866",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Green Apple (Round, Overmoulded Frame)",
+  "mrp": 7408,
+  "source_page": 216
+ },
+ {
+  "model": "576867",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Green Apple (Round, Overmoulded Frame)",
+  "mrp": 8910,
+  "source_page": 216
+ },
+ {
+  "model": "576868",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Green Apple (Round, Overmoulded Frame)",
+  "mrp": 11544,
+  "source_page": 216
+ },
+ {
+  "model": "576301",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Graphic Casual (Round, Overmoulded Frame)",
+  "mrp": 3972,
+  "source_page": 216
+ },
+ {
+  "model": "576321",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Graphic Casual (Round, Overmoulded Frame)",
+  "mrp": 4252,
+  "source_page": 217
+ },
+ {
+  "model": "576341",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Graphic Casual (Round, Overmoulded Frame)",
+  "mrp": 4538,
+  "source_page": 217
+ },
+ {
+  "model": "576361",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Graphic Casual (Round, Overmoulded Frame)",
+  "mrp": 8224,
+  "source_page": 217
+ },
+ {
+  "model": "576391",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Graphic Casual (Round, Overmoulded Frame)",
+  "mrp": 9056,
+  "source_page": 217
+ },
+ {
+  "model": "576897",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Graphic Casual (Round, Overmoulded Frame)",
+  "mrp": 10864,
+  "source_page": 217
+ },
+ {
+  "model": "576898",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Graphic Casual (Round, Overmoulded Frame)",
+  "mrp": 14134,
+  "source_page": 217
+ },
+ {
+  "model": "576869",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Silver Baroque (Round, Overmoulded Frame)",
+  "mrp": 3972,
+  "source_page": 217
+ },
+ {
+  "model": "576870",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Silver Baroque (Round, Overmoulded Frame)",
+  "mrp": 4252,
+  "source_page": 217
+ },
+ {
+  "model": "576871",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Silver Baroque (Round, Overmoulded Frame)",
+  "mrp": 4538,
+  "source_page": 217
+ },
+ {
+  "model": "576872",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Silver Baroque (Round, Overmoulded Frame)",
+  "mrp": 8224,
+  "source_page": 217
+ },
+ {
+  "model": "576873",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Silver Baroque (Round, Overmoulded Frame)",
+  "mrp": 9056,
+  "source_page": 217
+ },
+ {
+  "model": "576874",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Silver Baroque (Round, Overmoulded Frame)",
+  "mrp": 10864,
+  "source_page": 217
+ },
+ {
+  "model": "576875",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Silver Baroque (Round, Overmoulded Frame)",
+  "mrp": 14134,
+  "source_page": 217
+ },
+ {
+  "model": "576876",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Dark Baroque (Round, Overmoulded Frame)",
+  "mrp": 3972,
+  "source_page": 217
+ },
+ {
+  "model": "576877",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Dark Baroque (Round, Overmoulded Frame)",
+  "mrp": 4252,
+  "source_page": 217
+ },
+ {
+  "model": "576878",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Dark Baroque (Round, Overmoulded Frame)",
+  "mrp": 4538,
+  "source_page": 217
+ },
+ {
+  "model": "576879",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Dark Baroque (Round, Overmoulded Frame)",
+  "mrp": 8224,
+  "source_page": 217
+ },
+ {
+  "model": "576880",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Dark Baroque (Round, Overmoulded Frame)",
+  "mrp": 9056,
+  "source_page": 217
+ },
+ {
+  "model": "576881",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Dark Baroque (Round, Overmoulded Frame)",
+  "mrp": 10864,
+  "source_page": 217
+ },
+ {
+  "model": "576882",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Dark Baroque (Round, Overmoulded Frame)",
+  "mrp": 14134,
+  "source_page": 217
+ },
+ {
+  "model": "576300",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Gold Brass (Round, Overmoulded Frame)",
+  "mrp": 5300,
+  "source_page": 217
+ },
+ {
+  "model": "576320",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Gold Brass (Round, Overmoulded Frame)",
+  "mrp": 5660,
+  "source_page": 217
+ },
+ {
+  "model": "576340",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Gold Brass (Round, Overmoulded Frame)",
+  "mrp": 6038,
+  "source_page": 217
+ },
+ {
+  "model": "576360",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Gold Brass (Round, Overmoulded Frame)",
+  "mrp": 10970,
+  "source_page": 217
+ },
+ {
+  "model": "576390",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Gold Brass (Round, Overmoulded Frame)",
+  "mrp": 12086,
+  "source_page": 217
+ },
+ {
+  "model": "575906",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Stainless Steel (Round, Overmoulded Frame)",
+  "mrp": 5300,
+  "source_page": 217
+ },
+ {
+  "model": "575916",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Stainless Steel (Round, Overmoulded Frame)",
+  "mrp": 5660,
+  "source_page": 217
+ },
+ {
+  "model": "575926",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Stainless Steel (Round, Overmoulded Frame)",
+  "mrp": 6038,
+  "source_page": 217
+ },
+ {
+  "model": "575936",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Stainless Steel (Round, Overmoulded Frame)",
+  "mrp": 10970,
+  "source_page": 217
+ },
+ {
+  "model": "576586",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Stainless Steel (Round, Overmoulded Frame)",
+  "mrp": 12086,
+  "source_page": 217
+ },
+ {
+  "model": "575946",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Stainless Steel (Round, Overmoulded Frame)",
+  "mrp": 15280,
+  "source_page": 217
+ },
+ {
+  "model": "575956",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Stainless Steel (Round, Overmoulded Frame)",
+  "mrp": 18808,
+  "source_page": 217
+ },
+ {
+  "model": "576890",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Grey Oak (Round, Wood, Overmoulded Frame)",
+  "mrp": 2790,
+  "source_page": 217
+ },
+ {
+  "model": "576891",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Grey Oak (Round, Wood, Overmoulded Frame)",
+  "mrp": 4126,
+  "source_page": 217
+ },
+ {
+  "model": "576892",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Grey Oak (Round, Wood, Overmoulded Frame)",
+  "mrp": 4280,
+  "source_page": 217
+ },
+ {
+  "model": "576893",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Grey Oak (Round, Wood, Overmoulded Frame)",
+  "mrp": 6076,
+  "source_page": 217
+ },
+ {
+  "model": "576894",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Grey Oak (Round, Wood, Overmoulded Frame)",
+  "mrp": 7404,
+  "source_page": 217
+ },
+ {
+  "model": "576895",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Grey Oak (Round, Wood, Overmoulded Frame)",
+  "mrp": 7912,
+  "source_page": 217
+ },
+ {
+  "model": "576896",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Grey Oak (Round, Wood, Overmoulded Frame)",
+  "mrp": 10124,
+  "source_page": 217
+ },
+ {
+  "model": "576883",
+  "family": "Arteor",
+  "description": "Cover Plate - 2 Module - Cube Plate (Round, Signature, Overmoulded Frame)",
+  "mrp": 8764,
+  "source_page": 218
+ },
+ {
+  "model": "576884",
+  "family": "Arteor",
+  "description": "Cover Plate - 3 Module - Cube Plate (Round, Signature, Overmoulded Frame)",
+  "mrp": 10652,
+  "source_page": 218
+ },
+ {
+  "model": "576885",
+  "family": "Arteor",
+  "description": "Cover Plate - 4 Module - Cube Plate (Round, Signature, Overmoulded Frame)",
+  "mrp": 10848,
+  "source_page": 218
+ },
+ {
+  "model": "576886",
+  "family": "Arteor",
+  "description": "Cover Plate - 6 Module - Cube Plate (Round, Signature, Overmoulded Frame)",
+  "mrp": 13886,
+  "source_page": 218
+ },
+ {
+  "model": "576887",
+  "family": "Arteor",
+  "description": "Cover Plate - 8 Module - Cube Plate (Round, Signature, Overmoulded Frame)",
+  "mrp": 14732,
+  "source_page": 218
+ },
+ {
+  "model": "576888",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*4 Module - Cube Plate (Round, Signature, Overmoulded Frame)",
+  "mrp": 20496,
+  "source_page": 218
+ },
+ {
+  "model": "576889",
+  "family": "Arteor",
+  "description": "Cover Plate - 2*6 Module - Cube Plate (Round, Signature, Overmoulded Frame)",
+  "mrp": 23190,
+  "source_page": 218
+ },
+ {
+  "model": "573491",
+  "family": "Arteor",
+  "description": "Plastic Surface Box - 1/2 Module",
+  "mrp": 144,
+  "source_page": 218
+ },
+ {
+  "model": "573520",
+  "family": "Arteor",
+  "description": "Plastic Surface Box - 3 Module",
+  "mrp": 172,
+  "source_page": 218
+ },
+ {
+  "model": "573570",
+  "family": "Arteor",
+  "description": "Plastic Surface Box - 4 Module",
+  "mrp": 204,
+  "source_page": 218
+ },
+ {
+  "model": "573571",
+  "family": "Arteor",
+  "description": "Plastic Surface Box - 6 Module",
+  "mrp": 254,
+  "source_page": 218
+ },
+ {
+  "model": "572394",
+  "family": "Arteor",
+  "description": "Plastic Surface Box - 8 Module",
+  "mrp": 286,
+  "source_page": 218
+ },
+ {
+  "model": "573574",
+  "family": "Arteor",
+  "description": "Plastic Surface Box - 2*4 Module",
+  "mrp": 350,
+  "source_page": 218
+ },
+ {
+  "model": "573572",
+  "family": "Arteor",
+  "description": "Plastic Surface Box - 12/16 Module",
+  "mrp": 900,
+  "source_page": 218
+ },
+ {
+  "model": "573573",
+  "family": "Arteor",
+  "description": "Plastic Surface Box - 18/24 Module",
+  "mrp": 952,
+  "source_page": 218
+ },
+ {
+  "model": "689007",
+  "family": "Arteor",
+  "description": "Metal Flush Box - 1/2 Module",
+  "mrp": 170,
+  "source_page": 218
+ },
+ {
+  "model": "689008",
+  "family": "Arteor",
+  "description": "Metal Flush Box - 3 Module",
+  "mrp": 170,
+  "source_page": 218
+ },
+ {
+  "model": "689009",
+  "family": "Arteor",
+  "description": "Metal Flush Box - 4 Module",
+  "mrp": 226,
+  "source_page": 218
+ },
+ {
+  "model": "689010",
+  "family": "Arteor",
+  "description": "Metal Flush Box - 6 Module",
+  "mrp": 358,
+  "source_page": 218
+ },
+ {
+  "model": "689042",
+  "family": "Arteor",
+  "description": "Metal Flush Box - 8 Module",
+  "mrp": 416,
+  "source_page": 218
+ },
+ {
+  "model": "689031",
+  "family": "Arteor",
+  "description": "Metal Flush Box - 2*4 Module",
+  "mrp": 414,
+  "source_page": 218
+ },
+ {
+  "model": "689011",
+  "family": "Arteor",
+  "description": "Metal Flush Box - 12/16 Module",
+  "mrp": 624,
+  "source_page": 218
+ },
+ {
+  "model": "689012",
+  "family": "Arteor",
+  "description": "Metal Flush Box - 18/24 Module",
+  "mrp": 788,
+  "source_page": 218
+ },
+ {
+  "model": "684638",
+  "family": "Arteor",
+  "description": "Grey Plexo Box & Adaptor with Transparent Flap-3 Module-IP 66",
+  "mrp": 5620,
+  "source_page": 218
+ },
+ {
+  "model": "680611",
+  "family": "Arteor",
+  "description": "Grey Plexo Box & Adaptor with PVC Membrane-1 Module (IP 55)",
+  "mrp": 1240,
+  "source_page": 218
+ },
+ {
+  "model": "680612",
+  "family": "Arteor",
+  "description": "Grey Plexo Box & Adaptor with PVC Membrane-2 Module (IP 55)",
+  "mrp": 1266,
+  "source_page": 218
+ },
+ {
+  "model": "680613",
+  "family": "Arteor",
+  "description": "Grey Plexo Box & Adaptor with PVC Membrane-3 Module (IP 55)",
+  "mrp": 1684,
+  "source_page": 218
+ },
+ {
+  "model": "680614",
+  "family": "Arteor",
+  "description": "Grey Plexo Box & Adaptor with PVC Membrane-4 Module (IP 55)",
+  "mrp": 2526,
+  "source_page": 218
+ },
+ {
+  "model": "680619",
+  "family": "Arteor",
+  "description": "Grey Plexo Box & Adaptor with PVC Membrane-2 Row*4 Module (IP 55)",
+  "mrp": 4096,
+  "source_page": 219
+ },
+ {
+  "model": "680633",
+  "family": "Arteor",
+  "description": "Grey Plexo Flush Adaptor with Membrane-3 Module Arteor Box (IP 55)",
+  "mrp": 1350,
+  "source_page": 219
+ },
+ {
+  "model": "574201",
+  "family": "Arteor IoT",
+  "description": "Connected Switch - with Neutral - Wired - 1 Module (White Mechanism)",
+  "mrp": 11626,
+  "source_page": 224
+ },
+ {
+  "model": "574340",
+  "family": "Arteor IoT",
+  "description": "Connected Switch Dimmer - with Neutral - 150 Watts - 1 Module (White Mechanism)",
+  "mrp": 13354,
+  "source_page": 224
+ },
+ {
+  "model": "574200",
+  "family": "Arteor IoT",
+  "description": "16A - Connected Socket Module - 1 Module (White Mechanism)",
+  "mrp": 13242,
+  "rating_a": 16,
+  "source_page": 224
+ },
+ {
+  "model": "574204",
+  "family": "Arteor IoT",
+  "description": "Connected Curtain/Roller Blind Switch - Wired - 1 Module (White Mechanism)",
+  "mrp": 14144,
+  "source_page": 224
+ },
+ {
+  "model": "574248",
+  "family": "Arteor IoT",
+  "description": "Connected Step Fan Controller - with Neutral -100W - 2 Module (White Mechanism)",
+  "mrp": 9794,
+  "source_page": 224
+ },
+ {
+  "model": "574209",
+  "family": "Arteor IoT",
+  "description": "Connected Gateway + Master Home/Away Wireless Switch - Wired - 2 Module (White Mechanism)",
+  "mrp": 28186,
+  "source_page": 224
+ },
+ {
+  "model": "574205",
+  "family": "Arteor IoT",
+  "description": "1 Gang - Wireless Switch - 2 Module (White Mechanism)",
+  "mrp": 6036,
+  "source_page": 224
+ },
+ {
+  "model": "574244",
+  "family": "Arteor IoT",
+  "description": "2 Gang - Wireless Switch - 2 Module (White Mechanism)",
+  "mrp": 6956,
+  "source_page": 224
+ },
+ {
+  "model": "574207",
+  "family": "Arteor IoT",
+  "description": "Curtain/Roller Blind Wireless Switch - 2 Module (White Mechanism)",
+  "mrp": 6962,
+  "source_page": 224
+ },
+ {
+  "model": "574206",
+  "family": "Arteor IoT",
+  "description": "Home/Away Wireless Master Switch - 2 Module (White Mechanism)",
+  "mrp": 7064,
+  "source_page": 224
+ },
+ {
+  "model": "574208",
+  "family": "Arteor IoT",
+  "description": "Wake Up/Sleep Wireless Scenario Control Switch - 2 Module (White Mechanism)",
+  "mrp": 7064,
+  "source_page": 224
+ },
+ {
+  "model": "574312",
+  "family": "Arteor IoT",
+  "description": "Wireless 4 Scenario Control Switch - 2 Module (White Mechanism)",
+  "mrp": 8822,
+  "source_page": 224
+ },
+ {
+  "model": "574220",
+  "family": "Arteor IoT",
+  "description": "Connected Switch - with Neutral - Wired - 1 Module (Magnesium Mechanism)",
+  "mrp": 13380,
+  "source_page": 224
+ },
+ {
+  "model": "574342",
+  "family": "Arteor IoT",
+  "description": "Connected Switch Dimmer - with Neutral - 150 Watts - 1 Module (Magnesium Mechanism)",
+  "mrp": 15354,
+  "source_page": 224
+ },
+ {
+  "model": "574228",
+  "family": "Arteor IoT",
+  "description": "16A - Connected Socket Module - 1 Module (Magnesium Mechanism)",
+  "mrp": 15386,
+  "rating_a": 16,
+  "source_page": 224
+ },
+ {
+  "model": "574222",
+  "family": "Arteor IoT",
+  "description": "Connected Curtain/Roller Blind Switch - Wired - 1 Module (Magnesium Mechanism)",
+  "mrp": 16258,
+  "source_page": 224
+ },
+ {
+  "model": "574250",
+  "family": "Arteor IoT",
+  "description": "Connected Step Fan Controller - with Neutral -100W - 2 Module (Magnesium Mechanism)",
+  "mrp": 11262,
+  "source_page": 224
+ },
+ {
+  "model": "574227",
+  "family": "Arteor IoT",
+  "description": "Connected Gateway + Master Home/Away Wireless Switch - Wired - 2 Module (Magnesium Mechanism)",
+  "mrp": 32410,
+  "source_page": 224
+ },
+ {
+  "model": "574223",
+  "family": "Arteor IoT",
+  "description": "1 Gang - Wireless Switch - 2 Module (Magnesium Mechanism)",
+  "mrp": 7016,
+  "source_page": 224
+ },
+ {
+  "model": "574246",
+  "family": "Arteor IoT",
+  "description": "2 Gang - Wireless Switch - 2 Module (Magnesium Mechanism)",
+  "mrp": 7994,
+  "source_page": 224
+ },
+ {
+  "model": "574225",
+  "family": "Arteor IoT",
+  "description": "Curtain/Roller Blind Wireless Switch - 2 Module (Magnesium Mechanism)",
+  "mrp": 8006,
+  "source_page": 224
+ },
+ {
+  "model": "574224",
+  "family": "Arteor IoT",
+  "description": "Home/Away Wireless Master Switch - 2 Module (Magnesium Mechanism)",
+  "mrp": 8130,
+  "source_page": 224
+ },
+ {
+  "model": "574226",
+  "family": "Arteor IoT",
+  "description": "Wake Up/Sleep Wireless Scenario Control Switch - 2 Module (Magnesium Mechanism)",
+  "mrp": 8130,
+  "source_page": 224
+ },
+ {
+  "model": "574314",
+  "family": "Arteor IoT",
+  "description": "Wireless 4 Scenario Control Switch - 2 Module (Magnesium Mechanism)",
+  "mrp": 10148,
+  "source_page": 224
+ },
+ {
+  "model": "574229",
+  "family": "Arteor IoT",
+  "description": "Connected Switch - with Neutral - Wired - 1 Module (Champagne Mechanism)",
+  "mrp": 13380,
+  "source_page": 224
+ },
+ {
+  "model": "574343",
+  "family": "Arteor IoT",
+  "description": "Connected Switch Dimmer - with Neutral - 150 Watts - 1 Module (Champagne Mechanism)",
+  "mrp": 15354,
+  "source_page": 224
+ },
+ {
+  "model": "574237",
+  "family": "Arteor IoT",
+  "description": "16A - Connected Socket Module - 1 Module (Champagne Mechanism)",
+  "mrp": 15386,
+  "rating_a": 16,
+  "source_page": 224
+ },
+ {
+  "model": "574231",
+  "family": "Arteor IoT",
+  "description": "Connected Curtain/Roller Blind Switch - Wired - 1 Module (Champagne Mechanism)",
+  "mrp": 16258,
+  "source_page": 224
+ },
+ {
+  "model": "574251",
+  "family": "Arteor IoT",
+  "description": "Connected Step Fan Controller - with Neutral -100W - 2 Module (Champagne Mechanism)",
+  "mrp": 11262,
+  "source_page": 224
+ },
+ {
+  "model": "574236",
+  "family": "Arteor IoT",
+  "description": "Connected Gateway + Master Home/Away Wireless Switch - Wired - 2 Module (Champagne Mechanism)",
+  "mrp": 32410,
+  "source_page": 224
+ },
+ {
+  "model": "574232",
+  "family": "Arteor IoT",
+  "description": "1 Gang - Wireless Switch - 2 Module (Champagne Mechanism)",
+  "mrp": 6948,
+  "source_page": 225
+ },
+ {
+  "model": "574247",
+  "family": "Arteor IoT",
+  "description": "2 Gang - Wireless Switch - 2 Module (Champagne Mechanism)",
+  "mrp": 7994,
+  "source_page": 225
+ },
+ {
+  "model": "574234",
+  "family": "Arteor IoT",
+  "description": "Curtain/Roller Blind Wireless Switch - 2 Module (Champagne Mechanism)",
+  "mrp": 8006,
+  "source_page": 225
+ },
+ {
+  "model": "574233",
+  "family": "Arteor IoT",
+  "description": "Home/Away Wireless Master Switch - 2 Module (Champagne Mechanism)",
+  "mrp": 8130,
+  "source_page": 225
+ },
+ {
+  "model": "574235",
+  "family": "Arteor IoT",
+  "description": "Wake Up/Sleep Wireless Scenario Control Switch - 2 Module (Champagne Mechanism)",
+  "mrp": 8130,
+  "source_page": 225
+ },
+ {
+  "model": "574315",
+  "family": "Arteor IoT",
+  "description": "Wireless 4 Scenario Control Switch - 2 Module (Champagne Mechanism)",
+  "mrp": 10148,
+  "source_page": 225
+ },
+ {
+  "model": "574243",
+  "family": "Arteor IoT",
+  "description": "Micro Module Switch - with Neutral - Black",
+  "mrp": 9732,
+  "source_page": 225
+ },
+ {
+  "model": "067697",
+  "family": "Arteor IoT",
+  "description": "Shutter Micromodule",
+  "mrp": 12624,
+  "source_page": 225
+ },
+ {
+  "model": "067694",
+  "family": "Arteor IoT",
+  "description": "Wireless Switch - On/Off Module for Mechanical Switch - (Auxilary) - Black",
+  "mrp": 11810,
+  "source_page": 225
+ },
+ {
+  "model": "067695",
+  "family": "Arteor IoT",
+  "description": "Portable Remote - Black",
+  "mrp": 15568,
+  "source_page": 225
+ },
+ {
+  "model": "575898",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - White (Overmoulded Frame)",
+  "mrp": 446,
+  "source_page": 225
+ },
+ {
+  "model": "575899",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - White (Overmoulded Frame)",
+  "mrp": 460,
+  "source_page": 225
+ },
+ {
+  "model": "575960",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - White (Overmoulded Frame)",
+  "mrp": 534,
+  "source_page": 225
+ },
+ {
+  "model": "575965",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - White (Overmoulded Frame)",
+  "mrp": 614,
+  "source_page": 225
+ },
+ {
+  "model": "575994",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - White (Overmoulded Frame)",
+  "mrp": 844,
+  "source_page": 225
+ },
+ {
+  "model": "575995",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - White (Overmoulded Frame)",
+  "mrp": 1000,
+  "source_page": 225
+ },
+ {
+  "model": "575996",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - White (Overmoulded Frame)",
+  "mrp": 1460,
+  "source_page": 225
+ },
+ {
+  "model": "575997",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - White (Overmoulded Frame)",
+  "mrp": 1938,
+  "source_page": 225
+ },
+ {
+  "model": "575998",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*8 Module - White (Overmoulded Frame)",
+  "mrp": 2130,
+  "source_page": 225
+ },
+ {
+  "model": "575999",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3*6 Module - White (Overmoulded Frame)",
+  "mrp": 2512,
+  "source_page": 225
+ },
+ {
+  "model": "575701",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Pearl Aluminium (Overmoulded Frame)",
+  "mrp": 540,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212 (Arteor cover plates), same price"
+ },
+ {
+  "model": "575711",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Pearl Aluminium (Overmoulded Frame)",
+  "mrp": 572,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575721",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Pearl Aluminium (Overmoulded Frame)",
+  "mrp": 608,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575731",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Pearl Aluminium (Overmoulded Frame)",
+  "mrp": 690,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575741",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Pearl Aluminium (Overmoulded Frame)",
+  "mrp": 1172,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575751",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Pearl Aluminium (Overmoulded Frame)",
+  "mrp": 1302,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575761",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Pearl Aluminium (Overmoulded Frame)",
+  "mrp": 1652,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575771",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Pearl Aluminium (Overmoulded Frame)",
+  "mrp": 2146,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575781",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*8 Module - Pearl Aluminium (Overmoulded Frame)",
+  "mrp": 2438,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575791",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3*6 Module - Pearl Aluminium (Overmoulded Frame)",
+  "mrp": 2852,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575702",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Graphite (Overmoulded Frame)",
+  "mrp": 540,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575712",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Graphite (Overmoulded Frame)",
+  "mrp": 572,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575722",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Graphite (Overmoulded Frame)",
+  "mrp": 608,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575732",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Graphite (Overmoulded Frame)",
+  "mrp": 690,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575742",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Graphite (Overmoulded Frame)",
+  "mrp": 1172,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575752",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Graphite (Overmoulded Frame)",
+  "mrp": 1302,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575762",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Graphite (Overmoulded Frame)",
+  "mrp": 1652,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575772",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Graphite (Overmoulded Frame)",
+  "mrp": 2146,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575782",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*8 Module - Graphite (Overmoulded Frame)",
+  "mrp": 2438,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575792",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3*6 Module - Graphite (Overmoulded Frame)",
+  "mrp": 2852,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575811",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Magnesium (Overmoulded Frame)",
+  "mrp": 540,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575812",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Magnesium (Overmoulded Frame)",
+  "mrp": 572,
+  "source_page": 225,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575813",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Magnesium (Overmoulded Frame)",
+  "mrp": 608,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575814",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Magnesium (Overmoulded Frame)",
+  "mrp": 690,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575815",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Magnesium (Overmoulded Frame)",
+  "mrp": 1172,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575816",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Magnesium (Overmoulded Frame)",
+  "mrp": 1302,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575817",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Magnesium (Overmoulded Frame)",
+  "mrp": 1652,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575818",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Magnesium (Overmoulded Frame)",
+  "mrp": 2146,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575819",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*8 Module - Magnesium (Overmoulded Frame)",
+  "mrp": 2438,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575820",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3*6 Module - Magnesium (Overmoulded Frame)",
+  "mrp": 2852,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575822",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Champagne (Overmoulded Frame)",
+  "mrp": 540,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575823",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Champagne (Overmoulded Frame)",
+  "mrp": 572,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575824",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Champagne (Overmoulded Frame)",
+  "mrp": 608,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575825",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Champagne (Overmoulded Frame)",
+  "mrp": 690,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575826",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Champagne (Overmoulded Frame)",
+  "mrp": 1172,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575827",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Champagne (Overmoulded Frame)",
+  "mrp": 1302,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575828",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Champagne (Overmoulded Frame)",
+  "mrp": 1652,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575829",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Champagne (Overmoulded Frame)",
+  "mrp": 2146,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575830",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*8 Module - Champagne (Overmoulded Frame)",
+  "mrp": 2438,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575831",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3*6 Module - Champagne (Overmoulded Frame)",
+  "mrp": 2852,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p212, same price"
+ },
+ {
+  "model": "575833",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Dark Bronze (Overmoulded Frame)",
+  "mrp": 540,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575834",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Dark Bronze (Overmoulded Frame)",
+  "mrp": 572,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575835",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Dark Bronze (Overmoulded Frame)",
+  "mrp": 608,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575836",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Dark Bronze (Overmoulded Frame)",
+  "mrp": 690,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575837",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Dark Bronze (Overmoulded Frame)",
+  "mrp": 1172,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575838",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Dark Bronze (Overmoulded Frame)",
+  "mrp": 1302,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575839",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Dark Bronze (Overmoulded Frame)",
+  "mrp": 1652,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575840",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Dark Bronze (Overmoulded Frame)",
+  "mrp": 2146,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575841",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*8 Module - Dark Bronze (Overmoulded Frame)",
+  "mrp": 2438,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575842",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3*6 Module - Dark Bronze (Overmoulded Frame)",
+  "mrp": 2852,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575703",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Mirror Black (Overmoulded Frame)",
+  "mrp": 2756,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575713",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Mirror Black (Overmoulded Frame)",
+  "mrp": 2948,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575723",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Mirror Black (Overmoulded Frame)",
+  "mrp": 3158,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575733",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Mirror Black (Overmoulded Frame)",
+  "mrp": 3354,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575743",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Mirror Black (Overmoulded Frame)",
+  "mrp": 6106,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575753",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Mirror Black (Overmoulded Frame)",
+  "mrp": 6726,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575763",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Mirror Black (Overmoulded Frame)",
+  "mrp": 8524,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575773",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Mirror Black (Overmoulded Frame)",
+  "mrp": 10486,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575704",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Mirror White (Overmoulded Frame)",
+  "mrp": 2756,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575714",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Mirror White (Overmoulded Frame)",
+  "mrp": 2948,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575724",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Mirror White (Overmoulded Frame)",
+  "mrp": 3158,
+  "source_page": 226,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575734",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Mirror White (Overmoulded Frame)",
+  "mrp": 3354,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575744",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Mirror White (Overmoulded Frame)",
+  "mrp": 6106,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575754",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Mirror White (Overmoulded Frame)",
+  "mrp": 6726,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575764",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Mirror White (Overmoulded Frame)",
+  "mrp": 8680,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575774",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Mirror White (Overmoulded Frame)",
+  "mrp": 10486,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575844",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Green Apple (Mirror, Overmoulded Frame)",
+  "mrp": 2756,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575845",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Green Apple (Mirror, Overmoulded Frame)",
+  "mrp": 2948,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575846",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Green Apple (Mirror, Overmoulded Frame)",
+  "mrp": 3158,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575847",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Green Apple (Mirror, Overmoulded Frame)",
+  "mrp": 3354,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575848",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Green Apple (Mirror, Overmoulded Frame)",
+  "mrp": 6106,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575849",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Green Apple (Mirror, Overmoulded Frame)",
+  "mrp": 6726,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575850",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Green Apple (Mirror, Overmoulded Frame)",
+  "mrp": 8678,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575851",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Green Apple (Mirror, Overmoulded Frame)",
+  "mrp": 10486,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "576291",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Graphic Casual (Overmoulded Frame)",
+  "mrp": 3346,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "576311",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Graphic Casual (Overmoulded Frame)",
+  "mrp": 3600,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "576331",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Graphic Casual (Overmoulded Frame)",
+  "mrp": 3868,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "576351",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Graphic Casual (Overmoulded Frame)",
+  "mrp": 4128,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "576381",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Graphic Casual (Overmoulded Frame)",
+  "mrp": 7474,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "576401",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Graphic Casual (Overmoulded Frame)",
+  "mrp": 8244,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575889",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Graphic Casual (Overmoulded Frame)",
+  "mrp": 10380,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575890",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Graphic Casual (Overmoulded Frame)",
+  "mrp": 12850,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575853",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Silver Baroque (Overmoulded Frame)",
+  "mrp": 3346,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575854",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Silver Baroque (Overmoulded Frame)",
+  "mrp": 3600,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575855",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Silver Baroque (Overmoulded Frame)",
+  "mrp": 3868,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575856",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Silver Baroque (Overmoulded Frame)",
+  "mrp": 4128,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575857",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Silver Baroque (Overmoulded Frame)",
+  "mrp": 7474,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p213, same price"
+ },
+ {
+  "model": "575858",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Silver Baroque (Overmoulded Frame)",
+  "mrp": 8244,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575859",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Silver Baroque (Overmoulded Frame)",
+  "mrp": 10380,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575860",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Silver Baroque (Overmoulded Frame)",
+  "mrp": 12850,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575862",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Dark Baroque (Overmoulded Frame)",
+  "mrp": 3346,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575863",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Dark Baroque (Overmoulded Frame)",
+  "mrp": 3600,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575864",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Dark Baroque (Overmoulded Frame)",
+  "mrp": 3868,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575865",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Dark Baroque (Overmoulded Frame)",
+  "mrp": 4128,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575866",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Dark Baroque (Overmoulded Frame)",
+  "mrp": 7474,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575867",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Dark Baroque (Overmoulded Frame)",
+  "mrp": 8244,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575868",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Dark Baroque (Overmoulded Frame)",
+  "mrp": 10378,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575869",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Dark Baroque (Overmoulded Frame)",
+  "mrp": 12850,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "576290",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Gold Brass (Metal Finish, Overmoulded Frame)",
+  "mrp": 4492,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "576310",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Gold Brass (Metal Finish, Overmoulded Frame)",
+  "mrp": 4808,
+  "source_page": 227,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "576330",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Gold Brass (Metal Finish, Overmoulded Frame)",
+  "mrp": 5172,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "576350",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Gold Brass (Metal Finish, Overmoulded Frame)",
+  "mrp": 5486,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "576380",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Gold Brass (Metal Finish, Overmoulded Frame)",
+  "mrp": 9986,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "576400",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Gold Brass (Metal Finish, Overmoulded Frame)",
+  "mrp": 10976,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575706",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Stainless Steel (Overmoulded Frame)",
+  "mrp": 4492,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575716",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Stainless Steel (Overmoulded Frame)",
+  "mrp": 4808,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575726",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Stainless Steel (Overmoulded Frame)",
+  "mrp": 5172,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575736",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Stainless Steel (Overmoulded Frame)",
+  "mrp": 5486,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575746",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Stainless Steel (Overmoulded Frame)",
+  "mrp": 9986,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575766",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Stainless Steel (Overmoulded Frame)",
+  "mrp": 13878,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575756",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Stainless Steel (Overmoulded Frame)",
+  "mrp": 10976,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575776",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Stainless Steel (Overmoulded Frame)",
+  "mrp": 17104,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575880",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Grey Oak (Wood, Overmoulded Frame)",
+  "mrp": 2632,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575881",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Grey Oak (Wood, Overmoulded Frame)",
+  "mrp": 2792,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575882",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Grey Oak (Wood, Overmoulded Frame)",
+  "mrp": 3446,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575883",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Grey Oak (Wood, Overmoulded Frame)",
+  "mrp": 3820,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575884",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Grey Oak (Wood, Overmoulded Frame)",
+  "mrp": 5672,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575885",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Grey Oak (Wood, Overmoulded Frame)",
+  "mrp": 6822,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575886",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Grey Oak (Wood, Overmoulded Frame)",
+  "mrp": 8102,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575887",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Grey Oak (Wood, Overmoulded Frame)",
+  "mrp": 10856,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575871",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 1 Module - Cube Plate (Signature, Overmoulded Frame)",
+  "mrp": 8610,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575872",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2 Module - Cube Plate (Signature, Overmoulded Frame)",
+  "mrp": 8764,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575873",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 3 Module - Cube Plate (Signature, Overmoulded Frame)",
+  "mrp": 10024,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575874",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 4 Module - Cube Plate (Signature, Overmoulded Frame)",
+  "mrp": 10358,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575875",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 6 Module - Cube Plate (Signature, Overmoulded Frame)",
+  "mrp": 13492,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575876",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 8 Module - Cube Plate (Signature, Overmoulded Frame)",
+  "mrp": 14158,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575877",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*4 Module - Cube Plate (Signature, Overmoulded Frame)",
+  "mrp": 21154,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575878",
+  "family": "Arteor IoT",
+  "description": "Cover Plate + Support Frame - 2*6 Module - Cube Plate (Signature, Overmoulded Frame)",
+  "mrp": 23434,
+  "source_page": 228,
+  "notes": "same Cat.No also printed p214, same price"
+ },
+ {
+  "model": "575710PL",
+  "family": "Arteor IoT",
+  "description": "Cover Plate without Frame for Wireless Switch-2 Module-White",
+  "mrp": 218,
+  "source_page": 228
+ },
+ {
+  "model": "575711PL",
+  "family": "Arteor IoT",
+  "description": "Cover Plate without Frame for Wireless Switch-2 Module-Pearl Aluminium",
+  "mrp": 440,
+  "source_page": 228
+ },
+ {
+  "model": "575712PL",
+  "family": "Arteor IoT",
+  "description": "Cover Plate without Frame for Wireless Switch-2 Module-Graphite",
+  "mrp": 348,
+  "source_page": 229
+ },
+ {
+  "model": "575812PL",
+  "family": "Arteor IoT",
+  "description": "Cover Plate without Frame for Wireless Switch-2 Module-Magnesium",
+  "mrp": 440,
+  "source_page": 229
+ },
+ {
+  "model": "575823PL",
+  "family": "Arteor IoT",
+  "description": "Cover Plate without Frame for Wireless Switch-2 Module-Champagne",
+  "mrp": 440,
+  "source_page": 229
+ },
+ {
+  "model": "575834PL",
+  "family": "Arteor IoT",
+  "description": "Cover Plate without Frame for Wireless Switch-2 Module-Dark Bronze",
+  "mrp": 440,
+  "source_page": 229
+ },
+ {
+  "model": "064871",
+  "family": "Arteor IoT",
+  "description": "Pack of 3*4 Extra Removable Stickers for Fixing A Wireless Control",
+  "mrp": 806,
+  "source_page": 229
+ },
+ {
+  "model": "679200",
+  "family": "Myrius",
+  "description": "6A - Switch - 1 Way - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 160,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679201",
+  "family": "Myrius",
+  "description": "6A - Switch - 2 Way - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 292,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679202",
+  "family": "Myrius",
+  "description": "6A - Switch - 1 Way - with Indicator - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 270,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679203",
+  "family": "Myrius",
+  "description": "6A - Switch - 1 Way - with 'Light' Marking - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 230,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679204",
+  "family": "Myrius",
+  "description": "6A - Switch - 1 Way - with 'Fan' Marking - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 230,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679300",
+  "family": "Myrius",
+  "description": "10A - Switch - 1 Way - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 170,
+  "rating_a": 10,
+  "source_page": 234
+ },
+ {
+  "model": "679301",
+  "family": "Myrius",
+  "description": "10A - Switch - 2 Way - 2 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 298,
+  "rating_a": 10,
+  "source_page": 234,
+  "notes": "printed as 2 Way - 2 Module in 10A section; verify module count vs 6792 06"
+ },
+ {
+  "model": "679302",
+  "family": "Myrius",
+  "description": "10A - Switch - 1 Way - with Indicator - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 278,
+  "rating_a": 10,
+  "source_page": 234
+ },
+ {
+  "model": "679205",
+  "family": "Myrius",
+  "description": "10A - Switch - 1 Way - 2 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 344,
+  "rating_a": 10,
+  "source_page": 234
+ },
+ {
+  "model": "679206",
+  "family": "Myrius",
+  "description": "10A - Switch - 2 Way - 2 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 408,
+  "rating_a": 10,
+  "source_page": 234
+ },
+ {
+  "model": "679207",
+  "family": "Myrius",
+  "description": "10A - Intermediate Switch - 230V AC - 2 Module (Classic White Mechanism)",
+  "mrp": 2220,
+  "rating_a": 10,
+  "source_page": 234
+ },
+ {
+  "model": "679208",
+  "family": "Myrius",
+  "description": "10A - Switch - 1 Way - with Indicator - 2 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 426,
+  "rating_a": 10,
+  "source_page": 234
+ },
+ {
+  "model": "679209",
+  "family": "Myrius",
+  "description": "16A - Switch - 1 Way - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 388,
+  "rating_a": 16,
+  "source_page": 234
+ },
+ {
+  "model": "679210",
+  "family": "Myrius",
+  "description": "16A - Switch - 2 Way - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 440,
+  "rating_a": 16,
+  "source_page": 234
+ },
+ {
+  "model": "679211",
+  "family": "Myrius",
+  "description": "16A - Switch - 1 Way - with Indicator - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 468,
+  "rating_a": 16,
+  "source_page": 234
+ },
+ {
+  "model": "679212",
+  "family": "Myrius",
+  "description": "20A - Switch - 1 Way - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 512,
+  "rating_a": 20,
+  "source_page": 234
+ },
+ {
+  "model": "679213",
+  "family": "Myrius",
+  "description": "20A - Switch - DP - 1 Way - 2 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 784,
+  "rating_a": 20,
+  "source_page": 234
+ },
+ {
+  "model": "679214",
+  "family": "Myrius",
+  "description": "20A - Switch - DP - 1 Way - with Indicator - 2 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 838,
+  "rating_a": 20,
+  "source_page": 234
+ },
+ {
+  "model": "679215",
+  "family": "Myrius",
+  "description": "20A - Switch - 2 Way - 2 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 864,
+  "rating_a": 20,
+  "source_page": 234
+ },
+ {
+  "model": "679216",
+  "family": "Myrius",
+  "description": "25A - Switch - SP - 1 Way - with Indicator - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 576,
+  "rating_a": 25,
+  "source_page": 234
+ },
+ {
+  "model": "679217",
+  "family": "Myrius",
+  "description": "32A - Switch - DP - with Indicator - 2 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 1284,
+  "rating_a": 32,
+  "source_page": 234
+ },
+ {
+  "model": "679218",
+  "family": "Myrius",
+  "description": "6A - Push Button - SP - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 324,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679219",
+  "family": "Myrius",
+  "description": "6A - Push Button - SP - 1 Way - with Indicator - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 426,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679220",
+  "family": "Myrius",
+  "description": "6A - Bell Push - 1 Way - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 326,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679221",
+  "family": "Myrius",
+  "description": "6A - Bell Push - 1 Way - with Indicator - 1 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 426,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679222",
+  "family": "Myrius",
+  "description": "6A - Bell Push - 1 Way - 2 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 494,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679223",
+  "family": "Myrius",
+  "description": "6A - Bell Push - 1 Way - with Indicator - 2 Module - 230V AC (Classic White Mechanism)",
+  "mrp": 576,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679224",
+  "family": "Myrius",
+  "description": "Lamp for Switches - 230V AC (Classic White Mechanism)",
+  "mrp": 80,
+  "source_page": 234
+ },
+ {
+  "model": "679235",
+  "family": "Myrius",
+  "description": "6A - Socket - with Shutter - 3 Pin - ISI - 2 Module (Classic White Mechanism)",
+  "mrp": 278,
+  "rating_a": 6,
+  "source_page": 234
+ },
+ {
+  "model": "679230",
+  "family": "Myrius",
+  "description": "6/16A - Socket - with Shutter - ISI - 2 Module (Classic White Mechanism)",
+  "mrp": 592,
+  "rating_a": 16,
+  "source_page": 234
+ },
+ {
+  "model": "679229",
+  "family": "Myrius",
+  "description": "6/16A - Socket - with Shutter - ISI - 3 Module (Classic White Mechanism)",
+  "mrp": 708,
+  "rating_a": 16,
+  "source_page": 234
+ },
+ {
+  "model": "679226",
+  "family": "Myrius",
+  "description": "16A - Switch Socket - with Shutter - 3 Pin - 3 Module (Classic White Mechanism)",
+  "mrp": 1538,
+  "rating_a": 16,
+  "source_page": 234
+ },
+ {
+  "model": "679236",
+  "family": "Myrius",
+  "description": "Rotary Dimmer - 400 Watts - 1 Module (Classic White Mechanism)",
+  "mrp": 1504,
+  "source_page": 234
+ },
+ {
+  "model": "679237",
+  "family": "Myrius",
+  "description": "Rotary Light Dimmer - 500 Watts - 2 Module (Classic White Mechanism)",
+  "mrp": 2270,
+  "source_page": 234
+ },
+ {
+  "model": "679239",
+  "family": "Myrius",
+  "description": "Fan Regulator - 100 Watts - ISI - 1 Module (Classic White Mechanism)",
+  "mrp": 1168,
+  "source_page": 234
+ },
+ {
+  "model": "679240",
+  "family": "Myrius",
+  "description": "Fan Regulator - 100 Watts - 360 deg - ISI - 2 Module (Classic White Mechanism)",
+  "mrp": 1340,
+  "source_page": 234
+ },
+ {
+  "model": "679241",
+  "family": "Myrius",
+  "description": "Fan Regulator - 120 Watts - 360 deg - ISI - 2 Module (Classic White Mechanism)",
+  "mrp": 1446,
+  "source_page": 234
+ },
+ {
+  "model": "679242",
+  "family": "Myrius",
+  "description": "Fan Regulator - 70 Watts - ISI - 2 Module (Classic White Mechanism)",
+  "mrp": 1402,
+  "source_page": 234
+ },
+ {
+  "model": "679231",
+  "family": "Myrius",
+  "description": "Fan Regulator - 8 Step - 100 Watts ISI - 2 Module (Classic White Mechanism)",
+  "mrp": 1224,
+  "source_page": 234
+ },
+ {
+  "model": "679296",
+  "family": "Myrius",
+  "description": "Fan Regulator - BLDC - 2 Module (Classic White Mechanism)",
+  "mrp": 1426,
+  "source_page": 234
+ },
+ {
+  "model": "679243",
+  "family": "Myrius",
+  "description": "Emergency Removable LED Lamp - 2 Module (Classic White Mechanism)",
+  "mrp": 3742,
+  "source_page": 235
+ },
+ {
+  "model": "679248",
+  "family": "Myrius",
+  "description": "Skirting Light - with Warm White LED - 3 Module (Classic White Mechanism)",
+  "mrp": 1132,
+  "source_page": 235
+ },
+ {
+  "model": "679297",
+  "family": "Myrius",
+  "description": "Indicator Unit - with Transparent LED - 1 Module (Classic White Mechanism)",
+  "mrp": 626,
+  "source_page": 235,
+  "notes": "marked NEW in list"
+ },
+ {
+  "model": "679249",
+  "family": "Myrius",
+  "description": "Bell Call Indicator - 1 Module (Classic White Mechanism)",
+  "mrp": 1492,
+  "source_page": 235
+ },
+ {
+  "model": "679250",
+  "family": "Myrius",
+  "description": "Buzzer - 230V - 1 Module (Classic White Mechanism)",
+  "mrp": 1378,
+  "source_page": 235
+ },
+ {
+  "model": "679251",
+  "family": "Myrius",
+  "description": "Infrared Sensor Switch - 400 Watts - 2 Module (Classic White Mechanism)",
+  "mrp": 2632,
+  "source_page": 235
+ },
+ {
+  "model": "679252",
+  "family": "Myrius",
+  "description": "Remote Control Unit - for Light & Fan - 4 Module (Classic White Mechanism)",
+  "mrp": 8988,
+  "source_page": 235
+ },
+ {
+  "model": "679303",
+  "family": "Myrius",
+  "description": "Remote Control Hand Unit",
+  "mrp": 794,
+  "source_page": 235
+ },
+ {
+  "model": "679253",
+  "family": "Myrius",
+  "description": "16A - Key Card Switch - 2 Module (Classic White Mechanism)",
+  "mrp": 5390,
+  "rating_a": 16,
+  "source_page": 235
+ },
+ {
+  "model": "679255",
+  "family": "Myrius",
+  "description": "Key Fob for Key Card Switch",
+  "mrp": 234,
+  "source_page": 235
+ },
+ {
+  "model": "679256",
+  "family": "Myrius",
+  "description": "External DND & MMR Control Unit - with Bell Push - 2 Module (Classic White Mechanism)",
+  "mrp": 2298,
+  "source_page": 235
+ },
+ {
+  "model": "679257",
+  "family": "Myrius",
+  "description": "Internal DND & MMR Control Unit - 2 Module (Classic White Mechanism)",
+  "mrp": 1534,
+  "source_page": 235
+ },
+ {
+  "model": "679258",
+  "family": "Myrius",
+  "description": "Shaver Socket - 110/230V AC - Monoblock with Plate - 2 Module (Classic White Mechanism)",
+  "mrp": 4012,
+  "source_page": 235
+ },
+ {
+  "model": "679259",
+  "family": "Myrius",
+  "description": "Shaver Socket - 110/230V AC - Monoblock with Plate - 4 Module (Classic White Mechanism)",
+  "mrp": 6552,
+  "source_page": 235
+ },
+ {
+  "model": "679260",
+  "family": "Myrius",
+  "description": "TV Co-axial Socket - 1 Module (Classic White Mechanism)",
+  "mrp": 302,
+  "source_page": 235
+ },
+ {
+  "model": "679262",
+  "family": "Myrius",
+  "description": "Telephone Socket - RJ11 - 1 Module (Classic White Mechanism)",
+  "mrp": 298,
+  "source_page": 235
+ },
+ {
+  "model": "679263",
+  "family": "Myrius",
+  "description": "Telephone Socket - Double RJ11 - 1 Module (Classic White Mechanism)",
+  "mrp": 460,
+  "source_page": 235
+ },
+ {
+  "model": "679264",
+  "family": "Myrius",
+  "description": "Information Socket - RJ45 - Cat 5E - UTP - Tooless with Shutter - 1 Module (Classic White Mechanism)",
+  "mrp": 609,
+  "source_page": 235
+ },
+ {
+  "model": "679265",
+  "family": "Myrius",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - Tooless with Shutter - 1 Module (Classic White Mechanism)",
+  "mrp": 907,
+  "source_page": 235
+ },
+ {
+  "model": "679266",
+  "family": "Myrius",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - Tooless with Shutter - 2 Module (Classic White Mechanism)",
+  "mrp": 925,
+  "source_page": 235
+ },
+ {
+  "model": "679713",
+  "family": "Myrius",
+  "description": "Information Socket - RJ45 - Cat 6A - STP - 1 Module (Classic White Mechanism)",
+  "mrp": 1065,
+  "source_page": 235
+ },
+ {
+  "model": "679267",
+  "family": "Myrius",
+  "description": "Preterminated Audio/Video Connector - 1 Module (Classic White Mechanism)",
+  "mrp": 2399,
+  "source_page": 235
+ },
+ {
+  "model": "679268",
+  "family": "Myrius",
+  "description": "Preterminated Projector Connector - 1 Module (Classic White Mechanism)",
+  "mrp": 2939,
+  "source_page": 235
+ },
+ {
+  "model": "679269",
+  "family": "Myrius",
+  "description": "Preterminated HDMI Socket - 1 Module (Classic White Mechanism)",
+  "mrp": 2939,
+  "source_page": 235
+ },
+ {
+  "model": "679270",
+  "family": "Myrius",
+  "description": "Volume Controller - 2 Module (Classic White Mechanism)",
+  "mrp": 1795,
+  "source_page": 235
+ },
+ {
+  "model": "679271",
+  "family": "Myrius",
+  "description": "16A - Motor Starter - 2 Module (Classic White Mechanism)",
+  "mrp": 952,
+  "rating_a": 16,
+  "source_page": 235
+ },
+ {
+  "model": "679272",
+  "family": "Myrius",
+  "description": "25A - Motor Starter - 2 Module (Classic White Mechanism)",
+  "mrp": 972,
+  "rating_a": 25,
+  "source_page": 235
+ },
+ {
+  "model": "679288",
+  "family": "Myrius",
+  "description": "USB Charger - 1500mA - Type A - 1 Module (Classic White Mechanism)",
+  "mrp": 2056,
+  "source_page": 235
+ },
+ {
+  "model": "679289",
+  "family": "Myrius",
+  "description": "USB Charger - 3000mA - Type A + C - 2 Module (Classic White Mechanism)",
+  "mrp": 3180,
+  "source_page": 235
+ },
+ {
+  "model": "679751",
+  "family": "Myrius",
+  "description": "USB Charger - 3000mA/15 Watts - Type A - 1 Module (Classic White Mechanism)",
+  "mrp": 2376,
+  "source_page": 235
+ },
+ {
+  "model": "679752",
+  "family": "Myrius",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + A - 1 Module (Classic White Mechanism)",
+  "mrp": 2676,
+  "source_page": 235
+ },
+ {
+  "model": "679753",
+  "family": "Myrius",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + C - 1 Module (Classic White Mechanism)",
+  "mrp": 3408,
+  "source_page": 235
+ },
+ {
+  "model": "679754",
+  "family": "Myrius",
+  "description": "USB Charger - 3000mA/15 Watts - Type C + C - 1 Module (Classic White Mechanism)",
+  "mrp": 3722,
+  "source_page": 235
+ },
+ {
+  "model": "679755",
+  "family": "Myrius",
+  "description": "USB Charger - Power Delivery - 20 Watts - Type C - 1 Module (Classic White Mechanism)",
+  "mrp": 4534,
+  "source_page": 235
+ },
+ {
+  "model": "679273",
+  "family": "Myrius",
+  "description": "USB Charger - Power Delivery - 30 Watts - Type C + C - 2 Module (Classic White Mechanism)",
+  "mrp": 6878,
+  "source_page": 235
+ },
+ {
+  "model": "679757",
+  "family": "Myrius",
+  "description": "USB Charger - Power Delivery - 45 Watts - Type C - 2 Module (Classic White Mechanism)",
+  "mrp": 8966,
+  "source_page": 235
+ },
+ {
+  "model": "679759",
+  "family": "Myrius",
+  "description": "USB Charger - Power Delivery - 65 Watts - Type C + C - 3 Module (Classic White Mechanism)",
+  "mrp": 11058,
+  "source_page": 235,
+  "notes": "marked NEW in list"
+ },
+ {
+  "model": "679298",
+  "family": "Myrius",
+  "description": "Ceiling Loudspeaker - 8 Ohms - 100mm (Classic White Mechanism)",
+  "mrp": 3759,
+  "source_page": 235
+ },
+ {
+  "model": "679299",
+  "family": "Myrius",
+  "description": "Bluetooth Sound Diffusion - 2 Module (Classic White Mechanism)",
+  "mrp": 7697,
+  "source_page": 235
+ },
+ {
+  "model": "679304",
+  "family": "Myrius",
+  "description": "Rotary LED Light Dimmer - 50 Watts - 1 Module (Classic White Mechanism)",
+  "mrp": 3110,
+  "source_page": 235
+ },
+ {
+  "model": "679308",
+  "family": "Myrius",
+  "description": "Touch Switch - 2 Switch - 1 Way - 1000 Watts - 2 Module - Silver (Classic White Mechanism)",
+  "mrp": 4350,
+  "source_page": 236
+ },
+ {
+  "model": "679309",
+  "family": "Myrius",
+  "description": "Touch Switch - 1 Way - 1440 Watts - 2 Module - Silver (Classic White Mechanism)",
+  "mrp": 4350,
+  "source_page": 236
+ },
+ {
+  "model": "679310",
+  "family": "Myrius",
+  "description": "Touch Switch - 2 Way - 1000 Watts - 2 Module - Silver (Classic White Mechanism)",
+  "mrp": 5030,
+  "source_page": 236
+ },
+ {
+  "model": "679313",
+  "family": "Myrius",
+  "description": "Touch Switch - 1 Way - 3000 Watts - 2 Module - Silver (Classic White Mechanism)",
+  "mrp": 5030,
+  "source_page": 236
+ },
+ {
+  "model": "679306",
+  "family": "Myrius",
+  "description": "Touch Switch - Bell Push - 1440 Watts - 2 Module - Silver (Classic White Mechanism)",
+  "mrp": 4350,
+  "source_page": 236
+ },
+ {
+  "model": "679307",
+  "family": "Myrius",
+  "description": "Touch Switch - Curtain Controller - 2 Module - Silver (Classic White Mechanism)",
+  "mrp": 5030,
+  "source_page": 236
+ },
+ {
+  "model": "679305",
+  "family": "Myrius",
+  "description": "Touch Fan Regulator - 100 Watts - 2 Module - Silver (Classic White Mechanism)",
+  "mrp": 5030,
+  "source_page": 236
+ },
+ {
+  "model": "679315",
+  "family": "Myrius",
+  "description": "Universal LED Touch Scroll Dimmer - 300 Watts - 2 Module - Silver (Classic White Mechanism)",
+  "mrp": 4976,
+  "source_page": 236
+ },
+ {
+  "model": "679316",
+  "family": "Myrius",
+  "description": "Reading Light LED - 2 Module (Classic White Mechanism)",
+  "mrp": 3110,
+  "source_page": 236
+ },
+ {
+  "model": "679275",
+  "family": "Myrius",
+  "description": "Cable Outlet - 8mm - 1 Module (Classic White Mechanism)",
+  "mrp": 336,
+  "source_page": 236
+ },
+ {
+  "model": "679276",
+  "family": "Myrius",
+  "description": "Blanking Plate - 1 Module (Classic White Mechanism)",
+  "mrp": 62,
+  "source_page": 236
+ },
+ {
+  "model": "679277",
+  "family": "Myrius",
+  "description": "Blanking Plate - 2 Module (Classic White Mechanism)",
+  "mrp": 72,
+  "source_page": 236
+ },
+ {
+  "model": "679400",
+  "family": "Myrius",
+  "description": "6A - Switch - 1 Way - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 198,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679401",
+  "family": "Myrius",
+  "description": "6A - Switch - 2 Way - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 324,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679402",
+  "family": "Myrius",
+  "description": "6A - Switch - 1 Way - with Indicator - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 352,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679403",
+  "family": "Myrius",
+  "description": "6A - Switch - 1 Way - with 'Light' Marking - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 274,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679404",
+  "family": "Myrius",
+  "description": "6A - Switch - 1 Way - with 'Fan' Marking - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 274,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679405",
+  "family": "Myrius",
+  "description": "10A - Switch - 1 Way - 2 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 412,
+  "rating_a": 10,
+  "source_page": 236
+ },
+ {
+  "model": "679406",
+  "family": "Myrius",
+  "description": "10A - Switch - 2 Way - 2 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 440,
+  "rating_a": 10,
+  "source_page": 236
+ },
+ {
+  "model": "679407",
+  "family": "Myrius",
+  "description": "10A - Intermediate Switch - 230V AC - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 2558,
+  "rating_a": 10,
+  "source_page": 236
+ },
+ {
+  "model": "679408",
+  "family": "Myrius",
+  "description": "10A - Switch - 1 Way - with Indicator - 2 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 474,
+  "rating_a": 10,
+  "source_page": 236
+ },
+ {
+  "model": "679409",
+  "family": "Myrius",
+  "description": "16A - Switch - 1 Way - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 432,
+  "rating_a": 16,
+  "source_page": 236
+ },
+ {
+  "model": "679410",
+  "family": "Myrius",
+  "description": "16A - Switch - 2 Way - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 526,
+  "rating_a": 16,
+  "source_page": 236
+ },
+ {
+  "model": "679411",
+  "family": "Myrius",
+  "description": "16A - Switch - 1 Way - with Indicator - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 544,
+  "rating_a": 16,
+  "source_page": 236
+ },
+ {
+  "model": "679412",
+  "family": "Myrius",
+  "description": "20A - Switch - 1 Way - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 582,
+  "rating_a": 20,
+  "source_page": 236
+ },
+ {
+  "model": "679413",
+  "family": "Myrius",
+  "description": "20A - Switch - DP - 1 Way - 2 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 908,
+  "rating_a": 20,
+  "source_page": 236
+ },
+ {
+  "model": "679414",
+  "family": "Myrius",
+  "description": "20A - Switch - DP - 1 Way - with Indicator - 2 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 964,
+  "rating_a": 20,
+  "source_page": 236
+ },
+ {
+  "model": "679415",
+  "family": "Myrius",
+  "description": "20A - Switch - 2 Way - 2 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 992,
+  "rating_a": 20,
+  "source_page": 236
+ },
+ {
+  "model": "679416",
+  "family": "Myrius",
+  "description": "25A - Switch - SP - 1 Way - with Indicator - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 664,
+  "rating_a": 25,
+  "source_page": 236
+ },
+ {
+  "model": "679417",
+  "family": "Myrius",
+  "description": "32A - Switch - DP - with Indicator - 2 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 1480,
+  "rating_a": 32,
+  "source_page": 236
+ },
+ {
+  "model": "679418",
+  "family": "Myrius",
+  "description": "6A - Push Button - SP - 1 Way - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 386,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679419",
+  "family": "Myrius",
+  "description": "6A - Push Button - 1 Way - with Indicator - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 482,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679420",
+  "family": "Myrius",
+  "description": "6A - Bell Push - 1 Way - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 360,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679421",
+  "family": "Myrius",
+  "description": "6A - Bell Push - 1 Way - with Indicator - 1 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 482,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679422",
+  "family": "Myrius",
+  "description": "6A - Bell Push - 1 Way - 2 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 556,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679423",
+  "family": "Myrius",
+  "description": "6A - Bell Push - 1 Way - with Indicator - 2 Module - 230V AC (Charcoal Grey Mechanism)",
+  "mrp": 664,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679435",
+  "family": "Myrius",
+  "description": "6A - Socket - with Shutter - 3 Pin - ISI - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 318,
+  "rating_a": 6,
+  "source_page": 236
+ },
+ {
+  "model": "679430",
+  "family": "Myrius",
+  "description": "6/16A - Socket - with Shutter - ISI - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 696,
+  "rating_a": 16,
+  "source_page": 236
+ },
+ {
+  "model": "679429",
+  "family": "Myrius",
+  "description": "6/16A - Socket - with Shutter - ISI - 3 Module (Charcoal Grey Mechanism)",
+  "mrp": 822,
+  "rating_a": 16,
+  "source_page": 236
+ },
+ {
+  "model": "679426",
+  "family": "Myrius",
+  "description": "16A - Switched Socket - with Shutter - 3 Pin - 3 Module (Charcoal Grey Mechanism)",
+  "mrp": 1752,
+  "rating_a": 16,
+  "source_page": 236
+ },
+ {
+  "model": "679436",
+  "family": "Myrius",
+  "description": "Rotary Dimmer - 400 Watts - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 1720,
+  "source_page": 237
+ },
+ {
+  "model": "679437",
+  "family": "Myrius",
+  "description": "Rotary Light Dimmer - 500 Watts - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 2612,
+  "source_page": 237
+ },
+ {
+  "model": "679439",
+  "family": "Myrius",
+  "description": "Fan Regulator - 100 Watts - ISI - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 1344,
+  "source_page": 237
+ },
+ {
+  "model": "679440",
+  "family": "Myrius",
+  "description": "Fan Regulator - 100 Watts - 360 deg - ISI - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 1522,
+  "source_page": 237
+ },
+ {
+  "model": "679441",
+  "family": "Myrius",
+  "description": "Fan Regulator - 120 Watts - 360 deg - ISI - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 1678,
+  "source_page": 237
+ },
+ {
+  "model": "679442",
+  "family": "Myrius",
+  "description": "Fan Regulator - 70 Watts - ISI - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 1620,
+  "source_page": 237
+ },
+ {
+  "model": "679431",
+  "family": "Myrius",
+  "description": "Fan Regulator - 8 Steps - 100 Watts - ISI - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 1392,
+  "source_page": 237
+ },
+ {
+  "model": "679496",
+  "family": "Myrius",
+  "description": "Fan Regulator - BLDC - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 1646,
+  "source_page": 237
+ },
+ {
+  "model": "679448",
+  "family": "Myrius",
+  "description": "Skirting Light - with Warm White LED - 3 Module (Charcoal Grey Mechanism)",
+  "mrp": 1296,
+  "source_page": 237
+ },
+ {
+  "model": "679449",
+  "family": "Myrius",
+  "description": "Bell Call Indicator - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 1736,
+  "source_page": 237
+ },
+ {
+  "model": "679450",
+  "family": "Myrius",
+  "description": "Buzzer - 230V - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 1582,
+  "source_page": 237
+ },
+ {
+  "model": "679452",
+  "family": "Myrius",
+  "description": "Remote Control Unit - for Light & Fan - 4 Module (Charcoal Grey Mechanism)",
+  "mrp": 10332,
+  "source_page": 237
+ },
+ {
+  "model": "679303",
+  "family": "Myrius",
+  "description": "Remote Control Hand Unit",
+  "mrp": 794,
+  "source_page": 237,
+  "notes": "duplicate of p235 listing, same price"
+ },
+ {
+  "model": "679453",
+  "family": "Myrius",
+  "description": "16A - Key Card Switch - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 6200,
+  "rating_a": 16,
+  "source_page": 237
+ },
+ {
+  "model": "679255",
+  "family": "Myrius",
+  "description": "Key Fob for Key Card Switch",
+  "mrp": 234,
+  "source_page": 237,
+  "notes": "duplicate of p235 listing, same price"
+ },
+ {
+  "model": "679454",
+  "family": "Myrius",
+  "description": "External DND & MMR Control Unit - with Bell Push - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 2636,
+  "source_page": 237
+ },
+ {
+  "model": "679455",
+  "family": "Myrius",
+  "description": "Internal DND & MMR Control Unit - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 1738,
+  "source_page": 237
+ },
+ {
+  "model": "679458",
+  "family": "Myrius",
+  "description": "Shaver Socket - 120/240V AC - Monoblock with Plate - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 4568,
+  "source_page": 237
+ },
+ {
+  "model": "679459",
+  "family": "Myrius",
+  "description": "Shaver Socket - 120/230V AC - Monoblock with Plate - 4 Module (Charcoal Grey Mechanism)",
+  "mrp": 7248,
+  "source_page": 237
+ },
+ {
+  "model": "679460",
+  "family": "Myrius",
+  "description": "TV Co-axial Socket - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 362,
+  "source_page": 237
+ },
+ {
+  "model": "679462",
+  "family": "Myrius",
+  "description": "Telephone Socket - RJ11 - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 348,
+  "source_page": 237
+ },
+ {
+  "model": "679463",
+  "family": "Myrius",
+  "description": "Telephone Socket - Double RJ11 - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 534,
+  "source_page": 237
+ },
+ {
+  "model": "679464",
+  "family": "Myrius",
+  "description": "Information Socket - RJ45 - Cat 5E - UTP - Tooless with Shutter - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 706,
+  "source_page": 237
+ },
+ {
+  "model": "679465",
+  "family": "Myrius",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - Tooless with Shutter - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 1042,
+  "source_page": 237
+ },
+ {
+  "model": "679466",
+  "family": "Myrius",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - Tooless with Shutter - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 1069,
+  "source_page": 237
+ },
+ {
+  "model": "679714",
+  "family": "Myrius",
+  "description": "Information Socket - RJ45 - Cat 6A - STP - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 1214,
+  "source_page": 237
+ },
+ {
+  "model": "679467",
+  "family": "Myrius",
+  "description": "Preterminated Audio/Video Connector - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 2756,
+  "source_page": 237
+ },
+ {
+  "model": "679468",
+  "family": "Myrius",
+  "description": "Preterminated HDMI Socket - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 3376,
+  "source_page": 237
+ },
+ {
+  "model": "679469",
+  "family": "Myrius",
+  "description": "Preterminated Projector Connector - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 3376,
+  "source_page": 237
+ },
+ {
+  "model": "679470",
+  "family": "Myrius",
+  "description": "Volume Controller - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 2083,
+  "source_page": 237
+ },
+ {
+  "model": "679471",
+  "family": "Myrius",
+  "description": "16A - Motor Starter - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 1098,
+  "rating_a": 16,
+  "source_page": 237
+ },
+ {
+  "model": "679472",
+  "family": "Myrius",
+  "description": "25A - Motor Starter - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 1122,
+  "rating_a": 25,
+  "source_page": 237
+ },
+ {
+  "model": "679488",
+  "family": "Myrius",
+  "description": "USB Charger - 1500mA - Type A - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 2358,
+  "source_page": 237
+ },
+ {
+  "model": "679489",
+  "family": "Myrius",
+  "description": "USB Charger - 3000mA - Type A + C - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 3654,
+  "source_page": 237
+ },
+ {
+  "model": "679851",
+  "family": "Myrius",
+  "description": "USB Charger - 3000mA/15 Watts - Type A - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 2720,
+  "source_page": 237
+ },
+ {
+  "model": "679852",
+  "family": "Myrius",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + A - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 3002,
+  "source_page": 237
+ },
+ {
+  "model": "679853",
+  "family": "Myrius",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + C - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 3826,
+  "source_page": 237
+ },
+ {
+  "model": "679854",
+  "family": "Myrius",
+  "description": "USB Charger - 3000mA/15 Watts - Type C + C - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 4054,
+  "source_page": 237
+ },
+ {
+  "model": "679855",
+  "family": "Myrius",
+  "description": "USB Charger - Power Delivery - 20 Watts - Type C - 1 Module (Charcoal Grey Mechanism)",
+  "mrp": 5002,
+  "source_page": 237
+ },
+ {
+  "model": "679274",
+  "family": "Myrius",
+  "description": "USB Charger - Power Delivery - 30 Watts - Type C + C - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 7272,
+  "source_page": 237
+ },
+ {
+  "model": "679857",
+  "family": "Myrius",
+  "description": "USB Charger - Power Delivery - 45 Watts - Type C - 2 Module (Charcoal Grey Mechanism)",
+  "mrp": 9442,
+  "source_page": 237
+ },
+ {
+  "model": "679859",
+  "family": "Myrius",
+  "description": "USB Charger - Power Delivery - 65 Watts - Type C + C - 3 Module (Charcoal Grey Mechanism)",
+  "mrp": 11614,
+  "source_page": 237,
+  "notes": "marked NEW in list"
+ }
+]

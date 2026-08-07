@@ -1,0 +1,9 @@
+{
+ "brand": "EXCEL",
+ "effective_date": "2021-08-04",
+ "source_pdf": "EFR + CBCT.pdf",
+ "rows": [
+  {"model": "EFR D", "family": "Earth fault protection", "description": "Cameo-Excel earth fault relay, model EFR D, range 10-100%, with CT suitable for earth fault relay | quoted unit rate", "mrp": 3500, "source_page": 1, "notes": "STALE: 2021 quotation (Cameo Systems, ref Q/21-22/S069), 30-day validity expired; 30% discount was offered on this rate; GST 18% extra; get a fresh quote before use"},
+  {"model": "CBCT 400X50MM", "family": "Earth fault protection", "description": "CBCT core balance current transformer, 400x50mm rectangular type | quoted unit rate", "mrp": 3900, "source_page": 1, "notes": "STALE: 2021 quotation (Cameo Systems, ref Q/21-22/S069), 30-day validity expired; 30% discount was offered on this rate; GST 18% extra; get a fresh quote before use"}
+ ]
+}

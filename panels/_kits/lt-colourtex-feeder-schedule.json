@@ -1,0 +1,204 @@
+{
+  "project": "COLOURTEX INDUSTRIES - VIPAN V02 PCC & MCC PANELS",
+  "source": "CLIENT DETAIL/TECHNICAL DATA.pdf - full BOM set + GA drawings by the client's designer (Bhavik Patel): PCC (3200A GEB + 2500A GEN ACB, reverse-power interlock, 16x 630A O/G), MCC 1-3 (S/D + DOL starters by HP), ICE SCREW MCC (8x 12.5HP FWD/REV), LIGHTING panel, 150 kVAr APFC x4 (25 kVAr detuned-480 stages). Client HP/kW pairs normalised to standard (50HP/37.5->37, 30HP/22.5->22, 25HP/18->18.5, client's '20HP/11KW' read as 20HP->15 kW); client 'ELCB' = house 'RCCB'. SIEMENS switchgear, 55 kA MCCBs / 65 kA ACBs per the BOM.",
+  "panels": [
+    {
+      "name": "PCC",
+      "archetype": "PCC-metered",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 65},
+          {"role": "outgoing", "ka": 55}
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "CU (TINNED)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "ACB", "rating_a": 3200, "poles": 4,
+         "qty": 1, "names": ["GEB INCOMER-1 (3WT, EDO, reverse power relay, electrical interlock)"]},
+        {"role": "incomer", "device": "ACB", "rating_a": 2500, "poles": 4,
+         "qty": 1, "names": ["GEN INCOMER-2 - DG set (3WT, reverse power relay, interlocked)"]},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 630, "poles": 4,
+         "qty": 16, "names": ["O/G F1-F8, R1-R8: plant MCC 1-4, APFC 1-4, ice plant MCC 1-4, chilling plant MCC"]}
+      ]
+    },
+    {
+      "name": "MCC-1",
+      "archetype": "MCC",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 55},
+          {"role": "outgoing", "ka": 55}
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "CU (TINNED)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 630, "poles": 4,
+         "qty": 1, "names": ["630A FP MCCB with 400A ETU"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "hp": 50, "qty": 2, "names": ["F1, R1 (client: 50HP/37.5KW)"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "hp": 40, "qty": 2, "names": ["F2, R2"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "hp": 30, "qty": 2, "names": ["F3, R3 (client: 30HP/22.5KW)"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 20, "qty": 2, "names": ["F6, F7 (client wrote 20HP/11KW - read as 20HP/15KW)"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 15, "qty": 5, "names": ["F4, F5, F8, F9, R10"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 25, "qty": 6, "names": ["R4-R9 (client: 25HP/18KW)"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 7.5, "qty": 2, "title": "7.5HP+7.5HP - DOL FEEDER",
+         "names": ["F10, F11 twin drives"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 63, "poles": 4,
+         "qty": 8, "names": ["R11 power distribution, inside not on door"]}
+      ]
+    },
+    {
+      "name": "MCC-2",
+      "archetype": "MCC",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 55},
+          {"role": "outgoing", "ka": 55}
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "CU (TINNED)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 630, "poles": 4,
+         "qty": 1, "names": ["630A FP MCCB with 400A ETU"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "hp": 50, "qty": 2, "names": ["F1, R1"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "hp": 40, "qty": 2, "names": ["F2, R2"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "hp": 30, "qty": 2, "names": ["F3, R3"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 15, "qty": 9, "names": ["F4-F10, R9, R10"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 25, "qty": 5, "names": ["R4-R8"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 7.5, "qty": 1, "title": "7.5HP+7.5HP - DOL FEEDER",
+         "names": ["F11 twin drive"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 63, "poles": 4,
+         "qty": 8, "names": ["R11 power distribution"]}
+      ]
+    },
+    {
+      "name": "MCC-3",
+      "archetype": "MCC",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 55},
+          {"role": "outgoing", "ka": 55}
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "CU (TINNED)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 630, "poles": 4,
+         "qty": 1, "names": ["630A FP MCCB with 400A ETU"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "hp": 60, "qty": 2, "names": ["F1, F2"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "hp": 50, "qty": 1, "names": ["F3 (client wrote 50HP/30KW - read as 50HP/37KW)"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "hp": 30, "qty": 2, "names": ["F4, F5"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "SD",
+         "hp": 20, "qty": 2, "names": ["R7, R8"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 20, "qty": 6, "names": ["F6, F7, R1-R4 (client wrote 20HP/11KW)"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 25, "qty": 6, "names": ["F8-F11, R5, R6"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 10, "qty": 2, "names": ["R9, R10"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 7.5, "qty": 1, "title": "7.5HP+7.5HP - DOL FEEDER",
+         "names": ["R11 twin drive"]},
+        {"role": "outgoing", "device": "RCCB", "rating_a": 63, "poles": 4,
+         "qty": 6, "names": ["R12 - client says ELCB 63A 4P 30mA, inside not on door"]}
+      ]
+    },
+    {
+      "name": "SCREW-MCC",
+      "archetype": "MCC",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 55},
+          {"role": "outgoing", "ka": 55}
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "CU (TINNED)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 250, "poles": 4,
+         "qty": 1, "names": ["250A FP MCCB with 250A ETU"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "RDOL",
+         "hp": 12.5, "qty": 8, "names": ["F1-F8 FWD/REV (client: 12.5HP/11KW - std pair 9.3 kW)"]}
+      ]
+    },
+    {
+      "name": "LIGHTING",
+      "archetype": "lighting",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 55},
+          {"role": "outgoing", "ka": 55}
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "CU (TINNED)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 250, "poles": 4,
+         "qty": 1, "names": ["client header says 630A TP w/400A ETU but every BOM row is the 250A 4P 3VA24 - REVIEW noted"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 63, "poles": 4,
+         "qty": 6, "names": ["LIGHTING POWER DISTRIBUTION"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 25, "poles": 2,
+         "qty": 13, "names": ["FLOOR WISE LIGHTING DISTRIBUTION"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 32, "poles": 2,
+         "qty": 2, "names": ["UPS POWER DISTRIBUTION MCB-1,2"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 16, "poles": 2,
+         "qty": 11, "names": ["UPS POWER DISTRIBUTION MCB-3..13"]},
+        {"role": "outgoing", "device": "RCCB", "rating_a": 63, "poles": 4,
+         "qty": 3, "names": ["client says ELCB 63A 4P 30mA"]},
+        {"role": "outgoing", "device": "RCCB", "rating_a": 25, "poles": 2,
+         "qty": 5, "names": ["client says ELCB 25A 2P 30mA"]}
+      ]
+    },
+    {
+      "name": "APFC",
+      "archetype": "APFC",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 55},
+          {"role": "outgoing", "ka": 25}
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "CU (TINNED)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM",
+        "capacitor_family": "detuned-480"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 400, "poles": 4,
+         "qty": 1, "names": ["400A FP MCCB with 400A ETU, APFC relay etaSMART 6 steps (4 panels required)"]},
+        {"role": "outgoing", "device": "APFC", "kvar": 150,
+         "stages": [{"kvar": 25, "qty": 6, "title": "25KVAR CAPACITOR"}]}
+      ]
+    }
+  ]
+}

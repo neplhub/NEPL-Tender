@@ -1,0 +1,20 @@
+[
+  {"model": "ATR040PX05X00BK", "description": "ATeS R 40A - 40A Remotely Operated 4P Motorized Changeover Switch", "mrp": 25300, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "ATR063O008X0017", "description": "ATeS R 63A - 63A Remotely Operated 4P Motorized Changeover Switch", "mrp": 26450, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "ATR100O00AX0017", "description": "ATeS R 100A - 100A Remotely Operated 4P Motorized Changeover Switch", "mrp": 28750, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "ATR125O00CX0017", "description": "ATeS R 125A - 125A Remotely Operated 4P Motorized Changeover Switch", "mrp": 31050, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "ATR160O00KX0017", "description": "ATeS R 160A - 160A Remotely Operated 4P Motorized Changeover Switch", "mrp": 56600, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "ATR200O00DX0017", "description": "ATeS R 200A - 200A Remotely Operated 4P Motorized Changeover Switch", "mrp": 61950, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "ATR250O00EX0017", "description": "ATeS R 250A - 250A Remotely Operated 4P Motorized Changeover Switch", "mrp": 70450, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "ATR315OX0RX0017", "description": "ATeS R 315A - 315A Remotely Operated 4P Motorized Changeover Switch", "mrp": 99300, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "ATR400OX0FX00BK", "description": "ATeS R 400A - 400A Remotely Operated 4P Motorized Changeover Switch", "mrp": 110750, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "ATR630OX0GX0017", "description": "ATeS R 630A - 630A Remotely Operated 4P Motorized Changeover Switch", "mrp": 112700, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "ATR800OX0HX0017", "description": "ATeS R 800A - 800A Remotely Operated 4P Motorized Changeover Switch", "mrp": 281400, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "AT1000OX0IX0017", "description": "ATeS R 1000A - 1000A Remotely Operated 4P Motorized Changeover Switch", "mrp": 294850, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "AT1250OX0JX00BK", "description": "ATeS R 1250A - 1250A Remotely Operated 4P Motorized Changeover Switch", "mrp": 305400, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "AT1600OX0WX00BK", "description": "ATeS R 1600A - 1600A Remotely Operated 4P Motorized Changeover Switch", "mrp": 359050, "family": "Remotely Operated ATeSL - without Controller", "source_page": 31},
+  {"model": "ATS-WS1-OTTS", "description": "63 - 400A (ATS 4 Pole 2 Position Open Transfer Switch)", "mrp": null, "family": "Solenoid based Automatic Transfer Switch (Open/Closed/Bypass)", "source_page": 31, "notes": "Price On Request"},
+  {"model": "ATS-WN3-OTTS#", "description": "630 - 6300A (ATS 4 Pole Open Transfer Switch)", "mrp": null, "family": "Solenoid based Automatic Transfer Switch (Open/Closed/Bypass)", "source_page": 31, "notes": "Price On Request"},
+  {"model": "ATS-WN3-CTTS", "description": "63 - 6300A (ATS 4 Pole Closed Transition Transfer Switch)", "mrp": null, "family": "Solenoid based Automatic Transfer Switch (Open/Closed/Bypass)", "source_page": 31, "notes": "Price On Request"},
+  {"model": "ATS-WN3-B-CTTS", "description": "63 - 6300A (ATS 4 Pole Closed Transition with Maintenance Bypass)", "mrp": null, "family": "Solenoid based Automatic Transfer Switch (Open/Closed/Bypass)", "source_page": 31, "notes": "Price On Request"}
+]

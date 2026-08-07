@@ -1,0 +1,76 @@
+{
+ "brand": "Polycab",
+ "effective_date": "2026-04-04",
+ "rows": [
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Cu",
+   "sheath_family": "FRLS",
+   "loading_value": 11.5,
+   "size_min_mm2": 0,
+   "size_max_mm2": 6,
+   "cores_scope": "ALL",
+   "source_ref": "p3 G) FRLS Power upto 6"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Cu",
+   "sheath_family": "FRLS",
+   "loading_value": 6,
+   "size_min_mm2": 10,
+   "size_max_mm2": 9999,
+   "cores_scope": "ALL",
+   "source_ref": "p3 G) FRLS Power 10 & above"
+  },
+  {
+   "product_type": "CONTROL",
+   "conductor": "Cu",
+   "sheath_family": "FRLS",
+   "loading_value": 16.5,
+   "size_min_mm2": 0,
+   "size_max_mm2": 9999,
+   "cores_scope": "2-4",
+   "source_ref": "p3 FRLS control 2-4C (7.5+9)"
+  },
+  {
+   "product_type": "CONTROL",
+   "conductor": "Cu",
+   "sheath_family": "FRLS",
+   "loading_value": 13.5,
+   "size_min_mm2": 0,
+   "size_max_mm2": 9999,
+   "cores_scope": "5-9999",
+   "source_ref": "p3 FRLS control 5C+ (7.5+6)"
+  },
+  {
+   "product_type": "CONTROL",
+   "conductor": "Cu",
+   "sheath_family": "LSZH",
+   "loading_value": 45,
+   "size_min_mm2": 0,
+   "size_max_mm2": 9999,
+   "cores_scope": "2-10",
+   "source_ref": "p3 LSZH control 2-10C"
+  },
+  {
+   "product_type": "CONTROL",
+   "conductor": "Cu",
+   "sheath_family": "LSZH",
+   "loading_value": 36,
+   "size_min_mm2": 0,
+   "size_max_mm2": 9999,
+   "cores_scope": "11-9999",
+   "source_ref": "p3 LSZH control 12C+"
+  },
+  {
+   "product_type": "HT",
+   "conductor": "Al",
+   "sheath_family": "FRLS",
+   "loading_value": 15,
+   "size_min_mm2": 0,
+   "size_max_mm2": 9999,
+   "cores_scope": "ALL",
+   "source_ref": "p7 FRLS inner+outer (7.5+7.5)"
+  }
+ ]
+}

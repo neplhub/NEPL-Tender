@@ -1,0 +1,4487 @@
+[
+ {
+  "model": "AC5110MT",
+  "family": "Arteor Advance IoT",
+  "description": "Connected Gateway - Wired - 2 Module (Connected Homes-Classic Matt Titanium)",
+  "mrp": 24764,
+  "source_page": 181
+ },
+ {
+  "model": "AC5201MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - 1 Gang - Wireless Switch - 2 Module - Matt Titanium",
+  "mrp": 5654,
+  "source_page": 181
+ },
+ {
+  "model": "AC5202MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - 2 Gang - Wireless Switch - 2 Module - Matt Titanium",
+  "mrp": 5998,
+  "source_page": 181
+ },
+ {
+  "model": "AC5203MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - 3 Gang - Wireless Switch - 2 Module - Matt Titanium",
+  "mrp": 7374,
+  "source_page": 181
+ },
+ {
+  "model": "AC5700MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless 4 Scenario Control Switch - 2 Module - Matt Titanium",
+  "mrp": 10352,
+  "source_page": 181
+ },
+ {
+  "model": "AC5701MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Home/Away Wireless Master Switch - 2 Module - Matt Titanium",
+  "mrp": 8292,
+  "source_page": 181
+ },
+ {
+  "model": "AC5702MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wake Up/Sleep Wireless Scenario Control Switch - 2 Module - Matt Titanium",
+  "mrp": 5998,
+  "source_page": 181
+ },
+ {
+  "model": "AC5200MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - In Wall - Wireless Switch - 1 Module - Matt Titanium",
+  "mrp": 7154,
+  "source_page": 181
+ },
+ {
+  "model": "AC5501MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - In Wall - Wireless - Fan Control Switch - 1 Module - Matt Titanium",
+  "mrp": 10294,
+  "source_page": 181
+ },
+ {
+  "model": "AC5300MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - In Wall - Wireless - Curtain/Roller Blind Switch - 1 Module - Matt Titanium",
+  "mrp": 8170,
+  "source_page": 181
+ },
+ {
+  "model": "AC5703MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - In Wall Wake Up/Sleep Wireless Switch - 1 Module - Matt Titanium",
+  "mrp": 8292,
+  "source_page": 181
+ },
+ {
+  "model": "AC5704MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - In Wall Home/Away Wireless Switch - 1 Module - Matt Titanium",
+  "mrp": 8292,
+  "source_page": 181
+ },
+ {
+  "model": "AC5206MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - 1 Gang - Control Switch - 2 Module - Matt Titanium",
+  "mrp": 25562,
+  "source_page": 181
+ },
+ {
+  "model": "AC5207MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - 2 Gang - Control Switch - 2 Module - Matt Titanium",
+  "mrp": 29002,
+  "source_page": 181
+ },
+ {
+  "model": "AC5302MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - Curtain/Roller Blind Switch - 2 Module - Matt Titanium",
+  "mrp": 21238,
+  "source_page": 181
+ },
+ {
+  "model": "AC5707MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - Home/Away Master Switch - 2 Module - Matt Titanium",
+  "mrp": 21128,
+  "source_page": 181
+ },
+ {
+  "model": "AC5708MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - Wake Up/Sleep Scenario Switch - 2 Module - Matt Titanium",
+  "mrp": 21546,
+  "source_page": 181
+ },
+ {
+  "model": "AC5705MT",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - 4 Scenario Switch - 2 Module - Matt Titanium",
+  "mrp": 26910,
+  "source_page": 181
+ },
+ {
+  "model": "AC52113MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Connected Switch - with Neutral - Wired - 1 Module - Matt Black",
+  "mrp": 13642,
+  "source_page": 181
+ },
+ {
+  "model": "AC52112MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Connected Switch Dimmer - with Neutral - 150 Watts - 1 Module - Matt Black",
+  "mrp": 15660,
+  "source_page": 181
+ },
+ {
+  "model": "AC5412MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - 16A - Connected Socket Module - 1 Module - Matt Black",
+  "mrp": 15690,
+  "rating_a": 16,
+  "source_page": 181
+ },
+ {
+  "model": "AC5310MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Connected Curtain/Roller Blind Switch - Wired - 1 Module - Matt Black",
+  "mrp": 16584,
+  "source_page": 181
+ },
+ {
+  "model": "AC5510MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Connected Step Fan Controller - with Neutral - 100W - 2 Module - Matt Black",
+  "mrp": 11484,
+  "source_page": 181
+ },
+ {
+  "model": "AC5110MB",
+  "family": "Arteor Advance IoT",
+  "description": "Connected Gateway - Wired - 2 Module (Connected Homes-Classic Matt Black)",
+  "mrp": 24764,
+  "source_page": 181
+ },
+ {
+  "model": "AC5201MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - 1 Gang - Wireless Switch - 2 Module - Matt Black",
+  "mrp": 5654,
+  "source_page": 181
+ },
+ {
+  "model": "AC5202MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - 2 Gang - Wireless Switch - 2 Module - Matt Black",
+  "mrp": 5998,
+  "source_page": 181
+ },
+ {
+  "model": "AC5203MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - 3 Gang - Wireless Switch - 2 Module - Matt Black",
+  "mrp": 7374,
+  "source_page": 181
+ },
+ {
+  "model": "AC5700MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless 4 Scenario Control Switch - 2 Module - Matt Black",
+  "mrp": 10352,
+  "source_page": 181
+ },
+ {
+  "model": "AC5701MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Home/Away Wireless Master Switch - 2 Module - Matt Black",
+  "mrp": 8292,
+  "source_page": 181
+ },
+ {
+  "model": "AC5702MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wake Up/Sleep Wireless Scenario Control Switch - 2 Module - Matt Black",
+  "mrp": 5998,
+  "source_page": 181
+ },
+ {
+  "model": "AC5200MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - In Wall - Wireless Switch - 1 Module - Matt Black",
+  "mrp": 7154,
+  "source_page": 181
+ },
+ {
+  "model": "AC5501MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - In Wall - Wireless - Fan Control Switch - 1 Module - Matt Black",
+  "mrp": 10294,
+  "source_page": 181
+ },
+ {
+  "model": "AC5300MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - In Wall - Wireless - Curtain/Roller Blind Switch - 1 Module - Matt Black",
+  "mrp": 8170,
+  "source_page": 181
+ },
+ {
+  "model": "AC5703MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - In Wall Wake Up/Sleep Wireless Switch - 1 Module - Matt Black",
+  "mrp": 8292,
+  "source_page": 181
+ },
+ {
+  "model": "AC5704MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - In Wall Home/Away Wireless Switch - 1 Module - Matt Black",
+  "mrp": 8292,
+  "source_page": 182
+ },
+ {
+  "model": "AC5206MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - 1 Gang - Control Switch - 2 Module - Matt Black",
+  "mrp": 25562,
+  "source_page": 182
+ },
+ {
+  "model": "AC5207MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - 2 Gang - Control Switch - 2 Module - Matt Black",
+  "mrp": 29002,
+  "source_page": 182
+ },
+ {
+  "model": "AC5302MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - Curtain/Roller Blind Switch - 2 Module - Matt Black",
+  "mrp": 21238,
+  "source_page": 182
+ },
+ {
+  "model": "AC5707MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - Home/Away Master Switch - 2 Module - Matt Black",
+  "mrp": 21128,
+  "source_page": 182
+ },
+ {
+  "model": "AC5708MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - Wake Up/Sleep Scenario Switch - 2 Module - Matt Black",
+  "mrp": 21546,
+  "source_page": 182
+ },
+ {
+  "model": "AC5705MB",
+  "family": "Arteor Advance IoT",
+  "description": "Classic - Wireless - Batteryless - 4 Scenario Switch - 2 Module - Matt Black",
+  "mrp": 26910,
+  "source_page": 182
+ },
+ {
+  "model": "AA52113MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Switch - with Neutral - Wired - 1 Module - Matt White",
+  "mrp": 13636,
+  "source_page": 182
+ },
+ {
+  "model": "AA52112MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Switch Dimmer - with Neutral - 150 Watts - 1 Module - Matt White",
+  "mrp": 15660,
+  "source_page": 182
+ },
+ {
+  "model": "AA5310MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Curtain/Roller Blind Switch - Wired - 1 Module - Matt White",
+  "mrp": 15866,
+  "source_page": 182
+ },
+ {
+  "model": "AA5510MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Step Fan Controller - with Neutral - 100W - 2 Module - Matt White",
+  "mrp": 11988,
+  "source_page": 182
+ },
+ {
+  "model": "AC5110MW",
+  "family": "Arteor Advance IoT",
+  "description": "Connected Gateway - Wired - 2 Module (Connected Homes-Elite Matt White)",
+  "mrp": 21540,
+  "source_page": 182
+ },
+ {
+  "model": "AA5201MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - 1 Gang - Wireless Switch - 2 Module - Matt White",
+  "mrp": 5900,
+  "source_page": 182
+ },
+ {
+  "model": "AA5202MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - 2 Gang - Wireless Switch - 2 Module - Matt White",
+  "mrp": 6258,
+  "source_page": 182
+ },
+ {
+  "model": "AA5203MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - 3 Gang - Wireless Switch - 2 Module - Matt White",
+  "mrp": 7694,
+  "source_page": 182
+ },
+ {
+  "model": "AA5700MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless 4 Scenario Control Switch - 2 Module - Matt White",
+  "mrp": 10348,
+  "source_page": 182
+ },
+ {
+  "model": "AA5701MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Home/Away Wireless Master Switch - 2 Module - Matt White",
+  "mrp": 7926,
+  "source_page": 182
+ },
+ {
+  "model": "AA5702MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wake Up/Sleep Wireless Scenario Control Switch - 2 Module - Matt White",
+  "mrp": 6258,
+  "source_page": 182
+ },
+ {
+  "model": "AA5200MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In-Wall - Wireless Control Switch - 1 Module - Matt White",
+  "mrp": 6774,
+  "source_page": 182
+ },
+ {
+  "model": "AA5501MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall - Wireless - Fan Control Switch - 1 Module - Matt White",
+  "mrp": 10744,
+  "source_page": 182
+ },
+ {
+  "model": "AA5300MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall - Wireless - Curtain/Roller Blind Switch - 1 Module - Matt White",
+  "mrp": 7816,
+  "source_page": 182
+ },
+ {
+  "model": "AA5703MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall Wake Up/Sleep Wireless Switch - 1 Module - Matt White",
+  "mrp": 7926,
+  "source_page": 182
+ },
+ {
+  "model": "AA5704MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall Home/Away Wireless Switch - 1 Module - Matt White",
+  "mrp": 7926,
+  "source_page": 182
+ },
+ {
+  "model": "AA5206MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - 1 Gang - Control Switch - 2 Module - Matt White",
+  "mrp": 26672,
+  "source_page": 182
+ },
+ {
+  "model": "AA5207MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - 2 Gang - Control Switch - 2 Module - Matt White",
+  "mrp": 30260,
+  "source_page": 182
+ },
+ {
+  "model": "AA5302MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - Curtain/Roller Blind Switch - 2 Module - Matt White",
+  "mrp": 22168,
+  "source_page": 182
+ },
+ {
+  "model": "AA5707MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - Home/Away Master Switch - 2 Module - Matt White",
+  "mrp": 22046,
+  "source_page": 182
+ },
+ {
+  "model": "AA5708MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - Wake Up/Sleep Scenario Switch - 2 Module - Matt White",
+  "mrp": 22482,
+  "source_page": 182
+ },
+ {
+  "model": "AA5705MW",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - 4 Scenario Switch - 2 Module - Matt White",
+  "mrp": 28078,
+  "source_page": 182
+ },
+ {
+  "model": "AA52113MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Switch - with Neutral - Wired - 1 Module - Matt Titanium",
+  "mrp": 13912,
+  "source_page": 183
+ },
+ {
+  "model": "AA52112MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Switch Dimmer - with Neutral - 150 Watts - 1 Module - Matt Titanium",
+  "mrp": 15818,
+  "source_page": 183
+ },
+ {
+  "model": "AA5310MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Curtain/Roller Blind Switch - Wired - 1 Module - Matt Titanium",
+  "mrp": 16746,
+  "source_page": 183
+ },
+ {
+  "model": "AA5510MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Step Fan Controller - with Neutral - 100W - 2 Module - Matt Titanium",
+  "mrp": 13782,
+  "source_page": 183
+ },
+ {
+  "model": "AC5110MT",
+  "family": "Arteor Advance IoT",
+  "description": "Connected Gateway - Wired - 2 Module (Connected Homes-Elite Matt Titanium)",
+  "mrp": 24764,
+  "source_page": 183,
+  "notes": "also printed on p181 at same price"
+ },
+ {
+  "model": "AA5201MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - 1 Gang - Wireless Switch - 2 Module - Matt Titanium",
+  "mrp": 6786,
+  "source_page": 183
+ },
+ {
+  "model": "AA5202MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - 2 Gang - Wireless Switch - 2 Module - Matt Titanium",
+  "mrp": 7196,
+  "source_page": 183
+ },
+ {
+  "model": "AA5203MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - 3 Gang - Wireless Switch - 2 Module - Matt Titanium",
+  "mrp": 8848,
+  "source_page": 183
+ },
+ {
+  "model": "AA5700MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless 4 Scenario Control Switch - 2 Module - Matt Titanium",
+  "mrp": 11384,
+  "source_page": 183
+ },
+ {
+  "model": "AA5701MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Home/Away Wireless Master Switch - 2 Module - Matt Titanium",
+  "mrp": 8374,
+  "source_page": 183
+ },
+ {
+  "model": "AA5702MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wake Up/Sleep Wireless Scenario Control Switch - 2 Module - Matt Titanium",
+  "mrp": 7196,
+  "source_page": 183
+ },
+ {
+  "model": "AA5200MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In-Wall - Wireless Control Switch - 1 Module - Matt Titanium",
+  "mrp": 7224,
+  "source_page": 183
+ },
+ {
+  "model": "AA5501MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall - Wireless - Fan Control Switch - 1 Module - Matt Titanium",
+  "mrp": 12356,
+  "source_page": 183
+ },
+ {
+  "model": "AA5300MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall - Wireless - Curtain/Roller Blind Switch - 1 Module - Matt Titanium",
+  "mrp": 8250,
+  "source_page": 183
+ },
+ {
+  "model": "AA5703MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall Wake Up/Sleep Wireless Switch - 1 Module - Matt Titanium",
+  "mrp": 8374,
+  "source_page": 183
+ },
+ {
+  "model": "AA5704MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall Home/Away Wireless Switch - 1 Module - Matt Titanium",
+  "mrp": 8374,
+  "source_page": 183
+ },
+ {
+  "model": "AA5206MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - 1 Gang - Control Switch - 2 Module - Matt Titanium",
+  "mrp": 30676,
+  "source_page": 183
+ },
+ {
+  "model": "AA5207MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - 2 Gang - Control Switch - 2 Module - Matt Titanium",
+  "mrp": 34802,
+  "source_page": 183
+ },
+ {
+  "model": "AA5302MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - Curtain/Roller Blind Switch - 2 Module - Matt Titanium",
+  "mrp": 25486,
+  "source_page": 183
+ },
+ {
+  "model": "AA5707MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - Home/Away Master Switch - 2 Module - Matt Titanium",
+  "mrp": 25354,
+  "source_page": 183
+ },
+ {
+  "model": "AA5708MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - Wake Up/Sleep Scenario Switch - 2 Module - Matt Titanium",
+  "mrp": 25854,
+  "source_page": 183
+ },
+ {
+  "model": "AA5705MT",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - 4 Scenario Switch - 2 Module - Matt Titanium",
+  "mrp": 32292,
+  "source_page": 183
+ },
+ {
+  "model": "AA52113MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Switch - with Neutral - Wired - 1 Module - Matt Black",
+  "mrp": 13912,
+  "source_page": 183
+ },
+ {
+  "model": "AA52112MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Switch Dimmer - with Neutral - 150 Watts - 1 Module - Matt Black",
+  "mrp": 15818,
+  "source_page": 183
+ },
+ {
+  "model": "AA5310MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Curtain/Roller Blind Switch - Wired - 1 Module - Matt Black",
+  "mrp": 16584,
+  "source_page": 183
+ },
+ {
+  "model": "AA5510MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Connected Step Fan Controller - with Neutral - 100W - 2 Module - Matt Black",
+  "mrp": 13782,
+  "source_page": 183
+ },
+ {
+  "model": "AC5110MB",
+  "family": "Arteor Advance IoT",
+  "description": "Connected Gateway - Wired - 2 Module (Connected Homes-Elite Matt Black)",
+  "mrp": 24764,
+  "source_page": 183,
+  "notes": "also printed on p181 at same price"
+ },
+ {
+  "model": "AA5201MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - 1 Gang - Wireless Switch - 2 Module - Matt Black",
+  "mrp": 6786,
+  "source_page": 183
+ },
+ {
+  "model": "AA5202MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - 2 Gang - Wireless Switch - 2 Module - Matt Black",
+  "mrp": 7196,
+  "source_page": 183
+ },
+ {
+  "model": "AA5203MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - 3 Gang - Wireless Switch - 2 Module - Matt Black",
+  "mrp": 8848,
+  "source_page": 183
+ },
+ {
+  "model": "AA5700MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless 4 Scenario Control Switch - 2 Module - Matt Black",
+  "mrp": 11384,
+  "source_page": 184
+ },
+ {
+  "model": "AA5701MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Home/Away Wireless Master Switch - 2 Module - Matt Black",
+  "mrp": 8374,
+  "source_page": 184
+ },
+ {
+  "model": "AA5702MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wake Up/Sleep Wireless Scenario Control Switch - 2 Module - Matt Black",
+  "mrp": 7196,
+  "source_page": 184
+ },
+ {
+  "model": "AA5200MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In-Wall - Wireless Control Switch - 1 Module - Matt Black",
+  "mrp": 7224,
+  "source_page": 184
+ },
+ {
+  "model": "AA5501MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall - Wireless - Fan Control Switch - 1 Module - Matt Black",
+  "mrp": 12356,
+  "source_page": 184
+ },
+ {
+  "model": "AA5300MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall - Wireless - Curtain/Roller Blind Switch - 1 Module - Matt Black",
+  "mrp": 8250,
+  "source_page": 184
+ },
+ {
+  "model": "AA5703MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall Wake Up/Sleep Wireless Switch - 1 Module - Matt Black",
+  "mrp": 8374,
+  "source_page": 184
+ },
+ {
+  "model": "AA5704MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - In Wall Home/Away Wireless Switch - 1 Module - Matt Black",
+  "mrp": 8374,
+  "source_page": 184
+ },
+ {
+  "model": "AA5206MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - 1 Gang - Control Switch - 2 Module - Matt Black",
+  "mrp": 30676,
+  "source_page": 184
+ },
+ {
+  "model": "AA5207MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - 2 Gang - Control Switch - 2 Module - Matt Black",
+  "mrp": 34802,
+  "source_page": 184
+ },
+ {
+  "model": "AA5302MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - Curtain/Roller Blind Switch - 2 Module - Matt Black",
+  "mrp": 25486,
+  "source_page": 184
+ },
+ {
+  "model": "AA5707MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - Home/Away Master Switch - 2 Module - Matt Black",
+  "mrp": 25354,
+  "source_page": 184
+ },
+ {
+  "model": "AA5708MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - Wake Up/Sleep Scenario Switch - 2 Module - Matt Black",
+  "mrp": 25854,
+  "source_page": 184
+ },
+ {
+  "model": "AA5705MB",
+  "family": "Arteor Advance IoT",
+  "description": "Elite - Wireless - Batteryless - 4 Scenario Switch - 2 Module - Matt Black",
+  "mrp": 32292,
+  "source_page": 184
+ },
+ {
+  "model": "679390",
+  "family": "Arteor Advance IoT",
+  "description": "6A - Smart Mobile Plug",
+  "mrp": 10348,
+  "rating_a": 6,
+  "source_page": 184
+ },
+ {
+  "model": "679391",
+  "family": "Arteor Advance IoT",
+  "description": "16A - Smart Mobile Plug",
+  "mrp": 11146,
+  "rating_a": 16,
+  "source_page": 184
+ },
+ {
+  "model": "574243",
+  "family": "Arteor Advance IoT",
+  "description": "Connected Micro Module Switch - with Neutral - Black",
+  "mrp": 9732,
+  "source_page": 184
+ },
+ {
+  "model": "067697",
+  "family": "Arteor Advance IoT",
+  "description": "Shutter Micromodule",
+  "mrp": 12624,
+  "source_page": 184
+ },
+ {
+  "model": "067694",
+  "family": "Arteor Advance IoT",
+  "description": "Wireless Switch - On/Off Module for Mechanical Switch - (Auxilary) - Black",
+  "mrp": 11810,
+  "source_page": 184
+ },
+ {
+  "model": "067695",
+  "family": "Arteor Advance IoT",
+  "description": "Potable Remote - Black",
+  "mrp": 15568,
+  "source_page": 184,
+  "notes": "description as printed; likely 'Portable Remote'"
+ },
+ {
+  "model": "AC1200MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - Matt White",
+  "mrp": 510,
+  "source_page": 184
+ },
+ {
+  "model": "AC1201MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Matt White",
+  "mrp": 528,
+  "source_page": 184
+ },
+ {
+  "model": "AC1202MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - Matt White (Classic)",
+  "mrp": 612,
+  "source_page": 185
+ },
+ {
+  "model": "AC1203MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - Matt White (Classic)",
+  "mrp": 700,
+  "source_page": 185
+ },
+ {
+  "model": "AC1205MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - Matt White (Classic)",
+  "mrp": 964,
+  "source_page": 185
+ },
+ {
+  "model": "AC1207MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - Matt White (Classic)",
+  "mrp": 1140,
+  "source_page": 185
+ },
+ {
+  "model": "AC1208MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*4 Module - Matt White (Classic)",
+  "mrp": 1666,
+  "source_page": 185
+ },
+ {
+  "model": "AC1212MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 9 Module - Matt White (Classic)",
+  "mrp": 1768,
+  "source_page": 185
+ },
+ {
+  "model": "AC1210MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*6 Module - Matt White (Classic)",
+  "mrp": 2216,
+  "source_page": 185
+ },
+ {
+  "model": "AC1213MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*8 Module - Matt White (Classic)",
+  "mrp": 2436,
+  "source_page": 185
+ },
+ {
+  "model": "AC1211MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3*6 Module - Matt White (Classic)",
+  "mrp": 2872,
+  "source_page": 185
+ },
+ {
+  "model": "AC1200MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - Matt Black (Classic)",
+  "mrp": 614,
+  "source_page": 185
+ },
+ {
+  "model": "AC1201MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Matt Black (Classic)",
+  "mrp": 648,
+  "source_page": 185
+ },
+ {
+  "model": "AC1202MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - Matt Black (Classic)",
+  "mrp": 686,
+  "source_page": 185
+ },
+ {
+  "model": "AC1203MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - Matt Black (Classic)",
+  "mrp": 778,
+  "source_page": 185
+ },
+ {
+  "model": "AC1205MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - Matt Black (Classic)",
+  "mrp": 1330,
+  "source_page": 186
+ },
+ {
+  "model": "AC1207MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - Matt Black (Classic)",
+  "mrp": 1476,
+  "source_page": 186
+ },
+ {
+  "model": "AC1208MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*4 Module - Matt Black (Classic)",
+  "mrp": 1872,
+  "source_page": 186
+ },
+ {
+  "model": "AC1212MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 9 Module - Matt Black (Classic)",
+  "mrp": 1986,
+  "source_page": 186
+ },
+ {
+  "model": "AC1210MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*6 Module - Matt Black (Classic)",
+  "mrp": 2430,
+  "source_page": 186
+ },
+ {
+  "model": "AC1213MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*8 Module - Matt Black (Classic)",
+  "mrp": 2760,
+  "source_page": 186
+ },
+ {
+  "model": "AC1211MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3*6 Module - Matt Black (Classic)",
+  "mrp": 3226,
+  "source_page": 186
+ },
+ {
+  "model": "AC1200MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - Matt Titanium (Classic)",
+  "mrp": 614,
+  "source_page": 186
+ },
+ {
+  "model": "AC1201MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Matt Titanium (Classic)",
+  "mrp": 648,
+  "source_page": 186
+ },
+ {
+  "model": "AC1202MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - Matt Titanium (Classic)",
+  "mrp": 686,
+  "source_page": 186
+ },
+ {
+  "model": "AC1203MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - Matt Titanium (Classic)",
+  "mrp": 778,
+  "source_page": 186
+ },
+ {
+  "model": "AC1205MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - Matt Titanium (Classic)",
+  "mrp": 1330,
+  "source_page": 186
+ },
+ {
+  "model": "AC1207MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - Matt Titanium (Classic)",
+  "mrp": 1476,
+  "source_page": 186
+ },
+ {
+  "model": "AC1208MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*4 Module - Matt Titanium (Classic)",
+  "mrp": 1872,
+  "source_page": 186
+ },
+ {
+  "model": "AC1212MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 9 Module - Matt Titanium (Classic)",
+  "mrp": 1986,
+  "source_page": 186
+ },
+ {
+  "model": "AC1210MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*6 Module - Matt Titanium (Classic)",
+  "mrp": 2430,
+  "source_page": 186
+ },
+ {
+  "model": "AC1213MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*8 Module - Matt Titanium (Classic)",
+  "mrp": 2760,
+  "source_page": 186
+ },
+ {
+  "model": "AC1211MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3*6 Module - Matt Titanium (Classic)",
+  "mrp": 3226,
+  "source_page": 186
+ },
+ {
+  "model": "AC1200FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - Frosted White (Classic)",
+  "mrp": 788,
+  "source_page": 186
+ },
+ {
+  "model": "AC1201FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Frosted White (Classic)",
+  "mrp": 842,
+  "source_page": 186
+ },
+ {
+  "model": "AC1202FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - Frosted White (Classic)",
+  "mrp": 902,
+  "source_page": 186
+ },
+ {
+  "model": "AC1203FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - Frosted White (Classic)",
+  "mrp": 960,
+  "source_page": 186
+ },
+ {
+  "model": "AC1205FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - Frosted White (Classic)",
+  "mrp": 1746,
+  "source_page": 186
+ },
+ {
+  "model": "AC1207FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - Frosted White (Classic)",
+  "mrp": 1922,
+  "source_page": 186
+ },
+ {
+  "model": "AC1208FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*4 Module - Frosted White (Classic)",
+  "mrp": 2482,
+  "source_page": 186
+ },
+ {
+  "model": "AC1210FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*6 Module - Frosted White (Classic)",
+  "mrp": 2998,
+  "source_page": 186
+ },
+ {
+  "model": "AC1200FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - Frosted Black (Classic)",
+  "mrp": 788,
+  "source_page": 186
+ },
+ {
+  "model": "AC1201FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Frosted Black (Classic)",
+  "mrp": 842,
+  "source_page": 186
+ },
+ {
+  "model": "AC1202FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - Frosted Black (Classic)",
+  "mrp": 902,
+  "source_page": 186
+ },
+ {
+  "model": "AC1203FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - Frosted Black (Classic)",
+  "mrp": 960,
+  "source_page": 186
+ },
+ {
+  "model": "AC1205FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - Frosted Black (Classic)",
+  "mrp": 1746,
+  "source_page": 186
+ },
+ {
+  "model": "AC1207FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - Frosted Black (Classic)",
+  "mrp": 1922,
+  "source_page": 186
+ },
+ {
+  "model": "AC1208FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*4 Module - Frosted Black (Classic)",
+  "mrp": 2482,
+  "source_page": 186
+ },
+ {
+  "model": "AC1210FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*6 Module - Frosted Black (Classic)",
+  "mrp": 2998,
+  "source_page": 186
+ },
+ {
+  "model": "AC1200BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - Brushed Stainless Steel (Classic)",
+  "mrp": 3596,
+  "source_page": 186
+ },
+ {
+  "model": "AC1201BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Brushed Stainless Steel (Classic)",
+  "mrp": 3844,
+  "source_page": 186
+ },
+ {
+  "model": "AC1202BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - Brushed Stainless Steel (Classic)",
+  "mrp": 4134,
+  "source_page": 186
+ },
+ {
+  "model": "AC1203BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - Brushed Stainless Steel (Classic)",
+  "mrp": 4388,
+  "source_page": 186
+ },
+ {
+  "model": "AC1205BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - Brushed Stainless Steel (Classic)",
+  "mrp": 7986,
+  "source_page": 186
+ },
+ {
+  "model": "AC1207BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - Brushed Stainless Steel (Classic)",
+  "mrp": 8782,
+  "source_page": 186
+ },
+ {
+  "model": "AC1208BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*4 Module - Brushed Stainless Steel (Classic)",
+  "mrp": 11100,
+  "source_page": 187
+ },
+ {
+  "model": "AC1210BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*6 Module - Brushed Stainless Steel (Classic)",
+  "mrp": 13682,
+  "source_page": 187
+ },
+ {
+  "model": "AC1200SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - Solid Aluminium (Classic)",
+  "mrp": 5134,
+  "source_page": 187
+ },
+ {
+  "model": "AC1201SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Solid Aluminium (Classic)",
+  "mrp": 5494,
+  "source_page": 187
+ },
+ {
+  "model": "AC1202SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - Solid Aluminium (Classic)",
+  "mrp": 5908,
+  "source_page": 187
+ },
+ {
+  "model": "AC1203SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - Solid Aluminium (Classic)",
+  "mrp": 6270,
+  "source_page": 187
+ },
+ {
+  "model": "AC1205SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - Solid Aluminium (Classic)",
+  "mrp": 11408,
+  "source_page": 187
+ },
+ {
+  "model": "AC1207SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - Solid Aluminium (Classic)",
+  "mrp": 12544,
+  "source_page": 187
+ },
+ {
+  "model": "AC1208SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*4 Module - Solid Aluminium (Classic)",
+  "mrp": 15856,
+  "source_page": 187
+ },
+ {
+  "model": "AC1210SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*6 Module - Solid Aluminium (Classic)",
+  "mrp": 19546,
+  "source_page": 187
+ },
+ {
+  "model": "AC1200NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - Midnight Blue (Classic)",
+  "mrp": 5134,
+  "source_page": 187
+ },
+ {
+  "model": "AC1201NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Midnight Blue (Classic)",
+  "mrp": 5494,
+  "source_page": 187
+ },
+ {
+  "model": "AC1202NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - Midnight Blue (Classic)",
+  "mrp": 5908,
+  "source_page": 187
+ },
+ {
+  "model": "AC1203NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - Midnight Blue (Classic)",
+  "mrp": 6270,
+  "source_page": 187
+ },
+ {
+  "model": "AC1205NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - Midnight Blue (Classic)",
+  "mrp": 11408,
+  "source_page": 187
+ },
+ {
+  "model": "AC1207NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - Midnight Blue (Classic)",
+  "mrp": 12544,
+  "source_page": 187
+ },
+ {
+  "model": "AC1208NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*4 Module - Midnight Blue (Classic)",
+  "mrp": 15856,
+  "source_page": 187
+ },
+ {
+  "model": "AC1210NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2*6 Module - Midnight Blue (Classic)",
+  "mrp": 19546,
+  "source_page": 187
+ },
+ {
+  "model": "AA1202MW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Round - Matt White (Elite)",
+  "mrp": 658,
+  "source_page": 187
+ },
+ {
+  "model": "AA1202MB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Round - Matt Black (Elite)",
+  "mrp": 808,
+  "source_page": 187
+ },
+ {
+  "model": "AA1202MT",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Round - Matt Titanium (Elite)",
+  "mrp": 808,
+  "source_page": 187
+ },
+ {
+  "model": "AA1200FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - 1 x Elite - Frosted White",
+  "mrp": 984,
+  "source_page": 187
+ },
+ {
+  "model": "AA1201FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - 2 x Elite - Frosted White",
+  "mrp": 1054,
+  "source_page": 187
+ },
+ {
+  "model": "AA1202FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Round - Frosted White (Elite)",
+  "mrp": 1054,
+  "source_page": 187
+ },
+ {
+  "model": "AA1203FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - 3 x Elite - Frosted White",
+  "mrp": 1130,
+  "source_page": 187
+ },
+ {
+  "model": "AA1204FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - 4 x Elite - Frosted White",
+  "mrp": 1248,
+  "source_page": 187,
+  "notes": "printed AA1204FW**; lead time 8-10 weeks after order booking"
+ },
+ {
+  "model": "AA1200FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - 1 x Elite - Frosted Black",
+  "mrp": 984,
+  "source_page": 187
+ },
+ {
+  "model": "AA1201FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - 2 x Elite - Frosted Black",
+  "mrp": 1054,
+  "source_page": 187
+ },
+ {
+  "model": "AA1202FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Round - Frosted Black (Elite)",
+  "mrp": 1054,
+  "source_page": 187
+ },
+ {
+  "model": "AA1203FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - 3 x Elite - Frosted Black",
+  "mrp": 1130,
+  "source_page": 187
+ },
+ {
+  "model": "AA1204FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - 4 x Elite - Frosted Black",
+  "mrp": 1248,
+  "source_page": 187,
+  "notes": "printed AA1204FB**; lead time 8-10 weeks after order booking"
+ },
+ {
+  "model": "AA1200BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - 1 x Elite - Brushed Stainless Steel",
+  "mrp": 4492,
+  "source_page": 187,
+  "notes": "CONFLICT: p187 prints 4492, p188 prints 5704 for the same Cat.No - both kept, review"
+ },
+ {
+  "model": "AA1201BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - 2 x Elite - Brushed Stainless Steel",
+  "mrp": 4806,
+  "source_page": 187,
+  "notes": "CONFLICT: p187 prints 4806, p188 prints 10382 for the same Cat.No - both kept, review"
+ },
+ {
+  "model": "AA1202BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Round - Brushed Stainless Steel",
+  "mrp": 4806,
+  "source_page": 188,
+  "notes": "CONFLICT: printed twice on p188 (left column 4806, right column 10382) - both kept, verified at 250 dpi, review"
+ },
+ {
+  "model": "AA1203BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - 3 x Elite - Brushed Stainless Steel",
+  "mrp": 5170,
+  "source_page": 188,
+  "notes": "CONFLICT: printed twice on p188 (left column 5170, right column 10382) - both kept, verified at 250 dpi, review"
+ },
+ {
+  "model": "AA1200SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - 1 x Elite - Solid Aluminium",
+  "mrp": 6418,
+  "source_page": 188
+ },
+ {
+  "model": "AA1201SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - 2 x Elite - Solid Aluminium",
+  "mrp": 6870,
+  "source_page": 188
+ },
+ {
+  "model": "AA1202SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Round - Solid Aluminium",
+  "mrp": 6870,
+  "source_page": 188
+ },
+ {
+  "model": "AA1203SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - 3 x Elite - Solid Aluminium",
+  "mrp": 7386,
+  "source_page": 188
+ },
+ {
+  "model": "AA1204SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - 4 x Elite - Solid Aluminium",
+  "mrp": 8150,
+  "source_page": 188,
+  "notes": "printed AA1204SA**; lead time 8-10 weeks after order booking"
+ },
+ {
+  "model": "AA1200NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - 1 x Elite - Midnight Blue",
+  "mrp": 6418,
+  "source_page": 188
+ },
+ {
+  "model": "AA1201NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - 2 x Elite - Midnight Blue",
+  "mrp": 6870,
+  "source_page": 188
+ },
+ {
+  "model": "AA1202NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Round - Midnight Blue",
+  "mrp": 6870,
+  "source_page": 188
+ },
+ {
+  "model": "AA1203NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - 3 x Elite - Midnight Blue",
+  "mrp": 7386,
+  "source_page": 188
+ },
+ {
+  "model": "AA1204NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - 4 x Elite - Midnight Blue",
+  "mrp": 8150,
+  "source_page": 188,
+  "notes": "printed AA1204NB**; lead time 8-10 weeks after order booking"
+ },
+ {
+  "model": "AB1208FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - 2 x Classic + 2 x Elite - Frosted White (Hybrid)",
+  "mrp": 1248,
+  "source_page": 188
+ },
+ {
+  "model": "AB1203FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + 2 x Elite - Frosted White (Hybrid)",
+  "mrp": 2270,
+  "source_page": 188
+ },
+ {
+  "model": "AB1205FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 4 x Classic + 1 x Elite - Frosted White (Hybrid)",
+  "mrp": 2270,
+  "source_page": 188
+ },
+ {
+  "model": "AB1202FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + Round - Frosted White (Hybrid)",
+  "mrp": 2270,
+  "source_page": 188
+ },
+ {
+  "model": "AB1207FW",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - 5 x Classic + Round - Frosted White (Hybrid)",
+  "mrp": 2498,
+  "source_page": 188
+ },
+ {
+  "model": "AB1208FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - 2 x Classic + 2 x Elite - Frosted Black (Hybrid)",
+  "mrp": 1248,
+  "source_page": 188
+ },
+ {
+  "model": "AB1203FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + 2 x Elite - Frosted Black (Hybrid)",
+  "mrp": 2270,
+  "source_page": 188
+ },
+ {
+  "model": "AB1205FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 4 x Classic + 1 x Elite - Frosted Black (Hybrid)",
+  "mrp": 2270,
+  "source_page": 188
+ },
+ {
+  "model": "AB1202FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + Round - Frosted Black (Hybrid)",
+  "mrp": 2270,
+  "source_page": 188
+ },
+ {
+  "model": "AB1207FB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - 5 x Classic + Round - Frosted Black (Hybrid)",
+  "mrp": 2498,
+  "source_page": 188
+ },
+ {
+  "model": "AA1200BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 1 Module - 1 x Elite - Brushed Stainless Steel",
+  "mrp": 5704,
+  "source_page": 188,
+  "notes": "CONFLICT: p188 prints 5704, p187 prints 4492 for the same Cat.No - both kept, review"
+ },
+ {
+  "model": "AA1201BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - 2 x Elite - Brushed Stainless Steel",
+  "mrp": 10382,
+  "source_page": 188,
+  "notes": "CONFLICT: p188 prints 10382, p187 prints 4806 for the same Cat.No - both kept, review"
+ },
+ {
+  "model": "AA1202BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 2 Module - Round - Brushed Stainless Steel",
+  "mrp": 10382,
+  "source_page": 188,
+  "notes": "CONFLICT: printed twice on p188 (left column 4806, right column 10382) - both kept, verified at 250 dpi, review"
+ },
+ {
+  "model": "AA1203BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 3 Module - 3 x Elite - Brushed Stainless Steel",
+  "mrp": 10382,
+  "source_page": 188,
+  "notes": "CONFLICT: printed twice on p188 (left column 5170, right column 10382) - both kept, verified at 250 dpi, review"
+ },
+ {
+  "model": "AA1204BS",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - 4 x Elite - Brushed Stainless Steel",
+  "mrp": 11418,
+  "source_page": 188
+ },
+ {
+  "model": "AB1208SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - 2 x Classic + 2 x Elite - Solid Aluminium (Hybrid)",
+  "mrp": 8150,
+  "source_page": 189
+ },
+ {
+  "model": "AB1203SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + 2 x Elite - Solid Aluminium (Hybrid)",
+  "mrp": 14832,
+  "source_page": 189
+ },
+ {
+  "model": "AB1205SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 4 x Classic + 1 x Elite - Solid Aluminium (Hybrid)",
+  "mrp": 14832,
+  "source_page": 189
+ },
+ {
+  "model": "AB1202SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + Round - Solid Aluminium (Hybrid)",
+  "mrp": 14832,
+  "source_page": 189
+ },
+ {
+  "model": "AB1207SA",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - 5 x Classic + Round - Solid Aluminium (Hybrid)",
+  "mrp": 16306,
+  "source_page": 189
+ },
+ {
+  "model": "AB1208NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 4 Module - 2 x Classic + 2 x Elite - Midnight Blue (Hybrid)",
+  "mrp": 8150,
+  "source_page": 189
+ },
+ {
+  "model": "AB1203NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + 2 x Elite - Midnight Blue (Hybrid)",
+  "mrp": 14832,
+  "source_page": 189
+ },
+ {
+  "model": "AB1205NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 4 x Classic + 1 x Elite - Midnight Blue (Hybrid)",
+  "mrp": 14832,
+  "source_page": 189
+ },
+ {
+  "model": "AB1202NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + Round - Midnight Blue (Hybrid)",
+  "mrp": 14832,
+  "source_page": 189
+ },
+ {
+  "model": "AB1207NB",
+  "family": "Arteor Advance IoT",
+  "description": "Cover Plate + Frame - 8 Module - 5 x Classic + Round - Midnight Blue (Hybrid)",
+  "mrp": 16306,
+  "source_page": 189
+ },
+ {
+  "model": "064871",
+  "family": "Arteor Advance IoT",
+  "description": "Pack of 3*4 Extra Removable Stickers for Fixing A Wireless Control",
+  "mrp": 806,
+  "source_page": 189
+ },
+ {
+  "model": "689007",
+  "family": "Arteor Advance IoT",
+  "description": "Metal Flush Box - 1/2 Module",
+  "mrp": 170,
+  "source_page": 189
+ },
+ {
+  "model": "689008",
+  "family": "Arteor Advance IoT",
+  "description": "Metal Flush Box - 3 Module",
+  "mrp": 170,
+  "source_page": 189
+ },
+ {
+  "model": "689009",
+  "family": "Arteor Advance IoT",
+  "description": "Metal Flush Box - 4 Module",
+  "mrp": 226,
+  "source_page": 189
+ },
+ {
+  "model": "689010",
+  "family": "Arteor Advance IoT",
+  "description": "Metal Flush Box - 6 Module",
+  "mrp": 358,
+  "source_page": 189
+ },
+ {
+  "model": "689042",
+  "family": "Arteor Advance IoT",
+  "description": "Metal Flush Box - 8 Module",
+  "mrp": 416,
+  "source_page": 189
+ },
+ {
+  "model": "689031",
+  "family": "Arteor Advance IoT",
+  "description": "Metal Flush Box - 4*2 Module",
+  "mrp": 414,
+  "source_page": 189
+ },
+ {
+  "model": "689029",
+  "family": "Arteor Advance IoT",
+  "description": "Metal Flush Box - 9 Module",
+  "mrp": 490,
+  "source_page": 189
+ },
+ {
+  "model": "689011",
+  "family": "Arteor Advance IoT",
+  "description": "Metal Flush Box - 12 Module",
+  "mrp": 624,
+  "source_page": 189
+ },
+ {
+  "model": "689013",
+  "family": "Arteor Advance IoT",
+  "description": "Metal Flush Box - 16 Module",
+  "mrp": 720,
+  "source_page": 189
+ },
+ {
+  "model": "689012",
+  "family": "Arteor Advance IoT",
+  "description": "Metal Flush Box - 18 Module",
+  "mrp": 788,
+  "source_page": 189
+ },
+ {
+  "model": "573400",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - 1 Module - Square White Mechanism",
+  "mrp": 232,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573401",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - with Indicator - 1 Module - Square White Mechanism",
+  "mrp": 432,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573402",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - 1 Module - Square White Mechanism",
+  "mrp": 382,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573403",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - with Indicator - 1 Module - Square White Mechanism",
+  "mrp": 540,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573450",
+  "family": "Arteor",
+  "description": "10A - Switch - SP - 1 Way - 2 Module - Square White Mechanism",
+  "mrp": 456,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573451",
+  "family": "Arteor",
+  "description": "10A - Switch - SP - 2 Way - 2 Module - Square White Mechanism",
+  "mrp": 538,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "572037",
+  "family": "Arteor",
+  "description": "10A - Switch - SP - 2 Way - with Indicator & Label Holder - 2 Module - Square White Mechanism",
+  "mrp": 2552,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "572038",
+  "family": "Arteor",
+  "description": "10A - Intermediate Switch - 230V AC - 2 Module - Square White Mechanism",
+  "mrp": 3054,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573410",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - 1 Module - Square White Mechanism",
+  "mrp": 520,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573452",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - 2 Module - Square White Mechanism",
+  "mrp": 620,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "572063",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - with Indicator - 1 Module - Square White Mechanism",
+  "mrp": 536,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573411",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - 1 Module - Square White Mechanism",
+  "mrp": 750,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "572042",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - 2 Module - Square White Mechanism",
+  "mrp": 816,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "572043",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 1 Way - 2 Module - Square White Mechanism",
+  "mrp": 1464,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "572044",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 2*2 Way + 1*1 Way - 2 Module - Square White Mechanism",
+  "mrp": 1604,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573454",
+  "family": "Arteor",
+  "description": "20A - Switch - DP - 1 Way - with Indicator - 2 Module - Square White Mechanism",
+  "mrp": 1154,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "572049",
+  "family": "Arteor",
+  "description": "20A - Switch - DP - 1 Way - with Indicator & Water Heater Marking - 2 Module - Square White Mechanism",
+  "mrp": 1210,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573806",
+  "family": "Arteor",
+  "description": "LED for Switch - with Indicator (Blue) - Square White Mechanism",
+  "mrp": 94,
+  "source_page": 202
+ },
+ {
+  "model": "573417",
+  "family": "Arteor",
+  "description": "25A - Switch - 1 Way - with Indicator - 1 Module - Square White Mechanism",
+  "mrp": 696,
+  "rating_a": 25,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573412",
+  "family": "Arteor",
+  "description": "32A - Switch - DP - 1 Way - with Indicator - 2 Module - Square White Mechanism",
+  "mrp": 1646,
+  "rating_a": 32,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573530",
+  "family": "Arteor",
+  "description": "40A - Switch - DP - 1 Way - with Indicator - fits on 1/2 Module Box - Square White Mechanism",
+  "mrp": 1896,
+  "rating_a": 40,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573413",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - 1 Module - Square White Mechanism",
+  "mrp": 418,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573459",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - 2 Module - Square White Mechanism",
+  "mrp": 590,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573404",
+  "family": "Arteor",
+  "description": "6A - Push Button - SP - 1 Way - 1 Module - Square White Mechanism",
+  "mrp": 444,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573405",
+  "family": "Arteor",
+  "description": "6A - Push Button - SP - 1 Way - with Indicator - 1 Module - Square White Mechanism",
+  "mrp": 560,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573414",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - with Indicator - 1 Module - Square White Mechanism",
+  "mrp": 556,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "573460",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - with Indicator - 2 Module - Square White Mechanism",
+  "mrp": 792,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 202
+ },
+ {
+  "model": "572220",
+  "family": "Arteor",
+  "description": "Double Switch for Electric Shutter - 2 Module - Square White Mechanism",
+  "mrp": 1024,
+  "source_page": 202
+ },
+ {
+  "model": "573462",
+  "family": "Arteor",
+  "description": "Light Dimmer - 60 to 400 Watts - 2 Module - Square White Mechanism",
+  "mrp": 1720,
+  "source_page": 202
+ },
+ {
+  "model": "573416",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 1 Module - Square White Mechanism",
+  "mrp": 1416,
+  "source_page": 202
+ },
+ {
+  "model": "573463",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 2 Module - Square White Mechanism",
+  "mrp": 1746,
+  "source_page": 202
+ },
+ {
+  "model": "573469",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 120 Watts - ISI - 2 Module (for 48 & 56 inch Fans) - Square White Mechanism",
+  "mrp": 1868,
+  "source_page": 202
+ },
+ {
+  "model": "573468",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - for Energy Saving Fans - 2 Module - Square White Mechanism",
+  "mrp": 1864,
+  "source_page": 202
+ },
+ {
+  "model": "573653",
+  "family": "Arteor",
+  "description": "Fan Regulator - 8 Steps - 100 Watts - ISI - 2 Module - Square White Mechanism",
+  "mrp": 1666,
+  "source_page": 202
+ },
+ {
+  "model": "573424",
+  "family": "Arteor",
+  "description": "6A - Socket - with Shutter - 3 Pin - ISI - 2 Module - Square White Mechanism",
+  "mrp": 356,
+  "rating_a": 6,
+  "source_page": 203
+ },
+ {
+  "model": "573471",
+  "family": "Arteor",
+  "description": "6/16A - Socket - with Shutter - 3 Pin - Indian - ISI - 2 Module - Square White Mechanism",
+  "mrp": 722,
+  "rating_a": 16,
+  "source_page": 203
+ },
+ {
+  "model": "573467",
+  "family": "Arteor",
+  "description": "6/16A - Socket - with Shutter - 3 Pin - Indian - ISI - 3 Module - Square White Mechanism",
+  "mrp": 864,
+  "rating_a": 16,
+  "source_page": 203
+ },
+ {
+  "model": "573510",
+  "family": "Arteor",
+  "description": "16A - Socket Shutter with Switch - 3 Pin - 2P+E - Indian - 3 Module - Square White Mechanism",
+  "mrp": 2018,
+  "rating_a": 16,
+  "source_page": 203
+ },
+ {
+  "model": "573886",
+  "family": "Arteor",
+  "description": "6A - Plug (Energy Plug) - Square White Mechanism",
+  "mrp": 170,
+  "rating_a": 6,
+  "source_page": 203
+ },
+ {
+  "model": "573888",
+  "family": "Arteor",
+  "description": "16A - Plug (Energy Plug) - Square White Mechanism",
+  "mrp": 228,
+  "rating_a": 16,
+  "source_page": 203
+ },
+ {
+  "model": "573441",
+  "family": "Arteor",
+  "description": "USB Charger - 1500mA - Type A - 1 Module - Square White Mechanism",
+  "mrp": 2722,
+  "source_page": 203
+ },
+ {
+  "model": "571680",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type A - 1 Module - Square White Mechanism",
+  "mrp": 3206,
+  "source_page": 203
+ },
+ {
+  "model": "571684",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + A - 1 Module - Square White Mechanism",
+  "mrp": 3626,
+  "source_page": 203
+ },
+ {
+  "model": "571688",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + C - 1 Module - Square White Mechanism",
+  "mrp": 4040,
+  "source_page": 203
+ },
+ {
+  "model": "571692",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type C + C - 1 Module - Square White Mechanism",
+  "mrp": 4526,
+  "source_page": 203
+ },
+ {
+  "model": "571696",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 20 Watts - Type C - 1 Module - Square White Mechanism",
+  "mrp": 6194,
+  "source_page": 203
+ },
+ {
+  "model": "573481",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 30 Watts - Type C + C - 2 Module - Square White Mechanism",
+  "mrp": 9268,
+  "source_page": 203
+ },
+ {
+  "model": "575481",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 45 Watts - Type C - 2 Module - Square White Mechanism",
+  "mrp": 11962,
+  "source_page": 203
+ },
+ {
+  "model": "575494",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 65 Watts - Type C + C - 3 Module - Square White Mechanism",
+  "mrp": 14650,
+  "source_page": 203
+ },
+ {
+  "model": "573427",
+  "family": "Arteor",
+  "description": "Telephone Socket - Double RJ11 - 1 Module - Square White Mechanism",
+  "mrp": 642,
+  "source_page": 203
+ },
+ {
+  "model": "573426",
+  "family": "Arteor",
+  "description": "Telephone Socket - RJ11 - with Shutter - 1 Module - Square White Mechanism",
+  "mrp": 374,
+  "source_page": 203
+ },
+ {
+  "model": "573429",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 5E - UTP - 1 Module - Square White Mechanism",
+  "mrp": 739,
+  "source_page": 203
+ },
+ {
+  "model": "573475",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 5E - UTP - 2 Module - Square White Mechanism",
+  "mrp": 788,
+  "source_page": 203
+ },
+ {
+  "model": "573428",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - 1 Module - Square White Mechanism",
+  "mrp": 1127,
+  "source_page": 203
+ },
+ {
+  "model": "573474",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - 2 Module - Square White Mechanism",
+  "mrp": 1184,
+  "source_page": 203
+ },
+ {
+  "model": "573425",
+  "family": "Arteor",
+  "description": "TV Co-axial Socket - 1 Module - Square White Mechanism",
+  "mrp": 390,
+  "source_page": 203
+ },
+ {
+  "model": "573443",
+  "family": "Arteor",
+  "description": "Bell Ding Dong - 230V - 2 Module - Square White Mechanism",
+  "mrp": 686,
+  "voltage": "230V",
+  "source_page": 203
+ },
+ {
+  "model": "573442",
+  "family": "Arteor",
+  "description": "Buzzer - 230V - 1 Module - Square White Mechanism",
+  "mrp": 1822,
+  "voltage": "230V",
+  "source_page": 203
+ },
+ {
+  "model": "573415",
+  "family": "Arteor",
+  "description": "6A - Bell Call Indicator - SP - with Registor - 1 Way - 1 Module - Square White Mechanism",
+  "mrp": 2646,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 203
+ },
+ {
+  "model": "573606",
+  "family": "Arteor",
+  "description": "Set of Labels for Bell Call Indicator - Square White Mechanism",
+  "mrp": 704,
+  "source_page": 203
+ },
+ {
+  "model": "573464",
+  "family": "Arteor",
+  "description": "Skirting Light - with LED - 230V - 3 Module - Square White Mechanism",
+  "mrp": 1420,
+  "voltage": "230V",
+  "source_page": 203
+ },
+ {
+  "model": "572226",
+  "family": "Arteor",
+  "description": "Skirting Light - with Detector (LED) - 230V - 2 Module - Square White Mechanism",
+  "mrp": 18570,
+  "voltage": "230V",
+  "source_page": 203
+ },
+ {
+  "model": "572453",
+  "family": "Arteor",
+  "description": "Over Door Light Unit (Red) - 2 Module - Square White Mechanism",
+  "mrp": 798,
+  "source_page": 203
+ },
+ {
+  "model": "572223",
+  "family": "Arteor",
+  "description": "Over Door Light Unit (White) - 2 Module - Square White Mechanism",
+  "mrp": 656,
+  "source_page": 203
+ },
+ {
+  "model": "573597",
+  "family": "Arteor",
+  "description": "Indicator Unit - with Transparent LED - 1 Module - Square White Mechanism",
+  "mrp": 732,
+  "source_page": 203,
+  "notes": "marked NEW and ^Coming Soon in the list"
+ },
+ {
+  "model": "573461",
+  "family": "Arteor",
+  "description": "External DND & MMR Control Unit - with Bell Push - 2 Module - Square White Mechanism",
+  "mrp": 2840,
+  "source_page": 203
+ },
+ {
+  "model": "573458",
+  "family": "Arteor",
+  "description": "Internal DND & MMR Control Unit - 2 Module - Square White Mechanism",
+  "mrp": 2036,
+  "source_page": 203
+ },
+ {
+  "model": "572244",
+  "family": "Arteor",
+  "description": "16A - Key Card Switch - 230V - 2 Module - Square White Mechanism",
+  "mrp": 7752,
+  "rating_a": 16,
+  "voltage": "230V",
+  "source_page": 203
+ },
+ {
+  "model": "572259",
+  "family": "Arteor",
+  "description": "Key Fob for Key Card Switch - Square White Mechanism",
+  "mrp": 2114,
+  "source_page": 203
+ },
+ {
+  "model": "572153",
+  "family": "Arteor",
+  "description": "Shaver Socket - 230V/120 - 230V - with Earth Connector - Square White Mechanism",
+  "mrp": 8056,
+  "source_page": 203
+ },
+ {
+  "model": "572055",
+  "family": "Arteor",
+  "description": "Time Delay Switch - 2 Module - Square White Mechanism",
+  "mrp": 9554,
+  "source_page": 204
+ },
+ {
+  "model": "572272",
+  "family": "Arteor",
+  "description": "Double RCA Socket (Audio) - 1 Module - Square White Mechanism",
+  "mrp": 6074,
+  "source_page": 204
+ },
+ {
+  "model": "572273",
+  "family": "Arteor",
+  "description": "Triple RCA Socket (Audio & Video) - 1 Module - Square White Mechanism",
+  "mrp": 5448,
+  "source_page": 204
+ },
+ {
+  "model": "572274",
+  "family": "Arteor",
+  "description": "Female 3.5mm Jack - 1 Module - Square White Mechanism",
+  "mrp": 6043,
+  "source_page": 204
+ },
+ {
+  "model": "572276",
+  "family": "Arteor",
+  "description": "Female BNC 75 Jack - 1 Module - Square White Mechanism",
+  "mrp": 6375,
+  "source_page": 204
+ },
+ {
+  "model": "572283",
+  "family": "Arteor",
+  "description": "Female XLR Jack - 2 Module - Square White Mechanism",
+  "mrp": 9372,
+  "source_page": 204
+ },
+ {
+  "model": "572097",
+  "family": "Arteor",
+  "description": "Preterminated Sockets Female Hd15 - 1 Module - Square White Mechanism",
+  "mrp": 8413,
+  "source_page": 204
+ },
+ {
+  "model": "572096",
+  "family": "Arteor",
+  "description": "Preterminated HDMI Socket - 1.4 - 1 Module - Square White Mechanism",
+  "mrp": 9980,
+  "source_page": 204
+ },
+ {
+  "model": "572284",
+  "family": "Arteor",
+  "description": "Line Dying Down - 100V (25 - 30W) - 2 Module - Square White Mechanism",
+  "mrp": 15612,
+  "source_page": 204
+ },
+ {
+  "model": "572277",
+  "family": "Arteor",
+  "description": "Male XLR Jack - 2 Module - Square White Mechanism",
+  "mrp": 8575,
+  "source_page": 204
+ },
+ {
+  "model": "572278",
+  "family": "Arteor",
+  "description": "Female 3.5mm Jack - Solder - 1 Module - Square White Mechanism",
+  "mrp": 4985,
+  "source_page": 204
+ },
+ {
+  "model": "572275",
+  "family": "Arteor",
+  "description": "USB Socket - 1 Module - Square White Mechanism",
+  "mrp": 4695,
+  "source_page": 204
+ },
+ {
+  "model": "572288",
+  "family": "Arteor",
+  "description": "Female HD15 + Jack 3.5mm - 2 Module - Square White Mechanism",
+  "mrp": 6773,
+  "source_page": 204
+ },
+ {
+  "model": "573480",
+  "family": "Arteor",
+  "description": "45A - Cable Outlet - 2 Module - Square White Mechanism",
+  "mrp": 1560,
+  "rating_a": 45,
+  "source_page": 204
+ },
+ {
+  "model": "573433",
+  "family": "Arteor",
+  "description": "Cord Outlet - with 8mm Diameter - 1 Module - Square White Mechanism",
+  "mrp": 494,
+  "source_page": 204
+ },
+ {
+  "model": "573479",
+  "family": "Arteor",
+  "description": "Standard Cord Outlet - 2 Module - Square White Mechanism",
+  "mrp": 714,
+  "source_page": 204
+ },
+ {
+  "model": "573449",
+  "family": "Arteor",
+  "description": "Blanking Plate - 1 Module - Square White Mechanism",
+  "mrp": 72,
+  "source_page": 204
+ },
+ {
+  "model": "572344",
+  "family": "Arteor",
+  "description": "Blanking Plate - 2 Module - Square White Mechanism",
+  "mrp": 108,
+  "source_page": 204
+ },
+ {
+  "model": "575810",
+  "family": "Arteor",
+  "description": "Blanking Plate with Frame - 2 Module - Square White Mechanism",
+  "mrp": 656,
+  "source_page": 204
+ },
+ {
+  "model": "576015",
+  "family": "Arteor",
+  "description": "Panel Mounting Support - 1 Module - Square White Mechanism",
+  "mrp": 414,
+  "source_page": 204
+ },
+ {
+  "model": "576016",
+  "family": "Arteor",
+  "description": "Panel Mounting Support - 2 Module - Square White Mechanism",
+  "mrp": 440,
+  "source_page": 204
+ },
+ {
+  "model": "576050",
+  "family": "Arteor",
+  "description": "DIN Rail Support - 2 Module - Square White Mechanism",
+  "mrp": 522,
+  "source_page": 204
+ },
+ {
+  "model": "573600",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - 1 Module - Square Magnesium Mechanism",
+  "mrp": 272,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573601",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - with Indicator - 1 Module - Square Magnesium Mechanism",
+  "mrp": 492,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573602",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - 1 Module - Square Magnesium Mechanism",
+  "mrp": 444,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573603",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - with Indicator - 1 Module - Square Magnesium Mechanism",
+  "mrp": 630,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573650",
+  "family": "Arteor",
+  "description": "10A - Switch - SP - 1 Way - 2 Module - Square Magnesium Mechanism",
+  "mrp": 488,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573651",
+  "family": "Arteor",
+  "description": "10A - Switch - SP - 2 Way - 2 Module - Square Magnesium Mechanism",
+  "mrp": 574,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "572537",
+  "family": "Arteor",
+  "description": "10A - Switch - SP - 2 Way - with Indicator & Label Holder - 2 Module - Square Magnesium Mechanism",
+  "mrp": 2876,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "572538",
+  "family": "Arteor",
+  "description": "10A - Intermediate Switch - 230V AC - 2 Module - Square Magnesium Mechanism",
+  "mrp": 3516,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573610",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - 1 Module - Square Magnesium Mechanism",
+  "mrp": 590,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573652",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - 2 Module - Square Magnesium Mechanism",
+  "mrp": 694,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "572563",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - with Indicator - 1 Module - Square Magnesium Mechanism",
+  "mrp": 620,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573611",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - 1 Module - Square Magnesium Mechanism",
+  "mrp": 850,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "572542",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - 2 Module - Square Magnesium Mechanism",
+  "mrp": 910,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "572543",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 1 Way - 2 Module - Square Magnesium Mechanism",
+  "mrp": 1682,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "572544",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 2*2 Way + 1*1 Way - 2 Module - Square Magnesium Mechanism",
+  "mrp": 1756,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573654",
+  "family": "Arteor",
+  "description": "20A - Switch - DP - 1 Way - with Indicator - 2 Module - Square Magnesium Mechanism",
+  "mrp": 1360,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "572549",
+  "family": "Arteor",
+  "description": "20A - Switch - DP - 1 Way - with Indicator & Water Heater Marking - 2 Module - Square Magnesium Mechanism",
+  "mrp": 1452,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573617",
+  "family": "Arteor",
+  "description": "25A - Switch - 1 Way - with Indicator - 1 Module - Square Magnesium Mechanism",
+  "mrp": 782,
+  "rating_a": 25,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573612",
+  "family": "Arteor",
+  "description": "32A - Switch - DP - 1 Way - with Indicator - 2 Module - Square Magnesium Mechanism",
+  "mrp": 1896,
+  "rating_a": 32,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573613",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - 1 Module - Square Magnesium Mechanism",
+  "mrp": 472,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573659",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - 2 Module - Square Magnesium Mechanism",
+  "mrp": 674,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573604",
+  "family": "Arteor",
+  "description": "6A - Push Button - SP - 1 Way - 1 Module - Square Magnesium Mechanism",
+  "mrp": 490,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573605",
+  "family": "Arteor",
+  "description": "6A - Push Button - SP - 1 Way - with Indicator - 1 Module - Square Magnesium Mechanism",
+  "mrp": 654,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 204
+ },
+ {
+  "model": "573614",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - with Indicator - 1 Module - Square Magnesium Mechanism",
+  "mrp": 650,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 205
+ },
+ {
+  "model": "573660",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - with Indicator - 2 Module - Square Magnesium Mechanism",
+  "mrp": 908,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 205
+ },
+ {
+  "model": "572720",
+  "family": "Arteor",
+  "description": "Double Switch for Electric Shutter - 2 Module - Square Magnesium Mechanism",
+  "mrp": 1190,
+  "source_page": 205
+ },
+ {
+  "model": "573662",
+  "family": "Arteor",
+  "description": "Light Dimmer - 60 to 400 Watts - 2 Module - Square Magnesium Mechanism",
+  "mrp": 1986,
+  "source_page": 205
+ },
+ {
+  "model": "573616",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 1 Module - Square Magnesium Mechanism",
+  "mrp": 1632,
+  "source_page": 205
+ },
+ {
+  "model": "573663",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 2 Module - Square Magnesium Mechanism",
+  "mrp": 2012,
+  "source_page": 205
+ },
+ {
+  "model": "573669",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 120 Watts - ISI - 2 Module (for 48 & 56 inch Fans) - Square Magnesium Mechanism",
+  "mrp": 2154,
+  "source_page": 205
+ },
+ {
+  "model": "573668",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - for Energy Saving Fans - 2 Module - Square Magnesium Mechanism",
+  "mrp": 2136,
+  "source_page": 205
+ },
+ {
+  "model": "573656",
+  "family": "Arteor",
+  "description": "Fan Regulator - 8 Steps - 100 Watts - ISI - 2 Module - Square Magnesium Mechanism",
+  "mrp": 1910,
+  "source_page": 205
+ },
+ {
+  "model": "573624",
+  "family": "Arteor",
+  "description": "6A - Socket - with Shutter - 3 Pin - ISI - 2 Module - Square Magnesium Mechanism",
+  "mrp": 420,
+  "rating_a": 6,
+  "source_page": 205
+ },
+ {
+  "model": "573671",
+  "family": "Arteor",
+  "description": "6/16A - Socket - with Shutter - 3 Pin - Indian - ISI - 2 Module - Square Magnesium Mechanism",
+  "mrp": 824,
+  "rating_a": 16,
+  "source_page": 205
+ },
+ {
+  "model": "573667",
+  "family": "Arteor",
+  "description": "6/16A - Socket - with Shutter - 3 Pin - Indian - ISI - 3 Module - Square Magnesium Mechanism",
+  "mrp": 1004,
+  "rating_a": 16,
+  "source_page": 205
+ },
+ {
+  "model": "573710",
+  "family": "Arteor",
+  "description": "16A - Socket Shutter with Switch - 3 Pin - 2P+E - Indian - 3 Module - Square Magnesium Mechanism",
+  "mrp": 2320,
+  "rating_a": 16,
+  "source_page": 205
+ },
+ {
+  "model": "573444",
+  "family": "Arteor",
+  "description": "USB Charger - 1500mA - Type A - 1 Module - Square Magnesium Mechanism",
+  "mrp": 3140,
+  "source_page": 205
+ },
+ {
+  "model": "571681",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type A - 1 Module - Square Magnesium Mechanism",
+  "mrp": 3532,
+  "source_page": 205
+ },
+ {
+  "model": "571685",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + A - 1 Module - Square Magnesium Mechanism",
+  "mrp": 4028,
+  "source_page": 205
+ },
+ {
+  "model": "571689",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + C - 1 Module - Square Magnesium Mechanism",
+  "mrp": 4620,
+  "source_page": 205
+ },
+ {
+  "model": "571693",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type C + C - 1 Module - Square Magnesium Mechanism",
+  "mrp": 5048,
+  "source_page": 205
+ },
+ {
+  "model": "571697",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 20 Watts - Type C - 1 Module - Square Magnesium Mechanism",
+  "mrp": 6638,
+  "source_page": 205
+ },
+ {
+  "model": "573482",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 30 Watts - Type C + C - 2 Module - Square Magnesium Mechanism",
+  "mrp": 9698,
+  "source_page": 205
+ },
+ {
+  "model": "575482",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 45 Watts - Type C - 2 Module - Square Magnesium Mechanism",
+  "mrp": 12514,
+  "source_page": 205
+ },
+ {
+  "model": "575495",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 65 Watts - Type C + C - 3 Module - Square Magnesium Mechanism",
+  "mrp": 15328,
+  "source_page": 205,
+  "notes": "marked NEW"
+ },
+ {
+  "model": "573627",
+  "family": "Arteor",
+  "description": "Telephone Socket - Double RJ11 - 1 Module - Square Magnesium Mechanism",
+  "mrp": 742,
+  "source_page": 205
+ },
+ {
+  "model": "573626",
+  "family": "Arteor",
+  "description": "Telephone Socket - RJ11 - with Shutter - 1 Module - Square Magnesium Mechanism",
+  "mrp": 448,
+  "source_page": 205
+ },
+ {
+  "model": "573629",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 5E - UTP - 1 Module - Square Magnesium Mechanism",
+  "mrp": 846,
+  "source_page": 205
+ },
+ {
+  "model": "573628",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - 1 Module - Square Magnesium Mechanism",
+  "mrp": 1290,
+  "source_page": 205
+ },
+ {
+  "model": "573674",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - 2 Module - Square Magnesium Mechanism",
+  "mrp": 1360,
+  "source_page": 205
+ },
+ {
+  "model": "573625",
+  "family": "Arteor",
+  "description": "TV Co-axial Socket - 1 Module - Square Magnesium Mechanism",
+  "mrp": 460,
+  "source_page": 205
+ },
+ {
+  "model": "573643",
+  "family": "Arteor",
+  "description": "Bell Ding Dong - 230V - 2 Module - Square Magnesium Mechanism",
+  "mrp": 736,
+  "voltage": "230V",
+  "source_page": 205
+ },
+ {
+  "model": "573642",
+  "family": "Arteor",
+  "description": "Buzzer - 230V - 1 Module - Square Magnesium Mechanism",
+  "mrp": 1994,
+  "voltage": "230V",
+  "source_page": 205
+ },
+ {
+  "model": "573615",
+  "family": "Arteor",
+  "description": "6A - Bell Call Indicator - SP - with Registor - 1 Way - 1 Module - Square Magnesium Mechanism",
+  "mrp": 3042,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 205
+ },
+ {
+  "model": "573564",
+  "family": "Arteor",
+  "description": "Skirting Light - with LED - 230V - 3 Module - Square Magnesium Mechanism",
+  "mrp": 1638,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "572726",
+  "family": "Arteor",
+  "description": "Skirting Light - with Detector (LED) - 230V - 2 Module - Square Magnesium Mechanism",
+  "mrp": 21352,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "573661",
+  "family": "Arteor",
+  "description": "External DND & MMR Control Unit - with Bell Push - 2 Module - Square Magnesium Mechanism",
+  "mrp": 3250,
+  "source_page": 206
+ },
+ {
+  "model": "573658",
+  "family": "Arteor",
+  "description": "Internal DND & MMR Control Unit - 2 Module - Square Magnesium Mechanism",
+  "mrp": 2352,
+  "source_page": 206
+ },
+ {
+  "model": "572744",
+  "family": "Arteor",
+  "description": "16A - Key Card Switch - 230V - with Time Delay - 2 Module - Square Magnesium Mechanism",
+  "mrp": 8532,
+  "rating_a": 16,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "572759",
+  "family": "Arteor",
+  "description": "Key Fob for Key Card Switch - Square Magnesium Mechanism",
+  "mrp": 2934,
+  "source_page": 206
+ },
+ {
+  "model": "572653",
+  "family": "Arteor",
+  "description": "Shaver Socket - 230V/120 - 230V - with Earth Connector - Square Magnesium Mechanism",
+  "mrp": 8870,
+  "source_page": 206
+ },
+ {
+  "model": "574084",
+  "family": "Arteor",
+  "description": "Time Delay Switch - 2 Module - Square Magnesium Mechanism",
+  "mrp": 10574,
+  "source_page": 206
+ },
+ {
+  "model": "572772",
+  "family": "Arteor",
+  "description": "Double RCA Socket (Audio) - 1 Module - Square Magnesium Mechanism",
+  "mrp": 7564,
+  "source_page": 206
+ },
+ {
+  "model": "572773",
+  "family": "Arteor",
+  "description": "Triple RCA Socket (Audio & Video) - 1 Module - Square Magnesium Mechanism",
+  "mrp": 5901,
+  "source_page": 206
+ },
+ {
+  "model": "572774",
+  "family": "Arteor",
+  "description": "Female 3.5mm Jack - 1 Module - Square Magnesium Mechanism",
+  "mrp": 6712,
+  "source_page": 206
+ },
+ {
+  "model": "572776",
+  "family": "Arteor",
+  "description": "Female BNC 75 Jack - 1 Module - Square Magnesium Mechanism",
+  "mrp": 6528,
+  "source_page": 206
+ },
+ {
+  "model": "572783",
+  "family": "Arteor",
+  "description": "Female XLR Jack - 2 Module - Square Magnesium Mechanism",
+  "mrp": 11737,
+  "source_page": 206
+ },
+ {
+  "model": "572597",
+  "family": "Arteor",
+  "description": "Preterminated Sockets Female Hd15 - 1 Module - Square Magnesium Mechanism",
+  "mrp": 9255,
+  "source_page": 206
+ },
+ {
+  "model": "572596",
+  "family": "Arteor",
+  "description": "Preterminated HDMI Socket - 1.4 - 1 Module - Square Magnesium Mechanism",
+  "mrp": 10494,
+  "source_page": 206
+ },
+ {
+  "model": "572784",
+  "family": "Arteor",
+  "description": "Line Dying Down - 100V (25 - 30W) - 2 Module - Square Magnesium Mechanism",
+  "mrp": 18788,
+  "source_page": 206
+ },
+ {
+  "model": "572775",
+  "family": "Arteor",
+  "description": "USB Socket - 1 Module - Square Magnesium Mechanism",
+  "mrp": 5245,
+  "source_page": 206
+ },
+ {
+  "model": "572788",
+  "family": "Arteor",
+  "description": "Female HD15 + Jack 3.5mm - 2 Module - Square Magnesium Mechanism",
+  "mrp": 7365,
+  "source_page": 206
+ },
+ {
+  "model": "573649",
+  "family": "Arteor",
+  "description": "Blanking Plate - 1 Module - Square Magnesium Mechanism",
+  "mrp": 70,
+  "source_page": 206
+ },
+ {
+  "model": "572844",
+  "family": "Arteor",
+  "description": "Blanking Plate - 2 Module - Square Magnesium Mechanism",
+  "mrp": 122,
+  "source_page": 206
+ },
+ {
+  "model": "573802",
+  "family": "Arteor",
+  "description": "20A - Dedicated Switch - DP - 1 Way - 1 Module - Red - Square Magnesium Mechanism",
+  "mrp": 1366,
+  "rating_a": 20,
+  "source_page": 206
+ },
+ {
+  "model": "573810",
+  "family": "Arteor",
+  "description": "16A - Dedicated Socket with Switch - 3 Pin - 2P+E - Indian - 3 Module - Square Magnesium Mechanism",
+  "mrp": 2842,
+  "rating_a": 16,
+  "source_page": 206
+ },
+ {
+  "model": "574800",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - 1 Module - Square Champagne Mechanism",
+  "mrp": 272,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574801",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - with Indicator - 1 Module - Square Champagne Mechanism",
+  "mrp": 492,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574802",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - 1 Module - Square Champagne Mechanism",
+  "mrp": 444,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574803",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - with Indicator - 1 Module - Square Champagne Mechanism",
+  "mrp": 630,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574804",
+  "family": "Arteor",
+  "description": "10A - Switch - SP - 1 Way - 2 Module - Square Champagne Mechanism",
+  "mrp": 488,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574805",
+  "family": "Arteor",
+  "description": "10A - Switch - SP - 2 Way - 2 Module - Square Champagne Mechanism",
+  "mrp": 574,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574806",
+  "family": "Arteor",
+  "description": "10A - Switch - SP - 2 Way - with Indicator & Label Holder - 2 Module - Square Champagne Mechanism",
+  "mrp": 2876,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574807",
+  "family": "Arteor",
+  "description": "10A - Intermediate Switch - 230V AC - 2 Module - Square Champagne Mechanism",
+  "mrp": 3516,
+  "rating_a": 10,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574808",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - 1 Module - Square Champagne Mechanism",
+  "mrp": 590,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574809",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - 2 Module - Square Champagne Mechanism",
+  "mrp": 694,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574810",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - with Indicator - 1 Module - Square Champagne Mechanism",
+  "mrp": 620,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574811",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - 1 Module - Square Champagne Mechanism",
+  "mrp": 850,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 206
+ },
+ {
+  "model": "574812",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - 2 Module - Square Champagne Mechanism",
+  "mrp": 910,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574813",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 1 Way - 2 Module - Square Champagne Mechanism",
+  "mrp": 1680,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574814",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 2*2 Way + 1*1 Way - 2 Module - Square Champagne Mechanism",
+  "mrp": 1756,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574815",
+  "family": "Arteor",
+  "description": "20A - Switch - DP - 1 Way - with Indicator - 2 Module - Square Champagne Mechanism",
+  "mrp": 1360,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574816",
+  "family": "Arteor",
+  "description": "20A - Switch - DP - 1 Way - with Indicator & Water Heater Marking - 2 Module - Square Champagne Mechanism",
+  "mrp": 1452,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574817",
+  "family": "Arteor",
+  "description": "25A - Switch - 1 Way - with Indicator - 1 Module - Square Champagne Mechanism",
+  "mrp": 782,
+  "rating_a": 25,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574818",
+  "family": "Arteor",
+  "description": "32A - Switch - DP - 1 Way - with Indicator - 2 Module - Square Champagne Mechanism",
+  "mrp": 1896,
+  "rating_a": 32,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574819",
+  "family": "Arteor",
+  "description": "40A - Switch - DP - 1 Way - with Indicator - fits on 1/2 Module Box - Square Champagne Mechanism",
+  "mrp": 2180,
+  "rating_a": 40,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574823",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - 1 Module - Square Champagne Mechanism",
+  "mrp": 472,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574824",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - 2 Module - Square Champagne Mechanism",
+  "mrp": 674,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574821",
+  "family": "Arteor",
+  "description": "6A - Push Button - SP - 1 Way - 1 Module - Square Champagne Mechanism",
+  "mrp": 490,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574822",
+  "family": "Arteor",
+  "description": "6A - Push Button - SP - 1 Way - with Indicator - 1 Module - Square Champagne Mechanism",
+  "mrp": 654,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574825",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - with Indicator - 1 Module - Square Champagne Mechanism",
+  "mrp": 650,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574826",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - with Indicator - 2 Module - Square Champagne Mechanism",
+  "mrp": 908,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574820",
+  "family": "Arteor",
+  "description": "Double Switch for Electric Shutter - 2 Module - Square Champagne Mechanism",
+  "mrp": 1190,
+  "source_page": 207
+ },
+ {
+  "model": "574827",
+  "family": "Arteor",
+  "description": "Light Dimmer - 60 to 400 Watts - 2 Module - Square Champagne Mechanism",
+  "mrp": 2042,
+  "source_page": 207
+ },
+ {
+  "model": "574829",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 1 Module - Square Champagne Mechanism",
+  "mrp": 1632,
+  "source_page": 207
+ },
+ {
+  "model": "574830",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 2 Module - Square Champagne Mechanism",
+  "mrp": 2012,
+  "source_page": 207
+ },
+ {
+  "model": "574831",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 120 Watts - ISI - 2 Module (for 48 & 56 inch Fans) - Square Champagne Mechanism",
+  "mrp": 2154,
+  "source_page": 207
+ },
+ {
+  "model": "574832",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - for Energy Saving Fans - 2 Module - Square Champagne Mechanism",
+  "mrp": 2136,
+  "source_page": 207
+ },
+ {
+  "model": "573657",
+  "family": "Arteor",
+  "description": "Fan Regulator - 8 Steps - 100 Watts - ISI - 2 Module - Square Champagne Mechanism",
+  "mrp": 1910,
+  "source_page": 207
+ },
+ {
+  "model": "574884",
+  "family": "Arteor",
+  "description": "6A - Socket - with Shutter - 3 Pin - ISI - 2 Module - Square Champagne Mechanism",
+  "mrp": 420,
+  "rating_a": 6,
+  "source_page": 207
+ },
+ {
+  "model": "574834",
+  "family": "Arteor",
+  "description": "6/16A - Socket - with Shutter - 3 Pin - Indian - ISI - 2 Module - Square Champagne Mechanism",
+  "mrp": 824,
+  "rating_a": 16,
+  "source_page": 207
+ },
+ {
+  "model": "574835",
+  "family": "Arteor",
+  "description": "6/16A - Socket - with Shutter - 3 Pin - Indian - ISI - 3 Module - Square Champagne Mechanism",
+  "mrp": 1004,
+  "rating_a": 16,
+  "source_page": 207
+ },
+ {
+  "model": "573447",
+  "family": "Arteor",
+  "description": "USB Charger - 1500mA - Type A - 1 Module - Square Champagne Mechanism",
+  "mrp": 3140,
+  "source_page": 207
+ },
+ {
+  "model": "571682",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type A - 1 Module - Square Champagne Mechanism",
+  "mrp": 3532,
+  "source_page": 207
+ },
+ {
+  "model": "571686",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + A - 1 Module - Square Champagne Mechanism",
+  "mrp": 4028,
+  "source_page": 207
+ },
+ {
+  "model": "571690",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + C - 1 Module - Square Champagne Mechanism",
+  "mrp": 4620,
+  "source_page": 207
+ },
+ {
+  "model": "571694",
+  "family": "Arteor",
+  "description": "USB Charger - 3000mA/15 Watts - Type C + C - 1 Module - Square Champagne Mechanism",
+  "mrp": 5048,
+  "source_page": 207
+ },
+ {
+  "model": "571698",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 20 Watts - Type C - 1 Module - Square Champagne Mechanism",
+  "mrp": 6638,
+  "source_page": 207
+ },
+ {
+  "model": "573483",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 30 Watts - Type C + C - 2 Module - Square Champagne Mechanism",
+  "mrp": 9698,
+  "source_page": 207
+ },
+ {
+  "model": "575483",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 45 Watts - Type C - 2 Module - Square Champagne Mechanism",
+  "mrp": 12514,
+  "source_page": 207
+ },
+ {
+  "model": "575496",
+  "family": "Arteor",
+  "description": "USB Charger - Power Delivery - 65 Watts - Type C + C - 3 Module - Square Champagne Mechanism",
+  "mrp": 15328,
+  "source_page": 207,
+  "notes": "marked NEW"
+ },
+ {
+  "model": "574845",
+  "family": "Arteor",
+  "description": "Telephone Socket - Double RJ11 - 1 Module - Square Champagne Mechanism",
+  "mrp": 742,
+  "source_page": 207
+ },
+ {
+  "model": "574846",
+  "family": "Arteor",
+  "description": "Telephone Socket - RJ11 - with Shutter - 1 Module - Square Champagne Mechanism",
+  "mrp": 448,
+  "source_page": 207
+ },
+ {
+  "model": "574847",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 5E - UTP - 1 Module - Square Champagne Mechanism",
+  "mrp": 846,
+  "source_page": 207
+ },
+ {
+  "model": "574848",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 5E - UTP - 2 Module - Square Champagne Mechanism",
+  "mrp": 909,
+  "source_page": 207
+ },
+ {
+  "model": "574849",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - 1 Module - Square Champagne Mechanism",
+  "mrp": 1290,
+  "source_page": 207
+ },
+ {
+  "model": "574850",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - 2 Module - Square Champagne Mechanism",
+  "mrp": 1360,
+  "source_page": 207
+ },
+ {
+  "model": "574851",
+  "family": "Arteor",
+  "description": "TV Co-axial Socket - 1 Module - Square Champagne Mechanism",
+  "mrp": 460,
+  "source_page": 207
+ },
+ {
+  "model": "574852",
+  "family": "Arteor",
+  "description": "Bell Ding Dong - 230V - 2 Module - Square Champagne Mechanism",
+  "mrp": 736,
+  "voltage": "230V",
+  "source_page": 207
+ },
+ {
+  "model": "574853",
+  "family": "Arteor",
+  "description": "Buzzer - 230V - 1 Module - Square Champagne Mechanism",
+  "mrp": 1994,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "574854",
+  "family": "Arteor",
+  "description": "6A - Bell Call Indicator - SP - with Registor - 1 Way - 1 Module - Square Champagne Mechanism",
+  "mrp": 3042,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "574855",
+  "family": "Arteor",
+  "description": "Skirting Light - with LED - 230V - 3 Module - Square Champagne Mechanism",
+  "mrp": 1638,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "574856",
+  "family": "Arteor",
+  "description": "External DND & MMR Control Unit - with Bell Push - 2 Module - Square Champagne Mechanism",
+  "mrp": 3250,
+  "source_page": 208
+ },
+ {
+  "model": "574857",
+  "family": "Arteor",
+  "description": "Internal DND & MMR Control Unit - 2 Module - Square Champagne Mechanism",
+  "mrp": 2352,
+  "source_page": 208
+ },
+ {
+  "model": "574858",
+  "family": "Arteor",
+  "description": "16A - Key Card Switch - 230V - with Time Delay - 2 Module - Square Champagne Mechanism",
+  "mrp": 8410,
+  "rating_a": 16,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "572759",
+  "family": "Arteor",
+  "description": "Key Fob for Key Card Switch - Square Champagne Mechanism section",
+  "mrp": 2934,
+  "source_page": 208,
+  "notes": "also printed on p206 at same price"
+ },
+ {
+  "model": "574863",
+  "family": "Arteor",
+  "description": "Blanking Plate - 1 Module - Square Champagne Mechanism",
+  "mrp": 70,
+  "source_page": 208
+ },
+ {
+  "model": "574864",
+  "family": "Arteor",
+  "description": "Blanking Plate - 2 Module - Square Champagne Mechanism",
+  "mrp": 122,
+  "source_page": 208
+ },
+ {
+  "model": "573300",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - Left - 1 Module - Round White Mechanism",
+  "mrp": 346,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573301",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - Right - 1 Module - Round White Mechanism",
+  "mrp": 346,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573312",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - Middle - 1 Module - Round White Mechanism",
+  "mrp": 346,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573305",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - Left - 1 Module - Round White Mechanism",
+  "mrp": 458,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573306",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - Right - 1 Module - Round White Mechanism",
+  "mrp": 458,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573302",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - with Indicator - Left - 1 Module - Round White Mechanism",
+  "mrp": 522,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573304",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - with Indicator - Right - 1 Module - Round White Mechanism",
+  "mrp": 522,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573303",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - with Indicator - Middle - 1 Module - Round White Mechanism",
+  "mrp": 522,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573307",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - with Indicator - Left - 1 Module - Round White Mechanism",
+  "mrp": 652,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573308",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - with Indicator - Right - 1 Module - Round White Mechanism",
+  "mrp": 652,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573320",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - Left - 1 Module - Round White Mechanism",
+  "mrp": 626,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573321",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - Right - 1 Module - Round White Mechanism",
+  "mrp": 626,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573021",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - Middle - 1 Module - Round White Mechanism",
+  "mrp": 642,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573340",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - 2 Module - Round White Mechanism",
+  "mrp": 732,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "572064",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - with Indicator - Left - 1 Module - Round White Mechanism",
+  "mrp": 648,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "572065",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - with Indicator - Right - 1 Module - Round White Mechanism",
+  "mrp": 648,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573024",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - Middle - 1 Module - Round White Mechanism",
+  "mrp": 650,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573322",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - Left - 1 Module - Round White Mechanism",
+  "mrp": 896,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573323",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - Right - 1 Module - Round White Mechanism",
+  "mrp": 896,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573071",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - 2 Module - Round White Mechanism",
+  "mrp": 798,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573072",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 1 Way - 2 Module - Round White Mechanism",
+  "mrp": 1754,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573073",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 2*2 Way + 1*1 Way - 2 Module - Round White Mechanism",
+  "mrp": 1932,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573342",
+  "family": "Arteor",
+  "description": "20A - Switch - DP - 1 Way - with Indicator - 2 Module - Round White Mechanism",
+  "mrp": 1360,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573326",
+  "family": "Arteor",
+  "description": "32A - Switch - DP - 1 Way - with Indicator - 2 Module - Round White Mechanism",
+  "mrp": 1982,
+  "rating_a": 32,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573331",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - Right - 1 Module - Round White Mechanism",
+  "mrp": 490,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573330",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - Left - 1 Module - Round White Mechanism",
+  "mrp": 490,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573346",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - 2 Module - Round White Mechanism",
+  "mrp": 696,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573347",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - with Indicator - 2 Module - Round White Mechanism",
+  "mrp": 946,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 208
+ },
+ {
+  "model": "573220",
+  "family": "Arteor",
+  "description": "Double Switch For Electric Shutter - 2 Module - Round White Mechanism",
+  "mrp": 1240,
+  "source_page": 208
+ },
+ {
+  "model": "573066",
+  "family": "Arteor",
+  "description": "Light Dimmer - 60 to 400 Watts - 2 Module - Round White Mechanism",
+  "mrp": 2068,
+  "source_page": 209
+ },
+ {
+  "model": "573003",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 2 Module - Round White Mechanism",
+  "mrp": 2096,
+  "source_page": 209
+ },
+ {
+  "model": "573069",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 120 Watts - ISI - 2 Module - Round White Mechanism",
+  "mrp": 2272,
+  "source_page": 209
+ },
+ {
+  "model": "573004",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - for Energy Saving Fans - 2 Module - Round White Mechanism",
+  "mrp": 2224,
+  "source_page": 209
+ },
+ {
+  "model": "573494",
+  "family": "Arteor",
+  "description": "6A - Socket - with Shutter - 3 Pin - ISI - 2 Module - Round White Mechanism",
+  "mrp": 748,
+  "rating_a": 6,
+  "source_page": 209
+ },
+ {
+  "model": "572324",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - 2 Module - Round White Mechanism",
+  "mrp": 1513,
+  "source_page": 209
+ },
+ {
+  "model": "572074",
+  "family": "Arteor",
+  "description": "Internal DND & MMR Control Unit - 2 Module - Round White Mechanism",
+  "mrp": 2848,
+  "source_page": 209
+ },
+ {
+  "model": "572067",
+  "family": "Arteor",
+  "description": "External DND & MMR Control Unit - with Bell Push - 2 Module - Round White Mechanism",
+  "mrp": 3578,
+  "source_page": 209
+ },
+ {
+  "model": "573087",
+  "family": "Arteor",
+  "description": "Blanking Plate - 2 Module - Round White Mechanism",
+  "mrp": 124,
+  "source_page": 209
+ },
+ {
+  "model": "573350",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - Left - 1 Module - Round Magnesium Mechanism",
+  "mrp": 400,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573351",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - Right - 1 Module - Round Magnesium Mechanism",
+  "mrp": 400,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573362",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - Middle - 1 Module - Round Magnesium Mechanism",
+  "mrp": 402,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573355",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - Left - 1 Module - Round Magnesium Mechanism",
+  "mrp": 528,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573356",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - Right - 1 Module - Round Magnesium Mechanism",
+  "mrp": 528,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573352",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - with Indicator - Left - 1 Module - Round Magnesium Mechanism",
+  "mrp": 586,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573354",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - with Indicator - Right - 1 Module - Round Magnesium Mechanism",
+  "mrp": 586,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573357",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - with Indicator - Left - 1 Module - Round Magnesium Mechanism",
+  "mrp": 756,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573358",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - with Indicator - Right - 1 Module - Round Magnesium Mechanism",
+  "mrp": 756,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573370",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - Left - 1 Module - Round Magnesium Mechanism",
+  "mrp": 698,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573371",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - Right - 1 Module - Round Magnesium Mechanism",
+  "mrp": 698,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573121",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - Middle - 1 Module - Round Magnesium Mechanism",
+  "mrp": 698,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573390",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - 2 Module - Round Magnesium Mechanism",
+  "mrp": 830,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "572564",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - with Indicator - Left - 1 Module - Round Magnesium Mechanism",
+  "mrp": 732,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "572565",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - with Indicator - Right - 1 Module - Round Magnesium Mechanism",
+  "mrp": 732,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573124",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - Middle - 1 Module - Round Magnesium Mechanism",
+  "mrp": 744,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573372",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - Left - 1 Module - Round Magnesium Mechanism",
+  "mrp": 1014,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573373",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - Right - 1 Module - Round Magnesium Mechanism",
+  "mrp": 1014,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573171",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - 2 Module - Round Magnesium Mechanism",
+  "mrp": 962,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573172",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 1 Way - 2 Module - Round Magnesium Mechanism",
+  "mrp": 2014,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573173",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 2*2 Way + 1*1 Way - 2 Module - Round Magnesium Mechanism",
+  "mrp": 2124,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573392",
+  "family": "Arteor",
+  "description": "20A - Switch - DP - 1 Way - with Indicator - 2 Module - Round Magnesium Mechanism",
+  "mrp": 1572,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573127",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - Middle - 1 Module - Round Magnesium Mechanism",
+  "mrp": 1016,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573376",
+  "family": "Arteor",
+  "description": "32A - Switch - DP - 1 Way - with Indicator - 2 Module - Round Magnesium Mechanism",
+  "mrp": 2270,
+  "rating_a": 32,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573381",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - Right - 1 Module - Round Magnesium Mechanism",
+  "mrp": 574,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573380",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - Left - 1 Module - Round Magnesium Mechanism",
+  "mrp": 574,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573396",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - 2 Module - Round Magnesium Mechanism",
+  "mrp": 816,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573397",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - with Indicator - 2 Module - Round Magnesium Mechanism",
+  "mrp": 1072,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 209
+ },
+ {
+  "model": "573720",
+  "family": "Arteor",
+  "description": "Double Switch for Electric Shutter - 2 Module - Round Magnesium Mechanism",
+  "mrp": 1434,
+  "source_page": 210
+ },
+ {
+  "model": "573366",
+  "family": "Arteor",
+  "description": "Light Dimmer - 60 to 400 Watts - 2 Module - Round Magnesium Mechanism",
+  "mrp": 2396,
+  "source_page": 210
+ },
+ {
+  "model": "573103",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 2 Module - Round Magnesium Mechanism",
+  "mrp": 2410,
+  "source_page": 210
+ },
+ {
+  "model": "573169",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 120 Watts - ISI - 2 Module - Round Magnesium Mechanism",
+  "mrp": 2598,
+  "source_page": 210
+ },
+ {
+  "model": "573104",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - for Energy Saving Fans - 2 Module - Round Magnesium Mechanism",
+  "mrp": 2570,
+  "source_page": 210
+ },
+ {
+  "model": "573694",
+  "family": "Arteor",
+  "description": "6A - Socket - with Shutter - 3 Pin - ISI - 2 Module - Round Magnesium Mechanism",
+  "mrp": 864,
+  "rating_a": 6,
+  "source_page": 210
+ },
+ {
+  "model": "572824",
+  "family": "Arteor",
+  "description": "Information Socket - RJ45 - Cat 6 - UTP - 2 Module - Round Magnesium Mechanism",
+  "mrp": 1727,
+  "source_page": 210
+ },
+ {
+  "model": "572574",
+  "family": "Arteor",
+  "description": "Internal DND & MMR Control Unit - 2 Module - Round Magnesium Mechanism",
+  "mrp": 3264,
+  "source_page": 210
+ },
+ {
+  "model": "572567",
+  "family": "Arteor",
+  "description": "External DND & MMR Control Unit - with Bell Push - 2 Module - Round Magnesium Mechanism",
+  "mrp": 3906,
+  "source_page": 210
+ },
+ {
+  "model": "573187",
+  "family": "Arteor",
+  "description": "Blanking Plate - 2 Module - Round Magnesium Mechanism",
+  "mrp": 146,
+  "source_page": 210
+ },
+ {
+  "model": "574900",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - Left - 1 Module - Round Champagne Mechanism",
+  "mrp": 400,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574901",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - Right - 1 Module - Round Champagne Mechanism",
+  "mrp": 400,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574902",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - Middle - 1 Module - Round Champagne Mechanism",
+  "mrp": 400,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574903",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - Left - 1 Module - Round Champagne Mechanism",
+  "mrp": 528,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574904",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - Right - 1 Module - Round Champagne Mechanism",
+  "mrp": 528,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574905",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - with Indicator - Left - 1 Module - Round Champagne Mechanism",
+  "mrp": 586,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574906",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - with Indicator - Right - 1 Module - Round Champagne Mechanism",
+  "mrp": 586,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574907",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 1 Way - with Indicator - Middle - 1 Module - Round Champagne Mechanism",
+  "mrp": 586,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574908",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - with Indicator - Left - 1 Module - Round Champagne Mechanism",
+  "mrp": 756,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574909",
+  "family": "Arteor",
+  "description": "6A - Switch - SP - 2 Way - with Indicator - Right - 1 Module - Round Champagne Mechanism",
+  "mrp": 756,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574910",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - Left - 1 Module - Round Champagne Mechanism",
+  "mrp": 698,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574911",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - Right - 1 Module - Round Champagne Mechanism",
+  "mrp": 698,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574912",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - Middle - 1 Module - Round Champagne Mechanism",
+  "mrp": 698,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574913",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - 2 Module - Round Champagne Mechanism",
+  "mrp": 830,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574914",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - with Indicator - Left - 1 Module - Round Champagne Mechanism",
+  "mrp": 732,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574915",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 1 Way - with Indicator - Right - 1 Module - Round Champagne Mechanism",
+  "mrp": 732,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574916",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - Middle - 1 Module - Round Champagne Mechanism",
+  "mrp": 742,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574917",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - Left - 1 Module - Round Champagne Mechanism",
+  "mrp": 1016,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574918",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - Right - 1 Module - Round Champagne Mechanism",
+  "mrp": 1016,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574919",
+  "family": "Arteor",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - 2 Module - Round Champagne Mechanism",
+  "mrp": 962,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574920",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 1 Way - 2 Module - Round Champagne Mechanism",
+  "mrp": 2014,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574921",
+  "family": "Arteor",
+  "description": "20A - Switch - 3 Gang - 2*2 Way + 1*1 Way - 2 Module - Round Champagne Mechanism",
+  "mrp": 2124,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574922",
+  "family": "Arteor",
+  "description": "20A - Switch - DP - 1 Way - with Indicator - 2 Module - Round Champagne Mechanism",
+  "mrp": 1572,
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574923",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - Right - 1 Module - Round Champagne Mechanism",
+  "mrp": 574,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574924",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - Left - 1 Module - Round Champagne Mechanism",
+  "mrp": 574,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574925",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - 2 Module - Round Champagne Mechanism",
+  "mrp": 816,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574926",
+  "family": "Arteor",
+  "description": "6A - Bell Push - SP - 1 Way - with Indicator - 2 Module - Round Champagne Mechanism",
+  "mrp": 1072,
+  "rating_a": 6,
+  "voltage": "230V",
+  "source_page": 210
+ },
+ {
+  "model": "574927",
+  "family": "Arteor",
+  "description": "Light Dimmer - 60 to 400 Watts - 2 Module - Round Champagne Mechanism",
+  "mrp": 2476,
+  "source_page": 210
+ },
+ {
+  "model": "574929",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 2 Module - Round Champagne Mechanism",
+  "mrp": 2410,
+  "source_page": 210
+ },
+ {
+  "model": "574930",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - 120 Watts - ISI - 2 Module - Round Champagne Mechanism",
+  "mrp": 2598,
+  "source_page": 210
+ },
+ {
+  "model": "574931",
+  "family": "Arteor",
+  "description": "Fan Step Regulator - for Energy Saving Fans - 2 Module - Round Champagne Mechanism",
+  "mrp": 2570,
+  "source_page": 210
+ }
+]

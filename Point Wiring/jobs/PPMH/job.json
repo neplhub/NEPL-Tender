@@ -1,0 +1,23 @@
+{
+  "_comment": [
+    "PPMH job inputs. Labour is deliberately absent -- it stays blank on the sheet",
+    "and AD/AV are wired to the empty cell (user, 2026-07-30).",
+    "Finolex publishes no price list, so its wire is a VENDOR INQUIRY: these four",
+    "rates are the team's own quote as typed on their sheet (Q3..Q6), passed per",
+    "job and never stored in the price book."
+  ],
+  "_wire_family_note": [
+    "Plain FR, not FR-LSH: these keys must match the role the DESCRIPTION resolves",
+    "to, and no PPMH line says FRLS. Their own band is headed 'FRLSH WIRE' while",
+    "the rates under it are the plain-FR ones -- the open question already on file.",
+    "Keyed FR_LSH instead, the roles never match and the whole block silently",
+    "falls back to the price book (a different maker's rates)."
+  ],
+  "vendor_make": "FINOLEX",
+  "vendor_rates": {
+    "WIRE_FR_1": 13.08,
+    "WIRE_FR_1.5": 18.96,
+    "WIRE_FR_2.5": 31.22,
+    "WIRE_FR_4": 43.33
+  }
+}

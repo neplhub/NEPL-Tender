@@ -1,0 +1,18 @@
+[
+  {"model": "E4MX18B", "description": "E4MX 18 4 Pole Power Contactor, AC1 18A", "mrp": 1420, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 1; coil code A-110V,B-240V,C-415V AC"},
+  {"model": "E4MX32B", "description": "E4MX 32 4 Pole Power Contactor, AC1 32A", "mrp": 1630, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 1"},
+  {"model": "E4MX40B", "description": "E4MX 40 4 Pole Power Contactor, AC1 40A", "mrp": 2780, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 1"},
+  {"model": "E4MX55B", "description": "E4MX 55 4 Pole Power Contactor, AC1 55A", "mrp": 3320, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 2"},
+  {"model": "E4MX63B", "description": "E4MX 63 4 Pole Power Contactor, AC1 63A", "mrp": 5340, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 2"},
+  {"model": "E4MX80B", "description": "E4MX 80 4 Pole Power Contactor, AC1 80A", "mrp": 8290, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 2"},
+  {"model": "E4MX100B", "description": "E4MX 105 4 Pole Power Contactor, AC1 105A", "mrp": 11250, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 3; model printed E4MX 105, cat E4MX100B"},
+  {"model": "E4MX130B", "description": "E4MX 130 4 Pole Power Contactor, AC1 130A", "mrp": 13460, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 3"},
+  {"model": "E4MX160B", "description": "E4MX 160 4 Pole Power Contactor, AC1 160A, 2 NO + 2 NC aux", "mrp": 21970, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 4"},
+  {"model": "E4MX200B", "description": "E4MX 200 4 Pole Power Contactor, AC1 200A, 2 NO + 2 NC aux", "mrp": 26240, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 4"},
+  {"model": "E4MX255B", "description": "E4MX 255 4 Pole Power Contactor, AC1 255A, 2 NO + 2 NC aux", "mrp": 32270, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 4"},
+  {"model": "E4MX325B", "description": "E4MX 325 4 Pole Power Contactor, AC1 325A, 2 NO + 2 NC aux", "mrp": 66720, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 5"},
+  {"model": "E4MX400B", "description": "E4MX 400 4 Pole Power Contactor, AC1 400A, 2 NO + 2 NC aux", "mrp": 67490, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 5"},
+  {"model": "E4MX600B", "description": "E4MX 600 4 Pole Power Contactor, AC1 600A, 2 NO + 2 NC aux", "mrp": 101110, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 5"},
+  {"model": "E4MX700B", "description": "E4MX 700 4 Pole Power Contactor, AC1 700A, 2 NO + 2 NC aux", "mrp": null, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 5; price on request (*)"},
+  {"model": "E4MX900B", "description": "E4MX 900 4 Pole Power Contactor, AC1 900A, 2 NO + 2 NC aux", "mrp": null, "family": "E4MX 4 Pole Power Contactor", "source_page": 39, "notes": "Fr 5; price on request (*)"}
+]

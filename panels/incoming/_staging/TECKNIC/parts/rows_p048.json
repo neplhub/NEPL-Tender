@@ -1,0 +1,11 @@
+[
+  {"model": "2PAM7", "description": "PADLOCK For Locking mushroom act. in actuated position, Head Ø 40mm", "mrp": 106, "family": "Accessories for Control & Signalling Devices 22.5", "source_page": 48},
+  {"model": "2PAM7EH", "description": "PADLOCK For Locking mushroom act. in unactuated position, Head Ø 40mm", "mrp": 143, "family": "Accessories for Control & Signalling Devices 22.5", "source_page": 48},
+  {"model": "2ESS1", "description": "SHROUD For Mushroom act. Head Ø 40mm", "mrp": 106, "family": "Accessories for Control & Signalling Devices 22.5", "source_page": 48},
+  {"model": "2ESS2", "description": "SHROUD For Mushroom act. Head Ø 40mm", "mrp": 117, "family": "Accessories for Control & Signalling Devices 22.5", "source_page": 48},
+  {"model": "2ESS3", "description": "SHROUD For Mushroom act. Head Ø 40mm", "mrp": 170, "family": "Accessories for Control & Signalling Devices 22.5", "source_page": 48},
+  {"model": "2ESS3S", "description": "Shaft for fixing external Padlock (2ESS3)", "mrp": 42, "family": "Accessories for Control & Signalling Devices 22.5", "source_page": 48},
+  {"model": "2ESS4", "description": "SHROUD For Mushroom act. Head Ø 40mm, O ring on rear side for IP65 Ingress Protection with IP65 actuators", "mrp": 175, "family": "Accessories for Control & Signalling Devices 22.5", "source_page": 48},
+  {"model": "2PAM", "description": "PADLOCK For Estop, Head Ø 40mm", "mrp": 122, "family": "Accessories for Control & Signalling Devices 22.5", "source_page": 48},
+  {"model": "2PAP", "description": "PADLOCK For Flush / Projecting Actuator", "mrp": 122, "family": "Accessories for Control & Signalling Devices 22.5", "source_page": 48}
+]

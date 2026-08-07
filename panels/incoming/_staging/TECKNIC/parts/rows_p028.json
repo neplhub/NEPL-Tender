@@ -1,0 +1,33 @@
+[
+  {"model": "P2ALRF1L(S)", "description": "Illuminated Flush actuator, Momentary, Integral LED, White LED / White Lens", "mrp": 408, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRF3L", "description": "Illuminated Flush actuator, Momentary, Integral LED, Green LED / Green Lens", "mrp": 260, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRF4L", "description": "Illuminated Flush actuator, Momentary, Integral LED, Red LED / Red Lens", "mrp": 260, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRF5L", "description": "Illuminated Flush actuator, Momentary, Integral LED, Amber LED / Amber Lens", "mrp": 260, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRF6L", "description": "Illuminated Flush actuator, Momentary, Integral LED, Blue LED / Blue Lens", "mrp": 530, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRF7L(S)", "description": "Illuminated Flush actuator, Momentary, Integral LED, White LED / Clear Lens", "mrp": 408, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRF8L", "description": "Illuminated Flush actuator, Momentary, Integral LED, Yellow LED / Yellow Lens", "mrp": 260, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+
+  {"model": "P2ALF1LB(S)", "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, White LED Bulb / White Lens", "mrp": 504, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALF3LB", "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, Green LED Bulb / Green Lens", "mrp": 270, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALF4LB", "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, Red LED Bulb / Red Lens", "mrp": 270, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALF5LB", "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, Amber LED Bulb / Amber Lens", "mrp": 270, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALF6LB", "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, Blue LED Bulb / Blue Lens", "mrp": 530, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALF7LB(S)", "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, White LED Bulb / Clear Lens", "mrp": 504, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALF8LB", "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens", "mrp": 270, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+
+  {"model": "P2ALRP1L(S)", "description": "Illuminated Projecting Actuator, Momentary, Integral LED, White LED / White Lens", "mrp": 408, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRP3L", "description": "Illuminated Projecting Actuator, Momentary, Integral LED, Green LED / Green Lens", "mrp": 260, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRP4L", "description": "Illuminated Projecting Actuator, Momentary, Integral LED, Red LED / Red Lens", "mrp": 260, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRP5L", "description": "Illuminated Projecting Actuator, Momentary, Integral LED, Amber LED / Amber Lens", "mrp": 260, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRP6L", "description": "Illuminated Projecting Actuator, Momentary, Integral LED, Blue LED / Blue Lens", "mrp": 530, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRP7L(S)", "description": "Illuminated Projecting Actuator, Momentary, Integral LED, White LED / Clear Lens", "mrp": 408, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALRP8L", "description": "Illuminated Projecting Actuator, Momentary, Integral LED, Yellow LED / Yellow Lens", "mrp": 260, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+
+  {"model": "P2ALP1LB(S)", "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, White LED Bulb / White Lens", "mrp": 504, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALP3LB", "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, Green LED Bulb / Green Lens", "mrp": 270, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALP4LB", "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, Red LED Bulb / Red Lens", "mrp": 270, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALP5LB", "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, Amber LED Bulb / Amber Lens", "mrp": 270, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALP6LB", "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, Blue LED Bulb / Blue Lens", "mrp": 530, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALP7LB(S)", "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, White LED Bulb / Clear Lens", "mrp": 504, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28},
+  {"model": "P2ALP8LB", "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens", "mrp": 270, "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB", "source_page": 28}
+]

@@ -1,0 +1,18 @@
+{
+ "effective_date": "2025-12-01",
+ "source_pdf": "ALL - SIEMENS PRICE LIST - 2025-26.pdf",
+ "rows": [
+  {"family": "SENTRON 3WT", "base_suffix": "ETU37WT", "target_suffix": "ETU35WT",
+   "operation": "REDUCE", "amount": 865,
+   "source_page": 127, "notes": "printed rule: ETU35WT (LSI) instead of ETU37WT (LSIG) - reduce Rs 865"},
+  {"family": "SENTRON 3WT", "base_suffix": "AUTOMATIC", "target_suffix": "NON-AUTOMATIC",
+   "operation": "REDUCE", "amount": 1965,
+   "source_page": 127, "notes": "printed rule: non-automatic (switch) version of 3WT ACB - deduct Rs 1,965"},
+  {"family": "SENTRON 3WJ", "base_suffix": "ETU370WJ", "target_suffix": "ETU350WJ",
+   "operation": "REDUCE", "amount": 6830,
+   "source_page": 254, "notes": "printed rule: ETU350WJ (LSI) trip unit - reduce Rs 6,830 (base = tabulated LSIG unit)"},
+  {"family": "SENTRON 3WJ", "base_suffix": "AUTOMATIC", "target_suffix": "NON-AUTOMATIC",
+   "operation": "REDUCE", "amount": 8200,
+   "source_page": 254, "notes": "printed rule: non-automatic version of 3WJ ACB - deduct Rs 8,200"}
+ ]
+}

@@ -1,0 +1,39 @@
+[
+  {"model": "3PLBR1L(S)", "description": "White LED / White Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series", "mrp": 355, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR3L", "description": "Green LED / Green Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series", "mrp": 175, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR4L", "description": "Red LED / Red Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series", "mrp": 175, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR5L", "description": "Amber LED / Amber Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series", "mrp": 175, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR6L", "description": "Blue LED / Blue Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series", "mrp": 488, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR7L(S)", "description": "White LED / Clear Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series", "mrp": 355, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR8L", "description": "Yellow LED / Yellow Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series", "mrp": 175, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+
+  {"model": "3PLBR1L(S)", "description": "White LED / White Lens, Integral LED 277VAC — LED Pilot Lights Economy Series", "mrp": 400, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34, "notes": "277VAC variant; same ordering code as base 3PLBR1L(S), different voltage/price"},
+  {"model": "3PLBR3L", "description": "Green LED / Green Lens, Integral LED 277VAC — LED Pilot Lights Economy Series", "mrp": 207, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34, "notes": "277VAC variant"},
+  {"model": "3PLBR4L", "description": "Red LED / Red Lens, Integral LED 277VAC — LED Pilot Lights Economy Series", "mrp": 207, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34, "notes": "277VAC variant"},
+  {"model": "3PLBR5L", "description": "Amber LED / Amber Lens, Integral LED 277VAC — LED Pilot Lights Economy Series", "mrp": 207, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34, "notes": "277VAC variant"},
+  {"model": "3PLBR6L", "description": "Blue LED / Blue Lens, Integral LED 277VAC — LED Pilot Lights Economy Series", "mrp": 530, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34, "notes": "277VAC variant"},
+  {"model": "3PLBR7L(S)", "description": "White LED / Clear Lens, Integral LED 277VAC — LED Pilot Lights Economy Series", "mrp": 400, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34, "notes": "277VAC variant"},
+  {"model": "3PLBR8L", "description": "Yellow LED / Yellow Lens, Integral LED 277VAC — LED Pilot Lights Economy Series", "mrp": 207, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34, "notes": "277VAC variant"},
+
+  {"model": "3PLBR1LU(S)", "description": "White LED / White Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series", "mrp": 456, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR3LU", "description": "Green LED / Green Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series", "mrp": 292, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR4LU", "description": "Red LED / Red Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series", "mrp": 292, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR5LU", "description": "Amber LED / Amber Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series", "mrp": 292, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR6LU", "description": "Blue LED / Blue Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series", "mrp": 605, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR7LU(S)", "description": "White LED / Clear Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series", "mrp": 456, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR8LU", "description": "Yellow LED / Yellow Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series", "mrp": 292, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+
+  {"model": "3PLBR34L", "description": "Integral LED Dual colour: 24VAC Green / 110VAC Red / 230VAC White Lens — LED Pilot Lights Economy Series", "mrp": 297, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+
+  {"model": "3PLBR4LBZ", "description": "Red LED, Integral LED with Buzzer, 12VAC/DC 24VAC/DC 110VAC 230VAC — LED Pilot Lights Economy Series", "mrp": 313, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+
+  {"model": "3PLBR4LTL", "description": "Red LED, Integral LED with Test Lamp, 12VAC/DC 24VAC/DC 110VAC 230VAC — LED Pilot Lights Economy Series", "mrp": 276, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+
+  {"model": "3PLBR1L(S)BF", "description": "White LED / White Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series", "mrp": 366, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR3LBF", "description": "Green LED / Green Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series", "mrp": 230, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR4LBF", "description": "Red LED / Red Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series", "mrp": 230, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR5LBF", "description": "Amber LED / Amber Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series", "mrp": 230, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR6LBF", "description": "Blue LED / Blue Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series", "mrp": 475, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR7L(S)BF", "description": "White LED / Clear Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series", "mrp": 366, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34},
+  {"model": "3PLBR8LBF", "description": "Yellow LED / Yellow Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series", "mrp": 230, "family": "LED PILOT LIGHTS ECONOMY SERIES", "source_page": 34}
+]

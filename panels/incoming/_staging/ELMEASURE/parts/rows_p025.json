@@ -1,0 +1,15 @@
+[
+  {"model": "PE5120P11600", "description": "PE5120-P Three Phase Prepaid Meter, Class 1.0, 10/60A Direct", "mrp": 14700, "family": "Prepaid/Postpaid meters - 3 Phase + Direct Current", "source_page": 25},
+  {"model": "PE5120P1160E", "description": "PE5120-P Three Phase Prepaid Meter, Class 1.0, 10/60A Direct 4DI", "mrp": 16150, "family": "Prepaid/Postpaid meters - 3 Phase + Direct Current", "source_page": 25},
+  {"model": "PE5120P14600", "description": "PE5120-P Three Phase Prepaid Meter, Class 1.0, 10/60A Direct, LoRa", "mrp": 22270, "family": "Prepaid/Postpaid meters - 3 Phase + Direct Current", "source_page": 25},
+  {"model": "PE5120P1460D", "description": "PE5120-P Three Phase Prepaid Meter, Class 1.0, 10/60A Direct, 2DI, LoRa", "mrp": 23500, "family": "Prepaid/Postpaid meters - 3 Phase + Direct Current", "source_page": 25},
+  {"model": "PE5121P11600", "description": "PE5121-P Single Phase Prepaid Meter, Class 1.0, 10/60A Direct", "mrp": 8580, "family": "Prepaid/Postpaid meters - 1 Phase + Direct Current", "source_page": 25},
+  {"model": "PE5121P1160D", "description": "PE5121-P Single Phase Prepaid Meter, Class 1.0, 10/60A, Direct, 2DI", "mrp": 10780, "family": "Prepaid/Postpaid meters - 1 Phase + Direct Current", "source_page": 25},
+  {"model": "PE5121P14600", "description": "PE5121-P Single Phase Prepaid Meter, Class 1.0, 10/60A Direct, LoRa", "mrp": 11490, "family": "Prepaid/Postpaid meters - 1 Phase + Direct Current", "source_page": 25},
+  {"model": "PE5121P116P0", "description": "PE5121-P Single Phase Post Paid Meter, Class 1.0, 10/60A Direct", "mrp": 6600, "family": "Prepaid/Postpaid meters - 1 Phase + Direct Current", "source_page": 25},
+  {"model": "PE5120S156S0", "description": "PE5120S Three Phase Smart meter, Class 1.0, 5/60A Inbuilt, GPRS 4G, Optical port with DLMS (WAN)", "mrp": null, "family": "Smart Meter: 3 Phase + Direct Current", "source_page": 25, "notes": "Price on Request"},
+  {"model": "PE5120S146S0", "description": "PE5120S Three Phase Smart meter, Class 1.0, 5/60A Inbuilt, RF, Optical port with DLMS (NAN)", "mrp": null, "family": "Smart Meter: 3 Phase + Direct Current", "source_page": 25, "notes": "Price on Request"},
+  {"model": "PE5121S156S0", "description": "PE5121S Single Phase Smart meter, Class 1.0, 5/60A Inbuilt, GPRS 4G, DLMS (WAN)", "mrp": null, "family": "Smart Meter: 1 Phase + Direct Current", "source_page": 25, "notes": "Price on Request"},
+  {"model": "PE5121S146S0", "description": "PE5121S Single Phase Smart meter, Class 1.0, 5/60A Inbuilt, RF, Optical port with DLMS (NAN)", "mrp": null, "family": "Smart Meter: 1 Phase + Direct Current", "source_page": 25, "notes": "Price on Request"},
+  {"model": "SM5120S080000CA", "description": "PE5120S Three phase Smart meter, CT Operated, class 0.2s, 5/6A inbuilt, GPRS, 4G, DLMS (WAN)", "mrp": null, "family": "Smart Meter: 3 Phase + CT Operated", "source_page": 25, "notes": "Price on Request"}
+]

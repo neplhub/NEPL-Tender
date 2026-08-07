@@ -1,0 +1,221 @@
+{
+  "boq": "d:\\Agentic AI Tools\\Demos\\NE Electrical\\cables\\Categorized\\BOQ - Adani\\Point Wiring.xlsx",
+  "tab": null,
+  "book": "d:\\Agentic AI Tools\\Demos\\NE Electrical\\pricing\\point-wiring-master.xlsx",
+  "xlsx": "d:\\Agentic AI Tools\\Demos\\NE Electrical\\cables\\Categorized\\BOQ - Adani\\Adani - MASTER PRICE LIST.xlsx",
+  "conduit_od": 25,
+  "proposed_on": null,
+  "approved": false,
+  "items": [
+    {
+      "role": "BOX_1M",
+      "code": "689007",
+      "description": "Metal Flush Box - 1/2 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "box_metal_flush at 1M (module range covers it)",
+      "alternates": []
+    },
+    {
+      "role": "PLATE_1M",
+      "code": "679501",
+      "description": "Cover Plate - 1 Module - Classic White",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "cover_plate at 1M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "PLATE_2M",
+      "code": "679502",
+      "description": "Cover Plate - 2 Module - Classic White",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "cover_plate at 2M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "PLATE_3M",
+      "code": "679503",
+      "description": "Cover Plate - 3 Module - Classic White",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "cover_plate at 3M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "BOX_3M",
+      "code": "689008",
+      "description": "Metal Flush Box - 3 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "box_metal_flush at 3M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "SWITCH_6A",
+      "code": "679200",
+      "description": "6A - Switch - 1 Way - 1 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white switch matching 6A, 1 WAY at 1M",
+      "alternates": []
+    },
+    {
+      "role": "SWITCH_6A_2WAY",
+      "code": "679201",
+      "description": "6A - Switch - 2 Way - 1 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white switch matching 6A, 2 WAY at 1M",
+      "alternates": []
+    },
+    {
+      "role": "FAN_REGULATOR",
+      "code": "679240",
+      "description": "Fan Regulator - 100 Watts - 360\u00b0 - ISI - 2 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white fan_regulator matching 100 WATT, ISI at 2M",
+      "alternates": []
+    },
+    {
+      "role": "SOCKET_16A",
+      "code": "679230",
+      "description": "6/16A - Socket - with Shutter - ISI - 2 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white socket matching 6/16A, SHUTTER, ISI at 2M",
+      "alternates": []
+    },
+    {
+      "role": "SOCKET_6A",
+      "code": "679235",
+      "description": "6A - Socket - with Shutter - 3 Pin - ISI - 2 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white socket matching 6A, SHUTTER, 3 PIN, ISI at 2M",
+      "alternates": []
+    },
+    {
+      "role": "SWITCH_16A",
+      "code": "679211",
+      "description": "16A - Switch - 1 Way - with Indicator - 1 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white switch matching 16A, 1 WAY, INDICATOR at 1M",
+      "alternates": []
+    },
+    {
+      "role": "SWITCH_DP",
+      "code": "679214",
+      "description": "20A - Switch - DP - 1 Way - with Indicator - 2 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white switch matching 20A, DP, INDICATOR at 2M",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_LMS",
+      "code": "PRCS 25L",
+      "description": "Round Conduit Pvc Pipe (Socketed) - Lms, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm LMS PVC conduit, code PRCS25L",
+      "alternates": []
+    },
+    {
+      "role": "SADDLE",
+      "code": "PRBS 25",
+      "description": "Space Bar Saddle, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm saddle, code PRBS 25",
+      "alternates": []
+    },
+    {
+      "role": "JB_1WAY",
+      "code": "PRCB 251L",
+      "description": "Circular Box With Lid & Screw - Terminal 1 Way, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm 1-way junction box, standard depth, code PRCB 251L",
+      "alternates": []
+    },
+    {
+      "role": "JB_4WAY",
+      "code": "PRCB 254L",
+      "description": "Circular Box - Intersection 4 Way, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm 4-way junction box, standard depth, code PRCB 254L",
+      "alternates": []
+    },
+    {
+      "role": "BEND",
+      "code": "PRBL 25",
+      "description": "Slip Type Long Bend, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm bend, code PRBL 25 (the LONG bend -- the team's choice on both projects)",
+      "alternates": []
+    },
+    {
+      "role": "COUPLER",
+      "code": "PCR 25",
+      "description": "Coupler, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm coupler, code PCR 25",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_1",
+      "code": "WSFFDN...L11X07",
+      "description": "Fr single core PVC insulated copper conductor 1100 V cable, 1.0 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "1 sq.mm plain FR, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_1.5",
+      "code": "WSFFDN...L11X57",
+      "description": "Fr single core PVC insulated copper conductor 1100 V cable, 1.5 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "1.5 sq.mm plain FR, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_2.5",
+      "code": "WSFFDN...L12X57",
+      "description": "Fr single core PVC insulated copper conductor 1100 V cable, 2.5 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "2.5 sq.mm plain FR, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    }
+  ]
+}

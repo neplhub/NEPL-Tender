@@ -1,0 +1,17 @@
+[
+  {"model": "LG6400P11000", "description": "LG 6400 MFM, Cl 1.0, RS485", "mrp": 7350, "family": "Multifunctional Meter (Import & Export) - 96X96mm", "source_page": 11},
+  {"model": "LG6400P31000", "description": "LG 6400 MFM, Cl 0.5S, RS485", "mrp": 8920, "family": "Multifunctional Meter (Import & Export) - 96X96mm", "source_page": 11},
+  {"model": "LG6400P11A10", "description": "LG 6400 MFM, Cl 1.0, RS485, 100A Hanging", "mrp": 9290, "family": "Multifunctional Meter (Import & Export) - 96X96mm", "source_page": 11},
+  {"model": "LG6435P11000", "description": "LG 6435 MFM, Cl 1.0, RS485", "mrp": 5600, "family": "Multifunctional Meter (3 Row): 96X96mm", "source_page": 11},
+  {"model": "LG6435P31000", "description": "LG 6435 MFM, Cl 0.5S, RS485", "mrp": 6940, "family": "Multifunctional Meter (3 Row): 96X96mm", "source_page": 11},
+  {"model": "LG6435P11A10", "description": "LG 6435 MFM, Cl 1.0, RS485, 100A Hanging", "mrp": 7240, "family": "Multifunctional Meter (3 Row): 96X96mm", "source_page": 11},
+  {"model": "LG6435P11002", "description": "LG 6435 MFM, Cl 1.0, RS485, 2DO", "mrp": 10050, "family": "Multifunctional Meter (3 Row): 96X96mm", "source_page": 11},
+  {"model": "LG6430P10000", "description": "LG 6430 MFM, Cl 1.0, W/o Port", "mrp": 3890, "family": "Multifunctional Meter (3 Row): 96X96mm", "source_page": 11},
+  {"model": "LG2519P10000", "description": "LG 2519 Energy Meter, Cl 1.0", "mrp": 2640, "family": "Energy Meter (KWH): 96X96mm", "source_page": 11},
+  {"model": "LG2519P11000", "description": "LG 2519 Energy Meter, Cl 1.0, RS485", "mrp": 3670, "family": "Energy Meter (KWH): 96X96mm", "source_page": 11},
+  {"model": "LG2519P11A10", "description": "LG 2519 Energy Meter, Cl 1.0, RS485, 100A Hanging", "mrp": 4830, "family": "Energy Meter (KWH): 96X96mm", "source_page": 11},
+  {"model": "LG2519P21000", "description": "LG 2519 Energy Meter, Cl 0.5, RS485", "mrp": 4420, "family": "Energy Meter (KWH): 96X96mm", "source_page": 11},
+  {"model": "LG2510P11000", "description": "LG 2510 MFM, Cl 1.0, RS485", "mrp": 5520, "family": "Multifunction Meter (1 Row): 96X96mm", "source_page": 11},
+  {"model": "MG1119P10000", "description": "µG 1119 Digital Energy Meter, Class 1.0, 96x48mm", "mrp": 3110, "family": "MFM (1 Row): 96X48mm", "source_page": 11},
+  {"model": "MG5110P11000", "description": "µG 5110 MFM, Class 1.0, RS485, 96x48mm", "mrp": 6870, "family": "MFM (1 Row): 96X48mm", "source_page": 11}
+]

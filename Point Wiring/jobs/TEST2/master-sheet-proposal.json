@@ -1,0 +1,121 @@
+{
+  "boq": "D:\\Agentic AI Tools\\Demos\\NE Electrical\\Point Wiring\\Inputs\\03-08-26\\Inputs\\Point Wiring Test 2.xlsx",
+  "tab": null,
+  "book": "d:\\Agentic AI Tools\\Demos\\NE Electrical\\pricing\\point-wiring-master.xlsx",
+  "xlsx": "d:\\Agentic AI Tools\\Demos\\NE Electrical\\Point Wiring\\jobs\\TEST2\\TEST2 - MASTER PRICE LIST.xlsx",
+  "conduit_od": 25,
+  "proposed_on": null,
+  "approved": true,
+  "items": [
+    {
+      "role": "BOX_1M",
+      "code": "689007",
+      "description": "Metal Flush Box - 1/2 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "box_metal_flush at 1M (module range covers it)",
+      "alternates": []
+    },
+    {
+      "role": "PLATE_1M",
+      "code": "679501",
+      "description": "Cover Plate - 1 Module - Classic White",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "cover_plate at 1M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "SWITCH_6A_2WAY",
+      "code": "679201",
+      "description": "6A - Switch - 2 Way - 1 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white switch matching \\b6A\\b, 2\\s*WAY at 1M",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_GI",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Vendor Inquiry",
+      "confidence": 100,
+      "remark": "vendor inquiry -- no price list exists for this item; the rate is supplied per job",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_MS",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Vendor Inquiry",
+      "confidence": 100,
+      "remark": "vendor inquiry -- no price list exists for this item; the rate is supplied per job",
+      "alternates": []
+    },
+    {
+      "role": "SADDLE",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Vendor Inquiry",
+      "confidence": 100,
+      "remark": "vendor inquiry -- no price list exists for this item; the rate is supplied per job",
+      "alternates": []
+    },
+    {
+      "role": "JB_4WAY",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Vendor Inquiry",
+      "confidence": 100,
+      "remark": "vendor inquiry -- no price list exists for this item; the rate is supplied per job",
+      "alternates": []
+    },
+    {
+      "role": "BEND",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Vendor Inquiry",
+      "confidence": 100,
+      "remark": "vendor inquiry -- no price list exists for this item; the rate is supplied per job",
+      "alternates": []
+    },
+    {
+      "role": "COUPLER",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Vendor Inquiry",
+      "confidence": 100,
+      "remark": "vendor inquiry -- no price list exists for this item; the rate is supplied per job",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_LSH_2.5",
+      "code": "WSFFFN\u2026L12X57",
+      "description": "Fr Lsh single core PVC insulated copper conductor 1100 V cable, 2.5 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "2.5 sq.mm FR-LSH, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_LSH_4",
+      "code": "WSFFFN\u2026L14X07",
+      "description": "Fr Lsh single core PVC insulated copper conductor 1100 V cable, 4.0 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "4 sq.mm FR-LSH, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    }
+  ]
+}

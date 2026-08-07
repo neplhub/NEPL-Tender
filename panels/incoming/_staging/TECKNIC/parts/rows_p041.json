@@ -1,0 +1,10 @@
+[
+  {"model": "2005A13", "description": "1 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 90 x 52 mm", "mrp": 710, "family": "1 WAY CONTROL STATION", "source_page": 41, "notes": "MOQ 50 nos."},
+  {"model": "2005A10", "description": "1 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 90 x 52 mm", "mrp": 710, "family": "1 WAY CONTROL STATION", "source_page": 41, "notes": "MOQ 50 nos."},
+  {"model": "2006C13", "description": "2 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 135 x 52 mm", "mrp": 830, "family": "2 WAY CONTROL STATION", "source_page": 41, "notes": "MOQ 50 nos."},
+  {"model": "2017C10", "description": "2 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 135 x 52 mm", "mrp": 830, "family": "2 WAY CONTROL STATION", "source_page": 41, "notes": "MOQ 50 nos."},
+  {"model": "2007E13", "description": "3 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 180 x 52 mm", "mrp": 945, "family": "3 WAY CONTROL STATION", "source_page": 41, "notes": "MOQ 25 nos."},
+  {"model": "2014E10", "description": "3 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 180 x 52 mm", "mrp": 945, "family": "3 WAY CONTROL STATION", "source_page": 41, "notes": "MOQ 25 nos."},
+  {"model": "2010G13", "description": "4 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 225 x 52 mm", "mrp": 1070, "family": "4 WAY CONTROL STATION", "source_page": 41, "notes": "MOQ 25 nos."},
+  {"model": "2011G10", "description": "4 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 225 x 52 mm", "mrp": 1070, "family": "4 WAY CONTROL STATION", "source_page": 41, "notes": "MOQ 25 nos."}
+]

@@ -1,0 +1,27 @@
+{
+  "project": "CTX LIFESCIENCES - BLOCK-A CHILLER PDB PANEL",
+  "source": "CLIENT DETAIL/Panel.pdf (APPROVED 3-page component BOM + GA drawing, SIEMENS 3VA): 400A FP MCCB micro (ETU330) 55kA incomer; 2x 250A TP+N MCCB (ATAM) outgoing; 4x SPACE FOR CAPACITOR FEEDER (without material - no kit, noted only); CRCA enclosure 1600+75H x 2400W x 400D, bottom entry, tinned CU busbar 1A/mm2. Panel.xlsx is an OCR copy of the same BOM (garbled) - the PDF is the source of truth.",
+  "panels": [
+    {
+      "name": "PDB PANEL",
+      "archetype": "PDB-DC",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 55},
+          {"role": "outgoing", "ka": 55}
+        ],
+        "release_type": "Microprocessor (I/C) / ATAM (O/G)",
+        "busbar_material": "TINNED CU (CD-1.0)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 400, "poles": 4,
+         "qty": 1, "names": ["3VA23, ETU330 LIG, Ics=100% Icu"]},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 250, "poles": 3,
+         "qty": 2, "title": "250A TPN MCCB",
+         "names": ["O/G-1", "O/G-2 (3VA12 ATAM, TP+N)"]}
+      ]
+    }
+  ]
+}

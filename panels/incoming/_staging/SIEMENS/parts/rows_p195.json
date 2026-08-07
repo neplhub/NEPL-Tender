@@ -1,0 +1,4887 @@
+[
+ {
+  "model": "4RB2050-3EB53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 5 kvar @ 50Hz, 415V",
+  "mrp": 4380,
+  "source_page": 195,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB2075-3EB53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 7.5 kvar @ 50Hz, 415V",
+  "mrp": 5815,
+  "source_page": 195,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB2104-3EB53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 10.4 kvar @ 50Hz, 415V",
+  "mrp": 8075,
+  "source_page": 195,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB2125-3EB53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 12.5 kvar @ 50Hz, 415V",
+  "mrp": 8755,
+  "source_page": 195,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB2150-3EB53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 15 kvar @ 50Hz, 415V",
+  "mrp": 10515,
+  "source_page": 195,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB2200-3EB53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 20 kvar @ 50Hz, 415V",
+  "mrp": 14015,
+  "source_page": 195,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB2250-3EB53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 25 kvar @ 50Hz, 415V",
+  "mrp": 17520,
+  "source_page": 195,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB2050-3EE53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 5 kvar @ 50Hz, 440V",
+  "mrp": 4510,
+  "source_page": 195,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB2075-3EE53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 7.5 kvar @ 50Hz, 440V",
+  "mrp": 5815,
+  "source_page": 195,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB2100-3EE53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 10 kvar @ 50Hz, 440V",
+  "mrp": 7755,
+  "source_page": 195,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB2125-3EE53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 12.5 kvar @ 50Hz, 440V",
+  "mrp": 8755,
+  "source_page": 195,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB2150-3EE53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 15 kvar @ 50Hz, 440V",
+  "mrp": 10515,
+  "source_page": 195,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB2200-3EE53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 20 kvar @ 50Hz, 440V",
+  "mrp": 14015,
+  "source_page": 195,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB2250-3EE53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 25 kvar @ 50Hz, 440V",
+  "mrp": 17520,
+  "source_page": 195,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB2300-3EE53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 30 kvar @ 50Hz, 440V",
+  "mrp": 21010,
+  "source_page": 195,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB2050-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 5 kvar @ 50Hz, 480V",
+  "mrp": 4510,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2063-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 6.3 kvar @ 50Hz, 480V",
+  "mrp": 5050,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2104-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 10.4 kvar @ 50Hz, 480V",
+  "mrp": 7550,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2110-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 11 kvar @ 50Hz, 480V",
+  "mrp": 7990,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2125-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 12.5 kvar @ 50Hz, 480V",
+  "mrp": 9075,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2138-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 13.8 kvar @ 50Hz, 480V",
+  "mrp": 10020,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2150-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 15 kvar @ 50Hz, 480V",
+  "mrp": 10885,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2167-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 16.7 kvar @ 50Hz, 480V",
+  "mrp": 12115,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2187-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 18.7 kvar @ 50Hz, 480V",
+  "mrp": 13565,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2200-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 20 kvar @ 50Hz, 480V",
+  "mrp": 14525,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2220-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 22 kvar @ 50Hz, 480V",
+  "mrp": 15955,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2250-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 25 kvar @ 50Hz, 480V",
+  "mrp": 18135,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2281-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 28.1 kvar @ 50Hz, 480V",
+  "mrp": 20390,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2300-3EJ53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 30 kvar @ 50Hz, 480V",
+  "mrp": 21755,
+  "source_page": 195,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB2050-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 5 kvar @ 50Hz, 525V",
+  "mrp": 4650,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2063-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 6.3 kvar @ 50Hz, 525V",
+  "mrp": 5215,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2083-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 8.3 kvar @ 50Hz, 525V",
+  "mrp": 6860,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2104-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 10.4 kvar @ 50Hz, 525V",
+  "mrp": 7805,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2125-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 12.5 kvar @ 50Hz, 525V",
+  "mrp": 9390,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2132-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 13.2 kvar @ 50Hz, 525V",
+  "mrp": 9915,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2150-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 15 kvar @ 50Hz, 525V",
+  "mrp": 11255,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2167-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 16.7 kvar @ 50Hz, 525V",
+  "mrp": 12555,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2200-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 20 kvar @ 50Hz, 525V",
+  "mrp": 15010,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2250-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 25 kvar @ 50Hz, 525V",
+  "mrp": 18760,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2265-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 26.5 kvar @ 50Hz, 525V",
+  "mrp": 19890,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2300-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 30 kvar @ 50Hz, 525V",
+  "mrp": 22525,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB2331-3FC53-8K",
+  "family": "SIECAP HD",
+  "description": "SIECAP HD (Heavy Duty) LV power capacitor, Al can, MPP resin filled, 33.1 kvar @ 50Hz, 525V",
+  "mrp": 24840,
+  "source_page": 195,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1050-3EB50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 5 kvar @ 50Hz, 415V",
+  "mrp": 4850,
+  "source_page": 196,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB1063-3EB50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 6.3 kvar @ 50Hz, 415V",
+  "mrp": 5425,
+  "source_page": 196,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB1075-3EB50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 7.5 kvar @ 50Hz, 415V",
+  "mrp": 6465,
+  "source_page": 196,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB1104-3EB50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 10.4 kvar @ 50Hz, 415V",
+  "mrp": 8960,
+  "source_page": 196,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB1125-3EB50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 12.5 kvar @ 50Hz, 415V",
+  "mrp": 9725,
+  "source_page": 196,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB1150-3EB50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 15 kvar @ 50Hz, 415V",
+  "mrp": 11675,
+  "source_page": 196,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB1200-3EB50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 20 kvar @ 50Hz, 415V",
+  "mrp": 15570,
+  "source_page": 196,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB1250-3EB50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 25 kvar @ 50Hz, 415V",
+  "mrp": 19460,
+  "source_page": 196,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB1281-3EB50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 28.1 kvar @ 50Hz, 415V",
+  "mrp": 21855,
+  "source_page": 196,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB1300-3EB50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 30 kvar @ 50Hz, 415V",
+  "mrp": 23345,
+  "source_page": 196,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB1330-3EB50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 33 kvar @ 50Hz, 415V",
+  "mrp": 25685,
+  "source_page": 196,
+  "voltage": "415V"
+ },
+ {
+  "model": "4RB1050-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 5 kvar @ 50Hz, 440V",
+  "mrp": 5615,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1075-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 7.5 kvar @ 50Hz, 440V",
+  "mrp": 7250,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1100-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 10 kvar @ 50Hz, 440V",
+  "mrp": 8620,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1104-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 10.4 kvar @ 50Hz, 440V",
+  "mrp": 8960,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1125-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 12.5 kvar @ 50Hz, 440V",
+  "mrp": 9725,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1150-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 15 kvar @ 50Hz, 440V",
+  "mrp": 11675,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1167-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 16.7 kvar @ 50Hz, 440V",
+  "mrp": 12995,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1200-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 20 kvar @ 50Hz, 440V",
+  "mrp": 15570,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1250-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 25 kvar @ 50Hz, 440V",
+  "mrp": 19460,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1281-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 28.1 kvar @ 50Hz, 440V",
+  "mrp": 21855,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1300-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 30 kvar @ 50Hz, 440V",
+  "mrp": 23345,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1331-3EE50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 33.1 kvar @ 50Hz, 440V",
+  "mrp": 25755,
+  "source_page": 196,
+  "voltage": "440V"
+ },
+ {
+  "model": "4RB1050-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 5 kvar @ 50Hz, 480V",
+  "mrp": 5615,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1063-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 6.3 kvar @ 50Hz, 480V",
+  "mrp": 6275,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1083-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 8.3 kvar @ 50Hz, 480V",
+  "mrp": 7390,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1104-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 10.4 kvar @ 50Hz, 480V",
+  "mrp": 8385,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1111-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 11 kvar @ 50Hz, 480V",
+  "mrp": 8875,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1125-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 12.5 kvar @ 50Hz, 480V",
+  "mrp": 10075,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1138-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 13.8 kvar @ 50Hz, 480V",
+  "mrp": 11135,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1150-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 15 kvar @ 50Hz, 480V",
+  "mrp": 12095,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1167-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 16.7 kvar @ 50Hz, 480V",
+  "mrp": 13455,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1187-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 18.7 kvar @ 50Hz, 480V",
+  "mrp": 15070,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1200-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 20 kvar @ 50Hz, 480V",
+  "mrp": 16130,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1220-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 22 kvar @ 50Hz, 480V",
+  "mrp": 17725,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1250-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 25 kvar @ 50Hz, 480V",
+  "mrp": 20135,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1281-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 28.1 kvar @ 50Hz, 480V",
+  "mrp": 22645,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1300-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 30 kvar @ 50Hz, 480V",
+  "mrp": 24170,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1310-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 31 kvar @ 50Hz, 480V",
+  "mrp": 24985,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1330-3EJ50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 33 kvar @ 50Hz, 480V",
+  "mrp": 26605,
+  "source_page": 196,
+  "voltage": "480V"
+ },
+ {
+  "model": "4RB1050-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 5 kvar @ 50Hz, 525V",
+  "mrp": 5165,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1063-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 6.3 kvar @ 50Hz, 525V",
+  "mrp": 6500,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1083-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 8.3 kvar @ 50Hz, 525V",
+  "mrp": 7620,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1104-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 10.4 kvar @ 50Hz, 525V",
+  "mrp": 8670,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1125-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 12.5 kvar @ 50Hz, 525V",
+  "mrp": 10425,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1132-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 13.2 kvar @ 50Hz, 525V",
+  "mrp": 11010,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1150-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 15 kvar @ 50Hz, 525V",
+  "mrp": 12505,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1167-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 16.7 kvar @ 50Hz, 525V",
+  "mrp": 13935,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1200-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 20 kvar @ 50Hz, 525V",
+  "mrp": 16665,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1250-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 25 kvar @ 50Hz, 525V",
+  "mrp": 20845,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1265-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 26.5 kvar @ 50Hz, 525V",
+  "mrp": 22100,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1300-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 30 kvar @ 50Hz, 525V",
+  "mrp": 25020,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1331-3FC50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 33.1 kvar @ 50Hz, 525V",
+  "mrp": 27595,
+  "source_page": 196,
+  "voltage": "525V"
+ },
+ {
+  "model": "4RB1053-3GK50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 5.3 kvar @ 50Hz, 690V",
+  "mrp": 5760,
+  "source_page": 196,
+  "voltage": "690V"
+ },
+ {
+  "model": "4RB1068-3GK50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 6.9 kvar @ 50Hz, 690V",
+  "mrp": 5960,
+  "source_page": 196,
+  "voltage": "690V"
+ },
+ {
+  "model": "4RB1104-3GK50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 10.4 kvar @ 50Hz, 690V",
+  "mrp": 8960,
+  "source_page": 196,
+  "voltage": "690V"
+ },
+ {
+  "model": "4RB1125-3GK50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 12.5 kvar @ 50Hz, 690V",
+  "mrp": 10775,
+  "source_page": 196,
+  "voltage": "690V"
+ },
+ {
+  "model": "4RB1146-3GK50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 14.6 kvar @ 50Hz, 690V",
+  "mrp": 12585,
+  "source_page": 196,
+  "voltage": "690V"
+ },
+ {
+  "model": "4RB1200-3GK50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 20 kvar @ 50Hz, 690V",
+  "mrp": 17230,
+  "source_page": 196,
+  "voltage": "690V"
+ },
+ {
+  "model": "4RB1250-3GK50-8K",
+  "family": "SIECAP SHD",
+  "description": "SIECAP SHD (Super Heavy Duty) LV power capacitor, Al can, MPP resin filled, 25 kvar @ 50Hz, 690V",
+  "mrp": 21545,
+  "source_page": 196,
+  "voltage": "690V"
+ },
+ {
+  "model": "4KA1220-1AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 5 kvar, detuning factor 5.67%",
+  "mrp": 23700,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-3AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 10 kvar, detuning factor 5.67%",
+  "mrp": 28130,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-4AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 12.5 kvar, detuning factor 5.67%",
+  "mrp": 31495,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-5AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 15 kvar, detuning factor 5.67%",
+  "mrp": 35570,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-6AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 20 kvar, detuning factor 5.67%",
+  "mrp": 38040,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-7AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 25 kvar, detuning factor 5.67%",
+  "mrp": 40700,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-1AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 5 kvar, detuning factor 7%",
+  "mrp": 22655,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-3AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 10 kvar, detuning factor 7%",
+  "mrp": 31080,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-4AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 12.5 kvar, detuning factor 7%",
+  "mrp": 33555,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-5AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 15 kvar, detuning factor 7%",
+  "mrp": 38740,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-6AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 20 kvar, detuning factor 7%",
+  "mrp": 41270,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-7AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 25 kvar, detuning factor 7%",
+  "mrp": 43435,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-2BA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 50 kvar, detuning factor 7%",
+  "mrp": 77385,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-3BA03-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 75 kvar, detuning factor 7%",
+  "mrp": 108525,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-4BA03-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 100 kvar, detuning factor 7%",
+  "mrp": 136600,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-1AB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 5 kvar, detuning factor 14%",
+  "mrp": 29825,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-4AB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 12.5 kvar, detuning factor 14%",
+  "mrp": 52330,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-5AB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 15 kvar, detuning factor 14%",
+  "mrp": 58620,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-6AB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 20 kvar, detuning factor 14%",
+  "mrp": 71330,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-7AB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 25 kvar, detuning factor 14%",
+  "mrp": 80195,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-2BB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 50 kvar, detuning factor 14%",
+  "mrp": 130240,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-3BB03-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 75 kvar, detuning factor 14%",
+  "mrp": 174190,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1220-4BB03-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Copper detuned reactor, bank size 100 kvar, detuning factor 14%",
+  "mrp": 242250,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-1AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 5 kvar, detuning factor 5.67%",
+  "mrp": 16845,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-3AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 10 kvar, detuning factor 5.67%",
+  "mrp": 21480,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-4AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 12.5 kvar, detuning factor 5.67%",
+  "mrp": 23540,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-5AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 15 kvar, detuning factor 5.67%",
+  "mrp": 27835,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-6AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 20 kvar, detuning factor 5.67%",
+  "mrp": 31740,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-7AC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 25 kvar, detuning factor 5.67%",
+  "mrp": 32135,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-2BC01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 50 kvar, detuning factor 5.67%",
+  "mrp": 58475,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-1AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 5 kvar, detuning factor 7%",
+  "mrp": 17930,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-3AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 10 kvar, detuning factor 7%",
+  "mrp": 23075,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-4AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 12.5 kvar, detuning factor 7%",
+  "mrp": 25515,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-5AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 15 kvar, detuning factor 7%",
+  "mrp": 28760,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-6AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 20 kvar, detuning factor 7%",
+  "mrp": 30625,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-7AA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 25 kvar, detuning factor 7%",
+  "mrp": 32760,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-2BA01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 50 kvar, detuning factor 7%",
+  "mrp": 56325,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-3BA03-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 75 kvar, detuning factor 7%",
+  "mrp": 80005,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-4BA03-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 100 kvar, detuning factor 7%",
+  "mrp": 100075,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-1AB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 5 kvar, detuning factor 14%",
+  "mrp": 24410,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-3AB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 10 kvar, detuning factor 14%",
+  "mrp": 36620,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-4AB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 12.5 kvar, detuning factor 14%",
+  "mrp": 41660,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-5AB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 15 kvar, detuning factor 14%",
+  "mrp": 47175,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-6AB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 20 kvar, detuning factor 14%",
+  "mrp": 52370,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-7AB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 25 kvar, detuning factor 14%",
+  "mrp": 63905,
+  "source_page": 197
+ },
+ {
+  "model": "4KA1420-2BB01-0AA0",
+  "family": "Detuned Reactor",
+  "description": "Aluminium detuned reactor, bank size 50 kvar, detuning factor 14%",
+  "mrp": 113060,
+  "source_page": 197
+ },
+ {
+  "model": "3MT70002JA106A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 2.5 kvar 415V AC 3Ph 50Hz, built-in aux 1NO",
+  "mrp": 2705,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70005JA106A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 5 kvar 415V AC 3Ph 50Hz, built-in aux 1NO",
+  "mrp": 2990,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70007JA116A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 7.5 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+1NC",
+  "mrp": 3295,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70010JA116A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 10 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+1NC",
+  "mrp": 4105,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70012JA116A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 12.5 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+1NC",
+  "mrp": 4190,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70016JA116A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 16.7 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+1NC",
+  "mrp": 5555,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70020JA116A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 20 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+1NC",
+  "mrp": 6175,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70025JA116A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 25 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+1NC",
+  "mrp": 7080,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70033JA126A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 33.3 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+2NC",
+  "mrp": 10730,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70040JA126A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 40 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+2NC",
+  "mrp": 17320,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70050JA126A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 50 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+2NC",
+  "mrp": 20275,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70060JA126A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 60 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+2NC",
+  "mrp": 21550,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70080JA126A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 80 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+2NC",
+  "mrp": 26455,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70100JA126A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 100 kvar 415V AC 3Ph 50Hz, built-in aux 1NO+2NC",
+  "mrp": 27490,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70002JA016A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 2.5 kvar 415V AC 3Ph 50Hz, built-in aux 1NC",
+  "mrp": 2705,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70005JA016A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 5 kvar 415V AC 3Ph 50Hz, built-in aux 1NC",
+  "mrp": 2990,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70007JA026A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 7.5 kvar 415V AC 3Ph 50Hz, built-in aux 2NC",
+  "mrp": 3295,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70010JA026A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 10 kvar 415V AC 3Ph 50Hz, built-in aux 2NC",
+  "mrp": 4105,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70012JA026A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 12.5 kvar 415V AC 3Ph 50Hz, built-in aux 2NC",
+  "mrp": 4190,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70016JA026A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 16.7 kvar 415V AC 3Ph 50Hz, built-in aux 2NC",
+  "mrp": 5555,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70020JA026A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 20 kvar 415V AC 3Ph 50Hz, built-in aux 2NC",
+  "mrp": 6175,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT70025JA026A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "3MT7 capacitor duty contactor, 25 kvar 415V AC 3Ph 50Hz, built-in aux 2NC",
+  "mrp": 7080,
+  "source_page": 198,
+  "notes": "order-code coil suffix to be completed (printed with trailing ..; coil codes: 24V=C2, 110V=G2, 220V=N2, 240V=P2, 415V=R2; 80/100kvar: F0/M0/U0/V0)"
+ },
+ {
+  "model": "3MT72000L9M1A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "Spare contactor coil for 3MT70002 to 3MT70016 (2.5-16.7 kvar)",
+  "mrp": 810,
+  "source_page": 198,
+  "notes": "order-code coil-voltage code to be completed (printed with .. in mid-position, e.g. 3MT72000L..9M1A)"
+ },
+ {
+  "model": "3MT74000L9M1A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "Spare contactor coil for 3MT70020 to 3MT70025 (20-25 kvar)",
+  "mrp": 955,
+  "source_page": 198,
+  "notes": "order-code coil-voltage code to be completed (printed with .. in mid-position, e.g. 3MT72000L..9M1A)"
+ },
+ {
+  "model": "3MT76000L9M1A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "Spare contactor coil for 3MT70033 to 3MT70075 (33.3-60 kvar)",
+  "mrp": 2460,
+  "source_page": 198,
+  "notes": "order-code coil-voltage code to be completed (printed with .. in mid-position, e.g. 3MT72000L..9M1A)"
+ },
+ {
+  "model": "3MT78000L9M1A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "Spare contactor coil for 3MT70080 to 3MT70100 (80-100 kvar)",
+  "mrp": 2685,
+  "source_page": 198,
+  "notes": "order-code coil-voltage code to be completed (printed with .. in mid-position, e.g. 3MT72000L..9M1A)"
+ },
+ {
+  "model": "3MT70110CL09M1A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "Spare side aux. contact block 1NO+1NC for 3MT7 contactor",
+  "mrp": 605,
+  "source_page": 198
+ },
+ {
+  "model": "3MT70200CL09M1A",
+  "family": "3MT7 Capacitor Duty Contactors",
+  "description": "Spare side aux. contact block 2NC for 3MT7 contactor",
+  "mrp": 605,
+  "source_page": 198
+ },
+ {
+  "model": "7UG0571-1FT20",
+  "family": "APFC relay",
+  "description": "Automatic Power Factor Correction relay (APFC), 8 stage with LCD display",
+  "mrp": 28310,
+  "source_page": 198
+ },
+ {
+  "model": "7UG0572-1GT20",
+  "family": "APFC relay",
+  "description": "Automatic Power Factor Correction relay (APFC), 12 stage with LCD display",
+  "mrp": 30325,
+  "source_page": 198
+ },
+ {
+  "model": "7UG0572-1GT21",
+  "family": "APFC relay",
+  "description": "Automatic Power Factor Correction relay (APFC), 12 stage with LED display",
+  "mrp": 17340,
+  "source_page": 198
+ },
+ {
+  "model": "7SR1003-1LA20-2CA0",
+  "family": "7SR Numerical Relays",
+  "description": "Feeder prot. Non Drawout Non Directional overcurrent relay, 6BI 6BO, 1/5A, aux 60-240V AC/DC, RS485",
+  "mrp": 125700,
+  "source_page": 201
+ },
+ {
+  "model": "7SR1004-4KA20-2CA0",
+  "family": "7SR Numerical Relays",
+  "description": "Feeder prot. Non Drawout Directional overcurrent relay, 9BI 6BO, 1/5A with SEF, aux 60-240V AC/DC",
+  "mrp": 217780,
+  "source_page": 201
+ },
+ {
+  "model": "7SR1103-1MA12-1CA0",
+  "family": "7SR Numerical Relays",
+  "description": "Feeder prot. Drawout Non Directional overcurrent relay, 6BI 8BO, 1/5A, aux 100-230V AC/24-250V DC",
+  "mrp": 212210,
+  "source_page": 201
+ },
+ {
+  "model": "7SR1206-2MA12-1CA0",
+  "family": "7SR Numerical Relays",
+  "description": "Feeder prot. Drawout Directional overcurrent relay, 6BI 8BO, 1/5A, aux 100-230V AC/24-250V DC",
+  "mrp": 236710,
+  "source_page": 201
+ },
+ {
+  "model": "7SR1053-2LA21-2EA0",
+  "family": "7SR Numerical Relays",
+  "description": "Motor protection relay, Non Drawout, 6BI 6BO, 1/5A, aux 60-240V AC/DC, RS485",
+  "mrp": 182450,
+  "source_page": 201
+ },
+ {
+  "model": "7SR1702-3MA12-1CA0",
+  "family": "7SR Numerical Relays",
+  "description": "Motor protection relay, Drawout, 3BI 5BO, 1/5A with SEF, aux 100-230V AC/24-250V DC",
+  "mrp": 281585,
+  "source_page": 201
+ },
+ {
+  "model": "7SR1706-4MA12-1CA0",
+  "family": "7SR Numerical Relays",
+  "description": "Motor protection relay, Drawout, 6BI 8BO 4CT 3VT, 1/5A with SEF, aux 100-230V AC/24-250V DC",
+  "mrp": 300370,
+  "source_page": 201
+ },
+ {
+  "model": "7SR2422-2MA12-0BA0",
+  "family": "7SR Numerical Relays",
+  "description": "Transformer protection relay, Drawout, 9BI 6BO 8CT 1VT, 1/5A, aux 100-230V AC/24-250V DC",
+  "mrp": 626850,
+  "source_page": 201
+ },
+ {
+  "model": "7PJ1111-6DA20-0AA0",
+  "family": "7PJ Auxiliary & Trip Relays",
+  "description": "Auxiliary relay Single Element, self reset contacts with flag, 110V DC, 3NO+2CO, low burden",
+  "mrp": 16140,
+  "source_page": 201
+ },
+ {
+  "model": "7PJ1111-7DA20-0AA0",
+  "family": "7PJ Auxiliary & Trip Relays",
+  "description": "Auxiliary relay Single Element, self reset contacts with flag, 220V DC, 3NO+2CO, low burden",
+  "mrp": 16140,
+  "source_page": 201
+ },
+ {
+  "model": "7PJ1114-6DA20-0AA0",
+  "family": "7PJ Auxiliary & Trip Relays",
+  "description": "Auxiliary relay Single Element, self reset contacts without flag, 110V DC, 3NO+2CO, low burden",
+  "mrp": 16140,
+  "source_page": 201
+ },
+ {
+  "model": "7PJ1114-7DA20-0AA0",
+  "family": "7PJ Auxiliary & Trip Relays",
+  "description": "Auxiliary relay Single Element, self reset contacts without flag, 220V DC, 3NO+2CO, low burden",
+  "mrp": 16140,
+  "source_page": 201
+ },
+ {
+  "model": "7PJ1132-6CA00-0AA0",
+  "family": "7PJ Auxiliary & Trip Relays",
+  "description": "Auxiliary relay Three Element, hand reset with flag, 110V DC, 2NO, low burden",
+  "mrp": 32415,
+  "source_page": 201
+ },
+ {
+  "model": "7PJ1132-7CA00-0AA0",
+  "family": "7PJ Auxiliary & Trip Relays",
+  "description": "Auxiliary relay Three Element, hand reset with flag, 220V DC, 2NO, low burden",
+  "mrp": 32415,
+  "source_page": 201
+ },
+ {
+  "model": "7PJ1212-6EB01-0AA0",
+  "family": "7PJ Auxiliary & Trip Relays",
+  "description": "Trip relay, hand reset contacts with flag, DC 110V, 4NO+1NC, high burden",
+  "mrp": 16140,
+  "source_page": 201
+ },
+ {
+  "model": "7PJ1212-7EB01-0AA0",
+  "family": "7PJ Auxiliary & Trip Relays",
+  "description": "Trip relay, hand reset contacts with flag, DC 220V, 4NO+1NC, high burden",
+  "mrp": 16140,
+  "source_page": 201
+ },
+ {
+  "model": "7PJ1321-5AA21-0AA0",
+  "family": "7PJ Auxiliary & Trip Relays",
+  "description": "TCS relay, 2CO, SR, Aux 24-240V AC/DC, BI 24-240V DC",
+  "mrp": 29600,
+  "source_page": 201
+ },
+ {
+  "model": "3NA78020RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 2A, 500V AC, breaking capacity 120kA",
+  "mrp": 595,
+  "source_page": 208,
+  "rating_a": 2,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78040RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 4A, 500V AC, breaking capacity 120kA",
+  "mrp": 595,
+  "source_page": 208,
+  "rating_a": 4,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78010RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 6A, 500V AC, breaking capacity 120kA",
+  "mrp": 595,
+  "source_page": 208,
+  "rating_a": 6,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78030RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 10A, 500V AC, breaking capacity 120kA",
+  "mrp": 595,
+  "source_page": 208,
+  "rating_a": 10,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78050RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 16A, 500V AC, breaking capacity 120kA",
+  "mrp": 600,
+  "source_page": 208,
+  "rating_a": 16,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78070RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 20A, 500V AC, breaking capacity 120kA",
+  "mrp": 600,
+  "source_page": 208,
+  "rating_a": 20,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78100RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 25A, 500V AC, breaking capacity 120kA",
+  "mrp": 600,
+  "source_page": 208,
+  "rating_a": 25,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78120RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 32A, 500V AC, breaking capacity 120kA",
+  "mrp": 600,
+  "source_page": 208,
+  "rating_a": 32,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78170RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 40A, 500V AC, breaking capacity 120kA",
+  "mrp": 625,
+  "source_page": 208,
+  "rating_a": 40,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78200RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 50A, 500V AC, breaking capacity 120kA",
+  "mrp": 625,
+  "source_page": 208,
+  "rating_a": 50,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78220RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 63A, 500V AC, breaking capacity 120kA",
+  "mrp": 700,
+  "source_page": 208,
+  "rating_a": 63,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78240RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 80A, 500V AC, breaking capacity 120kA",
+  "mrp": 770,
+  "source_page": 208,
+  "rating_a": 80,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78300RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 100A, 500V AC, breaking capacity 120kA",
+  "mrp": 770,
+  "source_page": 208,
+  "rating_a": 100,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78320RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 00, 125A, 500V AC, breaking capacity 120kA",
+  "mrp": 920,
+  "source_page": 208,
+  "rating_a": 125,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78360RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 00, 160A, 500V AC, breaking capacity 120kA",
+  "mrp": 975,
+  "source_page": 208,
+  "rating_a": 160,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA71200RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 50A, 500V AC, breaking capacity 120kA",
+  "mrp": 1330,
+  "source_page": 208,
+  "rating_a": 50,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA71220RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 63A, 500V AC, breaking capacity 120kA",
+  "mrp": 1330,
+  "source_page": 208,
+  "rating_a": 63,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA71240RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 80A, 500V AC, breaking capacity 120kA",
+  "mrp": 1330,
+  "source_page": 208,
+  "rating_a": 80,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA71300RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 100A, 500V AC, breaking capacity 120kA",
+  "mrp": 1330,
+  "source_page": 208,
+  "rating_a": 100,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA71320RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 125A, 500V AC, breaking capacity 120kA",
+  "mrp": 1390,
+  "source_page": 208,
+  "rating_a": 125,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA71360RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 160A, 500V AC, breaking capacity 120kA",
+  "mrp": 1430,
+  "source_page": 208,
+  "rating_a": 160,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA71400RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 200A, 500V AC, breaking capacity 120kA",
+  "mrp": 1430,
+  "source_page": 208,
+  "rating_a": 200,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA71420RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 224A, 500V AC, breaking capacity 120kA",
+  "mrp": 1490,
+  "source_page": 208,
+  "rating_a": 224,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA71440RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 250A, 500V AC, breaking capacity 120kA",
+  "mrp": 1610,
+  "source_page": 208,
+  "rating_a": 250,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA72400RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 2, 200A, 500V AC, breaking capacity 120kA",
+  "mrp": 1975,
+  "source_page": 208,
+  "rating_a": 200,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA72440RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 2, 250A, 500V AC, breaking capacity 120kA",
+  "mrp": 2055,
+  "source_page": 208,
+  "rating_a": 250,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA72520RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 2, 315A, 500V AC, breaking capacity 120kA",
+  "mrp": 2130,
+  "source_page": 208,
+  "rating_a": 315,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA72600RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 2, 400A, 500V AC, breaking capacity 120kA",
+  "mrp": 2130,
+  "source_page": 208,
+  "notes": "400A (Size 2) and 800A rated at 415V AC",
+  "rating_a": 400,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA33520RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 3, 315A, 500V AC, breaking capacity 120kA",
+  "mrp": 3030,
+  "source_page": 208,
+  "rating_a": 315,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA33600RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 3, 400A, 500V AC, breaking capacity 120kA",
+  "mrp": 3030,
+  "source_page": 208,
+  "rating_a": 400,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA33650RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 3, 500A, 500V AC, breaking capacity 120kA",
+  "mrp": 3385,
+  "source_page": 208,
+  "rating_a": 500,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA33720RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 3, 630A, 500V AC, breaking capacity 120kA",
+  "mrp": 3465,
+  "source_page": 208,
+  "rating_a": 630,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA33754RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 3, 800A, 500V AC, breaking capacity 120kA",
+  "mrp": 4220,
+  "source_page": 208,
+  "notes": "400A (Size 2) and 800A rated at 415V AC",
+  "rating_a": 800,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA78176RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 00, 40A, 690V AC, breaking capacity 120kA",
+  "mrp": 855,
+  "source_page": 208,
+  "rating_a": 40,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78206RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 00, 50A, 690V AC, breaking capacity 120kA",
+  "mrp": 855,
+  "source_page": 208,
+  "rating_a": 50,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78226RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 00, 63A, 690V AC, breaking capacity 120kA",
+  "mrp": 920,
+  "source_page": 208,
+  "rating_a": 63,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78246RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 00, 80A, 690V AC, breaking capacity 120kA",
+  "mrp": 975,
+  "source_page": 208,
+  "rating_a": 80,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78306RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 00, 100A, 690V AC, breaking capacity 120kA",
+  "mrp": 975,
+  "source_page": 208,
+  "rating_a": 100,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA71326RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 125A, 690V AC, breaking capacity 120kA",
+  "mrp": 1710,
+  "source_page": 208,
+  "rating_a": 125,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA71366RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 160A, 690V AC, breaking capacity 120kA",
+  "mrp": 1770,
+  "source_page": 208,
+  "rating_a": 160,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA71406RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 1, 200A, 690V AC, breaking capacity 120kA",
+  "mrp": 1770,
+  "source_page": 208,
+  "rating_a": 200,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA72446RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 2, 250A, 690V AC, breaking capacity 120kA",
+  "mrp": 2345,
+  "source_page": 208,
+  "rating_a": 250,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA72526RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 2, 315A, 690V AC, breaking capacity 120kA",
+  "mrp": 2525,
+  "source_page": 208,
+  "rating_a": 315,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA33606RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 3, 400A, 690V AC, breaking capacity 120kA",
+  "mrp": 3760,
+  "source_page": 208,
+  "rating_a": 400,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA33626RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 3, 425A, 690V AC, breaking capacity 120kA",
+  "mrp": 3760,
+  "source_page": 208,
+  "rating_a": 425,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA33656RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 3, 500A, 690V AC, breaking capacity 120kA",
+  "mrp": 4015,
+  "source_page": 208,
+  "rating_a": 500,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NG1000",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Isolating link (DIN), size 00, 160A",
+  "mrp": 675,
+  "source_page": 208,
+  "rating_a": 160
+ },
+ {
+  "model": "3NG1250",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Isolating link (DIN), size 1, 250A",
+  "mrp": 1020,
+  "source_page": 208,
+  "rating_a": 250
+ },
+ {
+  "model": "3NG1300",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Isolating link (DIN), size 2, 400A",
+  "mrp": 1655,
+  "source_page": 208,
+  "rating_a": 400
+ },
+ {
+  "model": "3NG1400",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Isolating link (DIN), size 3, 630A",
+  "mrp": 1715,
+  "source_page": 208,
+  "rating_a": 630
+ },
+ {
+  "model": "3NH3030-0RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Fuse base (DIN), size 00/000, 160A, screw-in, for 3NA7 8 fuse links",
+  "mrp": 835,
+  "source_page": 208,
+  "rating_a": 160
+ },
+ {
+  "model": "3NH3032-0RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Fuse base (DIN), size 00/000, 160A, plug-in, for 3NA7 8 fuse links",
+  "mrp": 895,
+  "source_page": 208,
+  "rating_a": 160
+ },
+ {
+  "model": "3NH3230-0RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Fuse base (DIN), size 1, 250A, for 3NA7 1 fuse links",
+  "mrp": 1675,
+  "source_page": 208,
+  "rating_a": 250
+ },
+ {
+  "model": "3NH3330-0RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Fuse base (DIN), size 2, 400A, for 3NA7 2 fuse links",
+  "mrp": 2370,
+  "source_page": 208,
+  "rating_a": 400
+ },
+ {
+  "model": "3NH3430-0RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Fuse base (DIN), size 3, 630A, for 3NA3 3 fuse links",
+  "mrp": 3415,
+  "source_page": 208,
+  "rating_a": 630
+ },
+ {
+  "model": "3NH3430-4RC",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Fuse base (DIN), size 3, 800A, for 3NA3 3 fuse links",
+  "mrp": 4045,
+  "source_page": 208,
+  "rating_a": 800
+ },
+ {
+  "model": "3NX1011",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Fuse puller, suitable for 3KL8 and all sizes of fuse links/isolating links",
+  "mrp": 4020,
+  "source_page": 208
+ },
+ {
+  "model": "3NX1010",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Fuse puller, suitable only for fuse links and isolating links",
+  "mrp": 1680,
+  "source_page": 208
+ },
+ {
+  "model": "3NX3115",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC contact cover, size 00/000",
+  "mrp": 960,
+  "source_page": 208
+ },
+ {
+  "model": "3NX3116",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC contact cover, size 00/000",
+  "mrp": 600,
+  "source_page": 208
+ },
+ {
+  "model": "3NA3480",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Fuse for 1000A (IEC design), size 4",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 1000
+ },
+ {
+  "model": "3NA3482",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Fuse for 1250A (IEC design), size 4",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 1250
+ },
+ {
+  "model": "3NH3530",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "Fuse base for 1250A (IEC design), size 4",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 1250
+ },
+ {
+  "model": "3NA78026",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 2A, 690V AC, breaking capacity 120kA",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 2,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78046",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 4A, 690V AC, breaking capacity 120kA",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 4,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78016",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 6A, 690V AC, breaking capacity 120kA",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 6,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78036",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 10A, 690V AC, breaking capacity 120kA",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 10,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78056",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 16A, 690V AC, breaking capacity 120kA",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 16,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78076",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 20A, 690V AC, breaking capacity 120kA",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 20,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78106",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 25A, 690V AC, breaking capacity 120kA",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 25,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78126",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 32A, 690V AC, breaking capacity 120kA",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 32,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA78146",
+  "family": "HRC fuses (DIN) 3NA",
+  "description": "LV HRC fuse link DIN, size 000, 35A, 690V AC, breaking capacity 120kA",
+  "mrp": null,
+  "source_page": 208,
+  "notes": "Price On Request",
+  "rating_a": 35,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NA61200RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 1, 50A, 500V AC, gG, 120kA",
+  "mrp": 1330,
+  "source_page": 210,
+  "rating_a": 50,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA61220RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 1, 63A, 500V AC, gG, 120kA",
+  "mrp": 1330,
+  "source_page": 210,
+  "rating_a": 63,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA61240RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 1, 80A, 500V AC, gG, 120kA",
+  "mrp": 1330,
+  "source_page": 210,
+  "rating_a": 80,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA61300RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 1, 100A, 500V AC, gG, 120kA",
+  "mrp": 1330,
+  "source_page": 210,
+  "rating_a": 100,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA61320RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 1, 125A, 500V AC, gG, 120kA",
+  "mrp": 1390,
+  "source_page": 210,
+  "rating_a": 125,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA61360RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 1, 160A, 500V AC, gG, 120kA",
+  "mrp": 1430,
+  "source_page": 210,
+  "rating_a": 160,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA61400RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 1, 200A, 500V AC, gG, 120kA",
+  "mrp": 1430,
+  "source_page": 210,
+  "rating_a": 200,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA61420RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 1, 224A, 500V AC, gG, 120kA",
+  "mrp": 1490,
+  "source_page": 210,
+  "rating_a": 224,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA61440RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 1, 250A, 500V AC, gG, 120kA",
+  "mrp": 1610,
+  "source_page": 210,
+  "rating_a": 250,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA62400RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 2, 200A, 500V AC, gG, 120kA",
+  "mrp": 1975,
+  "source_page": 210,
+  "rating_a": 200,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA62440RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 2, 250A, 500V AC, gG, 120kA",
+  "mrp": 2055,
+  "source_page": 210,
+  "rating_a": 250,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA62520RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 2, 315A, 500V AC, gG, 120kA",
+  "mrp": 2130,
+  "source_page": 210,
+  "rating_a": 315,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA62600RC",
+  "family": "LV HRC fuses 3NA6",
+  "description": "LV HRC fuse link with insulated gripping lugs, DIN size 2, 400A, 500V AC, gG, 120kA",
+  "mrp": 2130,
+  "source_page": 210,
+  "rating_a": 400,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NA32304KK01",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link with integrated electronic module, 100A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request",
+  "rating_a": 100,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32324KK01",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link with integrated electronic module, 125A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request",
+  "rating_a": 125,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32364KK01",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link with integrated electronic module, 160A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request",
+  "rating_a": 160,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32404KK01",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link with integrated electronic module, 200A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request",
+  "rating_a": 200,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32424KK01",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link with integrated electronic module, 224A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request",
+  "rating_a": 224,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32444KK01",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link with integrated electronic module, 250A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request",
+  "rating_a": 250,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32524KK01",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link with integrated electronic module, 315A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request",
+  "rating_a": 315,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32304KK02",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link without integrated electronic module, 100A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request; for communication use with 3NX8201",
+  "rating_a": 100,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32324KK02",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link without integrated electronic module, 125A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request; for communication use with 3NX8201",
+  "rating_a": 125,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32364KK02",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link without integrated electronic module, 160A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request; for communication use with 3NX8201",
+  "rating_a": 160,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32404KK02",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link without integrated electronic module, 200A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request; for communication use with 3NX8201",
+  "rating_a": 200,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32424KK02",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link without integrated electronic module, 224A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request; for communication use with 3NX8201",
+  "rating_a": 224,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32444KK02",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link without integrated electronic module, 250A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request; for communication use with 3NX8201",
+  "rating_a": 250,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NA32524KK02",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "3NA COM LV HRC fuse link without integrated electronic module, 315A, 400V, gG, DIN size 2",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request; for communication use with 3NX8201",
+  "rating_a": 315,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NX8201",
+  "family": "SENTRON COM LV HRC fuses 3NA",
+  "description": "Electronic Module for Smart Fuse",
+  "mrp": null,
+  "source_page": 212,
+  "notes": "Price On Request"
+ },
+ {
+  "model": "3NWNS2",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, blade tag, 2A, 415V AC/240V DC, 80kA",
+  "mrp": 170,
+  "source_page": 213,
+  "rating_a": 2
+ },
+ {
+  "model": "3NWNS4",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, blade tag, 4A, 415V AC/240V DC, 80kA",
+  "mrp": 170,
+  "source_page": 213,
+  "rating_a": 4
+ },
+ {
+  "model": "3NWNS6",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, blade tag, 6A, 415V AC/240V DC, 80kA",
+  "mrp": 170,
+  "source_page": 213,
+  "rating_a": 6
+ },
+ {
+  "model": "3NWNS10",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, blade tag, 10A, 415V AC/240V DC, 80kA",
+  "mrp": 170,
+  "source_page": 213,
+  "rating_a": 10
+ },
+ {
+  "model": "3NWNS16",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, blade tag, 16A, 415V AC/240V DC, 80kA",
+  "mrp": 170,
+  "source_page": 213,
+  "rating_a": 16
+ },
+ {
+  "model": "3NWNS20",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, blade tag, 20A, 415V AC/240V DC, 80kA",
+  "mrp": 200,
+  "source_page": 213,
+  "rating_a": 20
+ },
+ {
+  "model": "3NWNS25",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, blade tag, 25A, 415V AC/240V DC, 80kA",
+  "mrp": 200,
+  "source_page": 213,
+  "rating_a": 25
+ },
+ {
+  "model": "3NWNS32",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, blade tag, 32A, 415V AC/240V DC, 80kA",
+  "mrp": 200,
+  "source_page": 213,
+  "rating_a": 32
+ },
+ {
+  "model": "3NWTIA2",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 2A, 415V AC/240V DC, 80kA",
+  "mrp": 240,
+  "source_page": 213,
+  "rating_a": 2
+ },
+ {
+  "model": "3NWTIA4",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 4A, 415V AC/240V DC, 80kA",
+  "mrp": 240,
+  "source_page": 213,
+  "rating_a": 4
+ },
+ {
+  "model": "3NWTIA6",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 6A, 415V AC/240V DC, 80kA",
+  "mrp": 240,
+  "source_page": 213,
+  "rating_a": 6
+ },
+ {
+  "model": "3NWTIA10",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 10A, 415V AC/240V DC, 80kA",
+  "mrp": 270,
+  "source_page": 213,
+  "rating_a": 10
+ },
+ {
+  "model": "3NWTIA16",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 16A, 415V AC/240V DC, 80kA",
+  "mrp": 270,
+  "source_page": 213,
+  "rating_a": 16
+ },
+ {
+  "model": "3NWTIA20",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 20A, 415V AC/240V DC, 80kA",
+  "mrp": 270,
+  "source_page": 213,
+  "rating_a": 20
+ },
+ {
+  "model": "3NWTIA25",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 25A, 415V AC/240V DC, 80kA",
+  "mrp": 270,
+  "source_page": 213,
+  "rating_a": 25
+ },
+ {
+  "model": "3NWTIA32",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 32A, 415V AC/240V DC, 80kA",
+  "mrp": 270,
+  "source_page": 213,
+  "rating_a": 32
+ },
+ {
+  "model": "3NWTIS40",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 40A, 415V AC/240V DC, 80kA",
+  "mrp": 370,
+  "source_page": 213,
+  "rating_a": 40
+ },
+ {
+  "model": "3NWTIS50",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 50A, 415V AC/240V DC, 80kA",
+  "mrp": 370,
+  "source_page": 213,
+  "rating_a": 50
+ },
+ {
+  "model": "3NWTIS63",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 63A, 415V AC/240V DC, 80kA",
+  "mrp": 370,
+  "source_page": 213,
+  "rating_a": 63
+ },
+ {
+  "model": "3NWTCP80",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 80A, 415V AC/240V DC, 80kA",
+  "mrp": 950,
+  "source_page": 213,
+  "rating_a": 80
+ },
+ {
+  "model": "3NWTCP100",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 100A, 415V AC/240V DC, 80kA",
+  "mrp": 950,
+  "source_page": 213,
+  "rating_a": 100
+ },
+ {
+  "model": "3NWTFP125",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 125A, 415V AC/240V DC, 80kA",
+  "mrp": 1930,
+  "source_page": 213,
+  "rating_a": 125
+ },
+ {
+  "model": "3NWTFP160",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 160A, 415V AC/240V DC, 80kA",
+  "mrp": 1930,
+  "source_page": 213,
+  "rating_a": 160
+ },
+ {
+  "model": "3NWTFP200",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 200A, 415V AC/240V DC, 80kA",
+  "mrp": 1930,
+  "source_page": 213,
+  "rating_a": 200
+ },
+ {
+  "model": "3NWTC80",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 80A, 415V AC/240V DC, 80kA",
+  "mrp": 1025,
+  "source_page": 213,
+  "rating_a": 80
+ },
+ {
+  "model": "3NWTC100",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 100A, 415V AC/240V DC, 80kA",
+  "mrp": 1025,
+  "source_page": 213,
+  "rating_a": 100
+ },
+ {
+  "model": "3NWTF125",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 125A, 415V AC/240V DC, 80kA",
+  "mrp": 2110,
+  "source_page": 213,
+  "rating_a": 125
+ },
+ {
+  "model": "3NWTF160",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 160A, 415V AC/240V DC, 80kA",
+  "mrp": 2110,
+  "source_page": 213,
+  "rating_a": 160
+ },
+ {
+  "model": "3NWTF200",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 200A, 415V AC/240V DC, 80kA",
+  "mrp": 2110,
+  "source_page": 213,
+  "rating_a": 200
+ },
+ {
+  "model": "3NWTKF250",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 250A, 415V AC/240V DC, 80kA",
+  "mrp": 2920,
+  "source_page": 213,
+  "rating_a": 250
+ },
+ {
+  "model": "3NWTKF315",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 315A, 415V AC/240V DC, 80kA",
+  "mrp": 2920,
+  "source_page": 213,
+  "rating_a": 315
+ },
+ {
+  "model": "3NWTMF355",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 355A, 415V AC/240V DC, 80kA",
+  "mrp": 3400,
+  "source_page": 213,
+  "rating_a": 355
+ },
+ {
+  "model": "3NWTMF400",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 400A, 415V AC/240V DC, 80kA",
+  "mrp": 3400,
+  "source_page": 213,
+  "rating_a": 400
+ },
+ {
+  "model": "3NWTTM500",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 500A, 415V AC/240V DC, 80kA",
+  "mrp": 5340,
+  "source_page": 213,
+  "rating_a": 500
+ },
+ {
+  "model": "3NWTTM630",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 630A, 415V AC/240V DC, 80kA",
+  "mrp": 6505,
+  "source_page": 213,
+  "rating_a": 630
+ },
+ {
+  "model": "3NWTLM710",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 710A, 415V AC/240V DC, 80kA",
+  "mrp": 7435,
+  "source_page": 213,
+  "rating_a": 710
+ },
+ {
+  "model": "3NWTLM800",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 800A, 415V AC/240V DC, 80kA",
+  "mrp": 7435,
+  "source_page": 213,
+  "rating_a": 800
+ },
+ {
+  "model": "3NWTSA6",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 6A, 415V AC/240V DC, 80kA",
+  "mrp": 200,
+  "source_page": 213,
+  "rating_a": 6
+ },
+ {
+  "model": "3NWTSA10",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 10A, 415V AC/240V DC, 80kA",
+  "mrp": 200,
+  "source_page": 213,
+  "rating_a": 10
+ },
+ {
+  "model": "3NWTSA16",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 16A, 415V AC/240V DC, 80kA",
+  "mrp": 200,
+  "source_page": 213,
+  "rating_a": 16
+ },
+ {
+  "model": "3NWTSA20",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 20A, 415V AC/240V DC, 80kA",
+  "mrp": 200,
+  "source_page": 213,
+  "rating_a": 20
+ },
+ {
+  "model": "3NWTSA25",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 25A, 415V AC/240V DC, 80kA",
+  "mrp": 200,
+  "source_page": 213,
+  "rating_a": 25
+ },
+ {
+  "model": "3NWTSA32",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 32A, 415V AC/240V DC, 80kA",
+  "mrp": 200,
+  "source_page": 213,
+  "rating_a": 32
+ },
+ {
+  "model": "3NWTSS36",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 36A, 415V AC/240V DC, 80kA",
+  "mrp": 400,
+  "source_page": 213,
+  "rating_a": 36
+ },
+ {
+  "model": "3NWTSS40",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 40A, 415V AC/240V DC, 80kA",
+  "mrp": 400,
+  "source_page": 213,
+  "rating_a": 40
+ },
+ {
+  "model": "3NWTSS50",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 50A, 415V AC/240V DC, 80kA",
+  "mrp": 400,
+  "source_page": 213,
+  "rating_a": 50
+ },
+ {
+  "model": "3NWTSS63",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 63A, 415V AC/240V DC, 80kA",
+  "mrp": 400,
+  "source_page": 213,
+  "rating_a": 63
+ },
+ {
+  "model": "3NWTSDS80",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 80A, 415V AC/240V DC, 80kA",
+  "mrp": 750,
+  "source_page": 213,
+  "rating_a": 80
+ },
+ {
+  "model": "3NWTSDS100",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 100A, 415V AC/240V DC, 80kA",
+  "mrp": 750,
+  "source_page": 213,
+  "rating_a": 100
+ },
+ {
+  "model": "3NWTSFP125",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 125A, 415V AC/240V DC, 80kA",
+  "mrp": 945,
+  "source_page": 213,
+  "rating_a": 125
+ },
+ {
+  "model": "3NWTSFP160",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 160A, 415V AC/240V DC, 80kA",
+  "mrp": 1030,
+  "source_page": 213,
+  "rating_a": 160
+ },
+ {
+  "model": "3NWTSFP200",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, offset tag, 200A, 415V AC/240V DC, 80kA",
+  "mrp": 945,
+  "source_page": 213,
+  "notes": "as printed: 200A priced below 160A variant",
+  "rating_a": 200
+ },
+ {
+  "model": "3NWTSDC80",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 80A, 415V AC/240V DC, 80kA",
+  "mrp": 915,
+  "source_page": 213,
+  "rating_a": 80
+ },
+ {
+  "model": "3NWTSDC100",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 100A, 415V AC/240V DC, 80kA",
+  "mrp": 915,
+  "source_page": 213,
+  "rating_a": 100
+ },
+ {
+  "model": "3NWTSF125",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 125A, 415V AC/240V DC, 80kA",
+  "mrp": 950,
+  "source_page": 213,
+  "rating_a": 125
+ },
+ {
+  "model": "3NWTSF160",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 160A, 415V AC/240V DC, 80kA",
+  "mrp": 950,
+  "source_page": 213,
+  "rating_a": 160
+ },
+ {
+  "model": "3NWTSF200",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 200A, 415V AC/240V DC, 80kA",
+  "mrp": 950,
+  "source_page": 213,
+  "rating_a": 200
+ },
+ {
+  "model": "3NWTSK250",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 250A, 415V AC/240V DC, 80kA",
+  "mrp": 2285,
+  "source_page": 213,
+  "rating_a": 250
+ },
+ {
+  "model": "3NWTSK315",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 315A, 415V AC/240V DC, 80kA",
+  "mrp": 2285,
+  "source_page": 213,
+  "rating_a": 315
+ },
+ {
+  "model": "3NWTSMS355",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 355A, 415V AC/240V DC, 80kA",
+  "mrp": 3815,
+  "source_page": 213,
+  "rating_a": 355
+ },
+ {
+  "model": "3NWTSMS400",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 400A, 415V AC/240V DC, 80kA",
+  "mrp": 3815,
+  "source_page": 213,
+  "rating_a": 400
+ },
+ {
+  "model": "3NWTSTS450",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 450A, 415V AC/240V DC, 80kA",
+  "mrp": 3165,
+  "source_page": 213,
+  "rating_a": 450
+ },
+ {
+  "model": "3NWTSTS500",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 500A, 415V AC/240V DC, 80kA",
+  "mrp": 3165,
+  "source_page": 213,
+  "rating_a": 500
+ },
+ {
+  "model": "3NWTSLS560",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 560A, 415V AC/240V DC, 80kA",
+  "mrp": 6040,
+  "source_page": 213,
+  "rating_a": 560
+ },
+ {
+  "model": "3NWTSLS630",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 630A, 415V AC/240V DC, 80kA",
+  "mrp": 5125,
+  "source_page": 213,
+  "rating_a": 630
+ },
+ {
+  "model": "3NWTSLS800",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "HRC fuse link BS, central tag, 800A, 415V AC/240V DC, 80kA",
+  "mrp": 7400,
+  "source_page": 213,
+  "rating_a": 800
+ },
+ {
+  "model": "3NWCM32F9",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "Fuse holder for 3NW TIA/TSA/TIS/TSS/TSDS fuses, 32A",
+  "mrp": 3670,
+  "source_page": 213,
+  "rating_a": 32
+ },
+ {
+  "model": "3NWCM63F9",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "Fuse holder for 3NW TIA/TSA/TIS/TSS/TSDS fuses, 63A",
+  "mrp": 4305,
+  "source_page": 213,
+  "rating_a": 63
+ },
+ {
+  "model": "3NWCM100F9",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "Fuse holder for 3NW TIA/TSA/TIS/TSS/TSDS fuses, 100A",
+  "mrp": 4750,
+  "source_page": 213,
+  "rating_a": 100
+ },
+ {
+  "model": "3NW20NNSF",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "Fuse holder for 3NW NS type fuses, 20A",
+  "mrp": 380,
+  "source_page": 213,
+  "rating_a": 20
+ },
+ {
+  "model": "3NW32NNSF",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "Fuse holder for 3NW NS type fuses, 32A",
+  "mrp": 480,
+  "source_page": 213,
+  "rating_a": 32
+ },
+ {
+  "model": "3NW32NNSL",
+  "family": "HRC fuses (BS) 3NW",
+  "description": "Isolating link 32A (for 3NW NS type)",
+  "mrp": 210,
+  "source_page": 213,
+  "rating_a": 32
+ },
+ {
+  "model": "3NE4101",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE4 type, 32A, 1000V AC, gR, DIN size 0",
+  "mrp": 4300,
+  "source_page": 214,
+  "rating_a": 32,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE4102",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE4 type, 40A, 1000V AC, gR, DIN size 0",
+  "mrp": 4315,
+  "source_page": 214,
+  "rating_a": 40,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE4117",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE4 type, 50A, 1000V AC, gR, DIN size 0",
+  "mrp": 4530,
+  "source_page": 214,
+  "rating_a": 50,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE4120",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE4 type, 80A, 1000V AC, aR, DIN size 0",
+  "mrp": 4900,
+  "source_page": 214,
+  "rating_a": 80,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE4121",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE4 type, 100A, 1000V AC, aR, DIN size 0",
+  "mrp": 5365,
+  "source_page": 214,
+  "rating_a": 100,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE4122",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE4 type, 125A, 1000V AC, aR, DIN size 0",
+  "mrp": 5765,
+  "source_page": 214,
+  "rating_a": 125,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE4124",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE4 type, 160A, 1000V AC, aR, DIN size 0",
+  "mrp": 6355,
+  "source_page": 214,
+  "rating_a": 160,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE43276",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse, 250A, 800V AC, aR",
+  "mrp": 10935,
+  "source_page": 214,
+  "rating_a": 250,
+  "voltage": "800V"
+ },
+ {
+  "model": "3NE43306",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse, 315A, 800V AC, aR",
+  "mrp": 11290,
+  "source_page": 214,
+  "rating_a": 315,
+  "voltage": "800V"
+ },
+ {
+  "model": "3NE43336",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse, 450A, 800V AC, aR",
+  "mrp": 11800,
+  "source_page": 214,
+  "rating_a": 450,
+  "voltage": "800V"
+ },
+ {
+  "model": "3NE43346",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse, 500A, 800V AC, aR",
+  "mrp": 11895,
+  "source_page": 214,
+  "rating_a": 500,
+  "voltage": "800V"
+ },
+ {
+  "model": "3NE43376",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse, 710A, 800V AC, aR",
+  "mrp": 13300,
+  "source_page": 214,
+  "rating_a": 710,
+  "voltage": "800V"
+ },
+ {
+  "model": "3NE80151",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 25A, 690V AC, gR",
+  "mrp": 9125,
+  "source_page": 214,
+  "rating_a": 25,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE80031",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 35A, 690V AC, gR",
+  "mrp": 9125,
+  "source_page": 214,
+  "rating_a": 35,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE80171",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 50A, 690V AC, gR",
+  "mrp": 9125,
+  "source_page": 214,
+  "rating_a": 50,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE80181",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 63A, 690V AC, gR",
+  "mrp": 9125,
+  "source_page": 214,
+  "rating_a": 63,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE80201",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 80A, 690V AC, aR",
+  "mrp": 10120,
+  "source_page": 214,
+  "rating_a": 80,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE80211",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 100A, 690V AC, aR",
+  "mrp": 10590,
+  "source_page": 214,
+  "rating_a": 100,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE80221",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 125A, 690V AC, aR",
+  "mrp": 10755,
+  "source_page": 214,
+  "rating_a": 125,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE80241",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 160A, 690V AC, aR",
+  "mrp": 11805,
+  "source_page": 214,
+  "rating_a": 160,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE12252",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 200A, 690V AC, gR",
+  "mrp": 29850,
+  "source_page": 214,
+  "rating_a": 200,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE12272",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 250A, 690V AC, gR",
+  "mrp": 30860,
+  "source_page": 214,
+  "rating_a": 250,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE12302",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 315A, 690V AC, gR",
+  "mrp": 31920,
+  "source_page": 214,
+  "rating_a": 315,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE13312",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 350A, 690V AC, gR",
+  "mrp": 42250,
+  "source_page": 214,
+  "rating_a": 350,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE13322",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 400A, 690V AC, gR",
+  "mrp": 54265,
+  "source_page": 214,
+  "rating_a": 400,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE13332",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 450A, 690V AC, gR",
+  "mrp": 45400,
+  "source_page": 214,
+  "rating_a": 450,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE13342",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 500A, 690V AC, gR",
+  "mrp": 47185,
+  "source_page": 214,
+  "rating_a": 500,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE14352",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 560A, 690V AC, gR",
+  "mrp": 58635,
+  "source_page": 214,
+  "rating_a": 560,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE14362",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 630A, 690V AC, gR",
+  "mrp": 60830,
+  "source_page": 214,
+  "rating_a": 630,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE14472",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 670A, 690V AC, gR",
+  "mrp": 62165,
+  "source_page": 214,
+  "rating_a": 670,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE14372",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 710A, 690V AC, gR",
+  "mrp": 64825,
+  "source_page": 214,
+  "rating_a": 710,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE14382",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 800A, 690V AC, gR",
+  "mrp": 69660,
+  "source_page": 214,
+  "rating_a": 800,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE14482",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 850A, 690V AC, gR",
+  "mrp": 75825,
+  "source_page": 214,
+  "rating_a": 850,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE94406",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE9 type, 850A, 600V AC, gR",
+  "mrp": 50920,
+  "source_page": 214,
+  "rating_a": 850,
+  "voltage": "600V"
+ },
+ {
+  "model": "3NE9450",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE9 type, 1250A, 600V AC, aR",
+  "mrp": 47990,
+  "source_page": 214,
+  "rating_a": 1250,
+  "voltage": "600V"
+ },
+ {
+  "model": "3NE18130",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 16A, 690V AC, gS, DIN size 000",
+  "mrp": 10755,
+  "source_page": 214,
+  "rating_a": 16,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE18140",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 20A, 690V AC, gS, DIN size 000",
+  "mrp": 10755,
+  "source_page": 214,
+  "rating_a": 20,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE18150",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 25A, 690V AC, gS, DIN size 000",
+  "mrp": 10755,
+  "source_page": 214,
+  "rating_a": 25,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE18030",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 35A, 690V AC, gS, DIN size 000",
+  "mrp": 10755,
+  "source_page": 214,
+  "rating_a": 35,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE18020",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 40A, 690V AC, gS, DIN size 000",
+  "mrp": 10755,
+  "source_page": 214,
+  "rating_a": 40,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE18170",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 50A, 690V AC, gS, DIN size 000",
+  "mrp": 10755,
+  "source_page": 214,
+  "rating_a": 50,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE18180",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 63A, 690V AC, gS, DIN size 000",
+  "mrp": 10755,
+  "source_page": 214,
+  "rating_a": 63,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE18200",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 80A, 690V AC, gS, DIN size 000",
+  "mrp": 10755,
+  "source_page": 214,
+  "rating_a": 80,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE10210",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 100A, 690V AC, gS, DIN size 00",
+  "mrp": 13880,
+  "source_page": 214,
+  "rating_a": 100,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE10220",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 125A, 690V AC, gS, DIN size 00",
+  "mrp": 13880,
+  "source_page": 214,
+  "rating_a": 125,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE12240",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 160A, 690V AC, gS, DIN size 1",
+  "mrp": 32810,
+  "source_page": 214,
+  "rating_a": 160,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE12250",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 200A, 690V AC, gS, DIN size 1",
+  "mrp": 32810,
+  "source_page": 214,
+  "rating_a": 200,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE12270",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 250A, 690V AC, gS, DIN size 1",
+  "mrp": 34450,
+  "source_page": 214,
+  "rating_a": 250,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE12300",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 315A, 690V AC, gS, DIN size 1",
+  "mrp": 36945,
+  "source_page": 214,
+  "rating_a": 315,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE13310",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 350A, 690V AC, gS, DIN size 2",
+  "mrp": 45875,
+  "source_page": 214,
+  "rating_a": 350,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE13320",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 400A, 690V AC, gS, DIN size 2",
+  "mrp": 46270,
+  "source_page": 214,
+  "rating_a": 400,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE13330",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 450A, 690V AC, gS, DIN size 2",
+  "mrp": 46565,
+  "source_page": 214,
+  "rating_a": 450,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE13340",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 500A, 690V AC, gS, DIN size 2",
+  "mrp": 47255,
+  "source_page": 214,
+  "rating_a": 500,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE14350",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 560A, 690V AC, gS, DIN size 3",
+  "mrp": 47525,
+  "source_page": 214,
+  "rating_a": 560,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE14360",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 630A, 690V AC, gS, DIN size 3",
+  "mrp": 49575,
+  "source_page": 214,
+  "rating_a": 630,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE14370",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 710A, 690V AC, gS, DIN size 3",
+  "mrp": 52900,
+  "source_page": 214,
+  "rating_a": 710,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE14380",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE1 type, 800A, 690V AC, gS, DIN size 3",
+  "mrp": 60400,
+  "source_page": 214,
+  "rating_a": 800,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87141",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 20A, 690V AC/700V DC, gR, size 000",
+  "mrp": 9695,
+  "source_page": 214,
+  "rating_a": 20,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87151",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 25A, 690V AC/700V DC, gR, size 000",
+  "mrp": 9695,
+  "source_page": 214,
+  "rating_a": 25,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87011",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 32A, 690V AC/700V DC, gR, size 000",
+  "mrp": 9695,
+  "source_page": 214,
+  "rating_a": 32,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87021",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 40A, 690V AC/700V DC, gR, size 000",
+  "mrp": 9695,
+  "source_page": 214,
+  "rating_a": 40,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87171",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 50A, 690V AC/700V DC, gR, size 000",
+  "mrp": 9990,
+  "source_page": 214,
+  "rating_a": 50,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87181",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 63A, 690V AC/700V DC, aR, size 000",
+  "mrp": 9990,
+  "source_page": 214,
+  "rating_a": 63,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87201",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 80A, 690V AC/700V DC, aR, size 000",
+  "mrp": 10480,
+  "source_page": 214,
+  "rating_a": 80,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87211",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 100A, 690V AC/700V DC, aR, size 000",
+  "mrp": 10480,
+  "source_page": 214,
+  "rating_a": 100,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87221",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 125A, 690V AC/700V DC, aR, size 000",
+  "mrp": 9315,
+  "source_page": 214,
+  "notes": "as printed: 125A priced below 100A variant",
+  "rating_a": 125,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87241",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 160A, 690V AC/700V DC, aR, size 000",
+  "mrp": 10875,
+  "source_page": 214,
+  "rating_a": 160,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87251",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 200A, 690V AC/700V DC, aR, size 000",
+  "mrp": 11115,
+  "source_page": 214,
+  "rating_a": 200,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87271",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 250A, 690V AC/700V DC, aR, size 000",
+  "mrp": 12070,
+  "source_page": 214,
+  "rating_a": 250,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE87311",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE8 type, 315A, 690V AC/700V DC, aR, size 000",
+  "mrp": 15870,
+  "source_page": 214,
+  "rating_a": 315,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NE3221",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 100A, 1000V AC, aR, DIN size 1",
+  "mrp": 24430,
+  "source_page": 215,
+  "rating_a": 100,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE3222",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 125A, 1000V AC, aR, DIN size 1",
+  "mrp": 25140,
+  "source_page": 215,
+  "rating_a": 125,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE3224",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 160A, 1000V AC, aR, DIN size 1",
+  "mrp": 25140,
+  "source_page": 215,
+  "rating_a": 160,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE3225",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 200A, 1000V AC, aR, DIN size 1",
+  "mrp": 27665,
+  "source_page": 215,
+  "rating_a": 200,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE3227",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 250A, 1000V AC, aR, DIN size 1",
+  "mrp": 28395,
+  "source_page": 215,
+  "rating_a": 250,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE32300B",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 315A, 1000V AC, aR, DIN size 1",
+  "mrp": 29565,
+  "source_page": 215,
+  "rating_a": 315,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE3231",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 350A, 1000V AC, aR, DIN size 1",
+  "mrp": 35105,
+  "source_page": 215,
+  "rating_a": 350,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE32320B",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 400A, 1000V AC, aR, DIN size 1",
+  "mrp": 37600,
+  "source_page": 215,
+  "rating_a": 400,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE3233",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 450A, 1000V AC, aR, DIN size 1",
+  "mrp": 38945,
+  "source_page": 215,
+  "rating_a": 450,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE33320B",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 400A, 1000V AC, aR, DIN size 2",
+  "mrp": 37960,
+  "source_page": 215,
+  "rating_a": 400,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE3333",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 450A, 1000V AC, aR, DIN size 2",
+  "mrp": 39980,
+  "source_page": 215,
+  "rating_a": 450,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE33340B",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 500A, 1000V AC, aR, DIN size 2",
+  "mrp": 40725,
+  "source_page": 215,
+  "rating_a": 500,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE3335",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 560A, 1000V AC, aR, DIN size 2",
+  "mrp": 42265,
+  "source_page": 215,
+  "rating_a": 560,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE3336",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 630A, 1000V AC, aR, DIN size 2",
+  "mrp": 44280,
+  "source_page": 215,
+  "rating_a": 630,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE33378",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 710A, 1000V AC, aR, DIN size 2",
+  "mrp": 60640,
+  "source_page": 215,
+  "notes": "710A rated 900V AC",
+  "rating_a": 710,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE33388",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 800A, 1000V AC, aR, DIN size 2",
+  "mrp": 62315,
+  "source_page": 215,
+  "notes": "800A rated 800V AC",
+  "rating_a": 800,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NE33408",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE3 type, 900A, 1000V AC, aR, DIN size 2",
+  "mrp": 74235,
+  "source_page": 215,
+  "notes": "900A rated 690V AC",
+  "rating_a": 900,
+  "voltage": "1000V"
+ },
+ {
+  "model": "3NC33361U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 630A, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 630
+ },
+ {
+  "model": "3NC33371U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 710A, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 710
+ },
+ {
+  "model": "3NC33381U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 800A, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 800
+ },
+ {
+  "model": "3NC33401U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 900A, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 900
+ },
+ {
+  "model": "3NC33411U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 1000A, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 1000
+ },
+ {
+  "model": "3NC33421U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 1100A, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 1100
+ },
+ {
+  "model": "3NC33431U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 1250A, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 1250
+ },
+ {
+  "model": "3NE54240C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE5 type, 160A, 1500V AC, aR, DIN size 3",
+  "mrp": 71745,
+  "source_page": 215,
+  "rating_a": 160,
+  "voltage": "1500V"
+ },
+ {
+  "model": "3NE54260C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE5 type, 224A, 1500V AC, aR, DIN size 3",
+  "mrp": 78490,
+  "source_page": 215,
+  "rating_a": 224,
+  "voltage": "1500V"
+ },
+ {
+  "model": "3NE56270C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE5 type, 250A, 1500V AC, aR, DIN size 3",
+  "mrp": 72810,
+  "source_page": 215,
+  "rating_a": 250,
+  "voltage": "1500V"
+ },
+ {
+  "model": "3NE54300C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE5 type, 315A, 1500V AC, aR, DIN size 3",
+  "mrp": 74975,
+  "source_page": 215,
+  "rating_a": 315,
+  "voltage": "1500V"
+ },
+ {
+  "model": "3NE54310C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE5 type, 350A, 1500V AC, aR, DIN size 3",
+  "mrp": 82300,
+  "source_page": 215,
+  "rating_a": 350,
+  "voltage": "1500V"
+ },
+ {
+  "model": "3NE56330C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE5 type, 450A, 1500V AC, aR, DIN size 3",
+  "mrp": 81715,
+  "source_page": 215,
+  "rating_a": 450,
+  "voltage": "1500V"
+ },
+ {
+  "model": "3NE56430C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE5 type, 600A, 1500V AC, aR, DIN size 3",
+  "mrp": 97235,
+  "source_page": 215,
+  "rating_a": 600,
+  "voltage": "1500V"
+ },
+ {
+  "model": "3NE74250U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE7 type, 200A, 2000V AC, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 200,
+  "voltage": "2000V"
+ },
+ {
+  "model": "3NE74270U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE7 type, 250A, 2000V AC, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 250,
+  "voltage": "2000V"
+ },
+ {
+  "model": "3NE74310U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE7 type, 350A, 2000V AC, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 350,
+  "voltage": "2000V"
+ },
+ {
+  "model": "3NE74320U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE7 type, 400A, 2000V AC, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 400,
+  "voltage": "2000V"
+ },
+ {
+  "model": "3NE76331U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE7 type, 450A, 2000V AC, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 450,
+  "voltage": "2000V"
+ },
+ {
+  "model": "3NE76481U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE7 type, 525A, 2000V AC, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 525,
+  "voltage": "2000V"
+ },
+ {
+  "model": "3NE76361U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE7 type, 630A, 2000V AC, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 630,
+  "voltage": "2000V"
+ },
+ {
+  "model": "3NE76371U",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NE7 type, 710A, 2000V AC, aR, DIN size 3",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request",
+  "rating_a": 710,
+  "voltage": "2000V"
+ },
+ {
+  "model": "3NC84233C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 150A, 690V AC, gR, DIN size 3",
+  "mrp": 56185,
+  "source_page": 215,
+  "rating_a": 150,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NC84253C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 200A, 690V AC, gR, DIN size 3",
+  "mrp": 39205,
+  "source_page": 215,
+  "notes": "as printed: 200A priced below 150A variant",
+  "rating_a": 200,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NC84273C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 250A, 690V AC, gR, DIN size 3",
+  "mrp": 44820,
+  "source_page": 215,
+  "rating_a": 250,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NC84313C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 350A, 690V AC, gR, DIN size 3",
+  "mrp": 46215,
+  "source_page": 215,
+  "rating_a": 350,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NC84343C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 500A, 690V AC, gR, DIN size 3",
+  "mrp": 49945,
+  "source_page": 215,
+  "rating_a": 500,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NC84443C",
+  "family": "SITOR 3NE/3NC",
+  "description": "SITOR semiconductor fuse 3NC type, 1000A, 690V AC, aR, DIN size 3",
+  "mrp": 90760,
+  "source_page": 215,
+  "notes": "1000A rated 600V AC",
+  "rating_a": 1000,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NH5723",
+  "family": "SITOR 3NE/3NC",
+  "description": "Fuse base for SITOR fuses, 1-pole, 75mm, for 3NC18 series, 50A, 690V",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request"
+ },
+ {
+  "model": "3NH5023",
+  "family": "SITOR 3NE/3NC",
+  "description": "Fuse base for SITOR fuses, 1-pole, 80mm, for 3NE87/3NC26/3NE80..-3MK/3NC32..-1U/3NE82..-3MK, 315-1600A, 690V",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request"
+ },
+ {
+  "model": "3NH5323",
+  "family": "SITOR 3NE/3NC",
+  "description": "Fuse base for SITOR fuses, 1-pole, 80mm, for 3NE87/3NC26/3NE80..-3MK/3NC32..-1U/3NE82..-3MK, 315-1600A, 690V",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request"
+ },
+ {
+  "model": "3NH5423",
+  "family": "SITOR 3NE/3NC",
+  "description": "Fuse base for SITOR fuses, 1-pole, 80mm, for 3NE87/3NC26/3NE80..-3MK/3NC32..-1U/3NE82..-3MK, 315-1600A, 690V",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request"
+ },
+ {
+  "model": "3NH5463",
+  "family": "SITOR 3NE/3NC",
+  "description": "Fuse base for SITOR fuses, 1-pole, 110mm, for 3NC24/3NC33..-1U/3NC34..-1U/3NC84/3NE1...-3/3NE32/3NE33/3NE34, 1250A, 1250V",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request"
+ },
+ {
+  "model": "3NH5473",
+  "family": "SITOR 3NE/3NC",
+  "description": "Fuse base for SITOR fuses, 1-pole, 170mm, for 3NE53/3NE56, 630A, 1800V",
+  "mrp": null,
+  "source_page": 215,
+  "notes": "Price On Request"
+ },
+ {
+  "model": "3NW60001",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 0.5A, 500V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW60111",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 1A, 500V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW60021",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 2A, 500V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW60041",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 4A, 500V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW60011",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 6A, 500V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW60081",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 8A, 500V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW60031",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 10A, 500V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW60061",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 12A, 500V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW60051",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 16A, 500V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW60071",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 20A, 500V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW60101",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 25A, 500V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW60121",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 10x38, 32A, 400V, 100kA, gG",
+  "mrp": 810,
+  "source_page": 216,
+  "voltage": "400V"
+ },
+ {
+  "model": "3NW61041",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 14x51, 4A, 690V, 100kA, gG",
+  "mrp": 895,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW61011",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 14x51, 6A, 690V, 100kA, gG",
+  "mrp": 895,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW61081",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 14x51, 8A, 690V, 100kA, gG",
+  "mrp": 895,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW61031",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 14x51, 10A, 690V, 100kA, gG",
+  "mrp": 895,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW61061",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 14x51, 12A, 690V, 100kA, gG",
+  "mrp": 895,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW61051",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 14x51, 16A, 690V, 100kA, gG",
+  "mrp": 895,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW61071",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 14x51, 20A, 690V, 100kA, gG",
+  "mrp": 895,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW61101",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 14x51, 25A, 690V, 100kA, gG",
+  "mrp": 895,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW61121",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 14x51, 32A, 690V, 100kA, gG",
+  "mrp": 1065,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW61171",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 14x51, 40A, 500V, 100kA, gG",
+  "mrp": 1065,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW61201",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 14x51, 50A, 500V, 100kA, gG",
+  "mrp": 1065,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW62051",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 22x58, 16A, 690V, 100kA, gG",
+  "mrp": 1565,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW62071",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 22x58, 20A, 690V, 100kA, gG",
+  "mrp": 1565,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW62101",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 22x58, 25A, 690V, 100kA, gG",
+  "mrp": 1565,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW62121",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 22x58, 32A, 690V, 100kA, gG",
+  "mrp": 1565,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW62171",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 22x58, 40A, 690V, 100kA, gG",
+  "mrp": 1720,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW62201",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 22x58, 50A, 690V, 100kA, gG",
+  "mrp": 1720,
+  "source_page": 216,
+  "voltage": "690V"
+ },
+ {
+  "model": "3NW62221",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 22x58, 63A, 500V, 100kA, gG",
+  "mrp": 1720,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW62241",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 22x58, 80A, 500V, 100kA, gG",
+  "mrp": 1720,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW62301",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse, size 22x58, 100A, 500V, 100kA, gG",
+  "mrp": 1905,
+  "source_page": 216,
+  "voltage": "500V"
+ },
+ {
+  "model": "3NW7013",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 1P, size 10x38, 32A",
+  "mrp": 1445,
+  "source_page": 216,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "3NW7111",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 1P, size 14x51, 50A",
+  "mrp": 4585,
+  "source_page": 216,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "3NW7211",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 1P, size 22x58, 100A",
+  "mrp": 7490,
+  "source_page": 216,
+  "pole_variant": "1P"
+ },
+ {
+  "model": "3NW7053",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 1+N, size 10x38, 32A",
+  "mrp": 2950,
+  "source_page": 216,
+  "pole_variant": "1+N"
+ },
+ {
+  "model": "3NW7151",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 1+N, size 14x51, 50A",
+  "mrp": 9490,
+  "source_page": 216,
+  "pole_variant": "1+N"
+ },
+ {
+  "model": "3NW7251",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 1+N, size 22x58, 100A",
+  "mrp": 15360,
+  "source_page": 216,
+  "pole_variant": "1+N"
+ },
+ {
+  "model": "3NW7023",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 2P, size 10x38, 32A",
+  "mrp": 2890,
+  "source_page": 216,
+  "pole_variant": "2P"
+ },
+ {
+  "model": "3NW7121",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 2P, size 14x51, 50A",
+  "mrp": 9135,
+  "source_page": 216,
+  "pole_variant": "2P"
+ },
+ {
+  "model": "3NW7221",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 2P, size 22x58, 100A",
+  "mrp": 12930,
+  "source_page": 216,
+  "pole_variant": "2P"
+ },
+ {
+  "model": "3NW7033",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 3P, size 10x38, 32A",
+  "mrp": 4345,
+  "source_page": 216,
+  "pole_variant": "3P"
+ },
+ {
+  "model": "3NW7131",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 3P, size 14x51, 50A",
+  "mrp": 13685,
+  "source_page": 216,
+  "pole_variant": "3P"
+ },
+ {
+  "model": "3NW7231",
+  "family": "Cylindrical Fuses (3NW)",
+  "description": "Cylindrical fuse holder, 3P, size 22x58, 100A",
+  "mrp": 19285,
+  "source_page": 216,
+  "pole_variant": "3P"
+ },
+ {
+  "model": "3KL8111-3TA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 20A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 5210,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 20
+ },
+ {
+  "model": "3KL8121-3TA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 32A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 5335,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 32
+ },
+ {
+  "model": "3KL8151-3TA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 63A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 7535,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 63
+ },
+ {
+  "model": "3KL8211-3TA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 100A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 15055,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 100
+ },
+ {
+  "model": "3KL8221-3TA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 125A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 19685,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 125
+ },
+ {
+  "model": "3KL8231-3TA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 160A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 21490,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 160
+ },
+ {
+  "model": "3KL8311-3UA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 200A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 27450,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 200
+ },
+ {
+  "model": "3KL8321-3UA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 250A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 32270,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 250
+ },
+ {
+  "model": "3KL8331-3UA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 315A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 39895,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 315
+ },
+ {
+  "model": "3KL8341-3UA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 400A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 48065,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 400
+ },
+ {
+  "model": "3KL8411-3UA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 500A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 75200,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 500
+ },
+ {
+  "model": "3KL8421-3UA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 630A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 77260,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 630
+ },
+ {
+  "model": "3KL8431-3UA00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 800A @690V 50Hz, for DIN type HRC fuses",
+  "mrp": 83695,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 800
+ },
+ {
+  "model": "3KL8111-3TJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 20A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 5045,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 20
+ },
+ {
+  "model": "3KL8121-3TJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 32A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 5215,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 32
+ },
+ {
+  "model": "3KL8151-3TJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 63A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 7290,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 63
+ },
+ {
+  "model": "3KL8211-3TJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 100A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 14775,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 100
+ },
+ {
+  "model": "3KL8221-3TJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 125A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 19425,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 125
+ },
+ {
+  "model": "3KL8231-3TJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 160A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 21185,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 160
+ },
+ {
+  "model": "3KL8311-3UJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 200A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 26565,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 200
+ },
+ {
+  "model": "3KL8321-3UJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 250A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 32845,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 250
+ },
+ {
+  "model": "3KL8331-3UJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 315A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 38860,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 315
+ },
+ {
+  "model": "3KL8341-3UJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 400A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 48785,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 400
+ },
+ {
+  "model": "3KL8411-3UJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 500A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 72325,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 500
+ },
+ {
+  "model": "3KL8421-3UJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 630A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 74945,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 630
+ },
+ {
+  "model": "3KL8431-3UJ00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 800A @690V 50Hz, for BS type HRC fuses",
+  "mrp": 81220,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 800
+ },
+ {
+  "model": "3KL8111-3TC00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 20A @690V 50Hz, for Cylindrical type HRC fuses",
+  "mrp": 5125,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 20
+ },
+ {
+  "model": "3KL8121-3TC00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 32A @690V 50Hz, for Cylindrical type HRC fuses",
+  "mrp": 5290,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 32
+ },
+ {
+  "model": "3KL8151-3TC00",
+  "family": "Superswitch 3KL8",
+  "description": "Switch Disconnector Fuse 3KL8 3-pole with isolable neutral (open execution), 63A @690V 50Hz, for Cylindrical type HRC fuses",
+  "mrp": 7355,
+  "source_page": 222,
+  "notes": "Available till stocks last; SDF MRP without fuses, incl. front drive kit, fuse cover, terminal cover, isolable neutral cover, phase barriers",
+  "rating_a": 63
+ },
+ {
+  "model": "3KX8150-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Fuse cover for 3KL81 11/21/51, 3KA81 51",
+  "mrp": 655,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8230-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Fuse cover for 3KL82 11/21/31, 3KA82 11/21/31",
+  "mrp": 940,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8340-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Fuse cover for 3KL83 11/21/31/41, 3KA83 11/21/41/51",
+  "mrp": 1380,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8430-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Fuse cover for 3KL84 11/21/31, 3KA84 3/4/5/6",
+  "mrp": 1955,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8231-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Terminal cover (1 set) for 3KL82 11/21/31, 3KA82 11/21/31",
+  "mrp": 800,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8341-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Terminal cover (1 set) for 3KL83 11/21/31/41, 3KA83 11/21/41/51",
+  "mrp": 1505,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8431-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Terminal cover (1 set) for 3KL84 11/21/31, 3KA84 3/4/5/6",
+  "mrp": 1765,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8232-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Isolable neutral cover for 3KL82 11/21/31, 3KA82 11/21/31",
+  "mrp": 395,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8342-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Isolable neutral cover for 3KL83 11/21/31/41, 3KA83 11/21/41/51",
+  "mrp": 650,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8432-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Isolable neutral cover for 3KL84 11/21/31, 3KA84 3/4/5/6",
+  "mrp": 800,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8153-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Phase barrier for 3KL81 11/21/51, 3KA81 51",
+  "mrp": 265,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8233-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Phase barrier for 3KL82 11/21/31, 3KA82 11/21/31",
+  "mrp": 265,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8343-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Phase barrier for 3KL83 11/21/31/41, 3KA83 11/21/41/51",
+  "mrp": 385,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3KX8433-0AC",
+  "family": "Accessories for 3KL8/3KA8",
+  "description": "Phase barrier for 3KL84 11/21/31, 3KA84 3/4/5/6",
+  "mrp": 495,
+  "source_page": 222,
+  "notes": "Available till stocks last"
+ },
+ {
+  "model": "3TW7291-1A64",
+  "family": "RAJA+ DOL Starter",
+  "description": "RAJA+ Direct-On-Line starter 3TW729, motor 0.33 HP / 0.25 kW @415V 3ph 50Hz, OLR range 0.63-1 A",
+  "mrp": 3575,
+  "source_page": 234,
+  "notes": "printed 3TW7291-1A*.. ; coil-voltage code letter to be inserted at * (B=200-400V AC, D=260-460V AC, W=332-456V AC)"
+ },
+ {
+  "model": "3TW7291-1A66",
+  "family": "RAJA+ DOL Starter",
+  "description": "RAJA+ Direct-On-Line starter 3TW729, motor 0.75 HP / 0.55 kW @415V 3ph 50Hz, OLR range 1-1.6 A",
+  "mrp": 3575,
+  "source_page": 234,
+  "notes": "printed 3TW7291-1A*.. ; coil-voltage code letter to be inserted at * (B=200-400V AC, D=260-460V AC, W=332-456V AC)"
+ },
+ {
+  "model": "3TW7291-1A68",
+  "family": "RAJA+ DOL Starter",
+  "description": "RAJA+ Direct-On-Line starter 3TW729, motor 1 HP / 0.75 kW @415V 3ph 50Hz, OLR range 1.6-2.5 A",
+  "mrp": 3575,
+  "source_page": 234,
+  "notes": "printed 3TW7291-1A*.. ; coil-voltage code letter to be inserted at * (B=200-400V AC, D=260-460V AC, W=332-456V AC)"
+ },
+ {
+  "model": "3TW7291-1A69",
+  "family": "RAJA+ DOL Starter",
+  "description": "RAJA+ Direct-On-Line starter 3TW729, motor 1.5 HP / 1.1 kW @415V 3ph 50Hz, OLR range 2-3.2 A",
+  "mrp": 3575,
+  "source_page": 234,
+  "notes": "printed 3TW7291-1A*.. ; coil-voltage code letter to be inserted at * (B=200-400V AC, D=260-460V AC, W=332-456V AC)"
+ },
+ {
+  "model": "3TW7291-1A71",
+  "family": "RAJA+ DOL Starter",
+  "description": "RAJA+ Direct-On-Line starter 3TW729, motor 2 HP / 1.5 kW @415V 3ph 50Hz, OLR range 3.2-5 A",
+  "mrp": 3575,
+  "source_page": 234,
+  "notes": "printed 3TW7291-1A*.. ; coil-voltage code letter to be inserted at * (B=200-400V AC, D=260-460V AC, W=332-456V AC)"
+ },
+ {
+  "model": "3TW7291-1A72",
+  "family": "RAJA+ DOL Starter",
+  "description": "RAJA+ Direct-On-Line starter 3TW729, motor 3 HP / 2.2 kW @415V 3ph 50Hz, OLR range 4-6.3 A",
+  "mrp": 3575,
+  "source_page": 234,
+  "notes": "printed 3TW7291-1A*.. ; coil-voltage code letter to be inserted at * (B=200-400V AC, D=260-460V AC, W=332-456V AC)"
+ },
+ {
+  "model": "3TW7291-1A74",
+  "family": "RAJA+ DOL Starter",
+  "description": "RAJA+ Direct-On-Line starter 3TW729, motor 5 HP / 3.7 kW @415V 3ph 50Hz, OLR range 6.3-10 A",
+  "mrp": 3575,
+  "source_page": 234,
+  "notes": "printed 3TW7291-1A*.. ; coil-voltage code letter to be inserted at * (B=200-400V AC, D=260-460V AC, W=332-456V AC)"
+ },
+ {
+  "model": "3TW7291-1A75",
+  "family": "RAJA+ DOL Starter",
+  "description": "RAJA+ Direct-On-Line starter 3TW729, motor 7.5 HP / 5.5 kW @415V 3ph 50Hz, OLR range 8-12.5 A",
+  "mrp": 3575,
+  "source_page": 234,
+  "notes": "printed 3TW7291-1A*.. ; coil-voltage code letter to be inserted at * (B=200-400V AC, D=260-460V AC, W=332-456V AC)"
+ },
+ {
+  "model": "3TW7291-1A77",
+  "family": "RAJA+ DOL Starter",
+  "description": "RAJA+ Direct-On-Line starter 3TW729, motor 7.5 HP / 5.5 kW (H) @415V 3ph 50Hz, OLR range 10-16 A",
+  "mrp": 3815,
+  "source_page": 234,
+  "notes": "printed 3TW7291-1A*.. ; coil-voltage code letter to be inserted at * (B=200-400V AC, D=260-460V AC, W=332-456V AC)"
+ },
+ {
+  "model": "3TW7291-1A78",
+  "family": "RAJA+ DOL Starter",
+  "description": "RAJA+ Direct-On-Line starter 3TW729, motor 10 HP / 7.5 kW @415V 3ph 50Hz, OLR range 12.5-20 A",
+  "mrp": 3955,
+  "source_page": 234,
+  "notes": "printed 3TW7291-1A*.. ; coil-voltage code letter to be inserted at * (B=200-400V AC, D=260-460V AC, W=332-456V AC)"
+ }
+]

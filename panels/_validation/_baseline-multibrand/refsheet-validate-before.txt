@@ -1,0 +1,39 @@
+catalog: 2129 Schneider parts (1722 priced), 5 adder rules
+
+=== GATE 2: anchor checks ===
+  [PASS] CONTROL MCB 6A SP 10kA C -> A9N1P06CGN
+  [PASS] MCB FOR UV 10A DP 10kA C -> A9N2P10CGN (the 'FOR X' suffix is context)
+  [PASS] MCCB 250A FP 36kA TM -> LV525343 (adjustable, not the ...FT fixed)
+  [PASS] MCCB 125A TP 25kA TM -> LV516302 (not LV516302FT)
+  [PASS] MCCB explicitly 'FIXED THERMAL' -> the ...FT variant instead
+  [PASS] ROTARY HANDLE, blank desc, parent 250A MCCB -> LV429338_IN
+  [PASS] ROTARY HANDLE, blank desc, parent 630A MCCB -> LV432598_IN (different frame, different part)
+  [PASS] SPREADER LINK FP, parent 250A MCCB -> LV431564 (not 32493)
+  [PASS] SPREADER LINK FP, parent 630A MCCB -> 32493 (not LV431564)
+  [PASS] 500A feeder rounds UP to the 630A frame (PCC:173 fitted a 630A device)
+  [PASS] MCCB 400A FP 36kA 'TM BASED, WITH LSIG' -> LV540630 (electronic wins), capped at 75% with the contradiction called out
+  [PASS] PHASE BARRIER, parent 630A MCCB -> LV432570 (not a spreader: the two share one section heading)
+  [PASS] AUXILIARY CONTACT, parent 630A MCCB -> 29450 (not the LV429451 SDE adapter, not the 29452 low-level variant)
+  [PASS] POWER CONTACTOR -> no price invented; remark names the missing range
+  [PASS] UV RELEASE 415V under an ACB -> 33673 @ 14,430 (the PDF price)
+  [PASS] MOTOR MECHNISM (sic) / INBUILT -> no model, zero cost, 100%
+  [PASS] LED INDICATION (U+2010 dash) -> N/A, non-Schneider
+  [PASS] BB LABOUR -> N/A, not a priced item
+  [PASS] ACB 1250A FP EDO -> ENW212N4NW6A composed from base + 6A adder
+  19/19 anchors pass
+tabs (auto): PCC, APFC, MCC, PDB
+  PCC: MODEL/MRP already carry values -> left untouched
+  PCC: header row 16, 237 item rows, writing 6 cols at S
+  APFC: MODEL/MRP already carry values -> left untouched
+  APFC: header row 16, 96 item rows, writing 6 cols at Q
+  MCC: MODEL/MRP already carry values -> left untouched
+  MCC: header row 16, 153 item rows, writing 6 cols at Q
+  PDB: MODEL/MRP already carry values -> left untouched
+  PDB: header row 16, 41 item rows, writing 6 cols at P
+
+=== GATE 3: coverage ===
+  total item rows      : 527
+  priced (Schneider)   : 114
+  REVIEW (Schneider)   : 16
+  N/A (out of scope)   : 397
+  model agrees with the human sheet: 80/99 (81%)

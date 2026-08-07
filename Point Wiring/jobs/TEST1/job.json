@@ -1,0 +1,33 @@
+{
+  "job": "TEST1",
+  "boq": "Point Wiring/Inputs/03-08-26/Inputs/Point Wiring Test 1.xlsx",
+  "tab": "Sheet1",
+
+  "base": {
+    "conduit_grade": "MMS",
+
+    "lumpsum_point": 10,
+    "lumpsum_main": 5,
+
+    "wire_purchase_disc": 0.58,   "wire_sell_margin": 0.35,
+    "pipe_purchase_disc": 0.00,   "pipe_sell_margin": 0.35,
+    "access_purchase_disc": 0.00, "access_sell_margin": 0.35,
+    "switch_purchase_disc": 0.60, "switch_sell_margin": 0.35
+  },
+
+  "labour": {
+    "E.1.1": 250,
+    "E.1.2": 200,
+    "E.1.3": 250,
+    "E.1.4": 200
+  },
+
+  "_answers": {
+    "conduit_grade": "E.1 names four pipes at once ('MS/GI/FRLS PVC/FLEXIBLE conduits/raceways') and E.2 says 'Rigid PVC ISI marked conduit' with no size. Neither settles it. User, 2026-08-03: 25 mm FRLS PVC, medium grade (MMS), job-wide. An INPUT, not a reading -- applied in walk_specs, so each spec still records that the line itself named no pipe.",
+    "metal rates": "Not needed -- the job is PVC, so the pipe and every fitting come off the Precision price list. The user's standing answer if metal is ever chosen here: leave the rate blank and raise a vendor enquiry.",
+    "fittings": "Not asked -- settled by the standing rule that an accessory matches its conduit's MATERIAL. The run is PVC, so the saddle, bend, coupler and 4-way JB are the Precision PVC parts.",
+    "lumpsum": "User, 2026-08-03: Rs 10, not 15. Taken as the 10/5 pair that was offered -- Rs 10 a point, Rs 5 a mains run. Stated for this job, so the rows no longer say CONFIRM.",
+    "labour": "User, 2026-08-03: primary point 250, secondary point 200. Read as LABOUR per point, not as the sundries lumpsum -- they arrived alongside the correction of 15 to 10, and a Rs 250 khilli/patti/tape lumpsum beside a Rs 10 one is not a reading that stands up. Their fan point 250 and two-way light 700 have nowhere to land on this BOQ: it carries no fan point and no two-way switch. Kept here so they apply the moment such a line appears.",
+    "discounts and margins": "User, 2026-08-03: use the usual figures -- wire 58/35, pipe 0/35, accessories 0/35, switches 60/35. Stated for this job, so they are no longer silent defaults."
+  }
+}

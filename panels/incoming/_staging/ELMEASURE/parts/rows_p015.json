@@ -1,0 +1,8 @@
+[
+  {"model": "LG2599P11000", "description": "LG 2599 Dual Source MFM, Cl 1.0, RS485", "mrp": 3930, "family": "Dual Source Energy Meter: 96x96mm", "source_page": 15},
+  {"model": "LG2599P11A10", "description": "LG 2599 Dual Source MFM, Cl 1.0, RS485, 100A Hanging CT", "mrp": 5000, "family": "Dual Source Energy Meter: 96x96mm", "source_page": 15},
+  {"model": "LG2599P21000", "description": "LG 2599 Dual Source MFM, Cl 0.5, RS485", "mrp": 4910, "family": "Dual Source Energy Meter: 96x96mm", "source_page": 15},
+  {"model": "LG2520P11000", "description": "LG 2520 Dual Source MFM, Cl 1.0, RS485", "mrp": 5790, "family": "Dual Source Multifunction Meter: 96x96mm", "source_page": 15},
+  {"model": "LG2520P11A10", "description": "LG 2520 Dual Source MFM, Cl 1.0, RS485, 100A Hanging", "mrp": 7170, "family": "Dual Source Multifunction Meter: 96x96mm", "source_page": 15},
+  {"model": "LG2520P21000", "description": "LG 2520 Dual Source MFM, Cl 0.5, RS485", "mrp": 7180, "family": "Dual Source Multifunction Meter: 96x96mm", "source_page": 15}
+]

@@ -1,0 +1,5260 @@
+{
+ "brand": "TEKNIC",
+ "effective_date": "2026-02-10",
+ "source_pdf": "TECKNIC - 2025-26.pdf",
+ "rows": [
+  {
+   "model": "2AF1",
+   "description": "Momentary Actuator, Flush, White",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF2",
+   "description": "Momentary Actuator, Flush, Black",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF3",
+   "description": "Momentary Actuator, Flush, Green",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF4",
+   "description": "Momentary Actuator, Flush, Red",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF6",
+   "description": "Momentary Actuator, Flush, Blue",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF8",
+   "description": "Momentary Actuator, Flush, Yellow",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF1A",
+   "description": "Momentary Actuator, Flush with arrow marking, White",
+   "mrp": 123,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF2A",
+   "description": "Momentary Actuator, Flush with arrow marking, Black",
+   "mrp": 123,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4,
+   "notes": "Other colours of arrow marking available on request"
+  },
+  {
+   "model": "2AP1",
+   "description": "Momentary Actuator, Projecting, White",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AP2",
+   "description": "Momentary Actuator, Projecting, Black",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AP3",
+   "description": "Momentary Actuator, Projecting, Green",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AP4",
+   "description": "Momentary Actuator, Projecting, Red",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AP6",
+   "description": "Momentary Actuator, Projecting, Blue",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AP8",
+   "description": "Momentary Actuator, Projecting, Yellow",
+   "mrp": 95,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF1RR",
+   "description": "Momentary Actuator, Flush Relay Reset, White",
+   "mrp": 128,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF2RR",
+   "description": "Momentary Actuator, Flush Relay Reset, Black",
+   "mrp": 128,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF3RR",
+   "description": "Momentary Actuator, Flush Relay Reset, Green",
+   "mrp": 128,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF4RR",
+   "description": "Momentary Actuator, Flush Relay Reset, Red",
+   "mrp": 128,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF6RR",
+   "description": "Momentary Actuator, Flush Relay Reset, Blue",
+   "mrp": 128,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF8RR",
+   "description": "Momentary Actuator, Flush Relay Reset, Yellow",
+   "mrp": 128,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF1RH",
+   "description": "Momentary Actuator, Recess head, White",
+   "mrp": 155,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF2RH",
+   "description": "Momentary Actuator, Recess head, Black",
+   "mrp": 155,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF3RH",
+   "description": "Momentary Actuator, Recess head, Green",
+   "mrp": 155,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF4RH",
+   "description": "Momentary Actuator, Recess head, Red",
+   "mrp": 155,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF6RH",
+   "description": "Momentary Actuator, Recess head, Blue",
+   "mrp": 155,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AF8RH",
+   "description": "Momentary Actuator, Recess head, Yellow",
+   "mrp": 155,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AB2",
+   "description": "Momentary Actuator, Booted, Black",
+   "mrp": 179,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AB3",
+   "description": "Momentary Actuator, Booted, Green",
+   "mrp": 179,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AB4",
+   "description": "Momentary Actuator, Booted, Red",
+   "mrp": 179,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AB6",
+   "description": "Momentary Actuator, Booted, Blue",
+   "mrp": 179,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AB8",
+   "description": "Momentary Actuator, Booted, Yellow",
+   "mrp": 179,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 4
+  },
+  {
+   "model": "2AMLS2",
+   "description": "Mushroom Actuator, Latching, dia 30mm, Black",
+   "mrp": 206,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 5
+  },
+  {
+   "model": "2AMLS4",
+   "description": "Mushroom Actuator, Latching, dia 30mm, Red",
+   "mrp": 206,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 5
+  },
+  {
+   "model": "2AM2",
+   "description": "Mushroom Actuator, Momentary, dia 40mm, Black",
+   "mrp": 145,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 5
+  },
+  {
+   "model": "2AM3",
+   "description": "Mushroom Actuator, Momentary, dia 40mm, Green",
+   "mrp": 145,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 5
+  },
+  {
+   "model": "2AM4",
+   "description": "Mushroom Actuator, Momentary, dia 40mm, Red",
+   "mrp": 145,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 5
+  },
+  {
+   "model": "2AM6",
+   "description": "Mushroom Actuator, Momentary, dia 40mm, Blue",
+   "mrp": 145,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 5
+  },
+  {
+   "model": "2AM8",
+   "description": "Mushroom Actuator, Momentary, dia 40mm, Yellow",
+   "mrp": 145,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 5
+  },
+  {
+   "model": "2AML2",
+   "description": "Mushroom Actuator, Latching, dia 40mm, Black",
+   "mrp": 206,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 5
+  },
+  {
+   "model": "2AML4",
+   "description": "Mushroom Actuator, Latching, dia 40mm, Red",
+   "mrp": 206,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 5
+  },
+  {
+   "model": "2AMPP2",
+   "description": "Mushroom Actuator, Push-Pull, dia 40mm, Black",
+   "mrp": 206,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 5
+  },
+  {
+   "model": "2AMPP4",
+   "description": "Mushroom Actuator, Push-Pull, dia 40mm, Red",
+   "mrp": 206,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 5
+  },
+  {
+   "model": "2AMLKB2",
+   "description": "Mushroom Actuator, Latching with Key, dia 40mm, Black",
+   "mrp": 412,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 6
+  },
+  {
+   "model": "2AMLKB4",
+   "description": "Mushroom Actuator, Latching with Key, dia 40mm, Red",
+   "mrp": 412,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 6
+  },
+  {
+   "model": "2AMLJ2",
+   "description": "Mushroom Actuator, Latching, dia 60mm, Black",
+   "mrp": 278,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 6
+  },
+  {
+   "model": "2AMLJ4",
+   "description": "Mushroom Actuator, Latching, dia 60mm, Red",
+   "mrp": 278,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 6
+  },
+  {
+   "model": "2AMPPJ2",
+   "description": "Mushroom Actuator, Push-Pull, dia 60mm, Black",
+   "mrp": 278,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 6
+  },
+  {
+   "model": "2AMPPJ4",
+   "description": "Mushroom Actuator, Push-Pull, dia 60mm, Red",
+   "mrp": 278,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 6
+  },
+  {
+   "model": "2AMJ2",
+   "description": "Mushroom Actuator, Momentary, dia 60mm, Black",
+   "mrp": 206,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 6
+  },
+  {
+   "model": "2AMJ3",
+   "description": "Mushroom Actuator, Momentary, dia 60mm, Green",
+   "mrp": 206,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 6
+  },
+  {
+   "model": "2AMJ4",
+   "description": "Mushroom Actuator, Momentary, dia 60mm, Red",
+   "mrp": 206,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 6
+  },
+  {
+   "model": "2AMJ6",
+   "description": "Mushroom Actuator, Momentary, dia 60mm, Blue",
+   "mrp": 206,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 6
+  },
+  {
+   "model": "2AMJ8",
+   "description": "Mushroom Actuator, Momentary, dia 60mm, Yellow",
+   "mrp": 206,
+   "family": "MUSHROOM ACTUATORS",
+   "source_page": 6
+  },
+  {
+   "model": "2AS2-2P",
+   "description": "Selector Actuator, 2 position Latching, Black",
+   "mrp": 284,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AS2E-2P",
+   "description": "Selector Actuator, 2 position Latching, With ext. knob, Black",
+   "mrp": 284,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AS2-2PSR",
+   "description": "Selector Actuator, 2 position Momentary, Black",
+   "mrp": 284,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AS2E-2PSR",
+   "description": "Selector Actuator, 2 position Momentary, With ext. knob, Black",
+   "mrp": 284,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AS2-3P",
+   "description": "Selector Actuator, 3 position Stay Put, Black",
+   "mrp": 284,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AS2E-3P",
+   "description": "Selector Actuator, 3 position Stay Put, With ext. knob, Black",
+   "mrp": 284,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AS2-3PSR",
+   "description": "Selector Actuator, 3 position Momentary on both sides, Black",
+   "mrp": 307,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AS2E-3PSR",
+   "description": "Selector Actuator, 3 position Momentary on both sides, With ext. knob, Black",
+   "mrp": 307,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AS2-3PSRR",
+   "description": "Selector Actuator, 3 position Momentary on right, Black",
+   "mrp": 307,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AS2E-3PSRR",
+   "description": "Selector Actuator, 3 position Momentary on right, With ext. knob, Black",
+   "mrp": 307,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AS2-3PSRL",
+   "description": "Selector Actuator, 3 position Momentary on left, Black",
+   "mrp": 307,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AS2E-3PSRL",
+   "description": "Selector Actuator, 3 position Momentary on left, With ext. knob, Black",
+   "mrp": 307,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 7
+  },
+  {
+   "model": "2AK2-2PB",
+   "description": "Key Selector Actuator, 2 Position Stayput, Black",
+   "mrp": 390,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2AK2-2PO",
+   "description": "Key Selector Actuator, 2 Position Stayput, Black",
+   "mrp": 390,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2AK2-2PI",
+   "description": "Key Selector Actuator, 2 Position Stayput, Black",
+   "mrp": 390,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2AK2-2POSR",
+   "description": "Key Selector Actuator, 2 Position Spring Return, Black",
+   "mrp": 390,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2AK2-3PA",
+   "description": "Key Selector Actuator, 3 Position Stayput, Black",
+   "mrp": 418,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2AK2-3PO",
+   "description": "Key Selector Actuator, 3 Position Stayput, Black",
+   "mrp": 418,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2AK2-3POSR",
+   "description": "Key Selector Actuator, 3 Position Stayput, Black",
+   "mrp": 418,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2AK2-3PB",
+   "description": "Key Selector Actuator, 3 Position Stayput, Black",
+   "mrp": 418,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2AK2-3PC",
+   "description": "Key Selector Actuator, 3 Position Stayput, Black",
+   "mrp": 418,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2AK2-3PSR",
+   "description": "Key Selector Actuator, 3 Position Spring Return, Black",
+   "mrp": 418,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2AK2-3PSRR",
+   "description": "Key Selector Actuator, 3 Position Spring Return Right to Centre, Black",
+   "mrp": 418,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2AK2-3PSRL",
+   "description": "Key Selector Actuator, 3 Position Spring Return Left to Centre, Black",
+   "mrp": 418,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 8
+  },
+  {
+   "model": "2ATF3F4",
+   "description": "Twin Actuator, Double Flush w/o IO Mark, Green/Red",
+   "mrp": 189,
+   "family": "TWIN ACTUATORS",
+   "source_page": 9
+  },
+  {
+   "model": "2ATF8F2",
+   "description": "Twin Actuator, Double Flush w/o IO Mark, Yellow/Black",
+   "mrp": 189,
+   "family": "TWIN ACTUATORS",
+   "source_page": 9
+  },
+  {
+   "model": "2ATF3F4(IO)",
+   "description": "Twin Actuator, Double Flush with IO Mark, Green/Red",
+   "mrp": 189,
+   "family": "TWIN ACTUATORS",
+   "source_page": 9
+  },
+  {
+   "model": "2ATF8F2(IO)",
+   "description": "Twin Actuator, Double Flush with IO Mark, Yellow/Black",
+   "mrp": 189,
+   "family": "TWIN ACTUATORS",
+   "source_page": 9
+  },
+  {
+   "model": "2ATF3P4",
+   "description": "Twin Actuator, 1 Flush 1 Projecting w/o IO Mark, Green/Red",
+   "mrp": 189,
+   "family": "TWIN ACTUATORS",
+   "source_page": 9
+  },
+  {
+   "model": "2ATF8P2",
+   "description": "Twin Actuator, 1 Flush 1 Projecting w/o IO Mark, Yellow/Black",
+   "mrp": 189,
+   "family": "TWIN ACTUATORS",
+   "source_page": 9
+  },
+  {
+   "model": "2ATF3P4(IO)",
+   "description": "Twin Actuator, 1 Flush 1 Projecting with IO Mark, Green/Red",
+   "mrp": 189,
+   "family": "TWIN ACTUATORS",
+   "source_page": 9
+  },
+  {
+   "model": "2ATF8P2(IO)",
+   "description": "Twin Actuator, 1 Flush 1 Projecting with IO Mark, Yellow/Black",
+   "mrp": 189,
+   "family": "TWIN ACTUATORS",
+   "source_page": 9
+  },
+  {
+   "model": "2ALRF1L(S)",
+   "description": "Integral LED, White LED / White Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 529,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF3L",
+   "description": "Integral LED, Green LED / Green Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF4L",
+   "description": "Integral LED, Red LED / Red Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF5L",
+   "description": "Integral LED, Amber LED / Amber Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF6L",
+   "description": "Integral LED, Blue LED / Blue Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 679,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF7L(S)",
+   "description": "Integral LED, White LED / Clear Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 529,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF8L",
+   "description": "Integral LED, Yellow LED / Yellow Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALF1LB(S)",
+   "description": "LED Bulb BA9S type, White LED Bulb / White Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 595,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALF3LB",
+   "description": "LED Bulb BA9S type, Green LED Bulb / Green Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 329,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALF4LB",
+   "description": "LED Bulb BA9S type, Red LED Bulb / Red Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 329,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALF5LB",
+   "description": "LED Bulb BA9S type, Amber LED Bulb / Amber Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 329,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALF6LB",
+   "description": "LED Bulb BA9S type, Blue LED Bulb / Blue Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 641,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALF7LB(S)",
+   "description": "LED Bulb BA9S type, White LED Bulb / Clear Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 595,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALF8LB",
+   "description": "LED Bulb BA9S type, Yellow LED Bulb / Yellow Lens; Illuminated Flush actuator, Momentary",
+   "mrp": 329,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALRF1L(S)F",
+   "description": "Flasher with Integral LED, White LED / White Lens; Illuminated Flush actuator",
+   "mrp": 529,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF3LF",
+   "description": "Flasher with Integral LED, Green LED / Green Lens; Illuminated Flush actuator",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF4LF",
+   "description": "Flasher with Integral LED, Red LED / Red Lens; Illuminated Flush actuator",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF5LF",
+   "description": "Flasher with Integral LED, Amber LED / Amber Lens; Illuminated Flush actuator",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF6LF",
+   "description": "Flasher with Integral LED, Blue LED / Blue Lens; Illuminated Flush actuator",
+   "mrp": 679,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF7L(S)F",
+   "description": "Flasher with Integral LED, White LED / Clear Lens; Illuminated Flush actuator",
+   "mrp": 529,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRF8LF",
+   "description": "Flasher with Integral LED, Yellow LED / Yellow Lens; Illuminated Flush actuator",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP1L(S)",
+   "description": "Integral LED, White LED / White Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 529,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP3L",
+   "description": "Integral LED, Green LED / Green Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP4L",
+   "description": "Integral LED, Red LED / Red Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP5L",
+   "description": "Integral LED, Amber LED / Amber Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP6L",
+   "description": "Integral LED, Blue LED / Blue Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 679,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP7L(S)",
+   "description": "Integral LED, White LED / Clear Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 529,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP8L",
+   "description": "Integral LED, Yellow LED / Yellow Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALP1LB(S)",
+   "description": "LED Bulb BA9S type, White LED Bulb / White Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 595,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALP3LB",
+   "description": "LED Bulb BA9S type, Green LED Bulb / Green Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 329,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALP4LB",
+   "description": "LED Bulb BA9S type, Red LED Bulb / Red Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 329,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALP5LB",
+   "description": "LED Bulb BA9S type, Amber LED Bulb / Amber Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 329,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALP6LB",
+   "description": "LED Bulb BA9S type, Blue LED Bulb / Blue Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 641,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALRP7L(S)",
+   "description": "LED Bulb BA9S type, White LED / Clear Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 595,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb; ordering code printed as 2ALRP7L(S) in LED-bulb row"
+  },
+  {
+   "model": "2ALP8LB",
+   "description": "LED Bulb BA9S type, Yellow LED Bulb / Yellow Lens; Illuminated Projecting Actuator, Momentary",
+   "mrp": 329,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALRP1LF(S)",
+   "description": "Flasher with Integral LED, White LED / White Lens; Illuminated Projecting Actuator",
+   "mrp": 529,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP3LF",
+   "description": "Flasher with Integral LED, Green LED / Green Lens; Illuminated Projecting Actuator",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP4LF",
+   "description": "Flasher with Integral LED, Red LED / Red Lens; Illuminated Projecting Actuator",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP5LF",
+   "description": "Flasher with Integral LED, Amber LED / Amber Lens; Illuminated Projecting Actuator",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP6LF",
+   "description": "Flasher with Integral LED, Blue LED / Blue Lens; Illuminated Projecting Actuator",
+   "mrp": 679,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP7LF(S)",
+   "description": "Flasher with Integral LED, White LED / Clear Lens; Illuminated Projecting Actuator",
+   "mrp": 529,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRP8LF",
+   "description": "Flasher with Integral LED, Yellow LED / Yellow Lens; Illuminated Projecting Actuator",
+   "mrp": 334,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRPPP1L(S)",
+   "description": "Integral LED, White LED / White Lens; Illuminated Projecting Actuator, Push to ON & Push to Release",
+   "mrp": 707,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRPPP3L",
+   "description": "Integral LED, Green LED / Green Lens; Illuminated Projecting Actuator, Push to ON & Push to Release",
+   "mrp": 518,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRPPP4L",
+   "description": "Integral LED, Red LED / Red Lens; Illuminated Projecting Actuator, Push to ON & Push to Release",
+   "mrp": 518,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRPPP5L",
+   "description": "Integral LED, Amber LED / Amber Lens; Illuminated Projecting Actuator, Push to ON & Push to Release",
+   "mrp": 518,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRPPP6L",
+   "description": "Integral LED, Blue LED / Blue Lens; Illuminated Projecting Actuator, Push to ON & Push to Release",
+   "mrp": 852,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRPPP7L(S)",
+   "description": "Integral LED, White LED / Clear Lens; Illuminated Projecting Actuator, Push to ON & Push to Release",
+   "mrp": 707,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ALRPPP8L",
+   "description": "Integral LED, Yellow LED / Yellow Lens; Illuminated Projecting Actuator, Push to ON & Push to Release",
+   "mrp": 518,
+   "family": "ILLUMINATED FLUSH ACTUATOR WITH LED/ LED BULB",
+   "source_page": 10
+  },
+  {
+   "model": "2ASLR1L(S)-2P",
+   "description": "Integral LED, White LED / White Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 718,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR3L-2P",
+   "description": "Integral LED, Green LED / Green Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR4L-2P",
+   "description": "Integral LED, Red LED / Red Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR5L-2P",
+   "description": "Integral LED, Amber LED / Amber Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR6L-2P",
+   "description": "Integral LED, Blue LED / Blue Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 852,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR7L(S)-2P",
+   "description": "Integral LED, White LED / Clear Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 718,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR8L-2P",
+   "description": "Integral LED, Yellow LED / Yellow Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASL1LB(S)-2P",
+   "description": "LED Bulb BA9S type, White LED Bulb / White Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 823,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL3LB-2P",
+   "description": "LED Bulb BA9S type, Green LED Bulb / Green Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL4LB-2P",
+   "description": "LED Bulb BA9S type, Red LED Bulb / Red Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL5LB-2P",
+   "description": "LED Bulb BA9S type, Amber LED Bulb / Amber Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL6LB-2P",
+   "description": "LED Bulb BA9S type, Blue LED Bulb / Blue Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 852,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL7LB(S)-2P",
+   "description": "LED Bulb BA9S type, White LED Bulb / Clear Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 823,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL8LB-2P",
+   "description": "LED Bulb BA9S type, Yellow LED Bulb / Yellow Lens; 2 Position Illuminated Selector Actuator",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASLR1L(S)-2PSR",
+   "description": "Integral LED, White LED / White Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 718,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR3L-2PSR",
+   "description": "Integral LED, Green LED / Green Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR4L-2PSR",
+   "description": "Integral LED, Red LED / Red Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR5L-2PSR",
+   "description": "Integral LED, Amber LED / Amber Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR6L-2PSR",
+   "description": "Integral LED, Blue LED / Blue Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 852,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR7L(S)-2PSR",
+   "description": "Integral LED, White LED / Clear Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 718,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASLR8L-2PSR",
+   "description": "Integral LED, Yellow LED / Yellow Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11
+  },
+  {
+   "model": "2ASL1LB(S)-2PSR",
+   "description": "LED Bulb BA9S type, White LED Bulb / White Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 823,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL3LB-2PSR",
+   "description": "LED Bulb BA9S type, Green LED Bulb / Green Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL4LB-2PSR",
+   "description": "LED Bulb BA9S type, Red LED Bulb / Red Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL5LB-2PSR",
+   "description": "LED Bulb BA9S type, Amber LED Bulb / Amber Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL6LB-2PSR",
+   "description": "LED Bulb BA9S type, Blue LED Bulb / Blue Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 852,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL7LB(S)-2PSR",
+   "description": "LED Bulb BA9S type, White LED Bulb / Clear Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 823,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL8LB-2PSR",
+   "description": "LED Bulb BA9S type, Yellow LED Bulb / Yellow Lens; 2 Position Illuminated Selector Actuator, Spring Return",
+   "mrp": 545,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 11,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASLR1L(S)-3P",
+   "description": "Integral LED, Stayput, White LED / White Lens; 3 Position illuminated selector actuator",
+   "mrp": 740,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR3L-3P",
+   "description": "Integral LED, Stayput, Green LED / Green Lens; 3 Position illuminated selector actuator",
+   "mrp": 573,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR4L-3P",
+   "description": "Integral LED, Stayput, Red LED / Red Lens; 3 Position illuminated selector actuator",
+   "mrp": 573,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR5L-3P",
+   "description": "Integral LED, Stayput, Amber LED / Amber Lens; 3 Position illuminated selector actuator",
+   "mrp": 573,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR6L-3P",
+   "description": "Integral LED, Stayput, Blue LED / Blue Lens; 3 Position illuminated selector actuator",
+   "mrp": 863,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR7L(S)-3P",
+   "description": "Integral LED, Stayput, White LED / Clear Lens; 3 Position illuminated selector actuator",
+   "mrp": 740,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR8L-3P",
+   "description": "Integral LED, Stayput, Yellow LED / Yellow Lens; 3 Position illuminated selector actuator",
+   "mrp": 573,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR1L(S)-3PSR",
+   "description": "Integral LED, Momentary, White LED / White Lens; 3 Position illuminated selector actuator",
+   "mrp": 779,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR3L-3PSR",
+   "description": "Integral LED, Momentary, Green LED / Green Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR4L-3PSR",
+   "description": "Integral LED, Momentary, Red LED / Red Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR5L-3PSR",
+   "description": "Integral LED, Momentary, Amber LED / Amber Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR6L-3PSR",
+   "description": "Integral LED, Momentary, Blue LED / Blue Lens; 3 Position illuminated selector actuator",
+   "mrp": 890,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR7L(S)-3PSR",
+   "description": "Integral LED, Momentary, White LED / Clear Lens; 3 Position illuminated selector actuator",
+   "mrp": 779,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR8L-3PSR",
+   "description": "Integral LED, Momentary, Yellow LED / Yellow Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR1L(S)-3PSRL",
+   "description": "Integral LED, Stayput / Momentary, White LED / White Lens; 3 Position illuminated selector actuator",
+   "mrp": 779,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR3L-3PSRL",
+   "description": "Integral LED, Stayput / Momentary, Green LED / Green Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR4L-3PSRL",
+   "description": "Integral LED, Stayput / Momentary, Red LED / Red Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR5L-3PSRL",
+   "description": "Integral LED, Stayput / Momentary, Amber LED / Amber Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR6L-3PSRL",
+   "description": "Integral LED, Stayput / Momentary, Blue LED / Blue Lens; 3 Position illuminated selector actuator",
+   "mrp": 890,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR7L(S)-3PSRL",
+   "description": "Integral LED, Stayput / Momentary, White LED / Clear Lens; 3 Position illuminated selector actuator",
+   "mrp": 779,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR8L-3PSRL",
+   "description": "Integral LED, Stayput / Momentary, Yellow LED / Yellow Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR1L(S)-3PSRR",
+   "description": "Integral LED, Stayput / Momentary, White LED / White Lens; 3 Position illuminated selector actuator",
+   "mrp": 779,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR3L-3PSRR",
+   "description": "Integral LED, Stayput / Momentary, Green LED / Green Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR4L-3PSRR",
+   "description": "Integral LED, Stayput / Momentary, Red LED / Red Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR5L-3PSRR",
+   "description": "Integral LED, Stayput / Momentary, Amber LED / Amber Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR6L-3PSRR",
+   "description": "Integral LED, Stayput / Momentary, Blue LED / Blue Lens; 3 Position illuminated selector actuator",
+   "mrp": 890,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR7L(S)-3PSRR",
+   "description": "Integral LED, Stayput / Momentary, White LED / Clear Lens; 3 Position illuminated selector actuator",
+   "mrp": 779,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASLR8L-3PSRR",
+   "description": "Integral LED, Stayput / Momentary, Yellow LED / Yellow Lens; 3 Position illuminated selector actuator",
+   "mrp": 585,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12
+  },
+  {
+   "model": "2ASL1LB(S)-3P",
+   "description": "LED Bulb BA9S type, Stayput, White LED Bulb / White Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 846,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL3LB-3P",
+   "description": "LED Bulb BA9S type, Stayput, Green LED Bulb / Green Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 562,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL4LB-3P",
+   "description": "LED Bulb BA9S type, Stayput, Red LED Bulb / Red Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 562,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL5LB-3P",
+   "description": "LED Bulb BA9S type, Stayput, Amber LED Bulb / Amber Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 562,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL6LB-3P",
+   "description": "LED Bulb BA9S type, Stayput, Blue LED Bulb / Blue Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 879,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL7LB(S)-3P",
+   "description": "LED Bulb BA9S type, Stayput, White LED Bulb / Clear Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 846,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL8LB-3P",
+   "description": "LED Bulb BA9S type, Stayput, Yellow LED Bulb / Yellow Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 562,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL1LB(S)-3PSR",
+   "description": "LED Bulb BA9S type, Momentary, White LED Bulb / White Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 857,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL3LB-3PSR",
+   "description": "LED Bulb BA9S type, Momentary, Green LED Bulb / Green Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL4LB-3PSR",
+   "description": "LED Bulb BA9S type, Momentary, Red LED Bulb / Red Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL5LB-3PSR",
+   "description": "LED Bulb BA9S type, Momentary, Amber LED Bulb / Amber Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL6LB-3PSR",
+   "description": "LED Bulb BA9S type, Momentary, Blue LED Bulb / Blue Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 890,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL7LB(S)-3PSR",
+   "description": "LED Bulb BA9S type, Momentary, White LED Bulb / Clear Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 857,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL8LB-3PSR",
+   "description": "LED Bulb BA9S type, Momentary, Yellow LED Bulb / Yellow Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL1LB(S)-3PSRL",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, White LED Bulb / White Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 857,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL3LB-3PSRL",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, Green LED Bulb / Green Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL4LB-3PSRL",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, Red LED Bulb / Red Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL5LB-3PSRL",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, Amber LED Bulb / Amber Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL6LB-3PSRL",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, Blue LED Bulb / Blue Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 890,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL7LB(S)-3PSRL",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, White LED Bulb / Clear Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 857,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL8LB-3PSRL",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, Yellow LED Bulb / Yellow Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL1LB(S)-3PSRR",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, White LED Bulb / White Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 857,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL3LB-3PSRR",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, Green LED Bulb / Green Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL4LB-3PSRR",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, Red LED Bulb / Red Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL5LB-3PSRR",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, Amber LED Bulb / Amber Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL6LB-3PSRR",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, Blue LED Bulb / Blue Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 890,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL7LB(S)-3PSRR",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, White LED Bulb / Clear Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 857,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ASL8LB-3PSRR",
+   "description": "LED Bulb BA9S type, Stayput / Momentary, Yellow LED Bulb / Yellow Lens; 3 Position illuminated selector actuator with LED Bulb",
+   "mrp": 579,
+   "family": "ILLUMINATED SELECTOR WITH LED",
+   "source_page": 12,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2PLBR1L(S)",
+   "description": "Integral LED (6-220V), White LED / White Lens; Pilot Light with Integral LED",
+   "mrp": 484,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR3L",
+   "description": "Integral LED (6-220V), Green LED / Green Lens; Pilot Light with Integral LED",
+   "mrp": 290,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR4L",
+   "description": "Integral LED (6-220V), Red LED / Red Lens; Pilot Light with Integral LED",
+   "mrp": 290,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR5L",
+   "description": "Integral LED (6-220V), Amber LED / Amber Lens; Pilot Light with Integral LED",
+   "mrp": 290,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR6L",
+   "description": "Integral LED (6-220V), Blue LED / Blue Lens; Pilot Light with Integral LED",
+   "mrp": 641,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR7L(S)",
+   "description": "Integral LED (6-220V), White LED / Clear Lens; Pilot Light with Integral LED",
+   "mrp": 484,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR8L",
+   "description": "Integral LED (6-220V), Yellow LED / Yellow Lens; Pilot Light with Integral LED",
+   "mrp": 290,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR1LF(S)",
+   "description": "Integral LED Flasher (6-220V), White LED / White Lens; Pilot Light with Integral LED",
+   "mrp": 484,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR3LF",
+   "description": "Integral LED Flasher (6-220V), Green LED / Green Lens; Pilot Light with Integral LED",
+   "mrp": 290,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR4LF",
+   "description": "Integral LED Flasher (6-220V), Red LED / Red Lens; Pilot Light with Integral LED",
+   "mrp": 290,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR5LF",
+   "description": "Integral LED Flasher (6-220V), Amber LED / Amber Lens; Pilot Light with Integral LED",
+   "mrp": 290,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR6LF",
+   "description": "Integral LED Flasher (6-220V), Blue LED / Blue Lens; Pilot Light with Integral LED",
+   "mrp": 641,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR7LF(S)",
+   "description": "Integral LED Flasher (6-220V), White LED / Clear Lens; Pilot Light with Integral LED",
+   "mrp": 484,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR8LF",
+   "description": "Integral LED Flasher (6-220V), Yellow LED / Yellow Lens; Pilot Light with Integral LED",
+   "mrp": 290,
+   "family": "PILOT LIGHTS",
+   "source_page": 13
+  },
+  {
+   "model": "2PLBR1L(S)",
+   "description": "Integral LED 415VAC, White LED / White Lens; Pilot Light with Integral LED",
+   "mrp": 557,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "415VAC variant; ordering code as printed (same as 6-220V row, price differs)"
+  },
+  {
+   "model": "2PLBR3L",
+   "description": "Integral LED 415VAC, Green LED / Green Lens; Pilot Light with Integral LED",
+   "mrp": 356,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "415VAC variant; ordering code as printed"
+  },
+  {
+   "model": "2PLBR4L",
+   "description": "Integral LED 415VAC, Red LED / Red Lens; Pilot Light with Integral LED",
+   "mrp": 356,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "415VAC variant; ordering code as printed"
+  },
+  {
+   "model": "2PLBR5L",
+   "description": "Integral LED 415VAC, Amber LED / Amber Lens; Pilot Light with Integral LED",
+   "mrp": 356,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "415VAC variant; ordering code as printed"
+  },
+  {
+   "model": "2PLBR6L",
+   "description": "Integral LED 415VAC, Blue LED / Blue Lens; Pilot Light with Integral LED",
+   "mrp": 707,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "415VAC variant; ordering code as printed"
+  },
+  {
+   "model": "2PLBR7L(S)",
+   "description": "Integral LED 415VAC, White LED / Clear Lens; Pilot Light with Integral LED",
+   "mrp": 557,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "415VAC variant; ordering code as printed"
+  },
+  {
+   "model": "2PLBR8L",
+   "description": "Integral LED 415VAC, Yellow LED / Yellow Lens; Pilot Light with Integral LED",
+   "mrp": 356,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "415VAC variant; ordering code as printed"
+  },
+  {
+   "model": "2PLB1LB(S)",
+   "description": "LED Bulb BA9S type, White LED Bulb / White Lens; Pilot Light with LED Bulb",
+   "mrp": 551,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2PLB3LB",
+   "description": "LED Bulb BA9S type, Green LED Bulb / Green Lens; Pilot Light with LED Bulb",
+   "mrp": 284,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2PLB4LB",
+   "description": "LED Bulb BA9S type, Red LED Bulb / Red Lens; Pilot Light with LED Bulb",
+   "mrp": 284,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2PLB5LB",
+   "description": "LED Bulb BA9S type, Amber LED Bulb / Amber Lens; Pilot Light with LED Bulb",
+   "mrp": 284,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2PLB6LB",
+   "description": "LED Bulb BA9S type, Blue LED Bulb / Blue Lens; Pilot Light with LED Bulb",
+   "mrp": 585,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2PLB7LB(S)",
+   "description": "LED Bulb BA9S type, White LED Bulb / Clear Lens; Pilot Light with LED Bulb",
+   "mrp": 551,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2PLB8LB",
+   "description": "LED Bulb BA9S type, Yellow LED Bulb / Yellow Lens; Pilot Light with LED Bulb",
+   "mrp": 284,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2PLBT1LB(S)XX / YYY",
+   "description": "LED Bulb BA9S type, Connection with Transformer, White LED Bulb / White Lens; Pilot Light with Transformer",
+   "mrp": 896,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "XX = primary voltage, YYY = secondary voltage; price with LED bulb"
+  },
+  {
+   "model": "2PLBT3LBXX / YYY",
+   "description": "LED Bulb BA9S type, Connection with Transformer, Green LED Bulb / Green Lens; Pilot Light with Transformer",
+   "mrp": 624,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "XX = primary voltage, YYY = secondary voltage; price with LED bulb"
+  },
+  {
+   "model": "2PLBT4LBXX / YYY",
+   "description": "LED Bulb BA9S type, Connection with Transformer, Red LED Bulb / Red Lens; Pilot Light with Transformer",
+   "mrp": 624,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "XX = primary voltage, YYY = secondary voltage; price with LED bulb"
+  },
+  {
+   "model": "2PLBT5LBXX / YYY",
+   "description": "LED Bulb BA9S type, Connection with Transformer, Amber LED Bulb / Amber Lens; Pilot Light with Transformer",
+   "mrp": 624,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "XX = primary voltage, YYY = secondary voltage; printed as 2PLBT5LBX X/ YYY; price with LED bulb"
+  },
+  {
+   "model": "2PLBT6LBXX / YYY",
+   "description": "LED Bulb BA9S type, Connection with Transformer, Blue LED Bulb / Blue Lens; Pilot Light with Transformer",
+   "mrp": 929,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "XX = primary voltage, YYY = secondary voltage; price with LED bulb"
+  },
+  {
+   "model": "2PLBT7LB(S)XX / YYY",
+   "description": "LED Bulb BA9S type, Connection with Transformer, White LED Bulb / Clear Lens; Pilot Light with Transformer",
+   "mrp": 896,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "XX = primary voltage, YYY = secondary voltage; price with LED bulb"
+  },
+  {
+   "model": "2PLBT8LBXX / YYY",
+   "description": "LED Bulb BA9S type, Connection with Transformer, Yellow LED Bulb / Yellow Lens; Pilot Light with Transformer",
+   "mrp": 624,
+   "family": "PILOT LIGHTS",
+   "source_page": 13,
+   "notes": "XX = primary voltage, YYY = secondary voltage; price with LED bulb"
+  },
+  {
+   "model": "2ATLR5LF3P4 (IO)",
+   "description": "Integral LED, Green / Red / Amber lens; Twin Illuminated 1 Flush, 1 Projecting (IO) Mark",
+   "mrp": 440,
+   "family": "TWIN ILLUMINATED ACTUATORS WITH LED",
+   "source_page": 14
+  },
+  {
+   "model": "2ATL5LBF3P4 (IO)",
+   "description": "LED Bulb BA9S type, Green / Red / Amber lens; Twin Illuminated 1 Flush, 1 Projecting (IO) Mark",
+   "mrp": 440,
+   "family": "TWIN ILLUMINATED ACTUATORS WITH LED",
+   "source_page": 14,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ATLR5LF3F4 (IO)",
+   "description": "Integral LED, Green / Red / Amber lens; Twin Illuminated Double Flush, (IO) Mark",
+   "mrp": 440,
+   "family": "TWIN ILLUMINATED ACTUATORS WITH LED",
+   "source_page": 14
+  },
+  {
+   "model": "2ATL5LBF3F4 (IO)",
+   "description": "LED Bulb BA9S type, Green / Red / Amber lens; Twin Illuminated Double Flush, (IO) Mark",
+   "mrp": 440,
+   "family": "TWIN ILLUMINATED ACTUATORS WITH LED",
+   "source_page": 14,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALRM4L",
+   "description": "Integral LED (6-220V), Red; Illuminated Mushroom, Momentary",
+   "mrp": 562,
+   "family": "ILLUMINATED MUSHROOM WITH LED",
+   "source_page": 15
+  },
+  {
+   "model": "2ALM4LB",
+   "description": "LED Bulb BA9S type, Red; Illuminated Mushroom, Momentary",
+   "mrp": 562,
+   "family": "ILLUMINATED MUSHROOM WITH LED",
+   "source_page": 15,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "2ALRMPP4L",
+   "description": "Integral LED (6-220V), Red; Illuminated Mushroom, Push Pull",
+   "mrp": 624,
+   "family": "ILLUMINATED MUSHROOM WITH LED",
+   "source_page": 15
+  },
+  {
+   "model": "2ALMPP4LB",
+   "description": "LED Bulb BA9S type, Red; Illuminated Mushroom, Push Pull",
+   "mrp": 641,
+   "family": "ILLUMINATED MUSHROOM WITH LED",
+   "source_page": 15,
+   "notes": "price with LED bulb"
+  },
+  {
+   "model": "S1",
+   "description": "PANEL MOUNTING NORMALLY OPEN (NO) SILVER CONTACT",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "MOQ 50 nos"
+  },
+  {
+   "model": "S1S",
+   "description": "PANEL MOUNTING NORMALLY OPEN (NO) SILVER CONTACT (BREAK BEFORE MAKE)",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "MOQ 50 nos"
+  },
+  {
+   "model": "S1E",
+   "description": "PANEL MOUNTING NORMALLY OPEN (NO) SILVER CONTACT (MAKE BEFORE BREAK)",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "MOQ 50 nos"
+  },
+  {
+   "model": "S2",
+   "description": "PANEL MOUNTING NORMALLY CLOSED (NC) SILVER CONTACT",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "MOQ 50 nos"
+  },
+  {
+   "model": "S3",
+   "description": "PANEL MOUNTING NORMALLY OPEN (NO) GOLD CONTACT",
+   "mrp": 300,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "MOQ 50 nos"
+  },
+  {
+   "model": "S4",
+   "description": "PANEL MOUNTING NORMALLY CLOSED (NC) GOLD CONTACT",
+   "mrp": 300,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "MOQ 50 nos"
+  },
+  {
+   "model": "S5",
+   "description": "BASE MOUNTING NORMALLY OPEN (NO) SILVER CONTACT",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "MOQ 50 nos"
+  },
+  {
+   "model": "S6",
+   "description": "BASE MOUNTING NORMALLY CLOSED (NC) SILVER CONTACT",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "MOQ 50 nos"
+  },
+  {
+   "model": "S7",
+   "description": "BASE MOUNTING NORMALLY OPEN (NO) GOLD CONTACT",
+   "mrp": 300,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "MOQ 50 nos"
+  },
+  {
+   "model": "S8",
+   "description": "BASE MOUNTING NORMALLY CLOSED (NC) GOLD CONTACT",
+   "mrp": 300,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "MOQ 50 nos"
+  },
+  {
+   "model": "2BRK1OSS-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S1 (NO), 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRKO1SS-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S2 (NC), 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRK2OSS-EN-A-OO2",
+   "description": "Encapsulated Bracket with two S1 (NO), 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRKO2SS-EN-A-OO2",
+   "description": "Encapsulated Bracket with two S2 (NC), 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRK11SS-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S1 (NO) one S2 (NC), 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRK1OGG-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S3 (NO) gold, 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRKO1SG-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S4 (NC) gold, 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRK2OGS-EN-A-OO2",
+   "description": "Encapsulated Bracket with two S3 (NO) gold, 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRKO2SG-EN-A-OO4",
+   "description": "Encapsulated Bracket with two S4 (NC) gold, 0.5mm2 wire, 400mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRK11GG-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S3 (NO) one S4 (NC) gold, 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRK11GS-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S3 (NO) one S2 (NC), 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRK11SG-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S1 (NO) one S4 (NC), 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "2BRKO2SG-EN-A-OO2",
+   "description": "Encapsulated Bracket with two S4 (NC) gold, 0.5mm2 wire, 200mm",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 16,
+   "notes": "price on quote"
+  },
+  {
+   "model": "P2AF1",
+   "description": "Momentary Actuator, Flush, White (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF2",
+   "description": "Momentary Actuator, Flush, Black (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF3",
+   "description": "Momentary Actuator, Flush, Green (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF4",
+   "description": "Momentary Actuator, Flush, Red (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF6",
+   "description": "Momentary Actuator, Flush, Blue (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF8",
+   "description": "Momentary Actuator, Flush, Yellow (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AP1",
+   "description": "Momentary Actuator, Projecting, White (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AP2",
+   "description": "Momentary Actuator, Projecting, Black (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AP3",
+   "description": "Momentary Actuator, Projecting, Green (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AP4",
+   "description": "Momentary Actuator, Projecting, Red (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AP6",
+   "description": "Momentary Actuator, Projecting, Blue (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AP8",
+   "description": "Momentary Actuator, Projecting, Yellow (Plastic Series)",
+   "mrp": 69,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF1A",
+   "description": "Momentary Actuator, Flush with arrow marking, White (Plastic Series)",
+   "mrp": 101,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF2A",
+   "description": "Momentary Actuator, Flush with arrow marking, Black (Plastic Series)",
+   "mrp": 101,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF1RR",
+   "description": "Momentary Actuator, Flush Relay Reset, White (Plastic Series)",
+   "mrp": 96,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF2RR",
+   "description": "Momentary Actuator, Flush Relay Reset, Black (Plastic Series)",
+   "mrp": 96,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF3RR",
+   "description": "Momentary Actuator, Flush Relay Reset, Green (Plastic Series)",
+   "mrp": 96,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF4RR",
+   "description": "Momentary Actuator, Flush Relay Reset, Red (Plastic Series)",
+   "mrp": 96,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF6RR",
+   "description": "Momentary Actuator, Flush Relay Reset, Blue (Plastic Series)",
+   "mrp": 96,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF8RR",
+   "description": "Momentary Actuator, Flush Relay Reset, Yellow (Plastic Series)",
+   "mrp": 96,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF1BT7",
+   "description": "Momentary Actuator, Booted, White (Plastic Series)",
+   "mrp": 149,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF2BT7",
+   "description": "Momentary Actuator, Booted, Black (Plastic Series)",
+   "mrp": 149,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF3BT7",
+   "description": "Momentary Actuator, Booted, Green (Plastic Series)",
+   "mrp": 149,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF4BT7",
+   "description": "Momentary Actuator, Booted, Red (Plastic Series)",
+   "mrp": 149,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF6BT7",
+   "description": "Momentary Actuator, Booted, Blue (Plastic Series)",
+   "mrp": 149,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AF8BT7",
+   "description": "Momentary Actuator, Booted, Yellow (Plastic Series)",
+   "mrp": 149,
+   "family": "MOMENTARY ACTUATORS",
+   "source_page": 22
+  },
+  {
+   "model": "P2AMLS2",
+   "description": "Mushroom Head Actuator, Latching Ø30mm, Black (Plastic Series)",
+   "mrp": 159,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AMLS4",
+   "description": "Mushroom Head Actuator, Latching Ø30mm, Red (Plastic Series)",
+   "mrp": 159,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AM2",
+   "description": "Mushroom Head Actuator, Momentary Ø40mm, Black (Plastic Series)",
+   "mrp": 117,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AM3",
+   "description": "Mushroom Head Actuator, Momentary Ø40mm, Green (Plastic Series)",
+   "mrp": 117,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AM4",
+   "description": "Mushroom Head Actuator, Momentary Ø40mm, Red (Plastic Series)",
+   "mrp": 117,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AM6",
+   "description": "Mushroom Head Actuator, Momentary Ø40mm, Blue (Plastic Series)",
+   "mrp": 117,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AM8",
+   "description": "Mushroom Head Actuator, Momentary Ø40mm, Yellow (Plastic Series)",
+   "mrp": 117,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AMPP2",
+   "description": "Mushroom Head Actuator, Push-Pull Ø40mm, Black (Plastic Series)",
+   "mrp": 159,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AMPP4",
+   "description": "Mushroom Head Actuator, Push-Pull Ø40mm, Red (Plastic Series)",
+   "mrp": 159,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AML2",
+   "description": "Mushroom Head Actuator, Latching Ø40mm, Black (Plastic Series)",
+   "mrp": 159,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AML4",
+   "description": "Mushroom Head Actuator, Latching Ø40mm, Red (Plastic Series)",
+   "mrp": 159,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AMLKB2",
+   "description": "Mushroom Head Actuator, Latching with Key Ø40mm, Black (Plastic Series)",
+   "mrp": 313,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AMLKB4",
+   "description": "Mushroom Head Actuator, Latching with Key Ø40mm, Red (Plastic Series)",
+   "mrp": 313,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 23
+  },
+  {
+   "model": "P2AMLT2",
+   "description": "Mushroom Head Actuator, Latching Trigger Ø40mm, Black (Plastic Series)",
+   "mrp": 239,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMLT4",
+   "description": "Mushroom Head Actuator, Latching Trigger Ø40mm, Red (Plastic Series)",
+   "mrp": 239,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMLTKB2",
+   "description": "Mushroom Head Actuator, Latching Trigger with key Ø40mm, Black (Plastic Series)",
+   "mrp": 387,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMLTKB4",
+   "description": "Mushroom Head Actuator, Latching Trigger with key Ø40mm, Red (Plastic Series)",
+   "mrp": 387,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMPPT4",
+   "description": "Mushroom Head Actuator, Push-Pull Trigger with mechanical Indicator Ø40mm, Red (Plastic Series)",
+   "mrp": 276,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMLJ2",
+   "description": "Mushroom Head Actuator, Latching Ø60mm, Black (Plastic Series)",
+   "mrp": 202,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMLJ4",
+   "description": "Mushroom Head Actuator, Latching Ø60mm, Red (Plastic Series)",
+   "mrp": 202,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMPPJ2",
+   "description": "Mushroom Head Actuator, Push-Pull Ø60mm, Black (Plastic Series)",
+   "mrp": 202,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMPPJ4",
+   "description": "Mushroom Head Actuator, Push-Pull Ø60mm, Red (Plastic Series)",
+   "mrp": 202,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMJ2",
+   "description": "Mushroom Head Actuator, Momentary Ø60mm, Black (Plastic Series)",
+   "mrp": 159,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMJ3",
+   "description": "Mushroom Head Actuator, Momentary Ø60mm, Green (Plastic Series)",
+   "mrp": 159,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMJ4",
+   "description": "Mushroom Head Actuator, Momentary Ø60mm, Red (Plastic Series)",
+   "mrp": 159,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMJ6",
+   "description": "Mushroom Head Actuator, Momentary Ø60mm, Blue (Plastic Series)",
+   "mrp": 159,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AMJ8",
+   "description": "Mushroom Head Actuator, Momentary Ø60mm, Yellow (Plastic Series)",
+   "mrp": 159,
+   "family": "MUSHROOM HEAD ACTUATORS",
+   "source_page": 24
+  },
+  {
+   "model": "P2AS2-2P",
+   "description": "Selector Actuator, 2 position LATCHING, Black (Plastic Series)",
+   "mrp": 214,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AS2E-2P",
+   "description": "Selector Actuator, 2 position LATCHING with ext. knob, Black (Plastic Series)",
+   "mrp": 214,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AS2-2PSR",
+   "description": "Selector Actuator, 2 position MOMENTARY, Black (Plastic Series)",
+   "mrp": 214,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AS2E-2PSR",
+   "description": "Selector Actuator, 2 position MOMENTARY with ext. knob, Black (Plastic Series)",
+   "mrp": 214,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AS2-3P",
+   "description": "Selector Actuator, 3 position STAY PUT, Black (Plastic Series)",
+   "mrp": 214,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AS2E-3P",
+   "description": "Selector Actuator, 3 position STAY PUT with ext. knob, Black (Plastic Series)",
+   "mrp": 214,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AS2-3PSR",
+   "description": "Selector Actuator, 3 position MOMENTARY on both sides, Black (Plastic Series)",
+   "mrp": 234,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AS2E-3PSR",
+   "description": "Selector Actuator, 3 position MOMENTARY on both sides with ext. knob, Black (Plastic Series)",
+   "mrp": 234,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AS2-3PSRR",
+   "description": "Selector Actuator, 3 position MOMENTARY on right, Black (Plastic Series)",
+   "mrp": 234,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AS2E-3PSRR",
+   "description": "Selector Actuator, 3 position MOMENTARY on right with ext. knob, Black (Plastic Series)",
+   "mrp": 234,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AS2-3PSRL",
+   "description": "Selector Actuator, 3 position MOMENTARY on left, Black (Plastic Series)",
+   "mrp": 234,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AS2E-3PSRL",
+   "description": "Selector Actuator, 3 position MOMENTARY on left with ext. knob, Black (Plastic Series)",
+   "mrp": 234,
+   "family": "SELECTOR ACTUATORS",
+   "source_page": 25
+  },
+  {
+   "model": "P2AK2-2PB",
+   "description": "Key Selector Actuator, 2 POSITION Stayput, Black (Plastic Series)",
+   "mrp": 302,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 26
+  },
+  {
+   "model": "P2AK2-2PO",
+   "description": "Key Selector Actuator, 2 POSITION Stayput, Black (Plastic Series)",
+   "mrp": 302,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 26
+  },
+  {
+   "model": "P2AK2-2PI",
+   "description": "Key Selector Actuator, 2 POSITION Stayput, Black (Plastic Series)",
+   "mrp": 302,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 26
+  },
+  {
+   "model": "P2AK2-2POSR",
+   "description": "Key Selector Actuator, 2 POSITION Spring Return, Black (Plastic Series)",
+   "mrp": 302,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 26
+  },
+  {
+   "model": "P2AK2-3PA",
+   "description": "Key Selector Actuator, 3 POSITION Stayput, Black (Plastic Series)",
+   "mrp": 318,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 26
+  },
+  {
+   "model": "P2AK2-3PO",
+   "description": "Key Selector Actuator, 3 POSITION Stayput, Black (Plastic Series)",
+   "mrp": 318,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 26
+  },
+  {
+   "model": "P2AK2-3PB",
+   "description": "Key Selector Actuator, 3 POSITION Stayput, Black (Plastic Series)",
+   "mrp": 318,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 26
+  },
+  {
+   "model": "P2AK2-3PC",
+   "description": "Key Selector Actuator, 3 POSITION Stayput, Black (Plastic Series)",
+   "mrp": 318,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 26
+  },
+  {
+   "model": "P2AK2-3PSR",
+   "description": "Key Selector Actuator, 3 POSITION Spring Return, Black (Plastic Series)",
+   "mrp": 318,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 26
+  },
+  {
+   "model": "P2AK2-3PSRR",
+   "description": "Key Selector Actuator, 3 POSITION Right to Centre, Black (Plastic Series)",
+   "mrp": 318,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 26
+  },
+  {
+   "model": "P2AK2-3PSRL",
+   "description": "Key Selector Actuator, 3 POSITION Left to Centre, Black (Plastic Series)",
+   "mrp": 318,
+   "family": "KEY SELECTOR ACTUATORS",
+   "source_page": 26
+  },
+  {
+   "model": "P2ATF3F4",
+   "description": "Twin Actuator, Double Flush w/o IO Mark, Green/Red (Plastic Series)",
+   "mrp": 143,
+   "family": "TWIN ACTUATORS",
+   "source_page": 27
+  },
+  {
+   "model": "P2ATF8F2",
+   "description": "Twin Actuator, Double Flush w/o IO Mark, Yellow/Black (Plastic Series)",
+   "mrp": 143,
+   "family": "TWIN ACTUATORS",
+   "source_page": 27
+  },
+  {
+   "model": "P2ATF3F4(IO)",
+   "description": "Twin Actuator, Double Flush with IO Mark, Green/Red (Plastic Series)",
+   "mrp": 143,
+   "family": "TWIN ACTUATORS",
+   "source_page": 27
+  },
+  {
+   "model": "P2ATF8F2(IO)",
+   "description": "Twin Actuator, Double Flush with IO Mark, Yellow/Black (Plastic Series)",
+   "mrp": 143,
+   "family": "TWIN ACTUATORS",
+   "source_page": 27
+  },
+  {
+   "model": "P2ATF3P4",
+   "description": "Twin Actuator, 1 Flush 1 Projecting w/o IO Mark, Green/Red (Plastic Series)",
+   "mrp": 143,
+   "family": "TWIN ACTUATORS",
+   "source_page": 27
+  },
+  {
+   "model": "P2ATF8P2",
+   "description": "Twin Actuator, 1 Flush 1 Projecting w/o IO Mark, Yellow/Black (Plastic Series)",
+   "mrp": 143,
+   "family": "TWIN ACTUATORS",
+   "source_page": 27
+  },
+  {
+   "model": "P2ATF3P4(IO)",
+   "description": "Twin Actuator, 1 Flush 1 Projecting with IO Mark, Green/Red (Plastic Series)",
+   "mrp": 143,
+   "family": "TWIN ACTUATORS",
+   "source_page": 27
+  },
+  {
+   "model": "P2ATF8P2(IO)",
+   "description": "Twin Actuator, 1 Flush 1 Projecting with IO Mark, Yellow/Black (Plastic Series)",
+   "mrp": 143,
+   "family": "TWIN ACTUATORS",
+   "source_page": 27
+  },
+  {
+   "model": "P2ALRF1L(S)",
+   "description": "Illuminated Flush actuator, Momentary, Integral LED, White LED / White Lens",
+   "mrp": 408,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRF3L",
+   "description": "Illuminated Flush actuator, Momentary, Integral LED, Green LED / Green Lens",
+   "mrp": 260,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRF4L",
+   "description": "Illuminated Flush actuator, Momentary, Integral LED, Red LED / Red Lens",
+   "mrp": 260,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRF5L",
+   "description": "Illuminated Flush actuator, Momentary, Integral LED, Amber LED / Amber Lens",
+   "mrp": 260,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRF6L",
+   "description": "Illuminated Flush actuator, Momentary, Integral LED, Blue LED / Blue Lens",
+   "mrp": 530,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRF7L(S)",
+   "description": "Illuminated Flush actuator, Momentary, Integral LED, White LED / Clear Lens",
+   "mrp": 408,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRF8L",
+   "description": "Illuminated Flush actuator, Momentary, Integral LED, Yellow LED / Yellow Lens",
+   "mrp": 260,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALF1LB(S)",
+   "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, White LED Bulb / White Lens",
+   "mrp": 504,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALF3LB",
+   "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, Green LED Bulb / Green Lens",
+   "mrp": 270,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALF4LB",
+   "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, Red LED Bulb / Red Lens",
+   "mrp": 270,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALF5LB",
+   "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, Amber LED Bulb / Amber Lens",
+   "mrp": 270,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALF6LB",
+   "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, Blue LED Bulb / Blue Lens",
+   "mrp": 530,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALF7LB(S)",
+   "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, White LED Bulb / Clear Lens",
+   "mrp": 504,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALF8LB",
+   "description": "Illuminated Flush actuator, Momentary, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens",
+   "mrp": 270,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRP1L(S)",
+   "description": "Illuminated Projecting Actuator, Momentary, Integral LED, White LED / White Lens",
+   "mrp": 408,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRP3L",
+   "description": "Illuminated Projecting Actuator, Momentary, Integral LED, Green LED / Green Lens",
+   "mrp": 260,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRP4L",
+   "description": "Illuminated Projecting Actuator, Momentary, Integral LED, Red LED / Red Lens",
+   "mrp": 260,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRP5L",
+   "description": "Illuminated Projecting Actuator, Momentary, Integral LED, Amber LED / Amber Lens",
+   "mrp": 260,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRP6L",
+   "description": "Illuminated Projecting Actuator, Momentary, Integral LED, Blue LED / Blue Lens",
+   "mrp": 530,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRP7L(S)",
+   "description": "Illuminated Projecting Actuator, Momentary, Integral LED, White LED / Clear Lens",
+   "mrp": 408,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALRP8L",
+   "description": "Illuminated Projecting Actuator, Momentary, Integral LED, Yellow LED / Yellow Lens",
+   "mrp": 260,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALP1LB(S)",
+   "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, White LED Bulb / White Lens",
+   "mrp": 504,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALP3LB",
+   "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, Green LED Bulb / Green Lens",
+   "mrp": 270,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALP4LB",
+   "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, Red LED Bulb / Red Lens",
+   "mrp": 270,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALP5LB",
+   "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, Amber LED Bulb / Amber Lens",
+   "mrp": 270,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALP6LB",
+   "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, Blue LED Bulb / Blue Lens",
+   "mrp": 530,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALP7LB(S)",
+   "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, White LED Bulb / Clear Lens",
+   "mrp": 504,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ALP8LB",
+   "description": "Illuminated Projecting Actuator, Momentary, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens",
+   "mrp": 270,
+   "family": "ILLUMINATED ACTUATORS WITH INTEGRAL LED / LED BULB",
+   "source_page": 28
+  },
+  {
+   "model": "P2ASLR1L(S)-2P",
+   "description": "2 Position Stayput selector, Integral LED, White LED / White Lens",
+   "mrp": 573,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR3L-2P",
+   "description": "2 Position Stayput selector, Integral LED, Green LED / Green Lens",
+   "mrp": 424,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR4L-2P",
+   "description": "2 Position Stayput selector, Integral LED, Red LED / Red Lens",
+   "mrp": 424,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR5L-2P",
+   "description": "2 Position Stayput selector, Integral LED, Amber LED / Amber Lens",
+   "mrp": 424,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR6L-2P",
+   "description": "2 Position Stayput selector, Integral LED, Blue LED / Blue Lens",
+   "mrp": 684,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR7L(S)-2P",
+   "description": "2 Position Stayput selector, Integral LED, White LED / Clear Lens",
+   "mrp": 573,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR8L-2P",
+   "description": "2 Position Stayput selector, Integral LED, Yellow LED / Yellow Lens",
+   "mrp": 424,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL1LB(S)-2P",
+   "description": "2 Position Stayput selector, LED Bulb BA9S, White LED Bulb / White Lens",
+   "mrp": 684,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL3LB-2P",
+   "description": "2 Position Stayput selector, LED Bulb BA9S, Green LED Bulb / Green Lens",
+   "mrp": 435,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL4LB-2P",
+   "description": "2 Position Stayput selector, LED Bulb BA9S, Red LED Bulb / Red Lens",
+   "mrp": 435,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL5LB-2P",
+   "description": "2 Position Stayput selector, LED Bulb BA9S, Amber LED Bulb / Amber Lens",
+   "mrp": 435,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL6LB-2P",
+   "description": "2 Position Stayput selector, LED Bulb BA9S, Blue LED Bulb / Blue Lens",
+   "mrp": 716,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL7LB(S)-2P",
+   "description": "2 Position Stayput selector, LED Bulb BA9S, White LED Bulb / Clear Lens",
+   "mrp": 684,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL8LB-2P",
+   "description": "2 Position Stayput selector, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens",
+   "mrp": 435,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR1L(S)-2PSR",
+   "description": "2 Position Momentary selector, Integral LED, White LED / White Lens",
+   "mrp": 573,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR3L-2PSR",
+   "description": "2 Position Momentary selector, Integral LED, Green LED / Green Lens",
+   "mrp": 424,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR4L-2PSR",
+   "description": "2 Position Momentary selector, Integral LED, Red LED / Red Lens",
+   "mrp": 424,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR5L-2PSR",
+   "description": "2 Position Momentary selector, Integral LED, Amber LED / Amber Lens",
+   "mrp": 424,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR6L-2PSR",
+   "description": "2 Position Momentary selector, Integral LED, Blue LED / Blue Lens",
+   "mrp": 684,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR7L(S)-2PSR",
+   "description": "2 Position Momentary selector, Integral LED, White LED / Clear Lens",
+   "mrp": 573,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR8L-2PSR",
+   "description": "2 Position Momentary selector, Integral LED, Yellow LED / Yellow Lens",
+   "mrp": 424,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL1LB(S)-2PSR",
+   "description": "2 Position Momentary selector, LED Bulb BA9S, White LED Bulb / White Lens",
+   "mrp": 684,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL3LB-2PSR",
+   "description": "2 Position Momentary selector, LED Bulb BA9S, Green LED Bulb / Green Lens",
+   "mrp": 435,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL4LB-2PSR",
+   "description": "2 Position Momentary selector, LED Bulb BA9S, Red LED Bulb / Red Lens",
+   "mrp": 435,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL5LB-2PSR",
+   "description": "2 Position Momentary selector, LED Bulb BA9S, Amber LED Bulb / Amber Lens",
+   "mrp": 435,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL6LB-2PSR",
+   "description": "2 Position Momentary selector, LED Bulb BA9S, Blue LED Bulb / Blue Lens",
+   "mrp": 716,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL7LB(S)-2PSR",
+   "description": "2 Position Momentary selector, LED Bulb BA9S, White LED Bulb / Clear Lens",
+   "mrp": 684,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASL8LB-2PSR",
+   "description": "2 Position Momentary selector, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens",
+   "mrp": 435,
+   "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED",
+   "source_page": 29
+  },
+  {
+   "model": "P2ASLR1L(S)-3P",
+   "description": "3 Position Illuminated Selector, Stayput, Integral LED, White LED / White Lens",
+   "mrp": 594,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR3L-3P",
+   "description": "3 Position Illuminated Selector, Stayput, Integral LED, Green LED / Green Lens",
+   "mrp": 446,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR4L-3P",
+   "description": "3 Position Illuminated Selector, Stayput, Integral LED, Red LED / Red Lens",
+   "mrp": 446,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR5L-3P",
+   "description": "3 Position Illuminated Selector, Stayput, Integral LED, Amber LED / Amber Lens",
+   "mrp": 446,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR6L-3P",
+   "description": "3 Position Illuminated Selector, Stayput, Integral LED, Blue LED / Blue Lens",
+   "mrp": 705,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR7L(S)-3P",
+   "description": "3 Position Illuminated Selector, Stayput, Integral LED, White LED / Clear Lens",
+   "mrp": 594,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR8L-3P",
+   "description": "3 Position Illuminated Selector, Stayput, Integral LED, Yellow LED / Yellow Lens",
+   "mrp": 446,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR1L(S)-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, Integral LED, White LED / White Lens",
+   "mrp": 599,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR3L-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, Integral LED, Green LED / Green Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR4L-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, Integral LED, Red LED / Red Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR5L-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, Integral LED, Amber LED / Amber Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR6L-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, Integral LED, Blue LED / Blue Lens",
+   "mrp": 710,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR7L(S)-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, Integral LED, White LED / Clear Lens",
+   "mrp": 599,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR8L-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, Integral LED, Yellow LED / Yellow Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR1L(S)-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, White LED / White Lens",
+   "mrp": 599,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR3L-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, Green LED / Green Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR4L-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, Red LED / Red Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR5L-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, Amber LED / Amber Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR6L-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, Blue LED / Blue Lens",
+   "mrp": 710,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR7L(S)-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, White LED / Clear Lens",
+   "mrp": 599,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR8L-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, Yellow LED / Yellow Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR1L(S)-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, White LED / White Lens",
+   "mrp": 599,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR3L-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, Green LED / Green Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR4L-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, Red LED / Red Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR5L-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, Amber LED / Amber Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR6L-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, Blue LED / Blue Lens",
+   "mrp": 710,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR7L(S)-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, White LED / Clear Lens",
+   "mrp": 599,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASLR8L-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, Integral LED, Yellow LED / Yellow Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL1LB(S)-3P",
+   "description": "3 Position Illuminated Selector, Stayput, LED Bulb BA9S, White LED Bulb / White Lens",
+   "mrp": 705,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL3LB-3P",
+   "description": "3 Position Illuminated Selector, Stayput, LED Bulb BA9S, Green LED Bulb / Green Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL4LB-3P",
+   "description": "3 Position Illuminated Selector, Stayput, LED Bulb BA9S, Red LED Bulb / Red Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL5LB-3P",
+   "description": "3 Position Illuminated Selector, Stayput, LED Bulb BA9S, Amber LED Bulb / Amber Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL6LB-3P",
+   "description": "3 Position Illuminated Selector, Stayput, LED Bulb BA9S, Blue LED Bulb / Blue Lens",
+   "mrp": 731,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL7LB(S)-3P",
+   "description": "3 Position Illuminated Selector, Stayput, LED Bulb BA9S, White LED Bulb / Clear Lens",
+   "mrp": 705,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL8LB-3P",
+   "description": "3 Position Illuminated Selector, Stayput, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens",
+   "mrp": 461,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL1LB(S)-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, LED Bulb BA9S, White LED Bulb / White Lens",
+   "mrp": 716,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL3LB-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, LED Bulb BA9S, Green LED Bulb / Green Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL4LB-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, LED Bulb BA9S, Red LED Bulb / Red Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL5LB-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, LED Bulb BA9S, Amber LED Bulb / Amber Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL6LB-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, LED Bulb BA9S, Blue LED Bulb / Blue Lens",
+   "mrp": 742,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL7LB(S)-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, LED Bulb BA9S, White LED Bulb / Clear Lens",
+   "mrp": 716,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL8LB-3PSR",
+   "description": "3 Position Illuminated Selector, Momentary, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL1LB(S)-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, White LED Bulb / White Lens",
+   "mrp": 716,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL3LB-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, Green LED Bulb / Green Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL4LB-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, Red LED Bulb / Red Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL5LB-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, Amber LED Bulb / Amber Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL6LB-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, Blue LED Bulb / Blue Lens",
+   "mrp": 742,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL7LB(S)-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, White LED Bulb / Clear Lens",
+   "mrp": 716,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL8LB-3PSRL",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL1LB(S)-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, White LED Bulb / White Lens",
+   "mrp": 716,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL3LB-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, Green LED Bulb / Green Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL4LB-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, Red LED Bulb / Red Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL5LB-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, Amber LED Bulb / Amber Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL6LB-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, Blue LED Bulb / Blue Lens",
+   "mrp": 742,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL7LB(S)-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, White LED Bulb / Clear Lens",
+   "mrp": 716,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ASL8LB-3PSRR",
+   "description": "3 Position Illuminated Selector, Stayput / Momentary, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens",
+   "mrp": 466,
+   "family": "ILLUMINATED SELECTOR WITH LED/LED BULB",
+   "source_page": 30
+  },
+  {
+   "model": "P2ATLR5LF3P4 (IO)",
+   "description": "Twin Illuminated 1 Flush 1 Projecting (IO) Mark, Integral LED, Green/Red/Amber lens",
+   "mrp": 340,
+   "family": "TWIN ILLUMINATED ACTUATORS WITH LED",
+   "source_page": 31
+  },
+  {
+   "model": "P2ATL5LBF3P4 (IO)",
+   "description": "Twin Illuminated 1 Flush 1 Projecting (IO) Mark, LED Bulb BA9S, Green/Red/Amber lens",
+   "mrp": 361,
+   "family": "TWIN ILLUMINATED ACTUATORS WITH LED",
+   "source_page": 31
+  },
+  {
+   "model": "P2ATLR5LF3F4 (IO)",
+   "description": "Twin Illuminated Double Flush (IO) Mark, Integral LED, Green/Red/Amber lens",
+   "mrp": 340,
+   "family": "TWIN ILLUMINATED ACTUATORS WITH LED",
+   "source_page": 31
+  },
+  {
+   "model": "P2ATL5LBF3F4 (IO)",
+   "description": "Twin Illuminated Double Flush (IO) Mark, LED Bulb BA9S, Green/Red/Amber lens",
+   "mrp": 361,
+   "family": "TWIN ILLUMINATED ACTUATORS WITH LED",
+   "source_page": 31
+  },
+  {
+   "model": "P2PLBR1L(S)",
+   "description": "Pilot Light with Integral LED, White LED / White Lens",
+   "mrp": 398,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR3L",
+   "description": "Pilot Light with Integral LED, Green LED / Green Lens",
+   "mrp": 223,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR4L",
+   "description": "Pilot Light with Integral LED, Red LED / Red Lens",
+   "mrp": 223,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR5L",
+   "description": "Pilot Light with Integral LED, Amber LED / Amber Lens",
+   "mrp": 223,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR6L",
+   "description": "Pilot Light with Integral LED, Blue LED / Blue Lens",
+   "mrp": 546,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR7L(S)",
+   "description": "Pilot Light with Integral LED, White LED / Clear Lens",
+   "mrp": 398,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR8L",
+   "description": "Pilot Light with Integral LED, Yellow LED / Yellow Lens",
+   "mrp": 223,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR1LF(S)",
+   "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, White LED Bulb / White Lens",
+   "mrp": 398,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR3LF",
+   "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, Green LED Bulb / Green Lens",
+   "mrp": 223,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR4LF",
+   "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, Red LED Bulb / Red Lens",
+   "mrp": 223,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR5LF",
+   "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, Amber LED Bulb / Amber Lens",
+   "mrp": 223,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR6LF",
+   "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, Blue LED Bulb / Blue Lens",
+   "mrp": 546,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR7LF(S)",
+   "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, White LED Bulb / Clear Lens",
+   "mrp": 398,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR8LF",
+   "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, Yellow LED Bulb / Yellow Lens",
+   "mrp": 223,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR1L(S)",
+   "description": "Pilot Light with Integral LED 415VAC, White LED / White Lens",
+   "mrp": 467,
+   "family": "PILOT LIGHTS",
+   "source_page": 32,
+   "notes": "415VAC variant; same ordering code as 6-220V block but priced separately (voltage to be mentioned after code)"
+  },
+  {
+   "model": "P2PLBR3L",
+   "description": "Pilot Light with Integral LED 415VAC, Green LED / Green Lens",
+   "mrp": 276,
+   "family": "PILOT LIGHTS",
+   "source_page": 32,
+   "notes": "415VAC variant; same ordering code as 6-220V block"
+  },
+  {
+   "model": "P2PLBR4L",
+   "description": "Pilot Light with Integral LED 415VAC, Red LED / Red Lens",
+   "mrp": 276,
+   "family": "PILOT LIGHTS",
+   "source_page": 32,
+   "notes": "415VAC variant; same ordering code as 6-220V block"
+  },
+  {
+   "model": "P2PLBR5L",
+   "description": "Pilot Light with Integral LED 415VAC, Amber LED / Amber Lens",
+   "mrp": 276,
+   "family": "PILOT LIGHTS",
+   "source_page": 32,
+   "notes": "415VAC variant; same ordering code as 6-220V block"
+  },
+  {
+   "model": "P2PLBR6L",
+   "description": "Pilot Light with Integral LED 415VAC, Blue LED / Blue Lens",
+   "mrp": 599,
+   "family": "PILOT LIGHTS",
+   "source_page": 32,
+   "notes": "415VAC variant; same ordering code as 6-220V block"
+  },
+  {
+   "model": "P2PLBR7L(S)",
+   "description": "Pilot Light with Integral LED 415VAC, White LED / Clear Lens",
+   "mrp": 467,
+   "family": "PILOT LIGHTS",
+   "source_page": 32,
+   "notes": "415VAC variant; same ordering code as 6-220V block"
+  },
+  {
+   "model": "P2PLBR8L",
+   "description": "Pilot Light with Integral LED 415VAC, Yellow LED / Yellow Lens",
+   "mrp": 276,
+   "family": "PILOT LIGHTS",
+   "source_page": 32,
+   "notes": "415VAC variant; same ordering code as 6-220V block"
+  },
+  {
+   "model": "P2PLBR1L(S)**TL",
+   "description": "Pilot Light Integral LED with Test Lamp, White LED / White Lens",
+   "mrp": 557,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR3L**TL",
+   "description": "Pilot Light Integral LED with Test Lamp, Green LED / Green Lens",
+   "mrp": 334,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR4L**TL",
+   "description": "Pilot Light Integral LED with Test Lamp, Red LED / Red Lens",
+   "mrp": 334,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR5L**TL",
+   "description": "Pilot Light Integral LED with Test Lamp, Amber LED / Amber Lens",
+   "mrp": 334,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR6L**TL",
+   "description": "Pilot Light Integral LED with Test Lamp, Blue LED / Blue Lens",
+   "mrp": 705,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR7L(S)**TL",
+   "description": "Pilot Light Integral LED with Test Lamp, White LED / Clear Lens",
+   "mrp": 557,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLBR8L**TL",
+   "description": "Pilot Light Integral LED with Test Lamp, Yellow LED / Yellow Lens",
+   "mrp": 334,
+   "family": "PILOT LIGHTS",
+   "source_page": 32
+  },
+  {
+   "model": "P2PLB1LB(S)",
+   "description": "Pilot Light with LED Bulb BA9S, White LED Bulb / White Lens",
+   "mrp": 461,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLB3LB",
+   "description": "Pilot Light with LED Bulb BA9S, Green LED Bulb / Green Lens",
+   "mrp": 233,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLB4LB",
+   "description": "Pilot Light with LED Bulb BA9S, Red LED Bulb / Red Lens",
+   "mrp": 233,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLB5LB",
+   "description": "Pilot Light with LED Bulb BA9S, Amber LED Bulb / Amber Lens",
+   "mrp": 233,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLB6LB",
+   "description": "Pilot Light with LED Bulb BA9S, Blue LED Bulb / Blue Lens",
+   "mrp": 493,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLB7LB(S)",
+   "description": "Pilot Light with LED Bulb BA9S, White LED Bulb / Clear Lens",
+   "mrp": 461,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLB8LB",
+   "description": "Pilot Light with LED Bulb BA9S, Yellow LED Bulb / Yellow Lens",
+   "mrp": 233,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLBT1LB(S) XXX / YY",
+   "description": "Pilot Light LED Bulb, Connection with Transformer, White LED Bulb / White Lens (XXX=Primary Voltage, YY=Secondary Voltage)",
+   "mrp": 774,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLBT3LB XXX / YY",
+   "description": "Pilot Light LED Bulb, Connection with Transformer, Green LED Bulb / Green Lens (XXX=Primary Voltage, YY=Secondary Voltage)",
+   "mrp": 551,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLBT4LB XXX / YY",
+   "description": "Pilot Light LED Bulb, Connection with Transformer, Red LED Bulb / Red Lens (XXX=Primary Voltage, YY=Secondary Voltage)",
+   "mrp": 551,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLBT5LB XXX / YY",
+   "description": "Pilot Light LED Bulb, Connection with Transformer, Amber LED Bulb / Amber Lens (XXX=Primary Voltage, YY=Secondary Voltage)",
+   "mrp": 551,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLBT6LB XXX / YY",
+   "description": "Pilot Light LED Bulb, Connection with Transformer, Blue LED Bulb / Blue Lens (XXX=Primary Voltage, YY=Secondary Voltage)",
+   "mrp": 806,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLBT7LB(S) XXX / YY",
+   "description": "Pilot Light LED Bulb, Connection with Transformer, White LED Bulb / Clear Lens (XXX=Primary Voltage, YY=Secondary Voltage)",
+   "mrp": 774,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "P2PLBT8LB XXX / YY",
+   "description": "Pilot Light LED Bulb, Connection with Transformer, Yellow LED Bulb / Yellow Lens (XXX=Primary Voltage, YY=Secondary Voltage)",
+   "mrp": 551,
+   "family": "PILOT LIGHTS",
+   "source_page": 33
+  },
+  {
+   "model": "3PLBR1L(S)",
+   "description": "White LED / White Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series",
+   "mrp": 355,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR3L",
+   "description": "Green LED / Green Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series",
+   "mrp": 175,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR4L",
+   "description": "Red LED / Red Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series",
+   "mrp": 175,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR5L",
+   "description": "Amber LED / Amber Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series",
+   "mrp": 175,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR6L",
+   "description": "Blue LED / Blue Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series",
+   "mrp": 488,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR7L(S)",
+   "description": "White LED / Clear Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series",
+   "mrp": 355,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR8L",
+   "description": "Yellow LED / Yellow Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — LED Pilot Lights Economy Series",
+   "mrp": 175,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR1L(S)",
+   "description": "White LED / White Lens, Integral LED 277VAC — LED Pilot Lights Economy Series",
+   "mrp": 400,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34,
+   "notes": "277VAC variant; same ordering code as base 3PLBR1L(S), different voltage/price"
+  },
+  {
+   "model": "3PLBR3L",
+   "description": "Green LED / Green Lens, Integral LED 277VAC — LED Pilot Lights Economy Series",
+   "mrp": 207,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34,
+   "notes": "277VAC variant"
+  },
+  {
+   "model": "3PLBR4L",
+   "description": "Red LED / Red Lens, Integral LED 277VAC — LED Pilot Lights Economy Series",
+   "mrp": 207,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34,
+   "notes": "277VAC variant"
+  },
+  {
+   "model": "3PLBR5L",
+   "description": "Amber LED / Amber Lens, Integral LED 277VAC — LED Pilot Lights Economy Series",
+   "mrp": 207,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34,
+   "notes": "277VAC variant"
+  },
+  {
+   "model": "3PLBR6L",
+   "description": "Blue LED / Blue Lens, Integral LED 277VAC — LED Pilot Lights Economy Series",
+   "mrp": 530,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34,
+   "notes": "277VAC variant"
+  },
+  {
+   "model": "3PLBR7L(S)",
+   "description": "White LED / Clear Lens, Integral LED 277VAC — LED Pilot Lights Economy Series",
+   "mrp": 400,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34,
+   "notes": "277VAC variant"
+  },
+  {
+   "model": "3PLBR8L",
+   "description": "Yellow LED / Yellow Lens, Integral LED 277VAC — LED Pilot Lights Economy Series",
+   "mrp": 207,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34,
+   "notes": "277VAC variant"
+  },
+  {
+   "model": "3PLBR1LU(S)",
+   "description": "White LED / White Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series",
+   "mrp": 456,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR3LU",
+   "description": "Green LED / Green Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series",
+   "mrp": 292,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR4LU",
+   "description": "Red LED / Red Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series",
+   "mrp": 292,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR5LU",
+   "description": "Amber LED / Amber Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series",
+   "mrp": 292,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR6LU",
+   "description": "Blue LED / Blue Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series",
+   "mrp": 605,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR7LU(S)",
+   "description": "White LED / Clear Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series",
+   "mrp": 456,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR8LU",
+   "description": "Yellow LED / Yellow Lens, Integral LED UNIVERSAL 24V upto 240V AC/DC — LED Pilot Lights Economy Series",
+   "mrp": 292,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR34L",
+   "description": "Integral LED Dual colour: 24VAC Green / 110VAC Red / 230VAC White Lens — LED Pilot Lights Economy Series",
+   "mrp": 297,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR4LBZ",
+   "description": "Red LED, Integral LED with Buzzer, 12VAC/DC 24VAC/DC 110VAC 230VAC — LED Pilot Lights Economy Series",
+   "mrp": 313,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR4LTL",
+   "description": "Red LED, Integral LED with Test Lamp, 12VAC/DC 24VAC/DC 110VAC 230VAC — LED Pilot Lights Economy Series",
+   "mrp": 276,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR1L(S)BF",
+   "description": "White LED / White Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series",
+   "mrp": 366,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR3LBF",
+   "description": "Green LED / Green Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series",
+   "mrp": 230,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR4LBF",
+   "description": "Red LED / Red Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series",
+   "mrp": 230,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR5LBF",
+   "description": "Amber LED / Amber Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series",
+   "mrp": 230,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR6LBF",
+   "description": "Blue LED / Blue Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series",
+   "mrp": 475,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR7L(S)BF",
+   "description": "White LED / Clear Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series",
+   "mrp": 366,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBR8LBF",
+   "description": "Yellow LED / Yellow Lens, Integral LED with Built in Fuse 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC/250VDC — LED Pilot Lights Economy Series",
+   "mrp": 230,
+   "family": "LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 34
+  },
+  {
+   "model": "3PLBREN1L(S)",
+   "description": "White LED / White Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — Encapsulated LED Pilot Lights Economy Series",
+   "mrp": 573,
+   "family": "ENCAPSULATED LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 35
+  },
+  {
+   "model": "3PLBREN3L",
+   "description": "Green LED / Green Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — Encapsulated LED Pilot Lights Economy Series",
+   "mrp": 435,
+   "family": "ENCAPSULATED LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 35
+  },
+  {
+   "model": "3PLBREN4L",
+   "description": "Red LED / Red Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — Encapsulated LED Pilot Lights Economy Series",
+   "mrp": 435,
+   "family": "ENCAPSULATED LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 35
+  },
+  {
+   "model": "3PLBREN5L",
+   "description": "Amber LED / Amber Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — Encapsulated LED Pilot Lights Economy Series",
+   "mrp": 435,
+   "family": "ENCAPSULATED LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 35
+  },
+  {
+   "model": "3PLBREN6L",
+   "description": "Blue LED / Blue Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — Encapsulated LED Pilot Lights Economy Series",
+   "mrp": 700,
+   "family": "ENCAPSULATED LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 35
+  },
+  {
+   "model": "3PLBREN7L(S)",
+   "description": "White LED / Clear Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — Encapsulated LED Pilot Lights Economy Series",
+   "mrp": 573,
+   "family": "ENCAPSULATED LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 35
+  },
+  {
+   "model": "3PLBREN8L",
+   "description": "Yellow LED / Yellow Lens, Integral LED 6V/12V/24V/48V AC/DC 110VAC 110VDC 230VAC 220VDC — Encapsulated LED Pilot Lights Economy Series",
+   "mrp": 435,
+   "family": "ENCAPSULATED LED PILOT LIGHTS ECONOMY SERIES",
+   "source_page": 35
+  },
+  {
+   "model": "3PLBR348LH1C1-5VDC",
+   "description": "Integral LED 5VDC, 3-Green 4-Red 8-Yellow LH1 C1 (AMP type connector), 2.5mtr cable + 2 pin AMP connector — Monoblock Series Battery Indicator",
+   "mrp": 585,
+   "family": "MONOBLOCK SERIES BATTERY INDICATOR",
+   "source_page": 35,
+   "notes": "C1 = AMP type connector"
+  },
+  {
+   "model": "3PLBR348LH2C1-5VDC",
+   "description": "Integral LED 5VDC, 3-Green 4-Red 8-Yellow LH2 C1 (AMP type connector), 2.5mtr cable + 2 pin AMP connector — Monoblock Series Battery Indicator",
+   "mrp": 585,
+   "family": "MONOBLOCK SERIES BATTERY INDICATOR",
+   "source_page": 35,
+   "notes": "C1 = AMP type connector"
+  },
+  {
+   "model": "3PLBR348LH1C2-5VDC",
+   "description": "Integral LED 5VDC, 3-Green 4-Red 8-Yellow LH1 C2 (DIN type connector), 2.5mtr cable — Monoblock Series Battery Indicator",
+   "mrp": 585,
+   "family": "MONOBLOCK SERIES BATTERY INDICATOR",
+   "source_page": 35,
+   "notes": "C2 = DIN type connector"
+  },
+  {
+   "model": "S1",
+   "description": "Panel Mounting, Normally Open (NO) Silver Contact — Contact Elements",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 36
+  },
+  {
+   "model": "S1S",
+   "description": "Panel Mounting, Normally Open (NO) Silver Contact (Break Before Make) — Contact Elements",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 36
+  },
+  {
+   "model": "S1E",
+   "description": "Panel Mounting, Normally Open (NO) Silver Contact (Make Before Break) — Contact Elements",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 36
+  },
+  {
+   "model": "S2",
+   "description": "Panel Mounting, Normally Closed (NC) Silver Contact — Contact Elements",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 36
+  },
+  {
+   "model": "S3",
+   "description": "Panel Mounting, Normally Open (NO) Gold Contact — Contact Elements",
+   "mrp": 300,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 36
+  },
+  {
+   "model": "S4",
+   "description": "Panel Mounting, Normally Closed (NC) Gold Contact — Contact Elements",
+   "mrp": 300,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 36
+  },
+  {
+   "model": "S5",
+   "description": "Base Mounting, Normally Open (NO) Silver Contact — Contact Elements",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 36
+  },
+  {
+   "model": "S6",
+   "description": "Base Mounting, Normally Closed (NC) Silver Contact — Contact Elements",
+   "mrp": 110,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 36
+  },
+  {
+   "model": "S7",
+   "description": "Base Mounting, Normally Open (NO) Gold Contact — Contact Elements",
+   "mrp": 300,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 36
+  },
+  {
+   "model": "S8",
+   "description": "Base Mounting, Normally Closed (NC) Gold Contact — Contact Elements",
+   "mrp": 300,
+   "family": "CONTACT ELEMENTS",
+   "source_page": 36
+  },
+  {
+   "model": "2BRK1OSS-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S1 (NO), 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRKO1SS-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S2 (NC), 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRK2OSS-EN-A-OO2",
+   "description": "Encapsulated Bracket with two S1 (NO), 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRKO2SS-EN-A-OO2",
+   "description": "Encapsulated Bracket with two S2 (NC), 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRK11SS-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S1 (NO) one S2 (NC), 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRK1OGG-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S3 (NO) gold, 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRKO1SG-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S4 (NC) gold, 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRK2OGS-EN-A-OO2",
+   "description": "Encapsulated Bracket with two S3 (NO) gold, 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRKO2SG-EN-A-OO4",
+   "description": "Encapsulated Bracket with two S4 (NC) gold, 0.5mm2 wire, 400mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRK11GG-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S3 (NO) one S4 (NC) gold, 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRK11GS-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S3 (NO) one S2 (NC), 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRK11SG-EN-A-OO2",
+   "description": "Encapsulated Bracket with one S1 (NO) one S4 (NC), 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2BRKO2SG-EN-A-OO2",
+   "description": "Encapsulated Bracket with two S4 (NC) gold, 0.5mm2 wire, 200mm — Encapsulated Contact Elements",
+   "mrp": null,
+   "family": "ENCAPSULATED CONTACT ELEMENTS",
+   "source_page": 36,
+   "notes": "prices on quote basis"
+  },
+  {
+   "model": "2005A13",
+   "description": "1 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 90 x 52 mm",
+   "mrp": 710,
+   "family": "1 WAY CONTROL STATION",
+   "source_page": 41,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "2005A10",
+   "description": "1 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 90 x 52 mm",
+   "mrp": 710,
+   "family": "1 WAY CONTROL STATION",
+   "source_page": 41,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "2006C13",
+   "description": "2 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 135 x 52 mm",
+   "mrp": 830,
+   "family": "2 WAY CONTROL STATION",
+   "source_page": 41,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "2017C10",
+   "description": "2 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 135 x 52 mm",
+   "mrp": 830,
+   "family": "2 WAY CONTROL STATION",
+   "source_page": 41,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "2007E13",
+   "description": "3 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 180 x 52 mm",
+   "mrp": 945,
+   "family": "3 WAY CONTROL STATION",
+   "source_page": 41,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "2014E10",
+   "description": "3 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 180 x 52 mm",
+   "mrp": 945,
+   "family": "3 WAY CONTROL STATION",
+   "source_page": 41,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "2010G13",
+   "description": "4 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 225 x 52 mm",
+   "mrp": 1070,
+   "family": "4 WAY CONTROL STATION",
+   "source_page": 41,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "2011G10",
+   "description": "4 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 225 x 52 mm",
+   "mrp": 1070,
+   "family": "4 WAY CONTROL STATION",
+   "source_page": 41,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "7001A13",
+   "description": "1 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 90 x 70 mm",
+   "mrp": 885,
+   "family": "1 WAY CONTROL STATION",
+   "source_page": 42,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "7002A10",
+   "description": "1 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 90 x 70 mm",
+   "mrp": 885,
+   "family": "1 WAY CONTROL STATION",
+   "source_page": 42,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "7001C13",
+   "description": "2 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 135 x 70 mm",
+   "mrp": 965,
+   "family": "2 WAY CONTROL STATION",
+   "source_page": 42,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "7002C10",
+   "description": "2 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 135 x 70 mm",
+   "mrp": 965,
+   "family": "2 WAY CONTROL STATION",
+   "source_page": 42,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "7001E13",
+   "description": "3 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 180 x 70 mm",
+   "mrp": 1325,
+   "family": "3 WAY CONTROL STATION",
+   "source_page": 42,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "7002E10",
+   "description": "3 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 180 x 70 mm",
+   "mrp": 1325,
+   "family": "3 WAY CONTROL STATION",
+   "source_page": 42,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "7001G13",
+   "description": "4 Way Control Station, Aluminium Housing, Grey Cover / Black Housing, 80 x 225 x 70 mm",
+   "mrp": 1440,
+   "family": "4 WAY CONTROL STATION",
+   "source_page": 42,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "7002G10",
+   "description": "4 Way Control Station, Aluminium Housing, Yellow Cover / Black Housing, 80 x 225 x 70 mm",
+   "mrp": 1440,
+   "family": "4 WAY CONTROL STATION",
+   "source_page": 42,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "2010J14",
+   "description": "6 Way Control Station, Aluminium Housing, Grey Cover / Grey Housing, 180 x 180 x 101 mm",
+   "mrp": 3785,
+   "family": "6 WAY CONTROL STATION",
+   "source_page": 43,
+   "notes": "MOQ 10 nos."
+  },
+  {
+   "model": "2059J14",
+   "description": "9 Way Control Station, Aluminium Housing, Grey Cover / Grey Housing, 180 x 180 x 101 mm",
+   "mrp": 3785,
+   "family": "9 WAY CONTROL STATION",
+   "source_page": 43,
+   "notes": "MOQ 10 nos."
+  },
+  {
+   "model": "4005A11",
+   "description": "1 Way Control Station, Plastic Housing (ABS), White Cover / Black Housing, 73 x 73 x 51 mm",
+   "mrp": 325,
+   "family": "1 WAY CONTROL STATION",
+   "source_page": 44,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "4006A10",
+   "description": "1 Way Control Station, Plastic Housing (ABS), Yellow Cover / Black Housing, 73 x 73 x 51 mm",
+   "mrp": 325,
+   "family": "1 WAY CONTROL STATION",
+   "source_page": 44,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "4005C11",
+   "description": "2 Way Control Station, Plastic Housing (ABS), White Cover / Black Housing, 73 x 113 x 51 mm",
+   "mrp": 480,
+   "family": "2 WAY CONTROL STATION",
+   "source_page": 44,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "4006C10",
+   "description": "2 Way Control Station, Plastic Housing (ABS), Yellow Cover / Black Housing, 73 x 113 x 51 mm",
+   "mrp": 480,
+   "family": "2 WAY CONTROL STATION",
+   "source_page": 44,
+   "notes": "MOQ 50 nos."
+  },
+  {
+   "model": "4005E11",
+   "description": "3 Way Control Station, Plastic Housing (ABS), White Cover / Black Housing, 73 x 153 x 51 mm",
+   "mrp": 755,
+   "family": "3 WAY CONTROL STATION",
+   "source_page": 44,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "4006E10",
+   "description": "3 Way Control Station, Plastic Housing (ABS), Yellow Cover / Black Housing, 73 x 153 x 51 mm",
+   "mrp": 755,
+   "family": "3 WAY CONTROL STATION",
+   "source_page": 44,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "4005G11",
+   "description": "4 Way Control Station, Plastic Housing (ABS), White Cover / Black Housing, 73 x 193 x 51 mm",
+   "mrp": 820,
+   "family": "4 WAY CONTROL STATION",
+   "source_page": 45,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "4006G10",
+   "description": "4 Way Control Station, Plastic Housing (ABS), Yellow Cover / Black Housing, 73 x 193 x 51 mm",
+   "mrp": 820,
+   "family": "4 WAY CONTROL STATION",
+   "source_page": 45,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "4005S11",
+   "description": "5 Way Control Station, Plastic Housing (ABS), White Cover / Black Housing, 73 x 233 x 51 mm",
+   "mrp": 925,
+   "family": "5 WAY CONTROL STATION",
+   "source_page": 45,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "4006S10",
+   "description": "5 Way Control Station, Plastic Housing (ABS), Yellow Cover / Black Housing, 73 x 233 x 51 mm",
+   "mrp": 925,
+   "family": "5 WAY CONTROL STATION",
+   "source_page": 45,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "4005I11",
+   "description": "6 Way Control Station, Plastic Housing (ABS), White Cover / Black Housing, 73 x 273 x 51 mm",
+   "mrp": 1001,
+   "family": "6 WAY CONTROL STATION",
+   "source_page": 45,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "4006I10",
+   "description": "6 Way Control Station, Plastic Housing (ABS), Yellow Cover / Black Housing, 73 x 273 x 51 mm",
+   "mrp": 1001,
+   "family": "6 WAY CONTROL STATION",
+   "source_page": 45,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "6018A10",
+   "description": "1 Way Plastic Control Station with Integral Canopy, Yellow Cover / Black Housing, 75 x 75 x 85 mm",
+   "mrp": 480,
+   "family": "1 WAY PLASTIC CONTROL STATIONS WITH YELLOW COVER / BLACK HOUSING WITH INTEGRAL CANOPY",
+   "source_page": 45,
+   "notes": "MOQ 25 nos."
+  },
+  {
+   "model": "2PAM7",
+   "description": "PADLOCK For Locking mushroom act. in actuated position, Head Ø 40mm",
+   "mrp": 106,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 48
+  },
+  {
+   "model": "2PAM7EH",
+   "description": "PADLOCK For Locking mushroom act. in unactuated position, Head Ø 40mm",
+   "mrp": 143,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 48
+  },
+  {
+   "model": "2ESS1",
+   "description": "SHROUD For Mushroom act. Head Ø 40mm",
+   "mrp": 106,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 48
+  },
+  {
+   "model": "2ESS2",
+   "description": "SHROUD For Mushroom act. Head Ø 40mm",
+   "mrp": 117,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 48
+  },
+  {
+   "model": "2ESS3",
+   "description": "SHROUD For Mushroom act. Head Ø 40mm",
+   "mrp": 170,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 48
+  },
+  {
+   "model": "2ESS3S",
+   "description": "Shaft for fixing external Padlock (2ESS3)",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 48
+  },
+  {
+   "model": "2ESS4",
+   "description": "SHROUD For Mushroom act. Head Ø 40mm, O ring on rear side for IP65 Ingress Protection with IP65 actuators",
+   "mrp": 175,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 48
+  },
+  {
+   "model": "2PAM",
+   "description": "PADLOCK For Estop, Head Ø 40mm",
+   "mrp": 122,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 48
+  },
+  {
+   "model": "2PAP",
+   "description": "PADLOCK For Flush / Projecting Actuator",
+   "mrp": 122,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 48
+  },
+  {
+   "model": "2PLL1",
+   "description": "LENS For Pilot lights with Filament Bulb, TransWhite",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL3",
+   "description": "LENS For Pilot lights with Filament Bulb, Green",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL4",
+   "description": "LENS For Pilot lights with Filament Bulb, Red",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL5",
+   "description": "LENS For Pilot lights with Filament Bulb, Amber",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL6",
+   "description": "LENS For Pilot lights with Filament Bulb, Blue",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL7",
+   "description": "LENS For Pilot lights with Filament Bulb, Clear",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL8",
+   "description": "LENS For Pilot lights with Filament Bulb, Yellow",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL1L",
+   "description": "LENS For Pilot lights with LED, TransWhite",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL3L",
+   "description": "LENS For Pilot lights with LED, Green",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL4L",
+   "description": "LENS For Pilot lights with LED, Red",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL5L",
+   "description": "LENS For Pilot lights with LED, Amber",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL6L",
+   "description": "LENS For Pilot lights with LED, Blue",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL7L",
+   "description": "LENS For Pilot lights with LED, Clear",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2PLL8L",
+   "description": "LENS For Pilot lights with LED, Yellow",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL1",
+   "description": "LENS For Illuminated Actuator with Filament Bulb, TransWhite",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL3",
+   "description": "LENS For Illuminated Actuator with Filament Bulb, Green",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL4",
+   "description": "LENS For Illuminated Actuator with Filament Bulb, Red",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL5",
+   "description": "LENS For Illuminated Actuator with Filament Bulb, Amber",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL6",
+   "description": "LENS For Illuminated Actuator with Filament Bulb, Blue",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL7",
+   "description": "LENS For Illuminated Actuator with Filament Bulb, Clear",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL8",
+   "description": "LENS For Illuminated Actuator with Filament Bulb, Yellow",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL1L",
+   "description": "LENS For Illuminated Actuator with LED, TransWhite",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL3L",
+   "description": "LENS For Illuminated Actuator with LED, Green",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL4L",
+   "description": "LENS For Illuminated Actuator with LED, Red",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL5L",
+   "description": "LENS For Illuminated Actuator with LED, Amber",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL6L",
+   "description": "LENS For Illuminated Actuator with LED, Blue",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL7L",
+   "description": "LENS For Illuminated Actuator with LED, Clear",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LAL8L",
+   "description": "LENS For Illuminated Actuator with LED, Yellow",
+   "mrp": 42,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 49
+  },
+  {
+   "model": "2LP01",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - START",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP02",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - STOP",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP03",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - FORWARD",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP04",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - REVERSE",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP05",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - UP",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP06",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - DOWN",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "140",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - OPEN",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50,
+   "notes": "ordering code printed as '140' (sequence position 2LP07)"
+  },
+  {
+   "model": "2LP08",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - CLOSE",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP09",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - AUTO",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP10",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - HAND",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP11",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - SLOW",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP12",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - FAST",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP13",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - RESET",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "105",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - INCH",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50,
+   "notes": "ordering code printed as '105' (sequence position 2LP14)"
+  },
+  {
+   "model": "2LP15",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - ON",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP16",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - OFF",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP17",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - RIGHT",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP18",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - LEFT",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP19",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - TRIP",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "115",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - POWER ON",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50,
+   "notes": "ordering code printed as '115' (sequence position 2LP20)"
+  },
+  {
+   "model": "2LP21",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - LOCAL",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP22",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - REMOTE",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP23",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - TEST",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP24",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - RUN",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP25",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - R PHASE",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "165",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - Y PHASE",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50,
+   "notes": "ordering code printed as '165' (sequence position 2LP26)"
+  },
+  {
+   "model": "2LP27",
+   "description": "LEGEND PLATE (ALUMINIUM) 1 POSITION - B PHASE",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP28",
+   "description": "LEGEND PLATE (ALUMINIUM) 2 POSITION - START / STOP",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP29",
+   "description": "LEGEND PLATE (ALUMINIUM) 2 POSITION - UP / 100",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP30",
+   "description": "LEGEND PLATE (ALUMINIUM) 2 POSITION - ON / OFF",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP31",
+   "description": "LEGEND PLATE (ALUMINIUM) 2 POSITION - REV. / FWD",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP32",
+   "description": "LEGEND PLATE (ALUMINIUM) 2 POSITION - AUTO / HAND",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP33",
+   "description": "LEGEND PLATE (ALUMINIUM) 2 POSITION - LOCAL / REMOTE",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP34",
+   "description": "LEGEND PLATE (ALUMINIUM) 2 POSITION - I / II",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP35",
+   "description": "LEGEND PLATE (ALUMINIUM) 2 POSITION - O / I",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP36",
+   "description": "LEGEND PLATE (ALUMINIUM) 3 POSITION - HAND / AUTO",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP37",
+   "description": "LEGEND PLATE (ALUMINIUM) 3 POSITION - SLOW / FAST",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP38",
+   "description": "LEGEND PLATE (ALUMINIUM) 3 POSITION - UP / DOWN",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP39",
+   "description": "LEGEND PLATE (ALUMINIUM) 3 POSITION - I / II",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP41",
+   "description": "LEGEND PLATE E-STOP (PLASTIC) Yellow colour 60mm Ø with Black Characters",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2LP40",
+   "description": "LEGEND PLATE - BLANK ALUMINUM (OTHERS)",
+   "mrp": 32,
+   "family": "LEGEND PLATES (ALUMINIUM)",
+   "source_page": 50
+  },
+  {
+   "model": "2BP2",
+   "description": "BLANKING PLUG for 22.5 Ø hole, Black",
+   "mrp": 43,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2LP34L 24V AC/DC",
+   "description": "Ø22.5mm MARKED ILLUMINATED LEGEND RING, PLASTIC, YELLOW, MARKED EMERGENCY STOP, 24V AC/DC",
+   "mrp": 451,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2LP34L 110V AC/DC",
+   "description": "Ø22.5mm MARKED ILLUMINATED LEGEND RING, PLASTIC, YELLOW, MARKED EMERGENCY STOP, 110V AC/DC",
+   "mrp": 451,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2LP34L 240V AC",
+   "description": "Ø22.5mm MARKED ILLUMINATED LEGEND RING, PLASTIC, YELLOW, MARKED EMERGENCY STOP, 240V AC",
+   "mrp": 451,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2ADP",
+   "description": "ADAPTOR for fixing 22.5 Ø devices in 30.5 Ø cutout",
+   "mrp": 32,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "P2SPNR",
+   "description": "PUSH PUSH MECHANISM For tightening of lock nuts of plastic series actuator & pilot light",
+   "mrp": 48,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2BRK",
+   "description": "FIXING FLANGE - Metal Bracket for actuators & pilot lights",
+   "mrp": 53,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "P2BRK",
+   "description": "FIXING FLANGE - Plastic Bracket for actuators & pilot lights",
+   "mrp": 37,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2FMADP-1",
+   "description": "FLUSH MOUNTING ADAPTOR - Ø22.5 Plastic Series Flush Mounting Adaptor",
+   "mrp": 70,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2KY-1",
+   "description": "SPARE KEY (for Key Selector Actuator) - Single Key",
+   "mrp": 64,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2KY-2",
+   "description": "SPARE KEY (for Key Selector Actuator) - Two Keys",
+   "mrp": 122,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2BT7",
+   "description": "BOOTS - Transparent Boot for non-illuminated flush actuators (2AF series)",
+   "mrp": 80,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2ALBT7",
+   "description": "BOOTS - Boot for illuminated flush actuators",
+   "mrp": 90,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2ATBT7",
+   "description": "BOOTS - Boot for twin non-illuminated actuators",
+   "mrp": 95,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2ATLBT7",
+   "description": "BOOTS - Boot for twin illuminated actuators",
+   "mrp": 101,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2BT2",
+   "description": "BOOTS - Boots for booted actuators (2AB series)",
+   "mrp": 80,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2BT3",
+   "description": "BOOTS - Boots for booted actuators (2AB series)",
+   "mrp": 80,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2BT4",
+   "description": "BOOTS - Boots for booted actuators (2AB series)",
+   "mrp": 80,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2BT6",
+   "description": "BOOTS - Boots for booted actuators (2AB series)",
+   "mrp": 80,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "2BT8",
+   "description": "BOOTS - Boots for booted actuators (2AB series)",
+   "mrp": 80,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "BA9SXX",
+   "description": "FILAMENT BULB - XX Please Put Voltage namely 12, 24, 30, 48, 130",
+   "mrp": 64,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50,
+   "notes": "XX = voltage code to be specified"
+  },
+  {
+   "model": "MCB91",
+   "description": "LED BULB - SPECIAL WHITE (mention supply voltage 24/48/110AC/110DC/230AC/220DC after part no.)",
+   "mrp": 392,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "MCB93",
+   "description": "LED BULB - GREEN (mention supply voltage 24/48/110AC/110DC/230AC/220DC after part no.)",
+   "mrp": 128,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "MCB94",
+   "description": "LED BULB - RED (mention supply voltage 24/48/110AC/110DC/230AC/220DC after part no.)",
+   "mrp": 128,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "MCB95",
+   "description": "LED BULB - AMBER (mention supply voltage 24/48/110AC/110DC/230AC/220DC after part no.)",
+   "mrp": 128,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "MCB96",
+   "description": "LED BULB - BLUE (mention supply voltage 24/48/110AC/110DC/230AC/220DC after part no.)",
+   "mrp": 424,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  },
+  {
+   "model": "MCB98",
+   "description": "LED BULB - YELLOW (mention supply voltage 24/48/110AC/110DC/230AC/220DC after part no.)",
+   "mrp": 128,
+   "family": "Accessories for Control & Signalling Devices 22.5",
+   "source_page": 50
+  }
+ ]
+}

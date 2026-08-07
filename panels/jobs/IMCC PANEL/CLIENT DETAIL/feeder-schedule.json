@@ -1,0 +1,183 @@
+{
+  "project": "BLOCK-03 DARO EXPANSION IMCC",
+  "source": "CLIENT DETAIL/01.BOM for Block-03 IMCC.XLSX -- design-team ABB BOM (tab BOM) + panel LAYOUT tab. Incomer written 'ACB - 400 A' but the catalog refs are an E2.2N 1000 frame with an Iu=2000 fix part -- ambiguous, so BOTH variants are costed (the client's ACB, and the house 400A MCCB alternative), exactly as the team's own workbook did. O/G: 15KW VFD x8, 5.5KW DOL x4, 15KW S/D x1, 63A MCCB x2 (the two 63A MCCB feeders appear ONLY on the LAYOUT tab module summary, not in the BOM sections). CONTROL X'MER 2 KVA + COMMON ACCESSORIES FOR IMCC (SMPS / Ethernet switch). Client fabrication detail (F): 2250H x 2700L x 800W, 14/16 SWG CRCA IP42, powder coated 7032/7035, floor mounted, double front, compartmentalised, cable entry TOP (detachable gland plate 3.0mm); busbar 0.8 A/sqmm: 800A phase 50x10x2 run, neutral 50x10x1, earth 50x6x1. Section H 'CO2 flooding system' has no itemisation -- open question, not costed. Fault level: incomer 36 kA (house rule: 400A+ incomer -> 36 kA, user 2026-07-16); outgoing 70 kA (client-stated XT2H Ekip M-I 70KA).",
+  "panels": [
+    {
+      "name": "IMCC-ACB",
+      "archetype": "IMCC-DT",
+      "params": {
+        "fault_level_ka": [
+          {
+            "role": "incomer",
+            "ka": 36,
+            "basis": "house rule: incomer 400A and above -> 36 kA (client stated no figure; rule given by user 2026-07-16)"
+          },
+          {
+            "role": "outgoing",
+            "ka": 70,
+            "basis": "client stated: C.1 '63 AMP - 3 POLE-Ekip M-I-70KA' (XT2H)"
+          }
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "AL",
+        "mounting": "Floor Mounting",
+        "cable_entry": "TOP"
+      },
+      "ga": {
+        "height_mm": 2250,
+        "width_mm": 2700,
+        "depth_mm": 800
+      },
+      "feeders": [
+        {
+          "role": "incomer",
+          "device": "ACB",
+          "rating_a": 1000,
+          "poles": 3,
+          "qty": 1,
+          "title": "1000A TP ACB",
+          "names": [
+            "client BOM: E2.2N 1000 EDO Ekip Touch LSIG 3p (written 'ACB - 400 A')"
+          ]
+        },
+        {
+          "role": "incomer",
+          "device": "CONTROL_TRANSFORMER",
+          "kva": 2,
+          "qty": 1,
+          "title": "CONTROL X'MER : 2 KVA",
+          "names": []
+        },
+        {
+          "role": "outgoing",
+          "device": "VFD",
+          "kw": 15,
+          "qty": 8,
+          "title": "15KW VFD FEEDER",
+          "names": [
+            "heavy duty VFD with Ethernet comm., XT2H Ekip M-I motor protection"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "STARTER",
+          "starter_type": "DOL",
+          "kw": 5.5,
+          "qty": 4,
+          "title": "5.5KW DOL STARTER",
+          "names": [
+            "MPCB MS132 + UMC100.3 IMCC module"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "STARTER",
+          "starter_type": "SD",
+          "kw": 15,
+          "qty": 1,
+          "title": "15KW S/D STARTER",
+          "names": []
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 63,
+          "poles": 3,
+          "qty": 2,
+          "title": "63A MCCB",
+          "names": [
+            "from LAYOUT tab module summary only (2F3/2F4) -- not itemised in the BOM"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IMCC-MCCB",
+      "archetype": "IMCC-DT",
+      "params": {
+        "fault_level_ka": [
+          {
+            "role": "incomer",
+            "ka": 36,
+            "basis": "house rule: incomer 400A and above -> 36 kA (client stated no figure; rule given by user 2026-07-16)"
+          },
+          {
+            "role": "outgoing",
+            "ka": 70,
+            "basis": "client stated: C.1 '63 AMP - 3 POLE-Ekip M-I-70KA' (XT2H)"
+          }
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "AL",
+        "mounting": "Floor Mounting",
+        "cable_entry": "TOP"
+      },
+      "ga": {
+        "height_mm": 2250,
+        "width_mm": 2700,
+        "depth_mm": 800
+      },
+      "feeders": [
+        {
+          "role": "incomer",
+          "device": "MCCB",
+          "rating_a": 400,
+          "poles": 3,
+          "qty": 1,
+          "names": [
+            "house alternative: 400A TP MCCB in place of the client's stated ACB"
+          ]
+        },
+        {
+          "role": "incomer",
+          "device": "CONTROL_TRANSFORMER",
+          "kva": 2,
+          "qty": 1,
+          "title": "CONTROL X'MER : 2 KVA",
+          "names": []
+        },
+        {
+          "role": "outgoing",
+          "device": "VFD",
+          "kw": 15,
+          "qty": 8,
+          "title": "15KW VFD FEEDER",
+          "names": [
+            "heavy duty VFD with Ethernet comm., XT2H Ekip M-I motor protection"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "STARTER",
+          "starter_type": "DOL",
+          "kw": 5.5,
+          "qty": 4,
+          "title": "5.5KW DOL STARTER",
+          "names": [
+            "MPCB MS132 + UMC100.3 IMCC module"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "STARTER",
+          "starter_type": "SD",
+          "kw": 15,
+          "qty": 1,
+          "title": "15KW S/D STARTER",
+          "names": []
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 63,
+          "poles": 3,
+          "qty": 2,
+          "title": "63A MCCB",
+          "names": [
+            "from LAYOUT tab module summary only (2F3/2F4) -- not itemised in the BOM"
+          ]
+        }
+      ]
+    }
+  ]
+}

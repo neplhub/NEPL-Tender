@@ -1,0 +1,14 @@
+[
+  {"model": "P2AS2-2P", "description": "Selector Actuator, 2 position LATCHING, Black (Plastic Series)", "mrp": 214, "family": "SELECTOR ACTUATORS", "source_page": 25},
+  {"model": "P2AS2E-2P", "description": "Selector Actuator, 2 position LATCHING with ext. knob, Black (Plastic Series)", "mrp": 214, "family": "SELECTOR ACTUATORS", "source_page": 25},
+  {"model": "P2AS2-2PSR", "description": "Selector Actuator, 2 position MOMENTARY, Black (Plastic Series)", "mrp": 214, "family": "SELECTOR ACTUATORS", "source_page": 25},
+  {"model": "P2AS2E-2PSR", "description": "Selector Actuator, 2 position MOMENTARY with ext. knob, Black (Plastic Series)", "mrp": 214, "family": "SELECTOR ACTUATORS", "source_page": 25},
+  {"model": "P2AS2-3P", "description": "Selector Actuator, 3 position STAY PUT, Black (Plastic Series)", "mrp": 214, "family": "SELECTOR ACTUATORS", "source_page": 25},
+  {"model": "P2AS2E-3P", "description": "Selector Actuator, 3 position STAY PUT with ext. knob, Black (Plastic Series)", "mrp": 214, "family": "SELECTOR ACTUATORS", "source_page": 25},
+  {"model": "P2AS2-3PSR", "description": "Selector Actuator, 3 position MOMENTARY on both sides, Black (Plastic Series)", "mrp": 234, "family": "SELECTOR ACTUATORS", "source_page": 25},
+  {"model": "P2AS2E-3PSR", "description": "Selector Actuator, 3 position MOMENTARY on both sides with ext. knob, Black (Plastic Series)", "mrp": 234, "family": "SELECTOR ACTUATORS", "source_page": 25},
+  {"model": "P2AS2-3PSRR", "description": "Selector Actuator, 3 position MOMENTARY on right, Black (Plastic Series)", "mrp": 234, "family": "SELECTOR ACTUATORS", "source_page": 25},
+  {"model": "P2AS2E-3PSRR", "description": "Selector Actuator, 3 position MOMENTARY on right with ext. knob, Black (Plastic Series)", "mrp": 234, "family": "SELECTOR ACTUATORS", "source_page": 25},
+  {"model": "P2AS2-3PSRL", "description": "Selector Actuator, 3 position MOMENTARY on left, Black (Plastic Series)", "mrp": 234, "family": "SELECTOR ACTUATORS", "source_page": 25},
+  {"model": "P2AS2E-3PSRL", "description": "Selector Actuator, 3 position MOMENTARY on left with ext. knob, Black (Plastic Series)", "mrp": 234, "family": "SELECTOR ACTUATORS", "source_page": 25}
+]

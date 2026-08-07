@@ -1,0 +1,20 @@
+[
+  {"model": "AT01FUL00040", "description": "ATeSL 63A - 40A/4 Pole ATS - Universal (Display Controller)", "mrp": 31650, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT01FUL00063", "description": "ATeSL 63A - 63A/4 Pole ATS - Universal (Display Controller)", "mrp": 32750, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT02FUL00100", "description": "ATeSL 125A - 100A/4 Pole ATS - Universal (Display Controller)", "mrp": 35100, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT02FUL00125", "description": "ATeSL 125A - 125A/4 Pole ATS - Universal (Display Controller)", "mrp": 37400, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT03FUL00160", "description": "ATeSL 160A - 160A/4 Pole ATS - Universal (Display Controller)", "mrp": 62900, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT04FUL00200", "description": "ATeSL 250A - 200A/4 Pole ATS - Universal (Display Controller)", "mrp": 68250, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT04FUL00250", "description": "ATeSL 250A - 250A/4 Pole ATS - Universal (Display Controller)", "mrp": 76750, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT05FUL00315", "description": "ATeSL 630A - 315A/4 Pole ATS - Universal (Display Controller)", "mrp": 105900, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT05FUL00400", "description": "ATeSL 630A - 400A/4 Pole ATS - Universal (Display Controller)", "mrp": 117350, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT05FUL00630", "description": "ATeSL 630A - 630A/4 Pole ATS - Universal (Display Controller)", "mrp": 119300, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT06FUL00800", "description": "ATeSL 800A - 800A/4 Pole ATS - Universal (Display Controller)", "mrp": 267000, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT06FUL01000", "description": "ATeSL 1000A - 1000A/4 Pole ATS - Universal (Display Controller)", "mrp": 291000, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT06FUL01250", "description": "ATeSL 1250A - 1250A/4 Pole ATS - Universal (Display Controller)", "mrp": 312000, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT06FUL01600", "description": "ATeSL 1600A - 1600A/4 Pole ATS - Universal (Display Controller)", "mrp": 365650, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT07FUL02000", "description": "ATeSL 2000A - 2000A/4 Pole ATS - Universal (Display Controller)", "mrp": 651000, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT07FUL02500", "description": "ATeSL 2500A - 2500A/4 Pole ATS - Universal (Display Controller)", "mrp": 723000, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "AT07FUL03200", "description": "ATeSL 3200A - 3200A/4 Pole ATS - Universal (Display Controller)", "mrp": 867000, "family": "ATeSL - Universal LCD Display + In-built Controller", "source_page": 29},
+  {"model": "RS485ATMOD01", "description": "RS485 - Module - Plug-in Module, RS485", "mrp": 3000, "family": "Plug-in RS485 Module", "source_page": 29}
+]

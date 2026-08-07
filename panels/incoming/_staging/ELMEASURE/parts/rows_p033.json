@@ -1,0 +1,6 @@
+[
+  {"model": "ALA400D10300", "description": "iACCL A400 - 32A, Single Phase, ACCL with Display (DG Current Monitoring)", "mrp": 1450, "family": "ACCL - 1 Phase, 4DIN, Relay Based + Display + Current Monitoring", "source_page": 33},
+  {"model": "AL400CD10300", "description": "iACCL 400C - 32A Single Phase ACCL without Display, Contactor Based", "mrp": 3850, "family": "ACCL - 1 Phase, 4DIN, Contactor Based", "source_page": 33},
+  {"model": "ALM400D10300", "description": "iACCL M400 - 32A Single Phase ACCL with Display", "mrp": 3100, "family": "ACCL - 1 Phase, 4DIN, Relay Based + Display + Voltage + Current + Energy Monitoring", "source_page": 33},
+  {"model": "ALM400D11300", "description": "iACCL M400 - 32A Single Phase ACCL with Display, RS485", "mrp": 4750, "family": "ACCL - 1 Phase, 4DIN, Relay Based + Display + Voltage + Current + Energy Monitoring", "source_page": 33}
+]

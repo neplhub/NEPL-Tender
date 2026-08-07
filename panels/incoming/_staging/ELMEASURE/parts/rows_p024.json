@@ -1,0 +1,12 @@
+[
+  {"model": "IS0100D402X1000", "description": "ISO 100 Isolator, 4-20 mA DC (i/p), 4-20 mA (o/p), Cl 0.5, Aux 60-300 V AC/DC", "mrp": 2880, "family": "Isolator + 1 Output", "source_page": 24},
+  {"model": "IS0100D302X1000", "description": "ISO 100 Isolator, 4-20 mA DC (i/p), 4-20 mA (o/p), Cl 0.2, Aux 60-300 V AC/DC", "mrp": 3650, "family": "Isolator + 1 Output", "source_page": 24},
+  {"model": "IS0100D40NX1000", "description": "ISO 100 Isolator, 0-75 mV DC (i/p), 4-20 mA (o/p), Cl 1.0, Aux 60-300 V AC/DC", "mrp": 2880, "family": "Isolator + 1 Output", "source_page": 24},
+  {"model": "IS0100D40XX10CM", "description": "ISO 100 Isolator, 5-200 V DC (i/p), 4-20 mA (o/p), Cl 0.5, Aux 24-60 V DC", "mrp": 3850, "family": "Isolator + 1 Output", "source_page": 24},
+  {"model": "IS0100D40XX10CI", "description": "ISO 100 Isolator, 200-500 V DC (i/p), 4-20 mA (o/p), Cl 0.5, Aux 60-300 V AC/DC", "mrp": 3270, "family": "Isolator + 1 Output", "source_page": 24},
+  {"model": "IS0200D402X1100", "description": "ISO 200 Isolator, 4-20 mA DC (i/p), 4-20 mA (o/p), Cl 0.5, Aux 60-300 V AC/DC", "mrp": 4570, "family": "Isolator + 2 Outputs", "source_page": 24},
+  {"model": "IS0200D302X1100", "description": "ISO 200 Isolator, 4-20 mA DC (i/p), 4-20 mA (o/p), Cl 0.2, Aux 60-300 V AC/DC", "mrp": 5290, "family": "Isolator + 2 Outputs", "source_page": 24},
+  {"model": "IS0200D40NX1100", "description": "ISO 200 Isolator, 0-75 mV DC (i/p), 4-20 mA (o/p), Cl 1.0, Aux 60-300 V AC/DC", "mrp": 4830, "family": "Isolator + 2 Outputs", "source_page": 24},
+  {"model": "IS0200D40XX11BO", "description": "ISO 200 Isolator, 5-200 V DC (i/p), 4-20 mA (o/p), Cl 0.5, Aux 60-300 V DC", "mrp": 5110, "family": "Isolator + 2 Outputs", "source_page": 24},
+  {"model": "IS0200D40XX11CI", "description": "ISO 200 Isolator, 200-500 V DC (i/p), 4-20 mA (o/p), Cl 0.5, Aux 60-300 V AC/DC", "mrp": 5110, "family": "Isolator + 2 Outputs", "source_page": 24}
+]

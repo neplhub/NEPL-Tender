@@ -1,0 +1,33 @@
+[
+  {"model": "P2ASLR1L(S)-2P", "description": "2 Position Stayput selector, Integral LED, White LED / White Lens", "mrp": 573, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR3L-2P", "description": "2 Position Stayput selector, Integral LED, Green LED / Green Lens", "mrp": 424, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR4L-2P", "description": "2 Position Stayput selector, Integral LED, Red LED / Red Lens", "mrp": 424, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR5L-2P", "description": "2 Position Stayput selector, Integral LED, Amber LED / Amber Lens", "mrp": 424, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR6L-2P", "description": "2 Position Stayput selector, Integral LED, Blue LED / Blue Lens", "mrp": 684, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR7L(S)-2P", "description": "2 Position Stayput selector, Integral LED, White LED / Clear Lens", "mrp": 573, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR8L-2P", "description": "2 Position Stayput selector, Integral LED, Yellow LED / Yellow Lens", "mrp": 424, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+
+  {"model": "P2ASL1LB(S)-2P", "description": "2 Position Stayput selector, LED Bulb BA9S, White LED Bulb / White Lens", "mrp": 684, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL3LB-2P", "description": "2 Position Stayput selector, LED Bulb BA9S, Green LED Bulb / Green Lens", "mrp": 435, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL4LB-2P", "description": "2 Position Stayput selector, LED Bulb BA9S, Red LED Bulb / Red Lens", "mrp": 435, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL5LB-2P", "description": "2 Position Stayput selector, LED Bulb BA9S, Amber LED Bulb / Amber Lens", "mrp": 435, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL6LB-2P", "description": "2 Position Stayput selector, LED Bulb BA9S, Blue LED Bulb / Blue Lens", "mrp": 716, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL7LB(S)-2P", "description": "2 Position Stayput selector, LED Bulb BA9S, White LED Bulb / Clear Lens", "mrp": 684, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL8LB-2P", "description": "2 Position Stayput selector, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens", "mrp": 435, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+
+  {"model": "P2ASLR1L(S)-2PSR", "description": "2 Position Momentary selector, Integral LED, White LED / White Lens", "mrp": 573, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR3L-2PSR", "description": "2 Position Momentary selector, Integral LED, Green LED / Green Lens", "mrp": 424, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR4L-2PSR", "description": "2 Position Momentary selector, Integral LED, Red LED / Red Lens", "mrp": 424, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR5L-2PSR", "description": "2 Position Momentary selector, Integral LED, Amber LED / Amber Lens", "mrp": 424, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR6L-2PSR", "description": "2 Position Momentary selector, Integral LED, Blue LED / Blue Lens", "mrp": 684, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR7L(S)-2PSR", "description": "2 Position Momentary selector, Integral LED, White LED / Clear Lens", "mrp": 573, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASLR8L-2PSR", "description": "2 Position Momentary selector, Integral LED, Yellow LED / Yellow Lens", "mrp": 424, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+
+  {"model": "P2ASL1LB(S)-2PSR", "description": "2 Position Momentary selector, LED Bulb BA9S, White LED Bulb / White Lens", "mrp": 684, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL3LB-2PSR", "description": "2 Position Momentary selector, LED Bulb BA9S, Green LED Bulb / Green Lens", "mrp": 435, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL4LB-2PSR", "description": "2 Position Momentary selector, LED Bulb BA9S, Red LED Bulb / Red Lens", "mrp": 435, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL5LB-2PSR", "description": "2 Position Momentary selector, LED Bulb BA9S, Amber LED Bulb / Amber Lens", "mrp": 435, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL6LB-2PSR", "description": "2 Position Momentary selector, LED Bulb BA9S, Blue LED Bulb / Blue Lens", "mrp": 716, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL7LB(S)-2PSR", "description": "2 Position Momentary selector, LED Bulb BA9S, White LED Bulb / Clear Lens", "mrp": 684, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29},
+  {"model": "P2ASL8LB-2PSR", "description": "2 Position Momentary selector, LED Bulb BA9S, Yellow LED Bulb / Yellow Lens", "mrp": 435, "family": "ILLUMINATED SELECTOR ACTUATOR WITH LED", "source_page": 29}
+]

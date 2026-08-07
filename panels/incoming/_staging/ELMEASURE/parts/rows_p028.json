@@ -1,0 +1,8 @@
+[
+  {"model": "GW1500OXGXX0000", "description": "GW 1500 Modbus RTU to Modbus TCP/IP, RS485 + Ethernet, Transparent", "mrp": null, "family": "Network Gateway", "source_page": 28, "notes": "Price on Request"},
+  {"model": "GW1600OXXXX0000G", "description": "GW 1600 Modbus RTU to Modbus TCP/IP, RS485 + WiFi, Transparent", "mrp": null, "family": "Network Gateway", "source_page": 28, "notes": "Price on Request"},
+  {"model": "GW2500DXWXX0000", "description": "GW 2500 Modbus RTU to Theiox, RS485 to 4G (Sim Based) IPV6, Transparent, MQTT", "mrp": null, "family": "Network Gateway", "source_page": 28, "notes": "Price on Request"},
+  {"model": "GW3000M00000", "description": "GW 3000M Gateway RS485 to Ethernet - MQTT with 4GB Memory", "mrp": null, "family": "Network Gateway", "source_page": 28, "notes": "Price on Request"},
+  {"model": "GW3000P00000", "description": "GW 3000P Gateway RS485 to Ethernet - MQTT + IO+6DI+4DO+2AI, DL - 4GB", "mrp": null, "family": "Network Gateway", "source_page": 28, "notes": "Price on Request"},
+  {"model": "GW2550DXWXX0000", "description": "GW 2550 Gateway, RS485+4G+ EB DG (Wireless Changeover)", "mrp": null, "family": "Network Gateway", "source_page": 28, "notes": "Price on Request"}
+]

@@ -1,0 +1,6 @@
+[
+  {"model": "ED2150P11760", "description": "EDC 2150 Single Channel DC Energy Meter, Cl 1.0, RS485, 75mV Shunt operated", "mrp": 5570, "family": "DC Energy Meters - Single Channel DC Energy Meter: 96 x 96mm", "source_page": 18, "notes": "CAT 3"},
+  {"model": "ED2150D11760", "description": "EDC 2150D Single Channel DC Energy Meter, Cl 1.0, RS485, 75mV Shunt operated, 1000V DC input", "mrp": 5360, "family": "DC Energy Meters - Single Channel DC Energy Meter: 5 DIN", "source_page": 18, "notes": "CAT 2"},
+  {"model": "ED2150D1176C", "description": "EDC 2150D Single Channel DC Energy Meter, Cl 1.0, RS485, 75mV Shunt operated, custom V DC input", "mrp": 5360, "family": "DC Energy Meters - Single Channel DC Energy Meter: 5 DIN", "source_page": 18, "notes": "CAT 3"},
+  {"model": "ED2450D11760", "description": "EDC 2450D Four Channel DC Energy Meter, Cl 1.0, RS485, 75mV Shunt operated", "mrp": 8800, "family": "DC Energy Meters - Four Channel DC Energy Meter: 5 DIN", "source_page": 18, "notes": "CAT 3"}
+]

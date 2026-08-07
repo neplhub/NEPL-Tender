@@ -1,0 +1,29 @@
+{
+  "project": "DHIPL - PLUG-SOCKET PANEL (LODHA KHALAPUR)",
+  "source": "CLIENT DETAIL/4 WhatsApp photos: typed requirement (IP67 double-door panel with stand + gland plate, qty 7, AL busbar RYBNE, RYB indication, 63A 4P MCB + 63A 4P RCCB 30mA incomer; outgoing 8x 16A 3-pin socket IP67 on 20A DP MCB, 4x 32A 5-pin socket IP67 on 32A MCB) + 2 photos of the ABAK sample panel + site address. No fault level stated - MCB panel, 10 kA by construction.",
+  "panels": [
+    {
+      "name": "ELEC PANEL",
+      "archetype": "plug-socket-DC",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": null},
+          {"role": "outgoing", "ka": null}
+        ],
+        "release_type": "TM",
+        "busbar_material": "AL (RYBNE)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "RCCB", "rating_a": 63, "poles": 4,
+         "qty": 1, "title": "63A FP MCB+RCCB",
+         "names": ["client: 63A MCB 4P + 63A 4P RCCB 30mA as incomer pair"]},
+        {"role": "outgoing", "device": "PLUG_SOCKET", "pins": 3, "qty": 8,
+         "names": ["16A 3-pin socket IP67, fed by 20A DP MCB"]},
+        {"role": "outgoing", "device": "PLUG_SOCKET", "pins": 5, "qty": 4,
+         "names": ["32A 5-pin socket IP67, fed by 32A MCB"]}
+      ]
+    }
+  ]
+}

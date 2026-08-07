@@ -1,0 +1,6 @@
+[
+  {"model": "PQ8800T5R0NH", "description": "Class A PQ (5\" TFT), Class 0.2S, RS485+Dual Ethernet+USB, 4GB DL, Ind Har 127th, 5A Inbuilt, 2DI+2DO (PQ 8800X)", "mrp": null, "family": "Power Quality Analysers - Class A", "source_page": 7, "notes": "Price On Request"},
+  {"model": "PQ8800T5R0N0", "description": "Class A PQ (5\" TFT), Cl 0.2S, RS485+Ethernet+USB, 4GB DL, Ind Har 127th (PQ 8800X)", "mrp": null, "family": "Power Quality Analysers - Class A", "source_page": 7, "notes": "Price On Request"},
+  {"model": "PQ8500O5R0NH", "description": "Class S PQ (3.5 TFT), Cl 0.2s, RS485+Dual Ethernet+USB, 2GB-DL, Ind.Har 63rd, 2DI, 2DO (PQ 8500)", "mrp": null, "family": "Power Quality Analysers - Class S", "source_page": 7, "notes": "Price On Request"},
+  {"model": "PQ8500O5R000", "description": "Class S PQ (3.5\" TFT), Cl 0.2s, RS485+Ethernet+USB, 2GB-DL, Ind.Har 63rd (PQ 8500)", "mrp": null, "family": "Power Quality Analysers - Class S", "source_page": 7, "notes": "Price On Request"}
+]

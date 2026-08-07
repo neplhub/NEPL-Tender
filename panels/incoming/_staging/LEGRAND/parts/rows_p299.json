@@ -1,0 +1,4676 @@
+[
+ {
+  "model": "654024",
+  "family": "Incara Flip up",
+  "description": "Flip-up 8M SW 2 SKT USB C+C 1 HDMI (Arteor Advance pre-equipped)",
+  "mrp": 37480,
+  "source_page": 299
+ },
+ {
+  "model": "654025",
+  "family": "Incara Flip up",
+  "description": "Flip-up 8M SW 2 SKT USB C+C 1 RJ45 1 HDMI (Arteor Advance pre-equipped)",
+  "mrp": 38376,
+  "source_page": 299
+ },
+ {
+  "model": "654026",
+  "family": "Incara Flip up",
+  "description": "Flip-up 12M SW 4 SKT USB C+C 1 HDMI (Arteor Advance pre-equipped)",
+  "mrp": 41476,
+  "source_page": 299
+ },
+ {
+  "model": "654027",
+  "family": "Incara Flip up",
+  "description": "Flip-up 12M SW 4 SKT USB C+C 1 RJ45 1 HDMI (Arteor Advance pre-equipped)",
+  "mrp": 42338,
+  "source_page": 299
+ },
+ {
+  "model": "654022",
+  "family": "Incara Flip up",
+  "description": "INCARA Flip Up (Empty) - Flip-up 8M To Be Equipped Version",
+  "mrp": 32181,
+  "source_page": 299
+ },
+ {
+  "model": "654023",
+  "family": "Incara Flip up",
+  "description": "INCARA Flip Up (Empty) - Flip-up 12M To Be Equipped Version",
+  "mrp": 34437,
+  "source_page": 299
+ },
+ {
+  "model": "654870",
+  "family": "INCARA Top Access (Empty)",
+  "description": "Top Access 295MM Wide Aluminium",
+  "mrp": 11033,
+  "source_page": 299
+ },
+ {
+  "model": "654871",
+  "family": "INCARA Top Access (Empty)",
+  "description": "Top Access 295MM Wide White",
+  "mrp": 12851,
+  "source_page": 299
+ },
+ {
+  "model": "654872",
+  "family": "INCARA Top Access (Empty)",
+  "description": "Top Access 295MM Wide Black",
+  "mrp": 12332,
+  "source_page": 299
+ },
+ {
+  "model": "654873",
+  "family": "INCARA Top Access (Empty)",
+  "description": "Top Access 395MM Wide Aluminium",
+  "mrp": 14667,
+  "source_page": 299
+ },
+ {
+  "model": "654874",
+  "family": "INCARA Top Access (Empty)",
+  "description": "Top Access 395MM Wide White",
+  "mrp": 16420,
+  "source_page": 299
+ },
+ {
+  "model": "654875",
+  "family": "INCARA Top Access (Empty)",
+  "description": "Top Access 395MM Wide Black",
+  "mrp": 15706,
+  "source_page": 299
+ },
+ {
+  "model": "654845",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 3M Brushed Aluminium",
+  "mrp": 4568,
+  "source_page": 299
+ },
+ {
+  "model": "654846",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 3M White",
+  "mrp": 3714,
+  "source_page": 299
+ },
+ {
+  "model": "654847",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 3M Black",
+  "mrp": 3714,
+  "source_page": 299
+ },
+ {
+  "model": "654848",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 3M Aluminium",
+  "mrp": 3714,
+  "source_page": 299
+ },
+ {
+  "model": "654800",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 4M Brushed Aluminium",
+  "mrp": 5740,
+  "source_page": 299
+ },
+ {
+  "model": "654801",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 4M White",
+  "mrp": 5219,
+  "source_page": 299
+ },
+ {
+  "model": "654802",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 4M Black",
+  "mrp": 5219,
+  "source_page": 299
+ },
+ {
+  "model": "654803",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 4M Aluminium",
+  "mrp": 5219,
+  "source_page": 299
+ },
+ {
+  "model": "654812",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "IP 44 Pop-up 4M Brushed Aluminium",
+  "mrp": 8944,
+  "source_page": 299
+ },
+ {
+  "model": "654808",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 8M Brushed Aluminium",
+  "mrp": 11673,
+  "source_page": 299
+ },
+ {
+  "model": "654809",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 8M White",
+  "mrp": 10613,
+  "source_page": 299
+ },
+ {
+  "model": "654810",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 8M Black",
+  "mrp": 10613,
+  "source_page": 299
+ },
+ {
+  "model": "654811",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 8M Aluminium",
+  "mrp": 10613,
+  "source_page": 299
+ },
+ {
+  "model": "654804",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 2x4M Brushed Al",
+  "mrp": 12257,
+  "source_page": 299
+ },
+ {
+  "model": "654805",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 2x4M Wh",
+  "mrp": 11143,
+  "source_page": 299
+ },
+ {
+  "model": "654806",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 2x4M Black",
+  "mrp": 11143,
+  "source_page": 299
+ },
+ {
+  "model": "654807",
+  "family": "INCARA Pop Up (Empty)",
+  "description": "Pop-up 2x4M Al",
+  "mrp": 11143,
+  "source_page": 299
+ },
+ {
+  "model": "655020",
+  "family": "Desktop Power Center",
+  "description": "6M DPC SKT White (with L Bracket kit, 1.5m cord, 3 pin plug)",
+  "mrp": 1348,
+  "source_page": 301
+ },
+ {
+  "model": "655022",
+  "family": "Desktop Power Center",
+  "description": "8M DPC SKT White (with L Bracket kit, 1.5m cord, 3 pin plug)",
+  "mrp": 1753,
+  "source_page": 301
+ },
+ {
+  "model": "655024",
+  "family": "Desktop Power Center",
+  "description": "6M DPC SKT ChicGrey (with L Bracket kit, 1.5m cord, 3 pin plug)",
+  "mrp": 1660,
+  "source_page": 301
+ },
+ {
+  "model": "655026",
+  "family": "Desktop Power Center",
+  "description": "8M DPC SKT ChicGrey (with L Bracket kit, 1.5m cord, 3 pin plug)",
+  "mrp": 2092,
+  "source_page": 301
+ },
+ {
+  "model": "655021",
+  "family": "Desktop Power Center",
+  "description": "6M DPC SKT USB A White",
+  "mrp": 2159,
+  "source_page": 301
+ },
+ {
+  "model": "655023",
+  "family": "Desktop Power Center",
+  "description": "8M DPC SKT USB A White",
+  "mrp": 2966,
+  "source_page": 301
+ },
+ {
+  "model": "655025",
+  "family": "Desktop Power Center",
+  "description": "6M DPC SKT USB A ChicGrey",
+  "mrp": 2495,
+  "source_page": 301
+ },
+ {
+  "model": "655027",
+  "family": "Desktop Power Center",
+  "description": "8M DPC SKT USB A ChicGrey",
+  "mrp": 3412,
+  "source_page": 301
+ },
+ {
+  "model": "655021AC",
+  "family": "Desktop Power Center",
+  "description": "6M DPC SKT USB A+C White",
+  "mrp": 3647,
+  "source_page": 301
+ },
+ {
+  "model": "655023AC",
+  "family": "Desktop Power Center",
+  "description": "8M DPC SKT USB A+C White",
+  "mrp": 3861,
+  "source_page": 301
+ },
+ {
+  "model": "655025AC",
+  "family": "Desktop Power Center",
+  "description": "6M DPC SKT USB A+C ChicGrey",
+  "mrp": 3740,
+  "source_page": 301
+ },
+ {
+  "model": "655027AC",
+  "family": "Desktop Power Center",
+  "description": "8M DPC SKT USB A+C ChicGrey",
+  "mrp": 3981,
+  "source_page": 301
+ },
+ {
+  "model": "655030",
+  "family": "Desktop Power Center",
+  "description": "Desktop Power Center (Empty) - 6M DPC (To Be Equipped) White",
+  "mrp": 673,
+  "source_page": 301
+ },
+ {
+  "model": "655031",
+  "family": "Desktop Power Center",
+  "description": "Desktop Power Center (Empty) - 6M DPC (To Be Equipped) ChicGrey",
+  "mrp": 774,
+  "source_page": 301
+ },
+ {
+  "model": "655032",
+  "family": "Desktop Power Center",
+  "description": "Desktop Power Center (Empty) - 8M DPC (To Be Equipped) White",
+  "mrp": 878,
+  "source_page": 301
+ },
+ {
+  "model": "655033",
+  "family": "Desktop Power Center",
+  "description": "Desktop Power Center (Empty) - 8M DPC (To Be Equipped) ChicGrey",
+  "mrp": 1009,
+  "source_page": 301
+ },
+ {
+  "model": "026988W",
+  "family": "Desktop Power Center",
+  "description": "DPC Accessories - Cord with 3 Pin (BIS) Wh 1.5Mtr",
+  "mrp": null,
+  "source_page": 301,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "026988B",
+  "family": "Desktop Power Center",
+  "description": "DPC Accessories - Cord with 3 Pin (BIS) Black 1.5Mtr",
+  "mrp": null,
+  "source_page": 301,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "655036",
+  "family": "Desktop Power Center",
+  "description": "DPC Angle L-Bracket",
+  "mrp": 163,
+  "source_page": 301
+ },
+ {
+  "model": "655037",
+  "family": "Desktop Power Center",
+  "description": "DPC Flat I-Bracket",
+  "mrp": 149,
+  "source_page": 301
+ },
+ {
+  "model": "655038",
+  "family": "Desktop Power Center",
+  "description": "DPC Wall T-Bracket",
+  "mrp": 218,
+  "source_page": 301
+ },
+ {
+  "model": "654032",
+  "family": "Disq 60 and Disq 80",
+  "description": "DISQ 60 1 6A SKT WH",
+  "mrp": 3530,
+  "source_page": 303
+ },
+ {
+  "model": "654029",
+  "family": "Disq 60 and Disq 80",
+  "description": "DISQ 60 1 6A SKT BL",
+  "mrp": 3530,
+  "source_page": 303
+ },
+ {
+  "model": "654030",
+  "family": "Disq 60 and Disq 80",
+  "description": "DISQ 60 1 USB A+C WH",
+  "mrp": 6270,
+  "source_page": 303
+ },
+ {
+  "model": "654031",
+  "family": "Disq 60 and Disq 80",
+  "description": "DISQ 60 1 USB A+C BL",
+  "mrp": 6270,
+  "source_page": 303
+ },
+ {
+  "model": "654033",
+  "family": "Disq 60 and Disq 80",
+  "description": "DISQ 80 1 6A SKT USB C 15W CABLE OUTLET WH",
+  "mrp": 6240,
+  "source_page": 303
+ },
+ {
+  "model": "654036",
+  "family": "Disq 60 and Disq 80",
+  "description": "DISQ 80 1 6A SKT USB C 15W CABLE OUTLET BL",
+  "mrp": 6240,
+  "source_page": 303
+ },
+ {
+  "model": "654034",
+  "family": "Disq 60 and Disq 80",
+  "description": "DISQ 80 1 6A SKT USB A+C 15W RJ45 CAT6 WH",
+  "mrp": 6550,
+  "source_page": 303
+ },
+ {
+  "model": "654037",
+  "family": "Disq 60 and Disq 80",
+  "description": "DISQ 80 1 6A SKT USB A+C 15W RJ45 CAT6 BL",
+  "mrp": 6550,
+  "source_page": 303
+ },
+ {
+  "model": "654039",
+  "family": "Disq 60 and Disq 80",
+  "description": "DISQ 80 1 6A SKT USB C 15W CABLE OUTLET BL-METAL",
+  "mrp": 6730,
+  "source_page": 303
+ },
+ {
+  "model": "654040",
+  "family": "Disq 60 and Disq 80",
+  "description": "DISQ 80 1 6A SKT USB C 15W RJ45 CAT6 BL-METAL",
+  "mrp": 7070,
+  "source_page": 303
+ },
+ {
+  "model": "054010",
+  "family": "Pop Up Box",
+  "description": "Pop-up 3M Aluminium (flush mounting box for floor, to be equipped with Arteor)",
+  "mrp": 3795,
+  "source_page": 305
+ },
+ {
+  "model": "054015",
+  "family": "Pop Up Box",
+  "description": "Pop-up 3M Brass",
+  "mrp": 4963,
+  "source_page": 305
+ },
+ {
+  "model": "054020",
+  "family": "Pop Up Box",
+  "description": "Pop-up 3M Stainless Steel",
+  "mrp": 5015,
+  "source_page": 305
+ },
+ {
+  "model": "054011",
+  "family": "Pop Up Box",
+  "description": "Pop-up 4M Aluminium",
+  "mrp": 5094,
+  "source_page": 305
+ },
+ {
+  "model": "054016",
+  "family": "Pop Up Box",
+  "description": "Pop-up 4M Brass",
+  "mrp": 5872,
+  "source_page": 305
+ },
+ {
+  "model": "054021",
+  "family": "Pop Up Box",
+  "description": "Pop-up 4M Stainless Steel",
+  "mrp": 6357,
+  "source_page": 305
+ },
+ {
+  "model": "054026",
+  "family": "Pop Up Box",
+  "description": "Pop-up 4M Matt Black",
+  "mrp": 5650,
+  "source_page": 305
+ },
+ {
+  "model": "054031",
+  "family": "Pop Up Box",
+  "description": "Pop-up 4M Glossy White",
+  "mrp": 5783,
+  "source_page": 305
+ },
+ {
+  "model": "054012",
+  "family": "Pop Up Box",
+  "description": "Pop-up 6M Aluminium (6 = 2x3 modules)",
+  "mrp": 8516,
+  "source_page": 305
+ },
+ {
+  "model": "054017",
+  "family": "Pop Up Box",
+  "description": "Pop-up 6M Brass (6 = 2x3 modules)",
+  "mrp": 10649,
+  "source_page": 305
+ },
+ {
+  "model": "054022",
+  "family": "Pop Up Box",
+  "description": "Pop-up 6M Stainless Steel (6 = 2x3 modules)",
+  "mrp": 11042,
+  "source_page": 305
+ },
+ {
+  "model": "054013",
+  "family": "Pop Up Box",
+  "description": "Pop-up 8M Aluminium (8 = 2x4 modules)",
+  "mrp": 10546,
+  "source_page": 305
+ },
+ {
+  "model": "054018",
+  "family": "Pop Up Box",
+  "description": "Pop-up 8M Brass (8 = 2x4 modules)",
+  "mrp": 12779,
+  "source_page": 305
+ },
+ {
+  "model": "054023",
+  "family": "Pop Up Box",
+  "description": "Pop-up 8M Stainless Steel (8 = 2x4 modules)",
+  "mrp": 13595,
+  "source_page": 305
+ },
+ {
+  "model": "054028",
+  "family": "Pop Up Box",
+  "description": "Pop-up 8M Matt Black (8 = 2x4 modules)",
+  "mrp": 12141,
+  "source_page": 305
+ },
+ {
+  "model": "054033",
+  "family": "Pop Up Box",
+  "description": "Pop-up 8M Glossy White (8 = 2x4 modules)",
+  "mrp": 12211,
+  "source_page": 305
+ },
+ {
+  "model": "054005",
+  "family": "Pop Up Box",
+  "description": "Installation Kit 3M Pop-up (for raised access floors)",
+  "mrp": 1576,
+  "source_page": 305
+ },
+ {
+  "model": "054006",
+  "family": "Pop Up Box",
+  "description": "Installation Kit 4M Pop-up (for raised access floors)",
+  "mrp": 1892,
+  "source_page": 305
+ },
+ {
+  "model": "054007",
+  "family": "Pop Up Box",
+  "description": "Installation Kit 6M Pop-up (for raised access floors)",
+  "mrp": 2623,
+  "source_page": 305
+ },
+ {
+  "model": "054008",
+  "family": "Pop Up Box",
+  "description": "Installation Kit 8M Pop-up (for raised access floors)",
+  "mrp": 3238,
+  "source_page": 305
+ },
+ {
+  "model": "054000",
+  "family": "Pop Up Box",
+  "description": "Back Box Concrete 3M Pop-up (metal flush-mounting box)",
+  "mrp": 408,
+  "source_page": 305
+ },
+ {
+  "model": "054001",
+  "family": "Pop Up Box",
+  "description": "Back Box Concrete 4M Pop-up (metal flush-mounting box)",
+  "mrp": 540,
+  "source_page": 305
+ },
+ {
+  "model": "054002",
+  "family": "Pop Up Box",
+  "description": "Back Box Concrete 6M Pop-up (metal flush-mounting box)",
+  "mrp": 863,
+  "source_page": 305
+ },
+ {
+  "model": "054003",
+  "family": "Pop Up Box",
+  "description": "Back Box Concrete 8M Pop-up (metal flush-mounting box)",
+  "mrp": 1085,
+  "source_page": 305
+ },
+ {
+  "model": "030092",
+  "family": "Floor Solution - Over Floor Trunking",
+  "description": "Floor Duct 50X12",
+  "mrp": 773,
+  "source_page": 309
+ },
+ {
+  "model": "030011",
+  "family": "Floor Solution - Over Floor Trunking",
+  "description": "Flat Angle/Floor 50X12",
+  "mrp": 345,
+  "source_page": 309
+ },
+ {
+  "model": "030012",
+  "family": "Floor Solution - Over Floor Trunking",
+  "description": "Cover Gasket To Floor 50X12",
+  "mrp": 435,
+  "source_page": 309
+ },
+ {
+  "model": "030093",
+  "family": "Floor Solution - Over Floor Trunking",
+  "description": "Floor Duct 75X18",
+  "mrp": 1053,
+  "source_page": 309
+ },
+ {
+  "model": "030018",
+  "family": "Floor Solution - Over Floor Trunking",
+  "description": "Flat Angle/Floor 75X18",
+  "mrp": 665,
+  "source_page": 309
+ },
+ {
+  "model": "030019",
+  "family": "Floor Solution - Over Floor Trunking",
+  "description": "Cover Gasket/Floor 50X12",
+  "mrp": 461,
+  "source_page": 309
+ },
+ {
+  "model": "032800",
+  "family": "Floor Solution - Over Floor Trunking",
+  "description": "Floor Duct 92X20",
+  "mrp": 2201,
+  "source_page": 309
+ },
+ {
+  "model": "032807",
+  "family": "Floor Solution - Over Floor Trunking",
+  "description": "End Cap For Floor Duct 92x20",
+  "mrp": 384,
+  "source_page": 309
+ },
+ {
+  "model": "032803",
+  "family": "Floor Solution - Over Floor Trunking",
+  "description": "Cover Joint For Floor Duct 92x20",
+  "mrp": 525,
+  "source_page": 309
+ },
+ {
+  "model": "032802",
+  "family": "Floor Solution - Over Floor Trunking",
+  "description": "Flat Angle For Floor Duct 92x20",
+  "mrp": 960,
+  "source_page": 309
+ },
+ {
+  "model": "089667",
+  "family": "Floor Solution - Raceways PVC",
+  "description": "PVC Raceway 50X38 (height 38mm, std length 2m, price per meter)",
+  "mrp": 1661,
+  "source_page": 309,
+  "notes": "price per meter"
+ },
+ {
+  "model": "089668",
+  "family": "Floor Solution - Raceways PVC",
+  "description": "PVC Raceway 100X38 2-CMT (price per meter)",
+  "mrp": 3051,
+  "source_page": 309,
+  "notes": "price per meter"
+ },
+ {
+  "model": "089669",
+  "family": "Floor Solution - Raceways PVC",
+  "description": "PVC Raceway 150X38 3-CMT (price per meter)",
+  "mrp": 4678,
+  "source_page": 309,
+  "notes": "price per meter"
+ },
+ {
+  "model": "689510",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 50x25 (height 25mm, price per unit of 2.44m)",
+  "mrp": 2923,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689511",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 75x25 (price per unit of 2.44m)",
+  "mrp": 3764,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689512",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 100x25 (price per unit of 2.44m)",
+  "mrp": 4570,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689513",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 150x25 (price per unit of 2.44m)",
+  "mrp": 6171,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689514",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 225x25 3-CMT (price per unit of 2.44m)",
+  "mrp": 9677,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689515",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 300x25 3-CMT (price per unit of 2.44m)",
+  "mrp": 12264,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689500",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 50x38 (height 38mm, price per unit of 2.44m)",
+  "mrp": 3394,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689501",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 75x38 (price per unit of 2.44m)",
+  "mrp": 4369,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689502",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 100x38 (price per unit of 2.44m)",
+  "mrp": 5421,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689503",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 150x38 (price per unit of 2.44m)",
+  "mrp": 7269,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689504",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 225x38 3-CMT (price per unit of 2.44m)",
+  "mrp": 10741,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689505",
+  "family": "Floor Solution - Raceways Metal/GI",
+  "description": "Trunking 300x38 3-CMT (price per unit of 2.44m)",
+  "mrp": 13474,
+  "source_page": 309,
+  "notes": "price per 2.44m unit"
+ },
+ {
+  "model": "689709",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 50X25",
+  "mrp": 92,
+  "source_page": 309
+ },
+ {
+  "model": "689710",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 75X25",
+  "mrp": 102,
+  "source_page": 309
+ },
+ {
+  "model": "689712",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 100X25",
+  "mrp": 104,
+  "source_page": 309
+ },
+ {
+  "model": "689715",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 150X25",
+  "mrp": 108,
+  "source_page": 309
+ },
+ {
+  "model": "689720",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 225X25",
+  "mrp": 151,
+  "source_page": 309
+ },
+ {
+  "model": "689730",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 300X25",
+  "mrp": 204,
+  "source_page": 309
+ },
+ {
+  "model": "689727",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 50X38",
+  "mrp": 102,
+  "source_page": 309
+ },
+ {
+  "model": "689728",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 75X38",
+  "mrp": 108,
+  "source_page": 309
+ },
+ {
+  "model": "689737",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 100X38",
+  "mrp": 113,
+  "source_page": 309
+ },
+ {
+  "model": "689738",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 150X38",
+  "mrp": 128,
+  "source_page": 309
+ },
+ {
+  "model": "689725",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 225X38",
+  "mrp": 193,
+  "source_page": 309
+ },
+ {
+  "model": "689735",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Fixing Bracket 300X38",
+  "mrp": 236,
+  "source_page": 309
+ },
+ {
+  "model": "689723",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Vertical Riser For 225",
+  "mrp": 3300,
+  "source_page": 309
+ },
+ {
+  "model": "689733",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Vertical Riser For 300",
+  "mrp": 3795,
+  "source_page": 309
+ },
+ {
+  "model": "689777",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Coupling 38 (coupler for joining raceways)",
+  "mrp": 204,
+  "source_page": 309
+ },
+ {
+  "model": "689779",
+  "family": "Floor Solution - Floor Raceway Accessories",
+  "description": "Coupling 25 (coupler for joining raceways)",
+  "mrp": 182,
+  "source_page": 309
+ },
+ {
+  "model": "689610",
+  "family": "Floor Solution - Junction Box",
+  "description": "Height Adjustable Junction Box JB150X150X65-90",
+  "mrp": 3580,
+  "source_page": 309
+ },
+ {
+  "model": "689611",
+  "family": "Floor Solution - Junction Box",
+  "description": "Height Adjustable Junction Box JB 225X225X65-90",
+  "mrp": 4429,
+  "source_page": 309
+ },
+ {
+  "model": "689612",
+  "family": "Floor Solution - Junction Box",
+  "description": "Height Adjustable Junction Box JB 300X300X65-90",
+  "mrp": 5697,
+  "source_page": 309
+ },
+ {
+  "model": "689613",
+  "family": "Floor Solution - Junction Box",
+  "description": "Height Adjustable Junction Box JB 400X400X65-90",
+  "mrp": 8836,
+  "source_page": 309
+ },
+ {
+  "model": "689614",
+  "family": "Floor Solution - Junction Box",
+  "description": "JB FLY 225X225X65-90 (with fly over)",
+  "mrp": 4783,
+  "source_page": 309
+ },
+ {
+  "model": "689615",
+  "family": "Floor Solution - Junction Box",
+  "description": "JB FLY 300X300X65-90 (with fly over)",
+  "mrp": 6515,
+  "source_page": 309
+ },
+ {
+  "model": "689616",
+  "family": "Floor Solution - Junction Box",
+  "description": "JB FLY 400X400X65-90 (with fly over)",
+  "mrp": 9546,
+  "source_page": 309
+ },
+ {
+  "model": "689683",
+  "family": "Floor Solution - Junction Box",
+  "description": "Height Adjustable Junction Box 50-70mm JB 150 X 150 X 50",
+  "mrp": 3257,
+  "source_page": 309
+ },
+ {
+  "model": "689684",
+  "family": "Floor Solution - Junction Box",
+  "description": "Height Adjustable Junction Box 50-70mm JB 225 X 225 X 50",
+  "mrp": 3999,
+  "source_page": 309
+ },
+ {
+  "model": "689685",
+  "family": "Floor Solution - Junction Box",
+  "description": "Height Adjustable Junction Box 50-70mm JB 300 X 300 X 50",
+  "mrp": 5203,
+  "source_page": 309
+ },
+ {
+  "model": "689686",
+  "family": "Floor Solution - Junction Box",
+  "description": "Height Adjustable Junction Box 50-70mm JB 400 X 400 X 50",
+  "mrp": 7988,
+  "source_page": 309
+ },
+ {
+  "model": "689618",
+  "family": "Floor Solution",
+  "description": "Optional Site Cover for Junction Box - Cover JB 150X150X65-90",
+  "mrp": 398,
+  "source_page": 310
+ },
+ {
+  "model": "689619",
+  "family": "Floor Solution",
+  "description": "Cover JB 225X225X65-90",
+  "mrp": 559,
+  "source_page": 310
+ },
+ {
+  "model": "689620",
+  "family": "Floor Solution",
+  "description": "Cover JB 300X300X65-90",
+  "mrp": 860,
+  "source_page": 310
+ },
+ {
+  "model": "689621",
+  "family": "Floor Solution",
+  "description": "Cover JB 400X400X65-90",
+  "mrp": 1290,
+  "source_page": 310
+ },
+ {
+  "model": "689638",
+  "family": "Floor Solution - Regular Floor Boxes",
+  "description": "RF Backbox for 3-CPM (For Carpet), raised floor",
+  "mrp": 6141,
+  "source_page": 310
+ },
+ {
+  "model": "689634",
+  "family": "Floor Solution - Regular Floor Boxes",
+  "description": "SF Backbox For 3-CPM (For Carpet), screed floor",
+  "mrp": 9612,
+  "source_page": 310
+ },
+ {
+  "model": "689631",
+  "family": "Floor Solution - Regular Floor Boxes",
+  "description": "265X265 Lid & Trim Carpet 8MM 3-CPM",
+  "mrp": 4684,
+  "source_page": 310
+ },
+ {
+  "model": "689645",
+  "family": "Floor Solution - Regular Floor Boxes",
+  "description": "Backbox for 4-CPM (screed floor)",
+  "mrp": 10541,
+  "source_page": 310
+ },
+ {
+  "model": "689641",
+  "family": "Floor Solution - Regular Floor Boxes",
+  "description": "Lid & Trim 4-CPM",
+  "mrp": 5067,
+  "source_page": 310
+ },
+ {
+  "model": "689692",
+  "family": "Floor Solution",
+  "description": "SS Insert For Lid (stainless steel, metal finish on lid)",
+  "mrp": 5700,
+  "source_page": 310
+ },
+ {
+  "model": "089604",
+  "family": "Floor Solution - Floor Boxes for Tile/Marble",
+  "description": "Backbox (For Tile)",
+  "mrp": 7917,
+  "source_page": 310
+ },
+ {
+  "model": "689652",
+  "family": "Floor Solution - Floor Boxes for Tile/Marble",
+  "description": "Floor Box Tile 15 To 22MM",
+  "mrp": 39710,
+  "source_page": 310
+ },
+ {
+  "model": "689655",
+  "family": "Floor Solution - Floor Boxes for Tile/Marble",
+  "description": "Lid/Trim Grey Painted Headband Tile 8 To 15MM",
+  "mrp": 10891,
+  "source_page": 310
+ },
+ {
+  "model": "689656",
+  "family": "Floor Solution - Floor Boxes for Tile/Marble",
+  "description": "Lid/Trim SS Headband Tile 8 To 15MM",
+  "mrp": 12520,
+  "source_page": 310
+ },
+ {
+  "model": "088073",
+  "family": "Floor Solution - Reduced Height Vertical Floor Box 50mm",
+  "description": "Back Box (Use With 088070)",
+  "mrp": 11683,
+  "source_page": 310
+ },
+ {
+  "model": "088070",
+  "family": "Floor Solution - Reduced Height Vertical Floor Box 50mm",
+  "description": "Lid & Trim 50 To 70 MM",
+  "mrp": 11537,
+  "source_page": 310
+ },
+ {
+  "model": "088072",
+  "family": "Floor Solution - Reduced Height Vertical Floor Box 50mm",
+  "description": "SS Insert PL For 50MM FB",
+  "mrp": 7351,
+  "source_page": 310
+ },
+ {
+  "model": "689662L",
+  "family": "Floor Solution - Support Plates",
+  "description": "Blank Plate (support plates for regular floor boxes, 77mm with plate)",
+  "mrp": 497,
+  "source_page": 310
+ },
+ {
+  "model": "689617",
+  "family": "Floor Solution - Support Plates",
+  "description": "Support Plate Myrius 8M",
+  "mrp": 532,
+  "source_page": 310
+ },
+ {
+  "model": "689678",
+  "family": "Floor Solution - Support Plates",
+  "description": "Support Plate Waved",
+  "mrp": 1538,
+  "source_page": 310
+ },
+ {
+  "model": "088080",
+  "family": "Floor Solution - Heavy Duty Floor Boxes IP40",
+  "description": "Boite encast reglable 55-125 (universal adjustable back box 55-125mm)",
+  "mrp": 19284,
+  "source_page": 310,
+  "notes": "also printed on p311 as Universal Back Box 55-125MM, same price"
+ },
+ {
+  "model": "088086",
+  "family": "Floor Solution - Heavy Duty Floor Boxes IP40",
+  "description": "4 screws for height extension feets",
+  "mrp": 3750,
+  "source_page": 310
+ },
+ {
+  "model": "088088",
+  "family": "Floor Solution - Heavy Duty Floor Boxes IP40",
+  "description": "Foam block for height extension",
+  "mrp": 8200,
+  "source_page": 310
+ },
+ {
+  "model": "089682",
+  "family": "Floor Solution - Heavy Duty Floor Boxes IP40",
+  "description": "Heavy load support 15KN",
+  "mrp": 65750,
+  "source_page": 310
+ },
+ {
+  "model": "089685",
+  "family": "Floor Solution - Heavy Duty Floor Boxes IP40",
+  "description": "Access trap for junction",
+  "mrp": 54752,
+  "source_page": 310
+ },
+ {
+  "model": "089686",
+  "family": "Floor Solution - Heavy Duty Floor Boxes IP40",
+  "description": "Floor box with direct central exit",
+  "mrp": 116549,
+  "source_page": 310
+ },
+ {
+  "model": "089687",
+  "family": "Floor Solution - Heavy Duty Floor Boxes IP40",
+  "description": "Cable exit accessory - IP52",
+  "mrp": 62273,
+  "source_page": 310
+ },
+ {
+  "model": "080709",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Plastic Screed 12 M Hz (plastic grey lid and trim)",
+  "mrp": 6150,
+  "source_page": 311
+ },
+ {
+  "model": "080710",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Plastic Screed 18 M Hz",
+  "mrp": 6680,
+  "source_page": 311
+ },
+ {
+  "model": "080711",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Plastic Screed 24 M Hz",
+  "mrp": 7970,
+  "source_page": 311
+ },
+ {
+  "model": "080712",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Plastic Screed 8 M Vt",
+  "mrp": 7760,
+  "source_page": 311
+ },
+ {
+  "model": "080713",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Plastic Screed 12 M Vt",
+  "mrp": 9540,
+  "source_page": 311
+ },
+ {
+  "model": "080714",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Plastic Screed 16 M Vt",
+  "mrp": 11340,
+  "source_page": 311
+ },
+ {
+  "model": "080727",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Metal Screed 12 M Hz (metal SS finish lid and trim)",
+  "mrp": 26520,
+  "source_page": 311
+ },
+ {
+  "model": "080728",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Metal Screed 18 M Hz",
+  "mrp": 27430,
+  "source_page": 311
+ },
+ {
+  "model": "080729",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Metal Screed 24 M Hz",
+  "mrp": 28930,
+  "source_page": 311
+ },
+ {
+  "model": "080730",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Metal Screed 8 M Vt",
+  "mrp": 28180,
+  "source_page": 311
+ },
+ {
+  "model": "080731",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Metal Screed 12 M Vt",
+  "mrp": 30400,
+  "source_page": 311
+ },
+ {
+  "model": "080732",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Frame & Lid Metal Screed 16 M Vt",
+  "mrp": 32410,
+  "source_page": 311
+ },
+ {
+  "model": "080745",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Flush Metal SS Finish Lid & Trim - Flush Concrete Floor 12 Modules Hz",
+  "mrp": 29450,
+  "source_page": 311
+ },
+ {
+  "model": "080746",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Flush Concrete Floor 18 Modules Hz",
+  "mrp": 35420,
+  "source_page": 311
+ },
+ {
+  "model": "080747",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Flush Concrete Floor 24 Modules Hz",
+  "mrp": 36560,
+  "source_page": 311
+ },
+ {
+  "model": "080748",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Flush Concrete Floor 8 Modules Vt",
+  "mrp": 31000,
+  "source_page": 311
+ },
+ {
+  "model": "080749",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Flush Concrete Floor 12 Modules Vt",
+  "mrp": 38390,
+  "source_page": 311
+ },
+ {
+  "model": "080750",
+  "family": "Floor Solution - New Floor Boxes",
+  "description": "Flush Concrete Floor 16 Modules Vt",
+  "mrp": 39900,
+  "source_page": 311
+ },
+ {
+  "model": "088081",
+  "family": "Floor Solution - Mounting Adaptors For Screed Floor",
+  "description": "Adaptation Plate for 8/12M",
+  "mrp": 4173,
+  "source_page": 311
+ },
+ {
+  "model": "088082",
+  "family": "Floor Solution - Mounting Adaptors For Screed Floor",
+  "description": "Adaptation Plate for 12/18M",
+  "mrp": 4512,
+  "source_page": 311
+ },
+ {
+  "model": "088083",
+  "family": "Floor Solution - Mounting Adaptors For Screed Floor",
+  "description": "Adaptation Plate for 16/24M",
+  "mrp": 4830,
+  "source_page": 311
+ },
+ {
+  "model": "088090",
+  "family": "Floor Solution - Auto-Adjusting Backbox",
+  "description": "Back Box 8/12M 65-90MM",
+  "mrp": 5772,
+  "source_page": 311
+ },
+ {
+  "model": "088091",
+  "family": "Floor Solution - Auto-Adjusting Backbox",
+  "description": "Back Box 12/18M 65-90MM",
+  "mrp": 6998,
+  "source_page": 311
+ },
+ {
+  "model": "088092",
+  "family": "Floor Solution - Auto-Adjusting Backbox",
+  "description": "Back Box 16/24M 65-90MM",
+  "mrp": 8213,
+  "source_page": 311
+ },
+ {
+  "model": "088190",
+  "family": "Floor Solution - Reno Back Box",
+  "description": "Reno Back Box for Std Fb 8/12m",
+  "mrp": 4650,
+  "source_page": 311
+ },
+ {
+  "model": "088191",
+  "family": "Floor Solution - Reno Back Box",
+  "description": "Reno Backbox for Std Fb 12/18m",
+  "mrp": 5160,
+  "source_page": 311
+ },
+ {
+  "model": "088192",
+  "family": "Floor Solution - Reno Back Box",
+  "description": "Reno Backbox for Std Fb 16/24m",
+  "mrp": 5070,
+  "source_page": 311
+ },
+ {
+  "model": "088015",
+  "family": "Floor Solution - Finish Plates",
+  "description": "SS Plate Grey Lid 8/12M",
+  "mrp": 5667,
+  "source_page": 311
+ },
+ {
+  "model": "088016",
+  "family": "Floor Solution - Finish Plates",
+  "description": "SS Plate Grey Lid 12/18M",
+  "mrp": 5802,
+  "source_page": 311
+ },
+ {
+  "model": "088017",
+  "family": "Floor Solution - Finish Plates",
+  "description": "SS Plate Grey Lid 16/24M",
+  "mrp": 7872,
+  "source_page": 311
+ },
+ {
+  "model": "088045",
+  "family": "Floor Solution - Finish Plates",
+  "description": "SS Plate Metal Lid 8/12M",
+  "mrp": 8426,
+  "source_page": 311
+ },
+ {
+  "model": "088046",
+  "family": "Floor Solution - Finish Plates",
+  "description": "SS Plate Metal Lid 12/18M",
+  "mrp": 9670,
+  "source_page": 311
+ },
+ {
+  "model": "088047",
+  "family": "Floor Solution - Finish Plates",
+  "description": "SS Plate Metal Lid 16/24M",
+  "mrp": 10994,
+  "source_page": 311
+ },
+ {
+  "model": "089644",
+  "family": "Floor Boxes 3 Module",
+  "description": "Floor Box 3M (IP 20/IK07)",
+  "mrp": 2499,
+  "source_page": 311
+ },
+ {
+  "model": "089649",
+  "family": "Floor Boxes 3 Module",
+  "description": "Flush Mounting Box 3M",
+  "mrp": 1663,
+  "source_page": 311
+ },
+ {
+  "model": "088061",
+  "family": "IP66 Floor Box",
+  "description": "IP66/IK09 Screwed SS Floor Box",
+  "mrp": 27291,
+  "source_page": 311
+ },
+ {
+  "model": "088064",
+  "family": "IP66 Floor Box",
+  "description": "IP66/IK09 Hinged CVR SS Floor Box",
+  "mrp": 32052,
+  "source_page": 311
+ },
+ {
+  "model": "088069",
+  "family": "IP66 Floor Box",
+  "description": "Back Box IP66 Floor, Min Screed Height 65",
+  "mrp": 5237,
+  "source_page": 311
+ },
+ {
+  "model": "088062",
+  "family": "IP66 Floor Box",
+  "description": "IP55 Cable Exit Acessory",
+  "mrp": 30401,
+  "source_page": 311
+ },
+ {
+  "model": "089307",
+  "family": "IP66 Floor Box",
+  "description": "Floor Access Unit Circular",
+  "mrp": 11683,
+  "source_page": 311
+ },
+ {
+  "model": "075601",
+  "family": "DLP Snap-On (Premium)",
+  "description": "TRK 50X80 1CV45 White 2M",
+  "mrp": 1650,
+  "source_page": 322
+ },
+ {
+  "model": "075602",
+  "family": "DLP Snap-On (Premium)",
+  "description": "TRK 50X105 1CV45 White 2M",
+  "mrp": 2101,
+  "source_page": 322
+ },
+ {
+  "model": "075603",
+  "family": "DLP Snap-On (Premium)",
+  "description": "TRK 50X130 2CV45 White 2M",
+  "mrp": 2892,
+  "source_page": 322
+ },
+ {
+  "model": "075604",
+  "family": "DLP Snap-On (Premium)",
+  "description": "TRK 50X145 2CV45 White 2M",
+  "mrp": 3741,
+  "source_page": 322
+ },
+ {
+  "model": "075606",
+  "family": "DLP Snap-On (Premium)",
+  "description": "TRK 50X180 3CV45 White 2M",
+  "mrp": 4113,
+  "source_page": 322
+ },
+ {
+  "model": "075609",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Separation Part TRK (divider)",
+  "mrp": 384,
+  "source_page": 322
+ },
+ {
+  "model": "075608",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Flexible CV45 TRK (extra cover)",
+  "mrp": 645,
+  "source_page": 322
+ },
+ {
+  "model": "075661",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Coupling Set 50X80/130/180 (fishplate body joint)",
+  "mrp": 576,
+  "source_page": 322
+ },
+ {
+  "model": "075662",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Coupling Set 50X105",
+  "mrp": 768,
+  "source_page": 322
+ },
+ {
+  "model": "075663",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Coupling Set 50X145",
+  "mrp": 840,
+  "source_page": 322
+ },
+ {
+  "model": "075666",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Body Joint 50X80/130/145/180 (stick-on)",
+  "mrp": 373,
+  "source_page": 322
+ },
+ {
+  "model": "075667",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Body Joint 50X105/145 (stick-on)",
+  "mrp": 452,
+  "source_page": 322
+ },
+ {
+  "model": "075669",
+  "family": "DLP Snap-On (Premium)",
+  "description": "45 Cover Joint TRK",
+  "mrp": 203,
+  "source_page": 322
+ },
+ {
+  "model": "075611",
+  "family": "DLP Snap-On (Premium)",
+  "description": "End Cap TRK 50X80",
+  "mrp": 360,
+  "source_page": 322
+ },
+ {
+  "model": "075612",
+  "family": "DLP Snap-On (Premium)",
+  "description": "End Cap TRK 50X105",
+  "mrp": 420,
+  "source_page": 322
+ },
+ {
+  "model": "075613",
+  "family": "DLP Snap-On (Premium)",
+  "description": "End Cap TRK 50X130",
+  "mrp": 565,
+  "source_page": 322
+ },
+ {
+  "model": "075614",
+  "family": "DLP Snap-On (Premium)",
+  "description": "End Cap TRK 50X145",
+  "mrp": 612,
+  "source_page": 322
+ },
+ {
+  "model": "075616",
+  "family": "DLP Snap-On (Premium)",
+  "description": "End Cap TRK 50X180",
+  "mrp": 632,
+  "source_page": 322
+ },
+ {
+  "model": "010580",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Height Spacer Charcol Grey",
+  "mrp": 848,
+  "source_page": 322
+ },
+ {
+  "model": "075690",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Soluclip TRK (soluclip accessory, fishplate body joint)",
+  "mrp": 325,
+  "source_page": 322
+ },
+ {
+  "model": "075621",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Inter Angle TRK 50X80 (internal angle)",
+  "mrp": 768,
+  "source_page": 322
+ },
+ {
+  "model": "075622",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Inter Angle TRK 50X105",
+  "mrp": 1074,
+  "source_page": 322
+ },
+ {
+  "model": "075623",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Inter Angle TRK 50X130",
+  "mrp": 1808,
+  "source_page": 322
+ },
+ {
+  "model": "075624",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Inter Angle TRK 50X145",
+  "mrp": 2904,
+  "source_page": 322
+ },
+ {
+  "model": "075626",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Inter Angle TRK 50X180",
+  "mrp": 2577,
+  "source_page": 322
+ },
+ {
+  "model": "075631",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Exter Angle TRK 50X80 (external angle)",
+  "mrp": 1615,
+  "source_page": 322
+ },
+ {
+  "model": "075632",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Exter Angle TRK 50X105",
+  "mrp": 2463,
+  "source_page": 322
+ },
+ {
+  "model": "075633",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Exter Angle TRK 50X130",
+  "mrp": 3345,
+  "source_page": 322
+ },
+ {
+  "model": "075634",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Exter Angle TRK 50X145",
+  "mrp": 3944,
+  "source_page": 322
+ },
+ {
+  "model": "075636",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Exter Angle TRK 50X180",
+  "mrp": 4679,
+  "source_page": 322
+ },
+ {
+  "model": "075641",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Flat Angle TRK 50X80",
+  "mrp": 938,
+  "source_page": 322
+ },
+ {
+  "model": "075642",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Flat Angle TRK 50X105",
+  "mrp": 1231,
+  "source_page": 322
+ },
+ {
+  "model": "075643",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Flat Angle TRK 50X130",
+  "mrp": 2463,
+  "source_page": 322
+ },
+ {
+  "model": "075644",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Flat Angle TRK 50X145",
+  "mrp": 2870,
+  "source_page": 322
+ },
+ {
+  "model": "075646",
+  "family": "DLP Snap-On (Premium)",
+  "description": "Flat Angle TRK 50X180",
+  "mrp": 4621,
+  "source_page": 322
+ },
+ {
+  "model": "075671",
+  "family": "DLP",
+  "description": "Flat Junct Side 17 >50X80 (flat junction with 80mm width)",
+  "mrp": 1288,
+  "source_page": 322
+ },
+ {
+  "model": "075672",
+  "family": "DLP",
+  "description": "Flat Junct Side 29 >50X80",
+  "mrp": 1288,
+  "source_page": 322
+ },
+ {
+  "model": "075675",
+  "family": "DLP",
+  "description": "Flat Junct Side 17 >50X105 (for 105mm wide upward trunking)",
+  "mrp": 1266,
+  "source_page": 322
+ },
+ {
+  "model": "075676",
+  "family": "DLP",
+  "description": "Flat Junct Side 29 >50X105",
+  "mrp": 1379,
+  "source_page": 322
+ },
+ {
+  "model": "075681",
+  "family": "DLP",
+  "description": "Angled Function >50X80/105/130 (angled junction, use with internal angle)",
+  "mrp": 2848,
+  "source_page": 322
+ },
+ {
+  "model": "075688",
+  "family": "DLP",
+  "description": "Floor Junction >50X12/92X20 (junction with floor duct)",
+  "mrp": 1503,
+  "source_page": 322
+ },
+ {
+  "model": "030015",
+  "family": "DLP Mini Trunking",
+  "description": "Mini TRK 32X125 White (32 x 12.5 mm, std length 2m, price per meter)",
+  "mrp": 202,
+  "source_page": 322,
+  "notes": "price per meter"
+ },
+ {
+  "model": "031203",
+  "family": "DLP Mini Trunking",
+  "description": "End Cap For 32X125",
+  "mrp": 112,
+  "source_page": 322
+ },
+ {
+  "model": "030251",
+  "family": "DLP Mini Trunking",
+  "description": "Int/Ext Angle For 32X125",
+  "mrp": 154,
+  "source_page": 322
+ },
+ {
+  "model": "030253",
+  "family": "DLP Mini Trunking",
+  "description": "Flat Angle For 32X125",
+  "mrp": 166,
+  "source_page": 322
+ },
+ {
+  "model": "030254",
+  "family": "DLP Mini Trunking",
+  "description": "Flat Junction For 32X125",
+  "mrp": 217,
+  "source_page": 322
+ },
+ {
+  "model": "033603",
+  "family": "DLP Mini Trunking",
+  "description": "White 32X10/125 Cover Gasket",
+  "mrp": 218,
+  "source_page": 322
+ },
+ {
+  "model": "030804",
+  "family": "DLP Mini Trunking",
+  "description": "Mini TRK 32X16 White 210 (32 x 16 mm, price per meter)",
+  "mrp": 269,
+  "source_page": 322,
+  "notes": "description printed as 'Mini TRK 32X16 White 210' - the 210 is part of the printed text; price per meter"
+ },
+ {
+  "model": "031207",
+  "family": "DLP Mini Trunking",
+  "description": "End Cap For 32X16",
+  "mrp": 163,
+  "source_page": 322
+ },
+ {
+  "model": "033325",
+  "family": "DLP Mini Trunking",
+  "description": "Int/Ext Angle For 32X16",
+  "mrp": 217,
+  "source_page": 322
+ },
+ {
+  "model": "033327",
+  "family": "DLP Mini Trunking",
+  "description": "Flat Angle For 32X16",
+  "mrp": 179,
+  "source_page": 322
+ },
+ {
+  "model": "033330",
+  "family": "DLP Mini Trunking",
+  "description": "Flat Junction For 32X16",
+  "mrp": 409,
+  "source_page": 322
+ },
+ {
+  "model": "033604",
+  "family": "DLP Mini Trunking",
+  "description": "White 32X16/20 Cover Gasket",
+  "mrp": 315,
+  "source_page": 322,
+  "notes": "printed twice on p322 (under 32x16 and 32x20 sections), same price"
+ },
+ {
+  "model": "030017",
+  "family": "DLP Mini Trunking",
+  "description": "Mini TRK 32X20 White 210 (32 x 20 mm, price per meter)",
+  "mrp": 352,
+  "source_page": 322,
+  "notes": "description printed as 'Mini TRK 32X20 White 210' - the 210 is part of the printed text; price per meter"
+ },
+ {
+  "model": "031209",
+  "family": "DLP Mini Trunking",
+  "description": "End Cap For 32X20",
+  "mrp": 234,
+  "source_page": 322
+ },
+ {
+  "model": "030271",
+  "family": "DLP Mini Trunking",
+  "description": "Int/Ext Angle For 32X20",
+  "mrp": 217,
+  "source_page": 322
+ },
+ {
+  "model": "030273",
+  "family": "DLP Mini Trunking",
+  "description": "Flat Angle For 32X20",
+  "mrp": 272,
+  "source_page": 322
+ },
+ {
+  "model": "030274",
+  "family": "DLP Mini Trunking",
+  "description": "Flat Junction For 32X20",
+  "mrp": 459,
+  "source_page": 322
+ },
+ {
+  "model": "010412",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Plastic TRK 80x50 (std length 2m, price per meter, supplied without cover)",
+  "mrp": 994,
+  "source_page": 323,
+  "notes": "price per meter"
+ },
+ {
+  "model": "010422",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Plastic TRK 105x50 (price per meter)",
+  "mrp": 1243,
+  "source_page": 323,
+  "notes": "price per meter"
+ },
+ {
+  "model": "010432",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Plastic TRK 150X50 (price per meter)",
+  "mrp": 2113,
+  "source_page": 323,
+  "notes": "price per meter"
+ },
+ {
+  "model": "010452",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Plastic TRK 195X50 (price per meter)",
+  "mrp": 2915,
+  "source_page": 323,
+  "notes": "price per meter"
+ },
+ {
+  "model": "010520",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flexible Cover 40 Width",
+  "mrp": 552,
+  "source_page": 323
+ },
+ {
+  "model": "010521",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flexible Cover 65 Width",
+  "mrp": 580,
+  "source_page": 323
+ },
+ {
+  "model": "010522",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flexible Cover 85 Width",
+  "mrp": 626,
+  "source_page": 323
+ },
+ {
+  "model": "010524",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flexible Cover 130 Width",
+  "mrp": 1209,
+  "source_page": 323
+ },
+ {
+  "model": "010526",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flexible Cover 180 Width",
+  "mrp": 1582,
+  "source_page": 323
+ },
+ {
+  "model": "010582",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Separation Partitions",
+  "mrp": 328,
+  "source_page": 323
+ },
+ {
+  "model": "010472",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Clip On Partitions",
+  "mrp": 486,
+  "source_page": 323
+ },
+ {
+  "model": "011106",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Aluminium Clip On Partition",
+  "mrp": 2520,
+  "source_page": 323,
+  "notes": "also printed on p324 under DLP Aluminium, same price"
+ },
+ {
+  "model": "010691",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Base Joint",
+  "mrp": 113,
+  "source_page": 323
+ },
+ {
+  "model": "010800",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Joint For 40 Width Cover",
+  "mrp": 237,
+  "source_page": 323
+ },
+ {
+  "model": "010801",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Joint For 65 Width Cover",
+  "mrp": 267,
+  "source_page": 323
+ },
+ {
+  "model": "010802",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Joint For 85 Width Cover",
+  "mrp": 294,
+  "source_page": 323
+ },
+ {
+  "model": "010804",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Joint For 130 Width Cover",
+  "mrp": 520,
+  "source_page": 323
+ },
+ {
+  "model": "010806",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Joint For 180 Width Cover",
+  "mrp": 602,
+  "source_page": 323
+ },
+ {
+  "model": "010602",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Int Angle Adj Frm 80 Deg (internal angle, adjustable)",
+  "mrp": 724,
+  "source_page": 323
+ },
+ {
+  "model": "010622",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Ext Angle Adj Frm 60 Deg (external angle, adjustable)",
+  "mrp": 723,
+  "source_page": 323
+ },
+ {
+  "model": "010767",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flat Angle TRK 80X50",
+  "mrp": 1028,
+  "source_page": 323
+ },
+ {
+  "model": "010785",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flat Angle TRK 105X50",
+  "mrp": 1074,
+  "source_page": 323
+ },
+ {
+  "model": "010789",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flat Angle TRK 150X50",
+  "mrp": 3571,
+  "source_page": 323
+ },
+ {
+  "model": "010792",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flat Angle for 195X50",
+  "mrp": 4577,
+  "source_page": 323
+ },
+ {
+  "model": "010702",
+  "family": "DLP PVC Universal Trunking",
+  "description": "End Cap TRK 105x50",
+  "mrp": 322,
+  "source_page": 323
+ },
+ {
+  "model": "010707",
+  "family": "DLP PVC Universal Trunking",
+  "description": "End Cap TRK 195X50",
+  "mrp": 610,
+  "source_page": 323
+ },
+ {
+  "model": "010722",
+  "family": "DLP PVC Universal Trunking",
+  "description": "End Cap TRK 80X50",
+  "mrp": 294,
+  "source_page": 323
+ },
+ {
+  "model": "010703",
+  "family": "DLP PVC Universal Trunking",
+  "description": "End Cap TRK 150x50",
+  "mrp": 582,
+  "source_page": 323
+ },
+ {
+  "model": "010732",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flat Junc. Tap-off to 50mm wide profile",
+  "mrp": 1333,
+  "source_page": 323
+ },
+ {
+  "model": "010735",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flat Junc. Tap-off to 80mm wide profile",
+  "mrp": 780,
+  "source_page": 323
+ },
+ {
+  "model": "010736",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flat Junc. Tap-off to 105 wide profile with 85mm cover",
+  "mrp": 768,
+  "source_page": 323
+ },
+ {
+  "model": "010737",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Flat Junc. Tap-off to 105 wide profile with 65mm cover",
+  "mrp": 768,
+  "source_page": 323
+ },
+ {
+  "model": "010682",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Clips For 40/65/85 Width cover (holding cables in place)",
+  "mrp": 101,
+  "source_page": 323,
+  "notes": "also printed on p324, same price"
+ },
+ {
+  "model": "010686",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Clips For 130 Width Cover",
+  "mrp": 169,
+  "source_page": 323
+ },
+ {
+  "model": "010780",
+  "family": "DLP PVC Universal Trunking",
+  "description": "VDI Acc For Int Angle",
+  "mrp": 1152,
+  "source_page": 323
+ },
+ {
+  "model": "010781",
+  "family": "DLP PVC Universal Trunking",
+  "description": "VDI Acc For Flat Ext Angle",
+  "mrp": 1243,
+  "source_page": 323
+ },
+ {
+  "model": "010782",
+  "family": "DLP PVC Universal Trunking",
+  "description": "VDI Acc For Flat Angle",
+  "mrp": 1322,
+  "source_page": 323
+ },
+ {
+  "model": "010783",
+  "family": "DLP PVC Universal Trunking",
+  "description": "VDI Acc For Flat Junction",
+  "mrp": 1593,
+  "source_page": 323
+ },
+ {
+  "model": "010698",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Wall Crossing for 80/105 x 50",
+  "mrp": 1288,
+  "source_page": 323
+ },
+ {
+  "model": "010699",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Wall Crossing for 150/195 x 50",
+  "mrp": 1333,
+  "source_page": 323
+ },
+ {
+  "model": "030881",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Cable Ties Base",
+  "mrp": 46,
+  "source_page": 323,
+  "notes": "also printed on p324, same price"
+ },
+ {
+  "model": "011188",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Earth Link",
+  "mrp": 485,
+  "source_page": 323,
+  "notes": "also printed on p324, same price"
+ },
+ {
+  "model": "010687",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Capacity Change (increases 15mm height of trunking)",
+  "mrp": 441,
+  "source_page": 323
+ },
+ {
+  "model": "010688",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Capacity Change Set of 4",
+  "mrp": 566,
+  "source_page": 323
+ },
+ {
+  "model": "010689",
+  "family": "DLP PVC Universal Trunking",
+  "description": "Partition Junction for capacity change",
+  "mrp": 565,
+  "source_page": 323
+ },
+ {
+  "model": "010910",
+  "family": "DLP PVC Universal Trunking - Arteor supports",
+  "description": "1M Frame For 40 Cover",
+  "mrp": 480,
+  "source_page": 323
+ },
+ {
+  "model": "010952",
+  "family": "DLP PVC Universal Trunking - Arteor supports",
+  "description": "2M Frame For 65 Cover",
+  "mrp": 506,
+  "source_page": 323
+ },
+ {
+  "model": "010992",
+  "family": "DLP PVC Universal Trunking - Arteor supports",
+  "description": "2M Frame For 85 Cover",
+  "mrp": 506,
+  "source_page": 323
+ },
+ {
+  "model": "010953",
+  "family": "DLP PVC Universal Trunking - Arteor supports",
+  "description": "3M Frame For 65 Cover",
+  "mrp": 544,
+  "source_page": 323
+ },
+ {
+  "model": "010993",
+  "family": "DLP PVC Universal Trunking - Arteor supports",
+  "description": "3M Frame For 85 Cover",
+  "mrp": 561,
+  "source_page": 323
+ },
+ {
+  "model": "010954",
+  "family": "DLP PVC Universal Trunking - Arteor supports",
+  "description": "4M Frame For 65 Cover",
+  "mrp": 576,
+  "source_page": 323
+ },
+ {
+  "model": "010994",
+  "family": "DLP PVC Universal Trunking - Arteor supports",
+  "description": "4M Frame For 85 Cover",
+  "mrp": 592,
+  "source_page": 323
+ },
+ {
+  "model": "010956",
+  "family": "DLP PVC Universal Trunking - Arteor supports",
+  "description": "6M Frame For 65 Cover",
+  "mrp": 444,
+  "source_page": 323
+ },
+ {
+  "model": "010996",
+  "family": "DLP PVC Universal Trunking - Arteor supports",
+  "description": "6M Frame For 85 Cover",
+  "mrp": 630,
+  "source_page": 323
+ },
+ {
+  "model": "010927",
+  "family": "DLP PVC Universal Trunking - Arteor supports",
+  "description": "Insu Unit 2M To Create 4/6/8M",
+  "mrp": 452,
+  "source_page": 323
+ },
+ {
+  "model": "010925",
+  "family": "DLP PVC Universal Trunking - Legrand Lexic supports",
+  "description": "Lex Supp For 2M For DLP 65",
+  "mrp": 1570,
+  "source_page": 323
+ },
+ {
+  "model": "010935",
+  "family": "DLP PVC Universal Trunking - Legrand Lexic supports",
+  "description": "Lex Supp For 3M For DLP 85",
+  "mrp": 1853,
+  "source_page": 323
+ },
+ {
+  "model": "010965",
+  "family": "DLP PVC Universal Trunking - Legrand Lexic supports",
+  "description": "Lex Supp 8M For DLP 130",
+  "mrp": 2090,
+  "source_page": 323
+ },
+ {
+  "model": "010900",
+  "family": "DLP PVC Universal Trunking - Legrand Lexic supports",
+  "description": "Hypra Skt Supp For 130 Cove",
+  "mrp": 3029,
+  "source_page": 323
+ },
+ {
+  "model": "638038",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S TRK+CVR 100X50 2M (body with cover, std length 2m, price per meter)",
+  "mrp": 1435,
+  "source_page": 324,
+  "notes": "printed as 'DLP-S TRK+CVR 100X502M'; price per meter"
+ },
+ {
+  "model": "638008",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S Separation Partition",
+  "mrp": 336,
+  "source_page": 324
+ },
+ {
+  "model": "638036",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S Body Joint 100X50",
+  "mrp": 160,
+  "source_page": 324
+ },
+ {
+  "model": "638001",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S Cover Joint 75",
+  "mrp": 237,
+  "source_page": 324
+ },
+ {
+  "model": "638031",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S Variable Int Angle 100X50",
+  "mrp": 700,
+  "source_page": 324
+ },
+ {
+  "model": "638032",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S Variable Ext Angle 100X50",
+  "mrp": 700,
+  "source_page": 324
+ },
+ {
+  "model": "638011",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S Int Angle For 100X50 (fixed)",
+  "mrp": 362,
+  "source_page": 324
+ },
+ {
+  "model": "638012",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S Ext Angle For 100X50 (fixed)",
+  "mrp": 372,
+  "source_page": 324
+ },
+ {
+  "model": "638013",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S Flat Angle For 100X50",
+  "mrp": 803,
+  "source_page": 324
+ },
+ {
+  "model": "638035",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S End Cap 100X50",
+  "mrp": 204,
+  "source_page": 324
+ },
+ {
+  "model": "638005",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S Bracket CV80",
+  "mrp": 169,
+  "source_page": 324
+ },
+ {
+  "model": "638034",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S Tee 100X50 (junction)",
+  "mrp": 1763,
+  "source_page": 324
+ },
+ {
+  "model": "638071",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S 2 Modules Frame (Arteor & Myrius supports)",
+  "mrp": 440,
+  "source_page": 324
+ },
+ {
+  "model": "638072",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S 4 Modules Frame",
+  "mrp": 640,
+  "source_page": 324
+ },
+ {
+  "model": "638073",
+  "family": "DLP-S Universal Trunking",
+  "description": "DLP-S 6 Modules Frame",
+  "mrp": 759,
+  "source_page": 324
+ },
+ {
+  "model": "011100",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Aluminium TRK 105X50, W/O Cover",
+  "mrp": 6520,
+  "source_page": 324
+ },
+ {
+  "model": "011102",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Aluminium TRK 150 X 50",
+  "mrp": 8226,
+  "source_page": 324
+ },
+ {
+  "model": "011104",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Aluminium TRK 195 X 50",
+  "mrp": 11942,
+  "source_page": 324
+ },
+ {
+  "model": "011110",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Aluminium TRK Flexible Cover 65",
+  "mrp": 1638,
+  "source_page": 324
+ },
+ {
+  "model": "011111",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Aluminium Cover 85 Width",
+  "mrp": 2147,
+  "source_page": 324
+ },
+ {
+  "model": "011108",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Seperation Partition",
+  "mrp": 1130,
+  "source_page": 324
+ },
+ {
+  "model": "011166",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "TRK Body Joint",
+  "mrp": 476,
+  "source_page": 324
+ },
+ {
+  "model": "011162",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Cover Joint 65mm",
+  "mrp": 531,
+  "source_page": 324
+ },
+ {
+  "model": "011163",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Cover Joint 85mm",
+  "mrp": 700,
+  "source_page": 324
+ },
+ {
+  "model": "011158",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "End Cap For Al 105X50",
+  "mrp": 1164,
+  "source_page": 324
+ },
+ {
+  "model": "011160",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "End Cap For Al 150X50",
+  "mrp": 2486,
+  "source_page": 324
+ },
+ {
+  "model": "011161",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "End Cap For Al 195X50",
+  "mrp": 2949,
+  "source_page": 324
+ },
+ {
+  "model": "011243",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Flat Angle For 105x50",
+  "mrp": 10000,
+  "source_page": 324
+ },
+ {
+  "model": "011245",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Flat Angle For 150x50",
+  "mrp": 16837,
+  "source_page": 324
+ },
+ {
+  "model": "011247",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Flat Angle For 195x50",
+  "mrp": 17368,
+  "source_page": 324
+ },
+ {
+  "model": "011232",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Ext Angle 50x105 1 Cov85",
+  "mrp": 12463,
+  "source_page": 324
+ },
+ {
+  "model": "011238",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Ext Angle 50X150 2 Cov65",
+  "mrp": 25809,
+  "source_page": 324
+ },
+ {
+  "model": "011240",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Ext Angle 50X195 2 Cov85",
+  "mrp": 26950,
+  "source_page": 324
+ },
+ {
+  "model": "011221",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Int Angle 50x105 1 Cov85",
+  "mrp": 11209,
+  "source_page": 324
+ },
+ {
+  "model": "011227",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Int Angle 50X150 2 Cov65",
+  "mrp": 25629,
+  "source_page": 324
+ },
+ {
+  "model": "011229",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Int Angle 50X195 2 Cov85",
+  "mrp": 26770,
+  "source_page": 324
+ },
+ {
+  "model": "011251",
+  "family": "DLP Aluminium Universal Trunking",
+  "description": "Flat Junction",
+  "mrp": 13571,
+  "source_page": 324
+ },
+ {
+  "model": "011212",
+  "family": "DLP Aluminium Universal Trunking - Arteor supports Cover 85",
+  "description": "2 Arteor Module Frame",
+  "mrp": 814,
+  "source_page": 324
+ },
+ {
+  "model": "011213",
+  "family": "DLP Aluminium Universal Trunking - Arteor supports Cover 85",
+  "description": "3 Arteor Module Frame",
+  "mrp": 950,
+  "source_page": 324
+ },
+ {
+  "model": "011214",
+  "family": "DLP Aluminium Universal Trunking - Arteor supports Cover 85",
+  "description": "4 Arteor Module Frame",
+  "mrp": 949,
+  "source_page": 324
+ },
+ {
+  "model": "011216",
+  "family": "DLP Aluminium Universal Trunking - Arteor supports Cover 85",
+  "description": "6 Module Arteor Frame For DLP",
+  "mrp": 2260,
+  "source_page": 324
+ },
+ {
+  "model": "011202",
+  "family": "DLP Aluminium Universal Trunking - Arteor supports Cover 65",
+  "description": "2 Module Arteor Frame For 65",
+  "mrp": 734,
+  "source_page": 324
+ },
+ {
+  "model": "011203",
+  "family": "DLP Aluminium Universal Trunking - Arteor supports Cover 65",
+  "description": "3 Module Arteor Frame",
+  "mrp": 904,
+  "source_page": 324
+ },
+ {
+  "model": "011204",
+  "family": "DLP Aluminium Universal Trunking - Arteor supports Cover 65",
+  "description": "4 Module Arteor Frame",
+  "mrp": 938,
+  "source_page": 324
+ },
+ {
+  "model": "011206",
+  "family": "DLP Aluminium Universal Trunking - Arteor supports Cover 65",
+  "description": "6 Module Arteor Frame",
+  "mrp": 1107,
+  "source_page": 324
+ },
+ {
+  "model": "653023",
+  "family": "Aluminum Snap-on Column",
+  "description": "Mini Column 2 Cpts 0.68M White",
+  "mrp": 17281,
+  "source_page": 325
+ },
+ {
+  "model": "653024",
+  "family": "Aluminum Snap-on Column",
+  "description": "Mini Column 2 Cpts 0.68M Al",
+  "mrp": 24409,
+  "source_page": 325
+ },
+ {
+  "model": "653084",
+  "family": "Aluminum Snap-on Column",
+  "description": "Table For Mini Column White",
+  "mrp": 47795,
+  "source_page": 325
+ },
+ {
+  "model": "653086",
+  "family": "Aluminum Snap-on Column",
+  "description": "Foot For Mini Column White",
+  "mrp": 31526,
+  "source_page": 325
+ },
+ {
+  "model": "653087",
+  "family": "Aluminum Snap-on Column",
+  "description": "Foot For Mini Column Aluminium",
+  "mrp": 33154,
+  "source_page": 325
+ },
+ {
+  "model": "653088",
+  "family": "Aluminum Snap-on Column",
+  "description": "4 Wheels With Cable Holder",
+  "mrp": 21758,
+  "source_page": 325
+ },
+ {
+  "model": "603857",
+  "family": "Aluminum Snap-on Column",
+  "description": "Fixing Clip Wh",
+  "mrp": 373,
+  "source_page": 325,
+  "notes": "printed twice on p325 (both columns), same price"
+ },
+ {
+  "model": "603858",
+  "family": "Aluminum Snap-on Column",
+  "description": "Fixing Clip Al",
+  "mrp": 1039,
+  "source_page": 325,
+  "notes": "printed twice on p325 (both columns), same price"
+ },
+ {
+  "model": "653010",
+  "family": "Aluminum Snap-on Column",
+  "description": "Snap On Column 1 Cpt 270M White (1 compartment - 2 sides)",
+  "mrp": 45364,
+  "source_page": 325
+ },
+ {
+  "model": "653013",
+  "family": "Aluminum Snap-on Column",
+  "description": "Snap On Column 1 Cpt 390M White",
+  "mrp": 58366,
+  "source_page": 325
+ },
+ {
+  "model": "653011",
+  "family": "Aluminum Snap-on Column",
+  "description": "Snap On Column 1 Cpt 270M Aluminium",
+  "mrp": 52877,
+  "source_page": 325
+ },
+ {
+  "model": "653014",
+  "family": "Aluminum Snap-on Column",
+  "description": "Snap On Column 1 Cpt 390M Aluminium",
+  "mrp": 66506,
+  "source_page": 325
+ },
+ {
+  "model": "653030",
+  "family": "Aluminum Snap-on Column",
+  "description": "Snap On Column 2 Cpts 270M White",
+  "mrp": 43934,
+  "source_page": 325
+ },
+ {
+  "model": "653033",
+  "family": "Aluminum Snap-on Column",
+  "description": "Snap On Column 2 Cpts 390M White",
+  "mrp": 56749,
+  "source_page": 325
+ },
+ {
+  "model": "653031",
+  "family": "Aluminum Snap-on Column",
+  "description": "Snap On Column 2 Cpts 270M Aluminium",
+  "mrp": 58982,
+  "source_page": 325
+ },
+ {
+  "model": "653034",
+  "family": "Aluminum Snap-on Column",
+  "description": "Snap On Column 2 Cpts 390M Aluminium",
+  "mrp": 76263,
+  "source_page": 325
+ },
+ {
+  "model": "653066",
+  "family": "Aluminum Snap-on Column",
+  "description": "White Finishing Kit For Column (telescopic pole, 1 or 2 compartments)",
+  "mrp": 3047,
+  "source_page": 325
+ },
+ {
+  "model": "653067",
+  "family": "Aluminum Snap-on Column",
+  "description": "Gr Finishing Kit For Column",
+  "mrp": 3256,
+  "source_page": 325
+ },
+ {
+  "model": "646807",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 19P 6 C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646809",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 19P 6 C13 + 2 C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646814",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 19P 10 C13",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646815",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 19P 11 C13",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646843",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 19P 6 C13 + AMPEREMETRE",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646844",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 19P 6 C19 + AMPEREMETRE",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646845",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 19P 6 C13 1 C19 + AMPEREMETRE",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646856",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 0U 24 C13 + DISJ",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646857",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 0U 24 C13 + DISJ + CORD",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646860",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 0U 20C13 + 4C19 + DISJ",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646861",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 0U 20C13 + 4C19 +DISJ+CORD",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646865",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 0U 20C13 + 4C19 +DISJ+AMP",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646870",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 0U TRIPHASE 18C13 + 6C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646875",
+  "family": "LCS3 Basic PDU",
+  "description": "PDU 0U TRI 18C13 + 6C19 +AMP",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646971I",
+  "family": "LINKEO DC PDU",
+  "description": "Single Phase Basic - PDU HD 1P 32A 24+12 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646972I",
+  "family": "LINKEO DC PDU",
+  "description": "Single Phase Basic - PDU HD 1P 32A 36+6 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646963I",
+  "family": "LINKEO DC PDU",
+  "description": "Single Phase Basic - PDU 1P 32A 12+12 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646966I",
+  "family": "LINKEO DC PDU",
+  "description": "Single Phase Basic - PDU LPM 1P 32A 20+4 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646960I",
+  "family": "LINKEO DC PDU",
+  "description": "Single Phase Basic - PDU 1P 16A 18+6 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646961I",
+  "family": "LINKEO DC PDU",
+  "description": "Single Phase Basic - PDU 1 P 16A 20+4 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646962I",
+  "family": "LINKEO DC PDU",
+  "description": "Single Phase Basic - PDU 1P 32A 20+4 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646100I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Metered - MB 19P 1P16A 12 O LCK C20",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646101I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Metered - MN 19P 1P16A 12 O LCK C20",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646102I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Metered - MB 0U 1P16A 18+4 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646103I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Metered - MN 0U 1P16A 18+4 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646104I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Metered - MB 0U 1P32A 20+4 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646105I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Metered - MN 0U 1P32A 20+4 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646106I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Metered HD - HD MB 0U 1P32A 24+12 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646107I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Metered HD - HD MN 0U 1P32A 24+12 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646108I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Metered HD - HD MB 0U 1P32A 36+6 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646109I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Metered HD - HD MN 0U 1P32A 36+6 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646120I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Switched - SB 0U 1P16A 21+3 LCK C20",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646121I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Switched - SN 0U 1P16A 21+3 LCK C20",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646122I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Switched - SB 0U 1P32A 20+2 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646123I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Switched - SN 0U 1P32A 20+2 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646124I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Switched - SB 0U 1P32A 21+3 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646125I",
+  "family": "LINKEO DC PDU",
+  "description": "Smart Switched - SN 0U 1P32A 21+3 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646964I",
+  "family": "Three Phase PDU",
+  "description": "Basic - PDU 3P 16A 21+3 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646965",
+  "family": "Three Phase PDU",
+  "description": "Basic - PDU 3P 16A 24+6 C13/C19 IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646910I",
+  "family": "Three Phase PDU",
+  "description": "Basic - PDU 0U 3P-16A 36C13+6C19 IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646911I",
+  "family": "Three Phase PDU",
+  "description": "Basic - PDU 0U 3P-16A 24C13+12C19 IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646970I",
+  "family": "Three Phase PDU",
+  "description": "Basic HD PDU - PDU HD LPM 3P 16A 36+6 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646973I",
+  "family": "Three Phase PDU",
+  "description": "Basic HD PDU - PDU HD 3P 32A 24+12 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646974I",
+  "family": "Three Phase PDU",
+  "description": "Basic HD PDU - PDU HD 3P 32A 36+12 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646975",
+  "family": "Three Phase PDU",
+  "description": "Basic HD PDU - PDU HD 3P 32A 36+6 C13/C19",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646110I",
+  "family": "Three Phase PDU",
+  "description": "Smart Metered HD - HD MB 0U 3P16A 36+6 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646111I",
+  "family": "Three Phase PDU",
+  "description": "Smart Metered HD - HD MN 0U 3P16A 36+6 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646112I",
+  "family": "Three Phase PDU",
+  "description": "Smart Metered HD - HD MB 0U 3P32A 24+12 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646113I",
+  "family": "Three Phase PDU",
+  "description": "Smart Metered HD - HD MN 0U 3P32A 24+12 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646114I",
+  "family": "Three Phase PDU",
+  "description": "Smart Metered HD - HD MB 0U 3P32A 36+12 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646115",
+  "family": "Three Phase PDU",
+  "description": "Smart Metered HD - HD MN 0U 3P32A 36+12 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646116",
+  "family": "Three Phase PDU",
+  "description": "Smart Metered HD - HD MB 0U 3P32A 36+6 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646117",
+  "family": "Three Phase PDU",
+  "description": "Smart Metered HD - HD MN 0U 3P32A 36+6 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646118I",
+  "family": "Three Phase PDU",
+  "description": "PDU SW BASE 3P 32A 24+12 IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646119I",
+  "family": "Three Phase PDU",
+  "description": "PDU SW NODE 3P 32A 24+12 IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646126I",
+  "family": "Three Phase PDU",
+  "description": "SB 0U 3P16A 21+3 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646127I",
+  "family": "Three Phase PDU",
+  "description": "SN 0U 3P16A 21+3 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646128I",
+  "family": "Three Phase PDU",
+  "description": "SB 0U 3P16A 24+6 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646129I",
+  "family": "Three Phase PDU",
+  "description": "SN 0U 3P16A 24+6 LCK IEC",
+  "mrp": null,
+  "source_page": 331,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644100",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 0.5M BLK",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644101",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 1M BLK",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644102",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 1.5M BLK",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644103",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 2M BLK",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644106",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 0.5M RED",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644107",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 1M RED",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644108",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 1.5M RED",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644109",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 2M RED",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644112",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 0.5M BLU",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644113",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 1M BLU",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644114",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 1.5M BLU",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644115",
+  "family": "Power Cords",
+  "description": "10 CORDS C14-C13 LOCK 2M BLU",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644201",
+  "family": "Power Cords",
+  "description": "10 CORDS C20-C19 LOCK 1M BLK",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644202",
+  "family": "Power Cords",
+  "description": "10 CORDS C20-C19 LOCK 1.5M BLK",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644203",
+  "family": "Power Cords",
+  "description": "10 CORDS C20-C19 LOCK 2M BLK",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644207",
+  "family": "Power Cords",
+  "description": "10 CORDS C20-C19 LOCK 1M RED",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644208",
+  "family": "Power Cords",
+  "description": "10 CORDS C20-C19 LOCK 1.5M RED",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644209",
+  "family": "Power Cords",
+  "description": "10 CORDS C20-C19 LOCK 2M RED",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644213",
+  "family": "Power Cords",
+  "description": "10 CORDS C20-C19 LOCK 1M BLU",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644214",
+  "family": "Power Cords",
+  "description": "10 CORDS C20-C19 LOCK 1.5M BLU",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "644215",
+  "family": "Power Cords",
+  "description": "10 CORDS C20-C19 LOCK 2M BLU",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646130",
+  "family": "Power Cords - Accessories",
+  "description": "NODE CONTROLLER",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646905",
+  "family": "Power Cords - Accessories",
+  "description": "POWER CABLE, C19 TO IEC, 1.5M",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646906",
+  "family": "Power Cords - Accessories",
+  "description": "POWER CABLE, C19 TO IEC, 3M",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646894",
+  "family": "Power Cords - Accessories",
+  "description": "6 OBTURATEURS C13 + CLE",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646895",
+  "family": "Power Cords - Accessories",
+  "description": "6 OBTURATEURS C19 + CLE",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646003",
+  "family": "Power Cords - Wireless Sensors",
+  "description": "WIRELESS T/H SENSOR",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646004",
+  "family": "Power Cords - Wireless Sensors",
+  "description": "WIRELESS CONTACTCLOSURE SENSOR",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646005",
+  "family": "Power Cords - Wireless Sensors",
+  "description": "EMMETTEUR USB CAPTEURS SSFIL",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "646006",
+  "family": "Power Cords - Wireless Sensors",
+  "description": "EXTERNAL FIXING PLATES X20",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "633910",
+  "family": "Power Cords - Wireless Sensors",
+  "description": "POWER STRIP 19 INCH WITH MCB",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632850",
+  "family": "Legrand Cabling System Linkeo C",
+  "description": "Linkeo C 19in Unloaded Patch Panel (to be equipped with 24 RJ45 connectors)",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632909",
+  "family": "Linkeo C Keystone Connectors",
+  "description": "RJ45 CAT 6 UTP KEYSTONE",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632906",
+  "family": "Linkeo C Keystone Connectors",
+  "description": "RJ45 CAT 6A UTP KEYSTONE",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632794",
+  "family": "Linkeo C Keystone Faceplates",
+  "description": "RJ45 Linkeo Faceplate 1 PORT",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632795",
+  "family": "Linkeo C Keystone Faceplates",
+  "description": "RJ45 Linkeo Faceplate 2 PORT",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632900",
+  "family": "Linkeo C Keystone Faceplates",
+  "description": "RJ45 Linkeo Faceplate 4 PORT",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632796",
+  "family": "Linkeo C Keystone Faceplates",
+  "description": "Angled RJ45 Linkeo Faceplate 1 PORT",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632797",
+  "family": "Linkeo C Keystone Faceplates",
+  "description": "Angled RJ45 Linkeo Faceplate 2 PORT",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051890",
+  "family": "LCS3 Category 6",
+  "description": "Marking Kit - Kit of 200 coloured rings for marking RJ45 cords",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033770",
+  "family": "LCS3 Category 6A",
+  "description": "Cat 6A Patch Panel Equipped 24 RJ45 - Flat panel UTP 1U",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033772",
+  "family": "LCS3 Category 6A",
+  "description": "Cat 6A Patch Panel Equipped 24 RJ45 - Flat panel STP 1U",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033790",
+  "family": "LCS3 Category 6A",
+  "description": "Flat 24-Connector Patch Panel 1U to be equipped, 19in panel (4 automatic extraction cassettes)",
+  "mrp": null,
+  "source_page": 332,
+  "notes": "Price available on request (blue square); also printed on p334/335/337 under Cat6/Cat5e sections"
+ },
+ {
+  "model": "033791",
+  "family": "LCS3 Category 6A",
+  "description": "Empty flat panel to be equipped with cassettes, 19in panel 1U",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square); also printed on p334/337"
+ },
+ {
+  "model": "033793",
+  "family": "LCS3 Category 6A",
+  "description": "Flat High Density 48-Connector Patch Panel 1U to be equipped, 19in panel",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square); also printed on p334/337"
+ },
+ {
+  "model": "033792",
+  "family": "LCS3 Category 6A",
+  "description": "Angled 24-Connector Patch Panel 1U to be equipped, 19in panel",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square); also printed on p334/337"
+ },
+ {
+  "model": "033794",
+  "family": "LCS3 Category 6A",
+  "description": "Angled High Density 48-Connector Patch Panel 1U to be equipped, 19in panel",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square); also printed on p334/337"
+ },
+ {
+  "model": "033773",
+  "family": "LCS3 Category 6A",
+  "description": "High Density Cat 6A RJ45 Connector UTP",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033775",
+  "family": "LCS3 Category 6A",
+  "description": "High Density Cat 6A RJ45 Connector STP",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033756",
+  "family": "LCS3 - Common Accessories",
+  "description": "Divisible 6 port blanking plate for sealing from 1 to 6 ports",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square); also printed on p335/337"
+ },
+ {
+  "model": "033759",
+  "family": "LCS3 - Common Accessories",
+  "description": "Cord Management - for use with new generation Quick-Fix, side cord management",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square); also printed on p335/337"
+ },
+ {
+  "model": "033755",
+  "family": "LCS3 - Flat Panel Accessories",
+  "description": "Empty removable cassette to be equipped with connectors (6x cat 5e to cat 8)",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square); also printed on p335"
+ },
+ {
+  "model": "033795",
+  "family": "LCS3 - Flat Panel Accessories",
+  "description": "High density cassette for flat panels to be equipped (12x cat 5e to cat 6A)",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square); also printed on p335"
+ },
+ {
+  "model": "033757",
+  "family": "LCS3 - Flat Panel Accessories",
+  "description": "Blanking Cassette - used to blank the panel",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square); also printed on p335"
+ },
+ {
+  "model": "033758",
+  "family": "LCS3 - Angled Panel Accessories",
+  "description": "Angled Panel Cover - for optimised management of air flow inside the cabinet",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square); also printed on p335"
+ },
+ {
+  "model": "032778",
+  "family": "LCS3 Category 6A - Cables",
+  "description": "F/UTP 4 Pairs 500 MHz, Length 500 m, supplied on reel, weight 25 kg",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032878",
+  "family": "LCS3 Category 6A - Cables",
+  "description": "F/UTP 2 x 4 Pairs 500 MHz, Length 500 m, supplied on reel, weight 65 kg",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032777",
+  "family": "LCS3 Category 6A - Cables",
+  "description": "S/FTP 4 Pairs 600 MHz, Length 500 m, supplied on reel, weight 30 kg",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051882",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A PVC U/UTP 100 ohm, Length 1 m",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051883",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A PVC U/UTP 100 ohm, Length 2 m",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051884",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A PVC U/UTP 100 ohm, Length 3 m",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051885",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A PVC U/UTP 100 ohm, Length 5 m",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051878",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH U/UTP 100 ohm, Length 1 m",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051879",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH U/UTP 100 ohm, Length 2 m",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051880",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH U/UTP 100 ohm, Length 3 m",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051881",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH U/UTP 100 ohm, Length 5 m",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051874",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH U/UTP 100 ohm, Length 1 m (second series)",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051875",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH U/UTP 100 ohm, Length 2 m (second series)",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051876",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH U/UTP 100 ohm, Length 3 m (second series)",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051877",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH U/UTP 100 ohm, Length 5 m (second series)",
+  "mrp": null,
+  "source_page": 333,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051816",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A PVC S/FTP shielded 100 ohm, Length 0.5 m",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051780",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A PVC S/FTP shielded 100 ohm, Length 1 m",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051781",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A PVC S/FTP shielded 100 ohm, Length 2 m",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051782",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A PVC S/FTP shielded 100 ohm, Length 3 m",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051783",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A PVC S/FTP shielded 100 ohm, Length 5 m",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051870",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH S/FTP shielded 100 ohm, Length 1 m",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051871",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH S/FTP shielded 100 ohm, Length 2 m",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051872",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH S/FTP shielded 100 ohm, Length 3 m",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051873",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH S/FTP shielded 100 ohm, Length 5 m",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051866",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH S/FTP shielded 100 ohm, Length 1 m (second series)",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051867",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH S/FTP shielded 100 ohm, Length 2 m (second series)",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051868",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH S/FTP shielded 100 ohm, Length 3 m (second series)",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051869",
+  "family": "LCS3 Category 6A - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6A LSZH S/FTP shielded 100 ohm, Length 5 m (second series)",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "573432",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "Arteor RJ45 Socket Cat 6A STP 1 Module, White (360 metal shielding)",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572806",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "Arteor RJ45 Socket Cat 6A STP 1 Module, Magnesium",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572352",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "STP 1 Module, White with green shutter",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572852",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "STP 1 Module, Magnesium with green shutter",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572351",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "STP 1 Module, White with orange shutter",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572851",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "STP 1 Module, Magnesium with orange shutter",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572350",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "STP with Controlled Access 2 Modules, White with Red Shutter (2 keys for 5 sockets)",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572850",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "STP with Controlled Access 2 Modules, Magnesium with Red Shutter",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572349",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "UTP 1 Module, White",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572849",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "UTP 1 Module, Magnesium",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572359",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "UTP 1 Module, White with Green Shutter",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572859",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "UTP 1 Module, Magnesium with Green Shutter",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572358",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "UTP 1 Module, White with Orange Shutter",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572858",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "UTP 1 Module, Magnesium with Orange Shutter",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572357",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "UTP with Controlled Access 2 Modules, White with Red Shutter (2 keys for 5 sockets)",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572857",
+  "family": "LCS3 Category 6A - Arteor RJ45 Socket",
+  "description": "UTP with Controlled Access 2 Modules, Magnesium with Red Shutter",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033760",
+  "family": "LCS3 Category 6",
+  "description": "Cat 6 Patch Panel Equipped 24 RJ45 - Flat panel UTP 1U",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033761",
+  "family": "LCS3 Category 6",
+  "description": "Cat 6 Patch Panel Equipped 24 RJ45 - Flat panel FTP 1U",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033762",
+  "family": "LCS3 Category 6",
+  "description": "Cat 6 Patch Panel Equipped 24 RJ45 - Flat panel STP 1U",
+  "mrp": null,
+  "source_page": 334,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033763",
+  "family": "LCS3 Category 6",
+  "description": "Cat 6 High Density RJ45 Connector UTP",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033764",
+  "family": "LCS3 Category 6",
+  "description": "Cat 6 High Density RJ45 Connector FTP",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square); printed in bold"
+ },
+ {
+  "model": "033765",
+  "family": "LCS3 Category 6",
+  "description": "Cat 6 High Density RJ45 Connector STP",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032754I",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "LSZH U/UTP 4 pairs, Length 305 m, cardboard box, 16 kg, Violet RAL 4005",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032861",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "LSZH U/UTP 4 pairs, Length 500 m, on reel, 18 kg, Blue RAL 5015",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square); printed twice on p335, same product"
+ },
+ {
+  "model": "032755W",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "PVC U/UTP 4 pairs, Length 305 m, cardboard box, 13 kg, White RAL 9003, MOQ 50 Box",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032755",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "PVC U/UTP 4 pairs, Length 305 m, cardboard box, 13 kg, Blue RAL 5015",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square); printed twice on p335, same product"
+ },
+ {
+  "model": "032755O",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "PVC U/UTP 4 pairs, Length 305 m, cardboard box, 13 kg, Orange RAL 2008, MOQ 50 Box",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032755G",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "PVC U/UTP 4 pairs, Length 305 m, cardboard box, 13 kg, Green RAL 6018/6024, MOQ 50 Box",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032856",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "LSZH F/UTP 4 pairs, Length 305 m, on reel, 17 kg",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032756",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "LSZH F/UTP 4 pairs, Length 500 m, on reel, 25 kg",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032857",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "PVC F/UTP 4 pairs, Length 305 m, cardboard box, 17 kg",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032758",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "PVC F/UTP 4 pairs, Length 500 m, on reel, 25 kg",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032776",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "LSZH F/UTP 2 x 4 pairs, Length 500 m, on reel, 48 kg",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032757",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "LSZH SF/UTP 4 pairs, Length 500 m, on reel, 29 kg",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032759",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "PVC SF/UTP 4 pairs, Length 500 m, on reel, 30 kg",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032798",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "LSZH F/FTP 2 x 4 pairs, Length 500 m, weight 62 kg",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "032799",
+  "family": "LCS3 Category 6 - Cables",
+  "description": "PVC F/FTP 4 pairs, Length 500 m, weight 25,2 kg",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051818",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC U/UTP unscreened 100 ohm, Length 0.5 m",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051772",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC U/UTP unscreened 100 ohm, Length 1 m",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051773",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC U/UTP unscreened 100 ohm, Length 2 m",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051774",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC U/UTP unscreened 100 ohm, Length 3 m",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051775",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC U/UTP unscreened 100 ohm, Length 5 m",
+  "mrp": null,
+  "source_page": 335,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051862",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH U/UTP unscreened 100 ohm, Length 1 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051863",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH U/UTP unscreened 100 ohm, Length 2 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051864",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH U/UTP unscreened 100 ohm, Length 3 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051865",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH U/UTP unscreened 100 ohm, Length 5 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051858",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH U/UTP unscreened 100 ohm, Length 1 m (second series)",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051859",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH U/UTP unscreened 100 ohm, Length 2 m (second series)",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051860",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH U/UTP unscreened 100 ohm, Length 3 m (second series)",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051861",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH U/UTP unscreened 100 ohm, Length 5 m (second series)",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051815",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC F/UTP screened 100 ohm, Length 0.5 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051762",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC F/UTP screened 100 ohm, Length 1 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051763",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC F/UTP screened 100 ohm, Length 2 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051764",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC F/UTP screened 100 ohm, Length 3 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051765",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC F/UTP screened 100 ohm, Length 5 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051854",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH F/UTP screened 100 ohm, Length 1 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051855",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH F/UTP screened 100 ohm, Length 2 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051856",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH F/UTP screened 100 ohm, Length 3 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051857",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH F/UTP screened 100 ohm, Length 5 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051850",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH F/UTP screened 100 ohm, Length 1 m (second series)",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051851",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH F/UTP screened 100 ohm, Length 2 m (second series)",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051852",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH F/UTP screened 100 ohm, Length 3 m (second series)",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051853",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 LSZH F/UTP screened 100 ohm, Length 5 m (second series)",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051752",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC SF/UTP shielded 100 ohm, Length 1 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051753",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC SF/UTP shielded 100 ohm, Length 2 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051754",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC SF/UTP shielded 100 ohm, Length 3 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "051755",
+  "family": "LCS3 Category 6 - Patch Cords",
+  "description": "RJ45 Patch Cord Cat 6 PVC SF/UTP shielded 100 ohm, Length 5 m",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "573428",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "Arteor RJ45 Socket Cat 6 UTP 1 Module - Information Socket",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "573628",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "Arteor RJ45 Socket Cat 6 UTP 1 Module - Information Socket",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572354",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP 1 Module, White with orange shutter",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572854",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP 1 Module, Magnesium with orange shutter",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572355",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP 1 Module, White with green shutter",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572855",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP 1 Module, Magnesium with green shutter",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "573474",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP 2 Modules - Information Socket RJ45",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "573674",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP 2 Modules - Information Socket RJ45",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572324",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP 2 Modules Round - Information Socket RJ45",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572824",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP 2 Modules Round - Information Socket RJ45",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572353",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP with Controlled Access 2 Modules, White with red shutter (2 keys for 5 sockets)",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572853",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP with Controlled Access 2 Modules, Magnesium with red shutter",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572339",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP Retractable RJ45 Socket 4 Modules, White (integrated retractable cord 0.9 m)",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572839",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "UTP Retractable RJ45 Socket 4 Modules, Magnesium",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572322",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "FTP 1 Module, White",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "572822",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "FTP 1 Module, Magnesium",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "573434",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "Shielded STP 1 Module, White",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "573634",
+  "family": "LCS3 Category 6 - Arteor RJ45 Socket",
+  "description": "Shielded STP 1 Module, Magnesium",
+  "mrp": null,
+  "source_page": 336,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "673055",
+  "family": "LCS3 Category 6 - Myrius RJ45 Sockets",
+  "description": "Myrius Information Socket RJ45 Cat 6 UTP 1 Module",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "673155",
+  "family": "LCS3 Category 6 - Myrius RJ45 Sockets",
+  "description": "Myrius Information Socket RJ45 Cat 6 UTP 1 Module",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "673056",
+  "family": "LCS3 Category 6 - Myrius RJ45 Sockets",
+  "description": "Myrius Information Socket RJ45 Cat 6 UTP 2 Modules",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "673156",
+  "family": "LCS3 Category 6 - Myrius RJ45 Sockets",
+  "description": "Myrius Information Socket RJ45 Cat 6 UTP 2 Modules",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "077891",
+  "family": "LCS3 Category 6 - Soliroc RJ45 Sockets",
+  "description": "Soliroc RJ45 Cat 6 IK 10 - IP 20 FTP socket, for at-risk areas with no surveillance",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "069569",
+  "family": "LCS3 Category 6 - Plexo RJ45 Sockets",
+  "description": "Plexo RJ45 Cat 6 IP 55 Closed Flap IK 07 - FTP socket Grey/white",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "069561",
+  "family": "LCS3 Category 6 - Plexo RJ45 Sockets",
+  "description": "Plexo RJ45 Cat 6 IP 55 Closed Flap IK 07 - UTP socket Grey/white",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "090467",
+  "family": "LCS3 Category 6 - Plexo 66 RJ45 Socket",
+  "description": "Plexo 66 RJ45 Cat 6 IP 66 IK 08 FTP socket, 9 contacts, weatherproofing with plug inserted, inclined 90, Grey RAL 7016/T029",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "076588",
+  "family": "LCS3 Category 6 - Keystone RJ45 Sockets",
+  "description": "Cat 6 UTP socket with fast connection thanks to integrated crimping",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632779",
+  "family": "LCS3 - Surface Mounting Box",
+  "description": "Surface Mounting Box 1 or 2 ports, for keystone connectors",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632724",
+  "family": "LCS3 Category 5e - Cables",
+  "description": "U/UTP 4 Pairs 24 AWG, Length 305 m, cardboard box, 16 kg, Dark grey RAL 7037",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632724W",
+  "family": "LCS3 Category 5e - Cables",
+  "description": "U/UTP 4 Pairs 24 AWG, Length 305 m, cardboard box, 16 kg, White RAL 9003, MOQ 50 box",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632724O",
+  "family": "LCS3 Category 5e - Cables",
+  "description": "U/UTP 4 Pairs 24 AWG, Length 305 m, cardboard box, 16 kg, Orange RAL 2008, MOQ 50 Box",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "632724G",
+  "family": "LCS3 Category 5e - Cables",
+  "description": "U/UTP 4 Pairs 24 AWG, Length 305 m, cardboard box, 16 kg, Green RAL 6018/6024, MOQ 50 Box",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033750",
+  "family": "LCS3 Category 5e",
+  "description": "Cat 5e Patch Panel Equipped 24 RJ45 - Flat panel UTP 1U",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033751",
+  "family": "LCS3 Category 5e",
+  "description": "Cat 5e Patch Panel Equipped 24 RJ45 - Flat panel FTP 1U",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033753",
+  "family": "LCS3 Category 5e",
+  "description": "Cat 5e High Density RJ45 Connector UTP",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ },
+ {
+  "model": "033754",
+  "family": "LCS3 Category 5e",
+  "description": "Cat 5e High Density RJ45 Connector FTP",
+  "mrp": null,
+  "source_page": 337,
+  "notes": "Price available on request (blue square)"
+ }
+]

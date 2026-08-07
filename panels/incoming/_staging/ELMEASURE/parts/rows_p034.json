@@ -1,0 +1,18 @@
+[
+  {"model": "ALA300O10400", "description": "iACCL A300 - 40A, Three Phase, ACCL (EB & DG Current Monitoring)", "mrp": 6200, "family": "ACCL - 3 Phase, Contactor Based + Current Monitoring", "source_page": 34},
+  {"model": "ALA300O10600", "description": "iACCL A300 - 63A, Three Phase, ACCL (EB & DG Current Monitoring)", "mrp": 15000, "family": "ACCL - 3 Phase, Contactor Based + Current Monitoring", "source_page": 34},
+  {"model": "ALM300P10400", "description": "iACCL M300 - 40A Three Phase ACCL", "mrp": 7700, "family": "ACCL - 3 Phase, Contactor Based + DG Energy Monitoring", "source_page": 34},
+  {"model": "ALM300P11400", "description": "iACCL M300 - 40A Three Phase ACCL, RS485", "mrp": 9350, "family": "ACCL - 3 Phase, Contactor Based + DG Energy Monitoring", "source_page": 34},
+  {"model": "ALM300P10600", "description": "iACCL M300 - 63A Three Phase ACCL", "mrp": 17600, "family": "ACCL - 3 Phase, Contactor Based + DG Energy Monitoring", "source_page": 34},
+  {"model": "ALM300P11600", "description": "iACCL M300 - 63A Three Phase ACCL, RS485", "mrp": 19250, "family": "ACCL - 3 Phase, Contactor Based + DG Energy Monitoring", "source_page": 34},
+  {"model": "ALM300P10800", "description": "iACCL M300 - 80A Three Phase ACCL", "mrp": 30000, "family": "ACCL - 3 Phase, Contactor Based + DG Energy Monitoring", "source_page": 34},
+  {"model": "ALM300P11800", "description": "iACCL M300 - 80A Three Phase ACCL, RS485", "mrp": 31500, "family": "ACCL - 3 Phase, Contactor Based + DG Energy Monitoring", "source_page": 34},
+  {"model": "ALM300P10A00", "description": "iACCL M300 - 100A Three Phase ACCL", "mrp": 35000, "family": "ACCL - 3 Phase, Contactor Based + DG Energy Monitoring", "source_page": 34},
+  {"model": "ALM300P11A00", "description": "iACCL M300 - 100A Three Phase ACCL, RS485", "mrp": 36500, "family": "ACCL - 3 Phase, Contactor Based + DG Energy Monitoring", "source_page": 34},
+  {"model": "ALM300P10B00", "description": "iACCL M300 - 125A Three Phase ACCL", "mrp": 38100, "family": "ACCL - 3 Phase, Contactor Based + DG Energy Monitoring", "source_page": 34},
+  {"model": "ALM300P11B00", "description": "iACCL M300 - 125A Three Phase ACCL, RS485", "mrp": 40150, "family": "ACCL - 3 Phase, Contactor Based + DG Energy Monitoring", "source_page": 34},
+  {"model": "ALM300L10400", "description": "iACCL M300L - 40A Three Phase ACCL LCD Display", "mrp": 9500, "family": "ACCL - 3 Phase + LCD Display + Dual Energy", "source_page": 34},
+  {"model": "ALM300L11400", "description": "iACCL M300L - 40A Three Phase ACCL LCD Display, RS485", "mrp": 11000, "family": "ACCL - 3 Phase + LCD Display + Dual Energy", "source_page": 34},
+  {"model": "ALM300L10600", "description": "iACCL M300L - 63A Three Phase ACCL LCD Display", "mrp": 19400, "family": "ACCL - 3 Phase + LCD Display + Dual Energy", "source_page": 34},
+  {"model": "ALM300L11600", "description": "iACCL M300L - 63A Three Phase ACCL LCD Display, RS485", "mrp": 21000, "family": "ACCL - 3 Phase + LCD Display + Dual Energy", "source_page": 34}
+]

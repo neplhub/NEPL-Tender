@@ -1,0 +1,26 @@
+[
+  {"model": "S1", "description": "Panel Mounting, Normally Open (NO) Silver Contact — Contact Elements", "mrp": 110, "family": "CONTACT ELEMENTS", "source_page": 36},
+  {"model": "S1S", "description": "Panel Mounting, Normally Open (NO) Silver Contact (Break Before Make) — Contact Elements", "mrp": 110, "family": "CONTACT ELEMENTS", "source_page": 36},
+  {"model": "S1E", "description": "Panel Mounting, Normally Open (NO) Silver Contact (Make Before Break) — Contact Elements", "mrp": 110, "family": "CONTACT ELEMENTS", "source_page": 36},
+  {"model": "S2", "description": "Panel Mounting, Normally Closed (NC) Silver Contact — Contact Elements", "mrp": 110, "family": "CONTACT ELEMENTS", "source_page": 36},
+  {"model": "S3", "description": "Panel Mounting, Normally Open (NO) Gold Contact — Contact Elements", "mrp": 300, "family": "CONTACT ELEMENTS", "source_page": 36},
+  {"model": "S4", "description": "Panel Mounting, Normally Closed (NC) Gold Contact — Contact Elements", "mrp": 300, "family": "CONTACT ELEMENTS", "source_page": 36},
+  {"model": "S5", "description": "Base Mounting, Normally Open (NO) Silver Contact — Contact Elements", "mrp": 110, "family": "CONTACT ELEMENTS", "source_page": 36},
+  {"model": "S6", "description": "Base Mounting, Normally Closed (NC) Silver Contact — Contact Elements", "mrp": 110, "family": "CONTACT ELEMENTS", "source_page": 36},
+  {"model": "S7", "description": "Base Mounting, Normally Open (NO) Gold Contact — Contact Elements", "mrp": 300, "family": "CONTACT ELEMENTS", "source_page": 36},
+  {"model": "S8", "description": "Base Mounting, Normally Closed (NC) Gold Contact — Contact Elements", "mrp": 300, "family": "CONTACT ELEMENTS", "source_page": 36},
+
+  {"model": "2BRK1OSS-EN-A-OO2", "description": "Encapsulated Bracket with one S1 (NO), 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRKO1SS-EN-A-OO2", "description": "Encapsulated Bracket with one S2 (NC), 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRK2OSS-EN-A-OO2", "description": "Encapsulated Bracket with two S1 (NO), 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRKO2SS-EN-A-OO2", "description": "Encapsulated Bracket with two S2 (NC), 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRK11SS-EN-A-OO2", "description": "Encapsulated Bracket with one S1 (NO) one S2 (NC), 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRK1OGG-EN-A-OO2", "description": "Encapsulated Bracket with one S3 (NO) gold, 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRKO1SG-EN-A-OO2", "description": "Encapsulated Bracket with one S4 (NC) gold, 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRK2OGS-EN-A-OO2", "description": "Encapsulated Bracket with two S3 (NO) gold, 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRKO2SG-EN-A-OO4", "description": "Encapsulated Bracket with two S4 (NC) gold, 0.5mm2 wire, 400mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRK11GG-EN-A-OO2", "description": "Encapsulated Bracket with one S3 (NO) one S4 (NC) gold, 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRK11GS-EN-A-OO2", "description": "Encapsulated Bracket with one S3 (NO) one S2 (NC), 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRK11SG-EN-A-OO2", "description": "Encapsulated Bracket with one S1 (NO) one S4 (NC), 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"},
+  {"model": "2BRKO2SG-EN-A-OO2", "description": "Encapsulated Bracket with two S4 (NC) gold, 0.5mm2 wire, 200mm — Encapsulated Contact Elements", "mrp": null, "family": "ENCAPSULATED CONTACT ELEMENTS", "source_page": 36, "notes": "prices on quote basis"}
+]

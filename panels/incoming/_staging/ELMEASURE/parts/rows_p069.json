@@ -1,0 +1,17 @@
+[
+  {"model": "EI2P0400B", "description": "Isolator Double Pole, 40A", "mrp": 700, "family": "Isolator - Double Pole (DP)", "source_page": 69},
+  {"model": "EI2P0630B", "description": "Isolator Double Pole, 63A", "mrp": 850, "family": "Isolator - Double Pole (DP)", "source_page": 69},
+  {"model": "EI2P0800B", "description": "Isolator Double Pole, 80A", "mrp": 1150, "family": "Isolator - Double Pole (DP)", "source_page": 69},
+  {"model": "EI2P1000B", "description": "Isolator Double Pole, 100A", "mrp": 1150, "family": "Isolator - Double Pole (DP)", "source_page": 69},
+  {"model": "EI2P1250B", "description": "Isolator Double Pole, 125A", "mrp": 1300, "family": "Isolator - Double Pole (DP)", "source_page": 69},
+  {"model": "EI3P0400B", "description": "Isolator Three Pole, 40A", "mrp": 1330, "family": "Isolator - Three Pole (TP)", "source_page": 69},
+  {"model": "EI3P0630B", "description": "Isolator Three Pole, 63A", "mrp": 1500, "family": "Isolator - Three Pole (TP)", "source_page": 69},
+  {"model": "EI3P0800B", "description": "Isolator Three Pole, 80A", "mrp": 1775, "family": "Isolator - Three Pole (TP)", "source_page": 69},
+  {"model": "EI3P1000B", "description": "Isolator Three Pole, 100A", "mrp": 1825, "family": "Isolator - Three Pole (TP)", "source_page": 69},
+  {"model": "EI3P1250B", "description": "Isolator Three Pole, 125A", "mrp": 1925, "family": "Isolator - Three Pole (TP)", "source_page": 69},
+  {"model": "EI4P0400B", "description": "Isolator Four Pole, 40A", "mrp": 1500, "family": "Isolator - Four Pole (FP)", "source_page": 69},
+  {"model": "EI4P0630B", "description": "Isolator Four Pole, 63A", "mrp": 1650, "family": "Isolator - Four Pole (FP)", "source_page": 69},
+  {"model": "EI4P0800B", "description": "Isolator Four Pole, 80A", "mrp": 2250, "family": "Isolator - Four Pole (FP)", "source_page": 69},
+  {"model": "EI4P1000B", "description": "Isolator Four Pole, 100A", "mrp": 2275, "family": "Isolator - Four Pole (FP)", "source_page": 69},
+  {"model": "EI4P1250B", "description": "Isolator Four Pole, 125A", "mrp": 2475, "family": "Isolator - Four Pole (FP)", "source_page": 69}
+]

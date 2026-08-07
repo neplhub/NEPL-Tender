@@ -1,0 +1,464 @@
+
+### IMCC-ACB  (header row 16, cols={'sr': 0, 'item': 1, 'desc': 2, 'make': 3, 'model': 4, 'mrp': 8})
+  row | item                     | type                   | parent       | model           |        MRP | conf
+------------------------------------------------------------------------------------------------------------
+   18 | -- FEEDER: 1000A TP ACB
+   19 | ACB                      | ACB                    | ACB/ENW1     |                 |            | N/A
+   20 | OPENING COIL             | UNKNOWN                | ACB/ENW1     |                 |            | N/A
+   21 | CLOSING COIL - XF        | CLOSING_COIL           | ACB/ENW1     |                 |            | N/A
+   22 | ACB FIX PART             | ACB                    | -            |                 |            | N/A
+   23 | MOTOR MECHANISM FOR ACB  | MOTOR_MECHANISM        | -            |                 |            | N/A
+   24 | LED INDICATION - R PHASE | LED_INDICATION         | -            |                 |            | N/A
+   25 | LED INDICATION - Y PHASE | LED_INDICATION         | -            |                 |            | N/A
+   26 | LED INDICATION - B PHASE | LED_INDICATION         | -            |                 |            | N/A
+   27 | LED INDICATION - ON      | LED_INDICATION         | -            |                 |            | N/A
+   28 | LED INDICATION - OFF     | LED_INDICATION         | -            |                 |            | N/A
+   29 | LED INDICATION - TRIP    | LED_INDICATION         | -            |                 |            | N/A
+   30 | M1M 20B - 1 MODBUS       | UNKNOWN                | -            |                 |            | N/A
+   31 | DIGITAL AMP METER - 3 PH | UNKNOWN                | -            |                 |            | N/A
+   32 | AUXILIARY CONTACTOR      | AUX_CONTACTOR          | -            |                 |            | N/A
+   33 | DIGITAL VOLT METER - 3 P | UNKNOWN                | -            |                 |            | N/A
+   34 | EMG. STOP PUSH BUTTON    | UNKNOWN                | -            |                 |            | N/A
+   35 | FAN AND FILTER-6''       | UNKNOWN                | -            |                 |            | N/A
+   36 | CONTROL MCB              | CONTROL_MCB            | -            |                 |            | N/A
+   37 | CT FOR METER             | CT                     | -            |                 |            | N/A
+   38 | CT WIRE                  | CT_WIRE                | -            |                 |            | N/A
+   39 | CT TERMINAL              | CT_TERMINAL            | -            |                 |            | N/A
+   40 | CT TERMINAL              | CT_TERMINAL            | -            |                 |            | N/A
+   41 | CONTROL WIRE             | CONTROL_WIRE           | -            |                 |            | N/A
+   42 | CONTROL TERMINAL         | CONTROL_TERMINAL       | -            |                 |            | N/A
+   43 | LUGS & FERRULING         | LUGS_FERRULING         | -            |                 |            | N/A
+   44 | N-LINK                   | UNKNOWN                | -            |                 |            | N/A
+   46 | CONTROL TRANSFORMER      | UNKNOWN                | -            |                 |            | N/A
+   47 | I/C MCB                  | UNKNOWN                | -            |                 |            | N/A
+   48 | O/G MCB                  | UNKNOWN                | -            |                 |            | N/A
+   49 | CONTROL WIRE             | CONTROL_WIRE           | -            |                 |            | N/A
+   50 | CONTROL TERMINAL         | CONTROL_TERMINAL       | -            |                 |            | N/A
+   51 | LUGS & FERRULING         | LUGS_FERRULING         | -            |                 |            | N/A
+   53 | MCB                      | MCB                    | -            |                 |            | N/A
+   54 | MCB FOR REDUNDANCY MODUL | CONTROL_MCB            | -            |                 |            | N/A
+   55 | MCB RTD                  | MCB                    | -            |                 |            | N/A
+   56 | MCB FOR SMPS             | CONTROL_MCB            | -            |                 |            | N/A
+   57 | SMPS                     | UNKNOWN                | -            |                 |            | N/A
+   58 | UTILITY SOCKET           | UNKNOWN                | -            |                 |            | N/A
+   59 | ETHERNET SWITCH          | UNKNOWN                | -            |                 |            | N/A
+   60 | CAT 6 CABLE              | UNKNOWN                | -            |                 |            | N/A
+   61 | CONTROL WIRE             | CONTROL_WIRE           | -            |                 |            | N/A
+   62 | EARTHING WIRE            | EARTHING_WIRE          | -            |                 |            | N/A
+   65 | MCCB                     | MCCB                   | MCCB/NSX100  |                 |            | N/A
+   66 | EXTENDED HANDLE FOR MPCB | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   67 | SPREADER LINK            | SPREADER_LINK          | MCCB/NSX100  |                 |            | N/A
+   68 | ROTERY HANDLE            | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   69 | AUXILIARY CONTACT OF TRI | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+   70 | EXTENDED ROTARY HANDLE   | EXTENDED_ROTARY_HANDLE | MCCB/NSX100  |                 |            | N/A
+   71 | INPUT CHOKE              | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   72 | SPREADER LINK - XT2      | SPREADER_LINK          | MCCB/NSX100  |                 |            | N/A
+   73 | VFD WITH DISPLAY & DOOR  | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   74 | VFD                      | VFD                    | MCCB/NSX100  |                 |            | N/A
+   75 | OUTPUT CHOKE             | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   76 | POWER CONTACTOR          | POWER_CONTACTOR        | MCCB/NSX100  |                 |            | N/A
+   77 | AUXILIARY CONTACT        | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+   78 | AUXILIARY CONTACT BLOCK  | AUX_CONTACT_BLOCK      | MCCB/NSX100  |                 |            | N/A
+   79 | SURGE SUPPRESSOR         | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   80 | AUXILIARY CONTACTOR      | AUX_CONTACTOR          | MCCB/NSX100  |                 |            | N/A
+   81 | MULTITURN POT WITH DIAL  | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   82 | RJ45 CONNECTOR           | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   83 | LED INDICATION - OFF     | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   84 | SELECTOR SWITCH-LOCAL/RE | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+   85 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+   86 | LED INDICATION - ON      | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   87 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+   88 | LED INDICATION           | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   89 | LED INDICATION - TRIP    | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   90 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+   91 | LED INDICATION           | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   92 | LED INDICATION - TRIP    | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   93 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX100  |                 |            | N/A
+   94 | PUSH BUTTON-SPEED DN     | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+   95 | EMG. STOP PUSH BUTTON    | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   96 | PUSH BUTTON              | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+   97 | SELECTOR SWITCH          | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+   98 | PUSH BUTTON-SPEED UP     | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+   99 | NEUTRAL LINK             | NEUTRAL_LINK           | MCCB/NSX100  |                 |            | N/A
+  100 | FAN                      | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  101 | FUSE TB WITH FUSE GLASS  | FUSE_TB                | MCCB/NSX100  |                 |            | N/A
+  102 | FILTER                   | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  103 | AMMETER                  | AMMETER                | MCCB/NSX100  |                 |            | N/A
+  104 | CT FOR METER             | CT                     | MCCB/NSX100  |                 |            | N/A
+  105 | CT WIRE                  | CT_WIRE                | MCCB/NSX100  |                 |            | N/A
+  106 | CT TERMINAL              | CT_TERMINAL            | MCCB/NSX100  |                 |            | N/A
+  107 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX100  |                 |            | N/A
+  108 | CONTROL TERMINAL         | CONTROL_TERMINAL       | MCCB/NSX100  |                 |            | N/A
+  109 | POWER WIRE               | POWER_WIRE             | MCCB/NSX100  |                 |            | N/A
+  110 | POWER TERMINAL           | POWER_TERMINAL         | MCCB/NSX100  |                 |            | N/A
+  111 | LUGS & FERRULING         | LUGS_FERRULING         | MCCB/NSX100  |                 |            | N/A
+  113 | MPCB                     | MPCB                   | MCCB/NSX100  |                 |            | N/A
+  114 | EXTENDED HANDLE FOR MPCB | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  115 | EXTENDED ROTARY HANDLE   | EXTENDED_ROTARY_HANDLE | MCCB/NSX100  |                 |            | N/A
+  116 | ROM- FOR MPCB            | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  117 | AUXILIARY CONTACT OF TRI | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  118 | TRIP ALARM CONTACT FOR M | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  119 | POWER CONTACTOR          | POWER_CONTACTOR        | MCCB/NSX100  |                 |            | N/A
+  120 | AUXILIARY CONTACT BLOCK  | AUX_CONTACT_BLOCK      | MCCB/NSX100  |                 |            | N/A
+  121 | SURGE SUPPRESSOR         | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  122 | AUXILIARY CONTACTOR      | AUX_CONTACTOR          | MCCB/NSX100  |                 |            | N/A
+  123 | IMCC MODULE              | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  124 | AUXILIARY CONTACT        | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  125 | IO INTERFACE             | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  126 | RJ45 CONNECTOR           | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  127 | PROTOCOL CONVERTER ETHER | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  128 | LED INDICATION - ON      | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  129 | LED INDICATION - OFF     | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  130 | PUSH BUTTON -START       | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  131 | LED INDICATION - TRIP    | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  132 | PUSH BUTTON -STOP        | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  133 | PUSH BUTTON              | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  134 | EMG. STOP PUSH BUTTON    | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  135 | SELECTOR SWITCH          | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+  136 | AUXILIARY CONTACT        | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  137 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX100  |                 |            | N/A
+  138 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  139 | NEUTRAL LINK             | NEUTRAL_LINK           | MCCB/NSX100  |                 |            | N/A
+  140 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX100  |                 |            | N/A
+  141 | CONTROL TERMINAL         | CONTROL_TERMINAL       | MCCB/NSX100  |                 |            | N/A
+  142 | POWER WIRE               | POWER_WIRE             | MCCB/NSX100  |                 |            | N/A
+  143 | POWER TERMINAL           | POWER_TERMINAL         | MCCB/NSX100  |                 |            | N/A
+  145 | LUGS & FERRULING         | LUGS_FERRULING         | MCCB/NSX100  |                 |            | N/A
+  147 | MPCB                     | MPCB                   | MCCB/NSX100  |                 |            | N/A
+  148 | MCCB                     | MCCB                   | MCCB/NSX100  |                 |            | N/A
+  149 | EXTENDED HANDLE FOR MPCB | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  150 | EXTENDED ROTARY HANDLE   | EXTENDED_ROTARY_HANDLE | MCCB/NSX100  |                 |            | N/A
+  151 | AUXILIARY CONTACT OF TRI | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  152 | TRIP ALARM CONTACT FOR M | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  153 | ROM- FOR MPCB            | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  154 | POWER CONTACTOR          | POWER_CONTACTOR        | MCCB/NSX100  |                 |            | N/A
+  155 | CONTACTOR                | POWER_CONTACTOR        | MCCB/NSX100  |                 |            | N/A
+  156 | AUXILIARY CONTACT BLOCK  | AUX_CONTACT_BLOCK      | MCCB/NSX100  |                 |            | N/A
+  157 | AUXILIARY CONTACT        | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  158 | ADD ON BLOCK OF CONTACTO | POWER_CONTACTOR        | MCCB/NSX100  |                 |            | N/A
+  159 | SURGE SUPPRESSOR         | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  160 | IMCC MODULE              | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  161 | AUXILIARY CONTACTOR      | AUX_CONTACTOR          | MCCB/NSX100  |                 |            | N/A
+  162 | PROTOCOL CONVERTER ETHER | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  163 | IO INTERFACE             | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  164 | RJ45 CONNECTOR           | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  165 | AUXILIARY CONTACT        | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  166 | SELECTOR SWITCH- LOCAL/R | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+  167 | LED INDICATION - TRIP    | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  168 | LED INDICATION - ON      | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  169 | LED INDICATION - OFF     | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  170 | SELECTOR SWITCH- FW/RW   | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+  171 | EMG. STOP PUSH BUTTON    | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  172 | STAR-DELTA TIMER         | TIMER                  | MCCB/NSX100  |                 |            | N/A
+  173 | PUSH BUTTON              | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  174 | SELECTOR SWITCH          | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+  175 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX100  |                 |            | N/A
+  176 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  177 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  178 | LED INDICATION - TRIP/MO | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  179 | AMMETER                  | AMMETER                | MCCB/NSX100  |                 |            | N/A
+  180 | 2 TRIP                   | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  181 | CT FOR METER             | CT                     | MCCB/NSX100  |                 |            | N/A
+  182 | LED INDICATION - MOTOR-1 | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  183 | CT WIRE                  | CT_WIRE                | MCCB/NSX100  |                 |            | N/A
+  184 | CT TERMINAL              | CT_TERMINAL            | MCCB/NSX100  |                 |            | N/A
+  185 | NEUTRAL LINK             | NEUTRAL_LINK           | MCCB/NSX100  |                 |            | N/A
+  186 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX100  |                 |            | N/A
+  187 | CONTROL TERMINAL         | CONTROL_TERMINAL       | MCCB/NSX100  |                 |            | N/A
+  188 | POWER WIRE               | POWER_WIRE             | MCCB/NSX100  |                 |            | N/A
+  189 | POWER WIRE               | POWER_WIRE             | MCCB/NSX100  |                 |            | N/A
+  190 | POWER TERMINAL           | POWER_TERMINAL         | MCCB/NSX100  |                 |            | N/A
+  191 | LUGS & FERRULING         | LUGS_FERRULING         | MCCB/NSX100  |                 |            | N/A
+  192 | -- FEEDER: 63A MCCB
+  193 | MCCB                     | MCCB                   | MCCB/NSX100  |                 |            | N/A
+  194 | SPREADER LINK WITH PHASE | SPREADER_LINK          | MCCB/NSX100  |                 |            | N/A
+  195 | EXTENDED ROTARY HANDLE   | EXTENDED_ROTARY_HANDLE | MCCB/NSX100  |                 |            | N/A
+  196 | LED INDICATION - ON      | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  197 | LED INDICATION - OFF     | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  198 | LED INDICATION - TRIP    | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  199 | EXTENDED ROTERY HANDLE   | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  200 | ROTERY HANDLE            | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  201 | AUXILIARY CONTACT BLOCK  | AUX_CONTACT_BLOCK      | MCCB/NSX100  |                 |            | N/A
+  202 | AMMETER                  | AMMETER                | MCCB/NSX100  |                 |            | N/A
+  203 | CT FOR METER             | CT                     | MCCB/NSX100  |                 |            | N/A
+  204 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX100  |                 |            | N/A
+  205 | CT WIRE                  | CT_WIRE                | MCCB/NSX100  |                 |            | N/A
+  206 | CT TERMINAL              | CT_TERMINAL            | MCCB/NSX100  |                 |            | N/A
+  207 | POWER WIRE               | POWER_WIRE             | MCCB/NSX100  |                 |            | N/A
+  208 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX100  |                 |            | N/A
+  209 | CONTROL TERMINAL         | CONTROL_TERMINAL       | MCCB/NSX100  |                 |            | N/A
+  210 | POWER TERMINAL           | POWER_TERMINAL         | MCCB/NSX100  |                 |            | N/A
+  211 | LUGS & FERRULING         | LUGS_FERRULING         | MCCB/NSX100  |                 |            | N/A
+  214 | SPACE HEATER             | SPACE_HEATER           | MCCB/NSX100  |                 |            | N/A
+  215 | THERMOSTAT               | THERMOSTAT             | MCCB/NSX100  |                 |            | N/A
+  216 | PANEL LIGHT - LED        | PANEL_LIGHT            | MCCB/NSX100  |                 |            | N/A
+  217 | FAN + FILTER             | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  218 | ACRYLIC SHEET            | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  219 | DOOR LIMIT SWITCH        | DOOR_LIMIT_SWITCH      | MCCB/NSX100  |                 |            | N/A
+  220 | ACCRYLIC SHEET           | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  221 | MCB                      | MCB                    | MCCB/NSX100  |                 |            | N/A
+  222 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX100  |                 |            | N/A
+  223 | FAN                      | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  224 | EARTHING WIRE            | EARTHING_WIRE          | MCCB/NSX100  |                 |            | N/A
+  225 | NEUTRAL LINK             | NEUTRAL_LINK           | MCCB/NSX100  |                 |            | N/A
+  226 | ENCLOSURE 14/16 GAUGE CR | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  227 | FILTER                   | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  228 | AL BB FOR 1000 AMP CURRE | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  229 | WIRING                   | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  230 | DESIGN                   | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  231 | BB LABOUR                | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  232 | BUSBAR SUPPORTS, SLEEVES | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  233 | UTILITY SOCKET           | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  234 | PVC CHANNELS             | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  235 | GASKETING                | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  236 | TALLY PLATES             | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  237 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX100  |                 |            | N/A
+  238 | COMMISSIONING CHARGE     | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  239 | TRANSPORTATION - FAB TO  | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  240 | TRANSPORTATION - W TO CL | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  243 | ENCLOSURE 14/16 GAUGE CR | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  244 | AL BUSBAR FOR 1000 AMP C | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  245 | WIRING                   | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  246 | DESIGN                   | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  247 | BB LABOUR                | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  248 | BUSBAR SUPPORTS, SLEEVES | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  249 | PVC CHANNELS             | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  250 | GASKETING                | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  251 | TALLY PLATES             | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  252 | COMMISIONING CHARGE      | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  253 | TRANSPORTATION - FAB TO  | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  254 | TRANSPORTATION - W TO CL | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+
+### IMCC-MCCB  (header row 16, cols={'sr': 0, 'item': 1, 'desc': 2, 'make': 3, 'model': 4, 'mrp': 8})
+  row | item                     | type                   | parent       | model           |        MRP | conf
+------------------------------------------------------------------------------------------------------------
+   18 | -- FEEDER: 400A TP MCCB
+   19 | MCCB                     | MCCB                   | MCCB/NSX400  |                 |            | N/A
+   20 | SPREADER LINK            | SPREADER_LINK          | MCCB/NSX400  |                 |            | N/A
+   21 | SPREADER LINK WITH PHASE | SPREADER_LINK          | MCCB/NSX400  |                 |            | N/A
+   22 | EXTENDED ROTARY HANDLE   | EXTENDED_ROTARY_HANDLE | MCCB/NSX400  |                 |            | N/A
+   23 | SHUNT RELEASE            | SHUNT_RELEASE          | MCCB/NSX400  |                 |            | N/A
+   24 | LED INDICATION - R PHASE | LED_INDICATION         | MCCB/NSX400  |                 |            | N/A
+   25 | LED INDICATION - Y PHASE | LED_INDICATION         | MCCB/NSX400  |                 |            | N/A
+   26 | LED INDICATION - B PHASE | LED_INDICATION         | MCCB/NSX400  |                 |            | N/A
+   27 | LED INDICATION - ON      | LED_INDICATION         | MCCB/NSX400  |                 |            | N/A
+   28 | AUXILIARY CONTACT        | AUX_CONTACT            | MCCB/NSX400  |                 |            | N/A
+   29 | LED INDICATION - OFF     | LED_INDICATION         | MCCB/NSX400  |                 |            | N/A
+   30 | SELECTOR SWITCH          | SELECTOR_SWITCH        | MCCB/NSX400  |                 |            | N/A
+   31 | LED INDICATION - TRIP    | LED_INDICATION         | MCCB/NSX400  |                 |            | N/A
+   32 | M1M 20B - 1 MODBUS       | UNKNOWN                | MCCB/NSX400  |                 |            | N/A
+   33 | DIGITAL AMP METER - 3 PH | UNKNOWN                | MCCB/NSX400  |                 |            | N/A
+   34 | AUXILIARY CONTACT BLOCK  | AUX_CONTACT_BLOCK      | MCCB/NSX400  |                 |            | N/A
+   35 | DIGITAL VOLT METER - 3 P | UNKNOWN                | MCCB/NSX400  |                 |            | N/A
+   36 | EMG. STOP PUSH BUTTON    | UNKNOWN                | MCCB/NSX400  |                 |            | N/A
+   37 | SPACE HEATER             | SPACE_HEATER           | MCCB/NSX400  |                 |            | N/A
+   38 | MFM                      | MFM                    | MCCB/NSX400  |                 |            | N/A
+   39 | THERMOSTAT               | THERMOSTAT             | MCCB/NSX400  |                 |            | N/A
+   40 | CT FOR METER             | CT                     | MCCB/NSX400  |                 |            | N/A
+   41 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX400  |                 |            | N/A
+   42 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX400  |                 |            | N/A
+   43 | NEUTRAL LINK             | NEUTRAL_LINK           | MCCB/NSX400  |                 |            | N/A
+   44 | CT WIRE                  | CT_WIRE                | MCCB/NSX400  |                 |            | N/A
+   45 | CT TERMINAL              | CT_TERMINAL            | MCCB/NSX400  |                 |            | N/A
+   46 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX400  |                 |            | N/A
+   47 | CONTROL TERMINAL         | CONTROL_TERMINAL       | MCCB/NSX400  |                 |            | N/A
+   48 | LUGS & FERRULING         | LUGS_FERRULING         | MCCB/NSX400  |                 |            | N/A
+   50 | CONTROL TRANSFORMER      | UNKNOWN                | MCCB/NSX400  |                 |            | N/A
+   51 | I/C MCB                  | UNKNOWN                | MCCB/NSX400  |                 |            | N/A
+   52 | O/G MCB                  | UNKNOWN                | MCCB/NSX400  |                 |            | N/A
+   53 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX400  |                 |            | N/A
+   54 | CONTROL TERMINAL         | CONTROL_TERMINAL       | MCCB/NSX400  |                 |            | N/A
+   55 | LUGS & FERRULING         | LUGS_FERRULING         | MCCB/NSX400  |                 |            | N/A
+   57 | MCB                      | MCB                    | MCCB/NSX400  |                 |            | N/A
+   58 | MCB FOR REDUNDANCY MODUL | CONTROL_MCB            | MCCB/NSX400  |                 |            | N/A
+   59 | MCB RTD                  | MCB                    | MCCB/NSX400  |                 |            | N/A
+   60 | MCB FOR SMPS             | CONTROL_MCB            | MCCB/NSX400  |                 |            | N/A
+   61 | SMPS                     | UNKNOWN                | MCCB/NSX400  |                 |            | N/A
+   62 | UTILITY SOCKET           | UNKNOWN                | MCCB/NSX400  |                 |            | N/A
+   63 | ETHERNET SWITCH          | UNKNOWN                | MCCB/NSX400  |                 |            | N/A
+   64 | CAT 6 CABLE              | UNKNOWN                | MCCB/NSX400  |                 |            | N/A
+   65 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX400  |                 |            | N/A
+   66 | EARTHING WIRE            | EARTHING_WIRE          | MCCB/NSX400  |                 |            | N/A
+   69 | MCCB                     | MCCB                   | MCCB/NSX100  |                 |            | N/A
+   70 | EXTENDED HANDLE FOR MPCB | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   71 | SPREADER LINK            | SPREADER_LINK          | MCCB/NSX100  |                 |            | N/A
+   72 | ROTERY HANDLE            | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   73 | AUXILIARY CONTACT OF TRI | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+   74 | EXTENDED ROTARY HANDLE   | EXTENDED_ROTARY_HANDLE | MCCB/NSX100  |                 |            | N/A
+   75 | INPUT CHOKE              | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   76 | SPREADER LINK - XT2      | SPREADER_LINK          | MCCB/NSX100  |                 |            | N/A
+   77 | VFD WITH DISPLAY & DOOR  | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   78 | VFD                      | VFD                    | MCCB/NSX100  |                 |            | N/A
+   79 | OUTPUT CHOKE             | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   80 | POWER CONTACTOR          | POWER_CONTACTOR        | MCCB/NSX100  |                 |            | N/A
+   81 | AUXILIARY CONTACT        | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+   82 | AUXILIARY CONTACT BLOCK  | AUX_CONTACT_BLOCK      | MCCB/NSX100  |                 |            | N/A
+   83 | SURGE SUPPRESSOR         | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   84 | AUXILIARY CONTACTOR      | AUX_CONTACTOR          | MCCB/NSX100  |                 |            | N/A
+   85 | MULTITURN POT WITH DIAL  | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   86 | RJ45 CONNECTOR           | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+   87 | LED INDICATION - OFF     | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   88 | SELECTOR SWITCH-LOCAL/RE | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+   89 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+   90 | LED INDICATION - ON      | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   91 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+   92 | LED INDICATION           | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   93 | LED INDICATION - TRIP    | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   94 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+   95 | LED INDICATION           | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   96 | LED INDICATION - TRIP    | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+   97 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX100  |                 |            | N/A
+   98 | PUSH BUTTON-SPEED DN     | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+   99 | EMG. STOP PUSH BUTTON    | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  100 | PUSH BUTTON              | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  101 | SELECTOR SWITCH          | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+  102 | PUSH BUTTON-SPEED UP     | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  103 | NEUTRAL LINK             | NEUTRAL_LINK           | MCCB/NSX100  |                 |            | N/A
+  104 | FAN                      | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  105 | FUSE TB WITH FUSE GLASS  | FUSE_TB                | MCCB/NSX100  |                 |            | N/A
+  106 | FILTER                   | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  107 | AMMETER                  | AMMETER                | MCCB/NSX100  |                 |            | N/A
+  108 | CT FOR METER             | CT                     | MCCB/NSX100  |                 |            | N/A
+  109 | CT WIRE                  | CT_WIRE                | MCCB/NSX100  |                 |            | N/A
+  110 | CT TERMINAL              | CT_TERMINAL            | MCCB/NSX100  |                 |            | N/A
+  111 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX100  |                 |            | N/A
+  112 | CONTROL TERMINAL         | CONTROL_TERMINAL       | MCCB/NSX100  |                 |            | N/A
+  113 | POWER WIRE               | POWER_WIRE             | MCCB/NSX100  |                 |            | N/A
+  114 | POWER TERMINAL           | POWER_TERMINAL         | MCCB/NSX100  |                 |            | N/A
+  115 | LUGS & FERRULING         | LUGS_FERRULING         | MCCB/NSX100  |                 |            | N/A
+  117 | MPCB                     | MPCB                   | MCCB/NSX100  |                 |            | N/A
+  118 | EXTENDED HANDLE FOR MPCB | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  119 | EXTENDED ROTARY HANDLE   | EXTENDED_ROTARY_HANDLE | MCCB/NSX100  |                 |            | N/A
+  120 | ROM- FOR MPCB            | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  121 | AUXILIARY CONTACT OF TRI | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  122 | TRIP ALARM CONTACT FOR M | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  123 | POWER CONTACTOR          | POWER_CONTACTOR        | MCCB/NSX100  |                 |            | N/A
+  124 | AUXILIARY CONTACT BLOCK  | AUX_CONTACT_BLOCK      | MCCB/NSX100  |                 |            | N/A
+  125 | SURGE SUPPRESSOR         | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  126 | AUXILIARY CONTACTOR      | AUX_CONTACTOR          | MCCB/NSX100  |                 |            | N/A
+  127 | IMCC MODULE              | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  128 | AUXILIARY CONTACT        | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  129 | IO INTERFACE             | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  130 | RJ45 CONNECTOR           | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  131 | PROTOCOL CONVERTER ETHER | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  132 | LED INDICATION - ON      | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  133 | LED INDICATION - OFF     | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  134 | PUSH BUTTON -START       | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  135 | LED INDICATION - TRIP    | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  136 | PUSH BUTTON -STOP        | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  137 | PUSH BUTTON              | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  138 | EMG. STOP PUSH BUTTON    | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  139 | SELECTOR SWITCH          | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+  140 | AUXILIARY CONTACT        | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  141 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX100  |                 |            | N/A
+  142 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  143 | NEUTRAL LINK             | NEUTRAL_LINK           | MCCB/NSX100  |                 |            | N/A
+  144 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX100  |                 |            | N/A
+  145 | CONTROL TERMINAL         | CONTROL_TERMINAL       | MCCB/NSX100  |                 |            | N/A
+  146 | POWER WIRE               | POWER_WIRE             | MCCB/NSX100  |                 |            | N/A
+  147 | POWER TERMINAL           | POWER_TERMINAL         | MCCB/NSX100  |                 |            | N/A
+  149 | LUGS & FERRULING         | LUGS_FERRULING         | MCCB/NSX100  |                 |            | N/A
+  151 | MPCB                     | MPCB                   | MCCB/NSX100  |                 |            | N/A
+  152 | MCCB                     | MCCB                   | MCCB/NSX100  |                 |            | N/A
+  153 | EXTENDED HANDLE FOR MPCB | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  154 | EXTENDED ROTARY HANDLE   | EXTENDED_ROTARY_HANDLE | MCCB/NSX100  |                 |            | N/A
+  155 | AUXILIARY CONTACT OF TRI | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  156 | TRIP ALARM CONTACT FOR M | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  157 | ROM- FOR MPCB            | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  158 | POWER CONTACTOR          | POWER_CONTACTOR        | MCCB/NSX100  |                 |            | N/A
+  159 | CONTACTOR                | POWER_CONTACTOR        | MCCB/NSX100  |                 |            | N/A
+  160 | AUXILIARY CONTACT BLOCK  | AUX_CONTACT_BLOCK      | MCCB/NSX100  |                 |            | N/A
+  161 | AUXILIARY CONTACT        | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  162 | ADD ON BLOCK OF CONTACTO | POWER_CONTACTOR        | MCCB/NSX100  |                 |            | N/A
+  163 | SURGE SUPPRESSOR         | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  164 | IMCC MODULE              | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  165 | AUXILIARY CONTACTOR      | AUX_CONTACTOR          | MCCB/NSX100  |                 |            | N/A
+  166 | PROTOCOL CONVERTER ETHER | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  167 | IO INTERFACE             | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  168 | RJ45 CONNECTOR           | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  169 | AUXILIARY CONTACT        | AUX_CONTACT            | MCCB/NSX100  |                 |            | N/A
+  170 | SELECTOR SWITCH- LOCAL/R | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+  171 | LED INDICATION - TRIP    | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  172 | LED INDICATION - ON      | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  173 | LED INDICATION - OFF     | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  174 | SELECTOR SWITCH- FW/RW   | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+  175 | EMG. STOP PUSH BUTTON    | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  176 | STAR-DELTA TIMER         | TIMER                  | MCCB/NSX100  |                 |            | N/A
+  177 | PUSH BUTTON              | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  178 | SELECTOR SWITCH          | SELECTOR_SWITCH        | MCCB/NSX100  |                 |            | N/A
+  179 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX100  |                 |            | N/A
+  180 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  181 | ILLUMINATED PUSH BUTTON- | PUSH_BUTTON            | MCCB/NSX100  |                 |            | N/A
+  182 | LED INDICATION - TRIP/MO | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  183 | AMMETER                  | AMMETER                | MCCB/NSX100  |                 |            | N/A
+  184 | 2 TRIP                   | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  185 | CT FOR METER             | CT                     | MCCB/NSX100  |                 |            | N/A
+  186 | LED INDICATION - MOTOR-1 | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  187 | CT WIRE                  | CT_WIRE                | MCCB/NSX100  |                 |            | N/A
+  188 | CT TERMINAL              | CT_TERMINAL            | MCCB/NSX100  |                 |            | N/A
+  189 | NEUTRAL LINK             | NEUTRAL_LINK           | MCCB/NSX100  |                 |            | N/A
+  190 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX100  |                 |            | N/A
+  191 | CONTROL TERMINAL         | CONTROL_TERMINAL       | MCCB/NSX100  |                 |            | N/A
+  192 | POWER WIRE               | POWER_WIRE             | MCCB/NSX100  |                 |            | N/A
+  193 | POWER WIRE               | POWER_WIRE             | MCCB/NSX100  |                 |            | N/A
+  194 | POWER TERMINAL           | POWER_TERMINAL         | MCCB/NSX100  |                 |            | N/A
+  195 | LUGS & FERRULING         | LUGS_FERRULING         | MCCB/NSX100  |                 |            | N/A
+  196 | -- FEEDER: 63A MCCB
+  197 | MCCB                     | MCCB                   | MCCB/NSX100  |                 |            | N/A
+  198 | SPREADER LINK WITH PHASE | SPREADER_LINK          | MCCB/NSX100  |                 |            | N/A
+  199 | EXTENDED ROTARY HANDLE   | EXTENDED_ROTARY_HANDLE | MCCB/NSX100  |                 |            | N/A
+  200 | LED INDICATION - ON      | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  201 | LED INDICATION - OFF     | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  202 | LED INDICATION - TRIP    | LED_INDICATION         | MCCB/NSX100  |                 |            | N/A
+  203 | EXTENDED ROTERY HANDLE   | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  204 | ROTERY HANDLE            | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  205 | AUXILIARY CONTACT BLOCK  | AUX_CONTACT_BLOCK      | MCCB/NSX100  |                 |            | N/A
+  206 | AMMETER                  | AMMETER                | MCCB/NSX100  |                 |            | N/A
+  207 | CT FOR METER             | CT                     | MCCB/NSX100  |                 |            | N/A
+  208 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX100  |                 |            | N/A
+  209 | CT WIRE                  | CT_WIRE                | MCCB/NSX100  |                 |            | N/A
+  210 | CT TERMINAL              | CT_TERMINAL            | MCCB/NSX100  |                 |            | N/A
+  211 | POWER WIRE               | POWER_WIRE             | MCCB/NSX100  |                 |            | N/A
+  212 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX100  |                 |            | N/A
+  213 | CONTROL TERMINAL         | CONTROL_TERMINAL       | MCCB/NSX100  |                 |            | N/A
+  214 | POWER TERMINAL           | POWER_TERMINAL         | MCCB/NSX100  |                 |            | N/A
+  215 | LUGS & FERRULING         | LUGS_FERRULING         | MCCB/NSX100  |                 |            | N/A
+  218 | SPACE HEATER             | SPACE_HEATER           | MCCB/NSX100  |                 |            | N/A
+  219 | THERMOSTAT               | THERMOSTAT             | MCCB/NSX100  |                 |            | N/A
+  220 | PANEL LIGHT - LED        | PANEL_LIGHT            | MCCB/NSX100  |                 |            | N/A
+  221 | FAN + FILTER             | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  222 | ACRYLIC SHEET            | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  223 | DOOR LIMIT SWITCH        | DOOR_LIMIT_SWITCH      | MCCB/NSX100  |                 |            | N/A
+  224 | ACCRYLIC SHEET           | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  225 | MCB                      | MCB                    | MCCB/NSX100  |                 |            | N/A
+  226 | CONTROL WIRE             | CONTROL_WIRE           | MCCB/NSX100  |                 |            | N/A
+  227 | FAN                      | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  228 | EARTHING WIRE            | EARTHING_WIRE          | MCCB/NSX100  |                 |            | N/A
+  229 | NEUTRAL LINK             | NEUTRAL_LINK           | MCCB/NSX100  |                 |            | N/A
+  230 | ENCLOSURE 14/16 GAUGE CR | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  231 | FILTER                   | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  232 | AL BB FOR 400 AMP CURREN | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  233 | WIRING                   | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  234 | DESIGN                   | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  235 | BB LABOUR                | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  236 | BUSBAR SUPPORTS, SLEEVES | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  237 | UTILITY SOCKET           | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  238 | PVC CHANNELS             | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  239 | GASKETING                | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  240 | TALLY PLATES             | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  241 | CONTROL MCB              | CONTROL_MCB            | MCCB/NSX100  |                 |            | N/A
+  242 | COMMISSIONING CHARGE     | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  243 | TRANSPORTATION - FAB TO  | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  244 | TRANSPORTATION - W TO CL | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  247 | ENCLOSURE 14/16 GAUGE CR | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  248 | AL BUSBAR FOR 400 AMP CU | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  249 | WIRING                   | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  250 | DESIGN                   | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  251 | BB LABOUR                | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  252 | BUSBAR SUPPORTS, SLEEVES | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  253 | PVC CHANNELS             | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  254 | GASKETING                | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  255 | TALLY PLATES             | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  256 | COMMISIONING CHARGE      | UNKNOWN                | MCCB/NSX100  |                 |            | N/A
+  257 | TRANSPORTATION - FAB TO  | FABRICATION            | MCCB/NSX100  |                 |            | N/A
+  258 | TRANSPORTATION - W TO CL | FABRICATION            | MCCB/NSX100  |                 |            | N/A

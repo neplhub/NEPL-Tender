@@ -1,0 +1,122 @@
+{
+  "project": "SACHIN INFRA - PDB PANEL + 630A MCCB ENCLOSURE",
+  "source": "CLIENT DETAILS/: two WhatsApp photos of a handwritten note dated 11/11 + 'Electrical load (sachin infra).pdf' (load list, total 380.57 kW). Make LEGRAND/SCHNEIDER (client-stated pair; sub-panel kits are SCHNEIDER, inside the pair). Needed load 380+ kW -> 630A incomer is consistent (~450 kVA at 415V). I/C & O/C bottom entry, I/C cable 240 sqmm, stand 400mm(H) -> floor mounting, door, '50 inch space available' recorded as a siting constraint (NOT taken as panel width). Fault level NOT stated: incomer 36 kA by house rule (400A+ incomer -> 36 kA); outgoing 100A MCCB at 25 kA per user answer 2026-07-16. 100A MCCB poles FP and item-9 '40A ?P MCB' read as FP, both per user answer 2026-07-16. Client also asks ELR on the incomer - no ELR row exists in the incomer kit, carried as an open question. MCB/RCCB/ELCB are 10 kA-class devices by construction - the panel kA does not apply to them.",
+  "panels": [
+    {
+      "name": "PDB PANEL",
+      "archetype": "sub-panel",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 36},
+          {"role": "outgoing", "ka": 25}
+        ],
+        "release_type": "TM",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 630, "poles": 4,
+         "qty": 1, "kit_id": "K-SUB-PANEL-MCCB-INCOMER",
+         "device_conf": "90%",
+         "device_basis": "client stated: 630A MCCB with rotary handle; FP + 36 kA (house rule, 400A+ incomer) assumed",
+         "names": ["client: R-Y-B indication, A meter, volt meter, MFM, ELR, MCCB with rotary handle; I/C cable 240 sqmm bottom entry"],
+         "client_items": [
+           {"item": "EXTENDED ROTARY HANDLE", "desc": "FOR 630A MCCB",
+            "make": "SCHNEIDER", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: MCCB with handle"},
+           {"item": "LED INDICATION - R PHASE", "desc": "RED, 230V AC",
+            "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: R, Y, B indication"},
+           {"item": "LED INDICATION - Y PHASE", "desc": "YELLOW, 230V AC",
+            "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: R, Y, B indication"},
+           {"item": "LED INDICATION - B PHASE", "desc": "BLUE, 230V AC",
+            "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: R, Y, B indication"},
+           {"item": "MFM", "desc": "VAF + POWER + PF + ENERGY + THD + DEMAND, CLASS 1",
+            "make": "SECURE/ REPUTED", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: MFM meter"},
+           {"item": "AMMETER", "desc": "AMP METER, CLASS 1",
+            "make": "SECURE/ REPUTED", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: A meter"},
+           {"item": "VOLTMETER", "desc": "VOLT METER, CLASS 1",
+            "make": "SECURE/ REPUTED", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: volt meter"},
+           {"item": "ELR", "desc": "EARTH LEAKAGE RELAY WITH CBCT",
+            "make": "REPUTED", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: ELR (CBCT ratio to confirm at pricing)"}
+         ]},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 100, "poles": 4,
+         "qty": 1, "device_conf": "90%",
+         "device_basis": "client stated: 100A MCCB (fire pump); FP assumed, 25 kA per instruction (2026-07-16)",
+         "names": ["FIRE PUMP", "client: ON/OFF/TRIP indication"],
+         "client_items": [
+           {"item": "LED INDICATION - ON", "desc": "GREEN, 230V AC",
+            "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: ON indication"},
+           {"item": "LED INDICATION - OFF", "desc": "RED, 230V AC",
+            "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: OFF indication"},
+           {"item": "LED INDICATION - TRIP", "desc": "AMBER, 230V AC",
+            "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: TRIP indication"}
+         ]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 40, "poles": 2,
+         "qty": 2, "names": ["FIRE PUMP"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 16, "poles": 2,
+         "qty": 1, "names": ["FIRE PUMP"]},
+        {"role": "outgoing", "device": "RCCB", "rating_a": 63, "poles": 4,
+         "qty": 3, "spec": "63A, FP, 30 MA",
+         "names": ["AC - 1 INDOOR, 2 OUTDOOR"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 63, "poles": 4,
+         "qty": 5, "names": ["GENERAL x4", "SPARE x1"]},
+        {"role": "outgoing", "device": "ELCB", "rating_a": 63, "poles": 4,
+         "qty": 1, "title": "63A FP ELCB 300MA", "names": ["LIFT"],
+         "client_items": [
+           {"item": "ELCB", "desc": "63A, FP, 300 MA", "make": "SCHNEIDER",
+            "qty": 1, "unit": "NOS.",
+            "basis": "client stated: 63A FP ELCB 300mA (lift)"}
+         ]},
+        {"role": "outgoing", "device": "ELCB", "rating_a": 25, "poles": 2,
+         "qty": 1, "title": "25A DP ELCB 30MA", "names": ["LIFT"],
+         "client_items": [
+           {"item": "ELCB", "desc": "25A, DP, 30 MA", "make": "SCHNEIDER",
+            "qty": 1, "unit": "NOS.",
+            "basis": "client stated: 25A DP ELCB 30mA (lift)"}
+         ]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 40, "poles": 4,
+         "qty": 3, "names": ["SPARE x3"]}
+      ]
+    },
+    {
+      "name": "630A MCCB ENCLOSURE",
+      "archetype": "sub-panel",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 36}
+        ],
+        "release_type": "TM",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Wall Mounting"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 630, "poles": 4,
+         "qty": 1, "device_conf": "90%",
+         "device_basis": "client stated: 630A MCCB; FP + 36 kA (house rule, 400A+ incomer) assumed",
+         "names": ["client: 630A MCCB, R-Y-B indication, wall mounted enclosure - client lists ONLY these three"],
+         "client_items": [
+           {"item": "LED INDICATION - R PHASE", "desc": "RED, 230V AC",
+            "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: R, Y, B indication"},
+           {"item": "LED INDICATION - Y PHASE", "desc": "YELLOW, 230V AC",
+            "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: R, Y, B indication"},
+           {"item": "LED INDICATION - B PHASE", "desc": "BLUE, 230V AC",
+            "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "basis": "client stated: R, Y, B indication"}
+         ]}
+      ]
+    }
+  ]
+}

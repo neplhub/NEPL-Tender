@@ -1,0 +1,14 @@
+[
+  {"model": "2AK2-2PB", "description": "Key Selector Actuator, 2 Position Stayput, Black", "mrp": 390, "family": "KEY SELECTOR ACTUATORS", "source_page": 8},
+  {"model": "2AK2-2PO", "description": "Key Selector Actuator, 2 Position Stayput, Black", "mrp": 390, "family": "KEY SELECTOR ACTUATORS", "source_page": 8},
+  {"model": "2AK2-2PI", "description": "Key Selector Actuator, 2 Position Stayput, Black", "mrp": 390, "family": "KEY SELECTOR ACTUATORS", "source_page": 8},
+  {"model": "2AK2-2POSR", "description": "Key Selector Actuator, 2 Position Spring Return, Black", "mrp": 390, "family": "KEY SELECTOR ACTUATORS", "source_page": 8},
+  {"model": "2AK2-3PA", "description": "Key Selector Actuator, 3 Position Stayput, Black", "mrp": 418, "family": "KEY SELECTOR ACTUATORS", "source_page": 8},
+  {"model": "2AK2-3PO", "description": "Key Selector Actuator, 3 Position Stayput, Black", "mrp": 418, "family": "KEY SELECTOR ACTUATORS", "source_page": 8},
+  {"model": "2AK2-3POSR", "description": "Key Selector Actuator, 3 Position Stayput, Black", "mrp": 418, "family": "KEY SELECTOR ACTUATORS", "source_page": 8},
+  {"model": "2AK2-3PB", "description": "Key Selector Actuator, 3 Position Stayput, Black", "mrp": 418, "family": "KEY SELECTOR ACTUATORS", "source_page": 8},
+  {"model": "2AK2-3PC", "description": "Key Selector Actuator, 3 Position Stayput, Black", "mrp": 418, "family": "KEY SELECTOR ACTUATORS", "source_page": 8},
+  {"model": "2AK2-3PSR", "description": "Key Selector Actuator, 3 Position Spring Return, Black", "mrp": 418, "family": "KEY SELECTOR ACTUATORS", "source_page": 8},
+  {"model": "2AK2-3PSRR", "description": "Key Selector Actuator, 3 Position Spring Return Right to Centre, Black", "mrp": 418, "family": "KEY SELECTOR ACTUATORS", "source_page": 8},
+  {"model": "2AK2-3PSRL", "description": "Key Selector Actuator, 3 Position Spring Return Left to Centre, Black", "mrp": 418, "family": "KEY SELECTOR ACTUATORS", "source_page": 8}
+]

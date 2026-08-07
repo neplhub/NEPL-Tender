@@ -1,0 +1,3708 @@
+[
+ {
+  "model": "CM-TCN.011S",
+  "description": "Temperature monitoring relay 45 mm wide, 3 thresholds, 3 c/o, screw connection terminals | OC 1SVR750740R0110",
+  "mrp": 49980,
+  "family": "CM temperature monitoring relays",
+  "source_page": 169,
+  "voltage": "24-240V AC/DC"
+ },
+ {
+  "model": "CM-TCN.011P",
+  "description": "Temperature monitoring relay 45 mm wide, 3 thresholds, 3 c/o, push-in terminals | OC 1SVR760740R0110",
+  "mrp": 50670,
+  "family": "CM temperature monitoring relays",
+  "source_page": 169,
+  "voltage": "24-240V AC/DC"
+ },
+ {
+  "model": "CM-TCN.012S",
+  "description": "Temperature monitoring relay 45 mm wide, 3 thresholds, 3 c/o, screw terminals, Modbus RTU | OC 1SVR750740R0120",
+  "mrp": 54920,
+  "family": "CM temperature monitoring relays",
+  "source_page": 169,
+  "voltage": "24-240V AC/DC"
+ },
+ {
+  "model": "CM-TCN.012P",
+  "description": "Temperature monitoring relay 45 mm wide, 3 thresholds, 3 c/o, push-in terminals, Modbus RTU | OC 1SVR760740R0120",
+  "mrp": 55710,
+  "family": "CM temperature monitoring relays",
+  "source_page": 169,
+  "voltage": "24-240V AC/DC"
+ },
+ {
+  "model": "CM-TCS.011S",
+  "description": "Temperature monitoring relay 22.5 mm wide, 1 threshold, 2 c/o, screw connection terminals | OC 1SVR730740R0110",
+  "mrp": 42400,
+  "family": "CM temperature monitoring relays",
+  "source_page": 169,
+  "voltage": "24-240V AC/DC"
+ },
+ {
+  "model": "CM-TCS.011P",
+  "description": "Temperature monitoring relay 22.5 mm wide, 1 threshold, 2 c/o, push-in terminals | OC 1SVR740740R0110",
+  "mrp": 43100,
+  "family": "CM temperature monitoring relays",
+  "source_page": 169,
+  "voltage": "24-240V AC/DC"
+ },
+ {
+  "model": "UMC100.3 DC",
+  "description": "Universal Motor Controller, supply 24 V DC | OC 1SAJ530000R0100",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMC100.3 UC",
+  "description": "Universal Motor Controller, supply 110-240 V AC/DC | OC 1SAJ530000R1100",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMC100.3 DC EX",
+  "description": "Universal Motor Controller, ATEX, supply 24 V DC | OC 1SAJ530000R0200",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMC100.3 UC EX",
+  "description": "Universal Motor Controller, ATEX, supply 110-240 V AC/DC | OC 1SAJ530000R1200",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMC100.3 DC EX coated",
+  "description": "Universal Motor Controller, DC, ATEX, conformal coating, 24 V DC | OC 1SAJ530000R0210",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMC100.3 UC EX coated",
+  "description": "Universal Motor Controller, UC, ATEX, conformal coating, 110-240 V AC/DC | OC 1SAJ530000R1210",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'; printed Type column repeats 'DC EX coated' (likely misprint); designation says UC"
+ },
+ {
+  "model": "FIM UMC Edition",
+  "description": "FIM UMC Edition, single user license | OC 1SAJ925000R0001",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMC100-PAN",
+  "description": "Operating panel for UMC100 | OC 1SAJ590000R0103",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMCPAN-CAB.070",
+  "description": "0.7 m extension cable with door mounting set for UMC100-PAN | OC 1SAJ510003R0002",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMCPAN-CAB.150",
+  "description": "1.5 m extension cable with door mounting set for UMC100-PAN | OC 1SAJ510004R0002",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMCPAN-CAB.300",
+  "description": "3 m extension cable with door mounting set for UMC100-PAN | OC 1SAJ510002R0002",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMC100-PAN CAP",
+  "description": "Protection cap for operating panel UMC100-PAN | OC 1SAJ510005R0001",
+  "mrp": null,
+  "family": "UMC100.3 intelligent motor management system",
+  "source_page": 170,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "DX111",
+  "description": "I/O module for UMC100, 24 V DC digital input, 8 DI, 4 relay outputs, 1 analog output | OC 1SAJ611000R0102",
+  "mrp": null,
+  "family": "UMC100.3 expansion modules",
+  "source_page": 171,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "DX122",
+  "description": "I/O module for UMC100, 110-230 V AC digital input, 8 DI, 4 relay outputs, 1 analog output | OC 1SAJ622000R0102",
+  "mrp": null,
+  "family": "UMC100.3 expansion modules",
+  "source_page": 171,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "VI150",
+  "description": "3 phase voltage module for grounded networks | OC 1SAJ650000R0101",
+  "mrp": null,
+  "family": "UMC100.3 expansion modules",
+  "source_page": 171,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "VI155",
+  "description": "3 phase voltage module for all networks | OC 1SAJ655000R0101",
+  "mrp": null,
+  "family": "UMC100.3 expansion modules",
+  "source_page": 171,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "AI111",
+  "description": "Analog/temperature module, 3 analogue inputs (PT100/PT1000/KTY83/KTY84/NTC) | OC 1SAJ613000R0102",
+  "mrp": null,
+  "family": "UMC100.3 expansion modules",
+  "source_page": 171,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMCIO-CAB.030",
+  "description": "Connection cable UMC100 - I/O module, length 0.30 m | OC 1SAJ691000R0001",
+  "mrp": null,
+  "family": "UMC100.3 expansion modules",
+  "source_page": 171,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "IOIO-CAB.030",
+  "description": "Connection cable IO-module - IO-module, length 0.30 m | OC 1SAJ692000R0001",
+  "mrp": null,
+  "family": "UMC100.3 expansion modules",
+  "source_page": 171,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMCTB (DC)",
+  "description": "Terminal set for UMC100.3 DC (spare parts) | OC 1SAJ929160R0001",
+  "mrp": null,
+  "family": "UMC100.3 expansion modules",
+  "source_page": 171,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "UMCTB (UC)",
+  "description": "Terminal set for UMC100.3 UC (spare parts) | OC 1SAJ929160R0002",
+  "mrp": null,
+  "family": "UMC100.3 expansion modules",
+  "source_page": 171,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "PDP32.0",
+  "description": "Profibus DP communication interface | OC 1SAJ242000R0001",
+  "mrp": null,
+  "family": "UMC100.3 fieldbus interfaces",
+  "source_page": 172,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "MRP31.0",
+  "description": "Modbus RTU communication interface; terminal block for fieldbus connection included | OC 1SAJ251000R0001",
+  "mrp": null,
+  "family": "UMC100.3 fieldbus interfaces",
+  "source_page": 172,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "PDR31.0",
+  "description": "Profibus DP active bus termination | OC 1SAJ243000R0001",
+  "mrp": null,
+  "family": "UMC100.3 fieldbus interfaces",
+  "source_page": 172,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "MTQ22-FBP.0",
+  "description": "Ethernet Modbus TCP interface, for one to four UMC100.3 | OC 1SAJ260000R0100",
+  "mrp": null,
+  "family": "UMC100.3 Ethernet interfaces",
+  "source_page": 173,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "PNQ22-FBP.0",
+  "description": "Ethernet Profinet IO interface, for one to four UMC100.3 | OC 1SAJ261000R0100",
+  "mrp": null,
+  "family": "UMC100.3 Ethernet interfaces",
+  "source_page": 173,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "EIU32.0",
+  "description": "EtherNet/IP interface, for one UMC100.3 | OC 1SAJ262000R0100",
+  "mrp": null,
+  "family": "UMC100.3 Ethernet interfaces",
+  "source_page": 173,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "PNU32.0",
+  "description": "Ethernet Profinet IO interface (PNU32.0 Ethernet adapter module) | OC 1SAJ263000R0100",
+  "mrp": null,
+  "family": "UMC100.3 Ethernet interfaces",
+  "source_page": 173,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "BSR10",
+  "description": "1-channel safety relay, 3 NO + 1 NC, manual reset/start-test, screw terminals, +24 VDC | OC 2TLA010040R0000",
+  "mrp": 20890,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "BSR10P",
+  "description": "1-channel safety relay, 3 NO + 1 NC, push-in terminals, +24 VDC | OC 2TLA010040R0001",
+  "mrp": 21870,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "BSR11",
+  "description": "1-channel safety relay, 4 NO, manual reset/start-test, screw terminals, +24 VDC | OC 2TLA010040R0200",
+  "mrp": 20890,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "BSR11P",
+  "description": "1-channel safety relay, 4 NO, push-in terminals, +24 VDC | OC 2TLA010040R0201",
+  "mrp": 21870,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "BSR23",
+  "description": "Safety relay, 4 NO + 1 NC, screw terminals, +24 VDC; needs monitoring by another device above Cat 1/PL c | OC 2TLA010041R0600",
+  "mrp": 18200,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "BSR23P",
+  "description": "Safety relay, 4 NO + 1 NC, push-in terminals, +24 VDC; needs monitoring by another device above Cat 1/PL c | OC 2TLA010041R0601",
+  "mrp": 19030,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR10",
+  "description": "Safety relay, expansion capable, 2-ch equivalent contacts/OSSD, 3 NO + 1 NC, screw terminals, +24 VDC | OC 2TLA010050R0000",
+  "mrp": 25660,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR10P",
+  "description": "Safety relay, 3 NO + 1 NC, push-in terminals, +24 VDC | OC 2TLA010050R0001",
+  "mrp": 26840,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR10M",
+  "description": "Safety relay, 3 NO + 1 NC, screw terminals, 85-265 VAC / 120-375 VDC supply | OC 2TLA010050R0100",
+  "mrp": 32440,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR10MP",
+  "description": "Safety relay, 3 NO + 1 NC, push-in terminals, 85-265 VAC / 120-375 VDC supply | OC 2TLA010050R0101",
+  "mrp": 34190,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR20",
+  "description": "Safety relay for two-hand devices/contact mats, 3 NO + 1 NC, screw terminals, +24 VDC | OC 2TLA010051R0000",
+  "mrp": 28160,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR20P",
+  "description": "Safety relay for two-hand devices/contact mats, 3 NO + 1 NC, push-in terminals, +24 VDC | OC 2TLA010051R0001",
+  "mrp": 29460,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR20M",
+  "description": "Safety relay for two-hand devices/contact mats, 3 NO + 1 NC, 85-265 VAC / 120-375 VDC supply | OC 2TLA010051R0100",
+  "mrp": 35980,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR20MP",
+  "description": "Safety relay for two-hand devices/contact mats, 3 NO + 1 NC, push-in, 85-265 VAC / 120-375 VDC | OC 2TLA010051R0101",
+  "mrp": 37910,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR32",
+  "description": "Safety relay, 2 NO + 2 delayed/delayable NO, off-delay 0.5 s, screw terminals, +24 VDC | OC 2TLA010052R0400",
+  "mrp": 40970,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR32P",
+  "description": "Safety relay, 2 NO + 2 delayed/delayable NO, off-delay 0.5 s, push-in terminals, +24 VDC | OC 2TLA010052R0401",
+  "mrp": 43120,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR42",
+  "description": "Safety relay, 2 NO + 2 delayed/delayable NO, off-delay 1.5 s, screw terminals, +24 VDC | OC 2TLA010053R0400",
+  "mrp": 40970,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "SSR42P",
+  "description": "Safety relay, 2 NO + 2 delayed/delayable NO, off-delay 1.5 s, push-in terminals, +24 VDC | OC 2TLA010053R0401",
+  "mrp": 42880,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "TSR10",
+  "description": "Safety timer relay, 3 NO + 1 NC, advanced timer functions 0-999 s, configurable with display, +24 VDC | OC 2TLA010060R0000",
+  "mrp": 32930,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "TSR10P",
+  "description": "Safety timer relay, 3 NO + 1 NC, advanced timer functions, push-in terminals, +24 VDC | OC 2TLA010060R0001",
+  "mrp": 34440,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "TSR20",
+  "description": "Safety timer relay, 3 NO + 1 NC, off-delay 0.5/1.5 s, screw terminals, +24 VDC | OC 2TLA010061R0000",
+  "mrp": 32930,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "TSR20P",
+  "description": "Safety timer relay, 3 NO + 1 NC, off-delay 0.5/1.5 s, push-in terminals, +24 VDC | OC 2TLA010061R0001",
+  "mrp": 34750,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "TSR20M",
+  "description": "Safety timer relay, 3 NO + 1 NC, off-delay, 85-265 VAC / 120-375 VDC supply | OC 2TLA010061R0100",
+  "mrp": 32440,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "TSR20MP",
+  "description": "Safety timer relay, 3 NO + 1 NC, off-delay, push-in, 85-265 VAC / 120-375 VDC supply | OC 2TLA010061R0101",
+  "mrp": 33950,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "USR10",
+  "description": "Universal safety relay, all input types, 3 NO + 1 NC, timer functions, display, +24 VDC | OC 2TLA010070R0000",
+  "mrp": 39090,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "USR10P",
+  "description": "Universal safety relay, 3 NO + 1 NC, push-in terminals, +24 VDC | OC 2TLA010070R0001",
+  "mrp": 40900,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "USR22",
+  "description": "Universal safety relay, 2 NO + 2 delayed/delayable NO, timer functions, display, +24 VDC | OC 2TLA010070R0400",
+  "mrp": 54550,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "USR22P",
+  "description": "Universal safety relay, 2 NO + 2 delayed/delayable NO, push-in terminals, +24 VDC | OC 2TLA010070R0401",
+  "mrp": 57040,
+  "family": "ABB safety - Sentry safety relays",
+  "source_page": 178
+ },
+ {
+  "model": "Vital 1",
+  "description": "Safety controller Vital 1, 1 DYNlink circuit, max 30 DYNlink devices, 2 NO safe outputs | OC 2TLA020052R1000",
+  "mrp": 49670,
+  "family": "ABB safety - Vital safety controller",
+  "source_page": 178
+ },
+ {
+  "model": "Pluto S20",
+  "description": "Programmable safety controller, no safety bus, 4 failsafe outputs, 16 failsafe inputs, 45 mm | OC 2TLA020070R4700",
+  "mrp": 126070,
+  "family": "ABB safety - Pluto programmable safety controller",
+  "source_page": 179
+ },
+ {
+  "model": "Pluto S46",
+  "description": "Programmable safety controller, no safety bus, 6 failsafe outputs, 40 failsafe inputs, 90 mm | OC 2TLA020070R1800",
+  "mrp": 179100,
+  "family": "ABB safety - Pluto programmable safety controller",
+  "source_page": 179
+ },
+ {
+  "model": "Pluto B22",
+  "description": "Programmable safety controller, safety bus, expansion model, 22 failsafe inputs, no failsafe outputs, 45 mm | OC 2TLA020070R4800",
+  "mrp": 120270,
+  "family": "ABB safety - Pluto programmable safety controller",
+  "source_page": 179
+ },
+ {
+  "model": "Pluto O2",
+  "description": "Programmable safety controller, safety bus, expansion model, 2 failsafe outputs (3 contacts each), 4 failsafe inputs, 45 mm | OC 2TLA020070R8500",
+  "mrp": 108810,
+  "family": "ABB safety - Pluto programmable safety controller",
+  "source_page": 179
+ },
+ {
+  "model": "Pluto A20",
+  "description": "Programmable safety controller, safety bus, 4 failsafe outputs, 16 failsafe inputs, current monitoring, 45 mm | OC 2TLA020070R4500",
+  "mrp": 172370,
+  "family": "ABB safety - Pluto programmable safety controller",
+  "source_page": 179
+ },
+ {
+  "model": "Pluto B20",
+  "description": "Programmable safety controller, safety bus, 4 failsafe outputs, 16 failsafe inputs, 45 mm | OC 2TLA020070R4600",
+  "mrp": 158530,
+  "family": "ABB safety - Pluto programmable safety controller",
+  "source_page": 179
+ },
+ {
+  "model": "Pluto D20",
+  "description": "Programmable safety controller, safety bus, 4 high-resolution + 1 analog inputs, 45 mm | OC 2TLA020070R6400",
+  "mrp": 211120,
+  "family": "ABB safety - Pluto programmable safety controller",
+  "source_page": 179
+ },
+ {
+  "model": "Pluto B46",
+  "description": "Programmable safety controller, safety bus, 6 failsafe outputs, 40 failsafe inputs, 90 mm | OC 2TLA020070R1700",
+  "mrp": 211120,
+  "family": "ABB safety - Pluto programmable safety controller",
+  "source_page": 179
+ },
+ {
+  "model": "Pluto D45",
+  "description": "Programmable safety controller, safety bus, 39 failsafe inputs, 8 analog inputs, 4 fast counter inputs, 90 mm | OC 2TLA020070R6600",
+  "mrp": 257550,
+  "family": "ABB safety - Pluto programmable safety controller",
+  "source_page": 179
+ },
+ {
+  "model": "GATE-C2",
+  "description": "Gateway for communication, CANopen | OC 2TLA020071R8100",
+  "mrp": 51750,
+  "family": "ABB safety - Pluto gateways",
+  "source_page": 179
+ },
+ {
+  "model": "GATE-D2",
+  "description": "Gateway for communication, DeviceNet | OC 2TLA020071R8200",
+  "mrp": 61410,
+  "family": "ABB safety - Pluto gateways",
+  "source_page": 179
+ },
+ {
+  "model": "GATE-P2",
+  "description": "Gateway for communication, PROFIBUS-DP | OC 2TLA020071R8000",
+  "mrp": 61410,
+  "family": "ABB safety - Pluto gateways",
+  "source_page": 179
+ },
+ {
+  "model": "GATE-EC",
+  "description": "Gateway for communication, EtherCAT (Ethernet) | OC 2TLA020071R9100",
+  "mrp": 78120,
+  "family": "ABB safety - Pluto gateways",
+  "source_page": 179
+ },
+ {
+  "model": "GATE-EIP",
+  "description": "Gateway for communication, Ethernet/IP | OC 2TLA020071R9000",
+  "mrp": 77090,
+  "family": "ABB safety - Pluto gateways",
+  "source_page": 179
+ },
+ {
+  "model": "GATE-MT",
+  "description": "Gateway for communication, Modbus TCP (Ethernet) | OC 2TLA020071R9400",
+  "mrp": 78120,
+  "family": "ABB safety - Pluto gateways",
+  "source_page": 179
+ },
+ {
+  "model": "GATE-PN",
+  "description": "Gateway for communication, PROFINET (Ethernet) | OC 2TLA020071R9300",
+  "mrp": 78120,
+  "family": "ABB safety - Pluto gateways",
+  "source_page": 179
+ },
+ {
+  "model": "GKey4 RU",
+  "description": "Safety and process lock switch, die cast body, 4 positions for pilot devices, manual unlock | OC 2TLA050304R0002",
+  "mrp": 134980,
+  "family": "ABB safety - Safety and process locks",
+  "source_page": 180
+ },
+ {
+  "model": "FHS GKey4",
+  "description": "Mounting plate with front handle, sliding handle, die cast mounting plates and sliding bolt | OC 2TLA050310R0032",
+  "mrp": 43000,
+  "family": "ABB safety - Safety and process locks",
+  "source_page": 180
+ },
+ {
+  "model": "RHS GKey MKey",
+  "description": "Rear handle accessory, sliding handle, die cast | OC 2TLA050040R0510",
+  "mrp": 4460,
+  "family": "ABB safety - Safety and process locks",
+  "source_page": 180,
+  "notes": "price cell of 4,460 spans the RHS and SCS rows in the table"
+ },
+ {
+  "model": "SCS GKey MKey",
+  "description": "Spring loaded catch accessory, sliding handle, die cast | OC 2TLA050040R0511",
+  "mrp": 4460,
+  "family": "ABB safety - Safety and process locks",
+  "source_page": 180,
+  "notes": "price cell of 4,460 spans the RHS and SCS rows in the table"
+ },
+ {
+  "model": "Orion1-4-14-015-B",
+  "description": "Safety light curtain (transmitter + receiver), Finger (14 mm) detection, protected height 150 mm | OC 2TLA022300R0000",
+  "mrp": 123930,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-14-045-B",
+  "description": "Safety light curtain (transmitter + receiver), Finger (14 mm) detection, protected height 450 mm | OC 2TLA022300R0200",
+  "mrp": 221280,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-14-075-B",
+  "description": "Safety light curtain (transmitter + receiver), Finger (14 mm) detection, protected height 750 mm | OC 2TLA022300R0400",
+  "mrp": 312570,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-14-105-B",
+  "description": "Safety light curtain (transmitter + receiver), Finger (14 mm) detection, protected height 1050 mm | OC 2TLA022300R0600",
+  "mrp": 401840,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-14-120-B",
+  "description": "Safety light curtain (transmitter + receiver), Finger (14 mm) detection, protected height 1200 mm | OC 2TLA022300R0700",
+  "mrp": 447810,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-14-105-E",
+  "description": "Safety light curtain (transmitter + receiver), Finger (14 mm) detection, protected height 1050 mm | OC 2TLA022301R0600",
+  "mrp": 497890,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-14-120-E",
+  "description": "Safety light curtain (transmitter + receiver), Finger (14 mm) detection, protected height 1200 mm | OC 2TLA022301R0700",
+  "mrp": 546930,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-14-150-E",
+  "description": "Safety light curtain (transmitter + receiver), Finger (14 mm) detection, protected height 1500 mm | OC 2TLA022301R0900",
+  "mrp": 656060,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-30-045-B",
+  "description": "Safety light curtain (transmitter + receiver), Hand (30 mm) detection, protected height 450 mm | OC 2TLA022302R0200",
+  "mrp": 161960,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-30-075-B",
+  "description": "Safety light curtain (transmitter + receiver), Hand (30 mm) detection, protected height 750 mm | OC 2TLA022302R0400",
+  "mrp": 208900,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-30-105-B",
+  "description": "Safety light curtain (transmitter + receiver), Hand (30 mm) detection, protected height 1050 mm | OC 2TLA022302R0600",
+  "mrp": 256840,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-30-120-B",
+  "description": "Safety light curtain (transmitter + receiver), Hand (30 mm) detection, protected height 1200 mm | OC 2TLA022302R0700",
+  "mrp": 284460,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-30-150-B",
+  "description": "Safety light curtain (transmitter + receiver), Hand (30 mm) detection, protected height 1500 mm | OC 2TLA022302R0900",
+  "mrp": 331570,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-30-180-B",
+  "description": "Safety light curtain (transmitter + receiver), Hand (30 mm) detection, protected height 1800 mm | OC 2TLA022302R1100",
+  "mrp": 381990,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-30-105-E",
+  "description": "Safety light curtain (transmitter + receiver), Hand (30 mm) detection, protected height 1050 mm | OC 2TLA022303R0600",
+  "mrp": 352000,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-30-120-E",
+  "description": "Safety light curtain (transmitter + receiver), Hand (30 mm) detection, protected height 1200 mm | OC 2TLA022303R0700",
+  "mrp": 380190,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-30-150-E",
+  "description": "Safety light curtain (transmitter + receiver), Hand (30 mm) detection, protected height 1500 mm | OC 2TLA022303R0900",
+  "mrp": 453760,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion1-4-30-180-E",
+  "description": "Safety light curtain (transmitter + receiver), Hand (30 mm) detection, protected height 1800 mm | OC 2TLA022303R1100",
+  "mrp": 528560,
+  "family": "ABB safety - Orion1 safety light curtains",
+  "source_page": 180
+ },
+ {
+  "model": "Orion2-4-K2-090-B",
+  "description": "Safety light grid (transmitter + receiver), body detection, protected height 900 mm (4 beams) | OC 2TLA022304R0200",
+  "mrp": 176560,
+  "family": "ABB safety - Orion2 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion2-4-K4-120-B",
+  "description": "Safety light grid (transmitter + receiver), body detection, protected height 1200 mm (4 beams) | OC 2TLA022304R0300",
+  "mrp": 196140,
+  "family": "ABB safety - Orion2 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion2-4-K2-050-E",
+  "description": "Safety light grid (transmitter + receiver), body detection, protected height 500 mm (2 beams) | OC 2TLA022305R0000",
+  "mrp": 153920,
+  "family": "ABB safety - Orion2 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion2-4-K2-080-E",
+  "description": "Safety light grid (transmitter + receiver), body detection, protected height 800 mm (3 beams) | OC 2TLA022305R0100",
+  "mrp": 180390,
+  "family": "ABB safety - Orion2 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion2-4-K2-090-E",
+  "description": "Safety light grid (transmitter + receiver), body detection, protected height 900 mm (4 beams) | OC 2TLA022305R0200",
+  "mrp": 203060,
+  "family": "ABB safety - Orion2 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion2-4-K2-120-E",
+  "description": "Safety light grid (transmitter + receiver), body detection, protected height 1200 mm (4 beams) | OC 2TLA022305R0300",
+  "mrp": 225580,
+  "family": "ABB safety - Orion2 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion3-4-K1C-050-B",
+  "description": "Active part, body detection, protected height 500 mm (2 beams), Base | OC 2TLA022306R0000",
+  "mrp": 87600,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion3-4-M1C-050",
+  "description": "Passive part, body detection, protected height 500 mm | OC 2TLA022306R1000",
+  "mrp": 33860,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181,
+  "notes": "listed twice on the page (Base and Extended sections), same code and price; emitted once"
+ },
+ {
+  "model": "Orion3-4-K2C-080-B",
+  "description": "Active part, body detection, protected height 800 mm (3 beams), Base | OC 2TLA022306R0100",
+  "mrp": 115120,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion3-4-M2C-080",
+  "description": "Passive part, body detection, protected height 800 mm | OC 2TLA022306R1100",
+  "mrp": 46570,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181,
+  "notes": "listed twice on the page, same code and price; emitted once"
+ },
+ {
+  "model": "Orion3-4-K2C-090-B",
+  "description": "Active part, body detection, protected height 900 mm (4 beams), Base | OC 2TLA022306R0200",
+  "mrp": 126120,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion3-4-M2C-090",
+  "description": "Passive part, body detection, protected height 900 mm | OC 2TLA022306R1300",
+  "mrp": 50790,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181,
+  "notes": "listed twice on the page, same code and price; emitted once"
+ },
+ {
+  "model": "Orion3-4-K2C-120-B",
+  "description": "Active part, body detection, protected height 1200 mm (4 beams), Base | OC 2TLA022306R0300",
+  "mrp": 134150,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion3-4-M2C-120",
+  "description": "Passive part, body detection, protected height 1200 mm | OC 2TLA022306R1400",
+  "mrp": 64350,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181,
+  "notes": "listed twice on the page, same code and price; emitted once"
+ },
+ {
+  "model": "Orion3-4-K1C-050-E",
+  "description": "Active part, body detection, protected height 500 mm (2 beams), Extended | OC 2TLA022307R0000",
+  "mrp": 112980,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion3-4-K2C-080-E",
+  "description": "Active part, body detection, protected height 800 mm (3 beams), Extended | OC 2TLA022307R0100",
+  "mrp": 137960,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion3-4-K2C-090-E",
+  "description": "Active part, body detection, protected height 900 mm (4 beams), Extended | OC 2TLA022307R0200",
+  "mrp": 149360,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "Orion3-4-K2C-120-E",
+  "description": "Active part, body detection, protected height 1200 mm (4 beams), Extended | OC 2TLA022307R0300",
+  "mrp": 163760,
+  "family": "ABB safety - Orion3 safety light grids",
+  "source_page": 181
+ },
+ {
+  "model": "JSTD1-A",
+  "description": "Safeball two-hand device, 1 NO + 1 NC, 2 m cable | OC 2TLA020007R3000",
+  "mrp": 21990,
+  "family": "ABB safety - Safeball JSTD1",
+  "source_page": 181
+ },
+ {
+  "model": "JSTD1-B",
+  "description": "Safeball two-hand device, 1 NO + 1 NC, 0.2 m cable | OC 2TLA020007R3100",
+  "mrp": 17850,
+  "family": "ABB safety - Safeball JSTD1",
+  "source_page": 181
+ },
+ {
+  "model": "JSTD1-C",
+  "description": "Safeball two-hand device, 1 NO + 1 NC, 10 m cable | OC 2TLA020007R3200",
+  "mrp": 26770,
+  "family": "ABB safety - Safeball JSTD1",
+  "source_page": 181
+ },
+ {
+  "model": "JSTD1-E",
+  "description": "Safeball two-hand device, 2 NO, 0.2 m cable | OC 2TLA020007R3400",
+  "mrp": 17470,
+  "family": "ABB safety - Safeball JSTD1",
+  "source_page": 181
+ },
+ {
+  "model": "JSTD25F",
+  "description": "Two-hand control device, M12-5 male connector | OC 2TLA020007R6000",
+  "mrp": 62740,
+  "family": "ABB safety - Two-hand control devices JSTD25",
+  "source_page": 181
+ },
+ {
+  "model": "JSTD25H",
+  "description": "Two-hand control device, M12-8 male connector | OC 2TLA020007R6300",
+  "mrp": 74280,
+  "family": "ABB safety - Two-hand control devices JSTD25",
+  "source_page": 181
+ },
+ {
+  "model": "JSTD25K",
+  "description": "Two-hand control device, M12-8 male connector, pre-mounted Smile 10 EK emergency stop button | OC 2TLA020007R6900",
+  "mrp": 84860,
+  "family": "ABB safety - Two-hand control devices JSTD25",
+  "source_page": 181
+ },
+ {
+  "model": "JSM C5",
+  "description": "Mounting bracket for JSTD1 with orientation possibility (ball joint) | OC 2TLA020007R0900",
+  "mrp": 8880,
+  "family": "ABB safety - Two-hand device accessories",
+  "source_page": 181
+ },
+ {
+  "model": "JSM C7",
+  "description": "Suspension shelf for JSTD25F/H/K | OC 2TLA020007R1200",
+  "mrp": 9460,
+  "family": "ABB safety - Two-hand device accessories",
+  "source_page": 181
+ },
+ {
+  "model": "Safeball coat",
+  "description": "Coat for Safeball | OC 2TLA020007R1900",
+  "mrp": 4730,
+  "family": "ABB safety - Two-hand device accessories",
+  "source_page": 181
+ },
+ {
+  "model": "JSHD4-1-AA",
+  "description": "Three positional safety device, no LEDs/no buttons top, bottom AA: cable gland and 5 screw connections (use your own cable) | OC 2TLA019995R0000",
+  "mrp": 43900,
+  "family": "ABB safety - JSHD4 three positional safety device",
+  "source_page": 182
+ },
+ {
+  "model": "JSHD4-1-AC",
+  "description": "Three positional safety device, no LEDs/no buttons top, bottom AC: M12-5 male, cost-effective quick connection | OC 2TLA019995R0100",
+  "mrp": 49340,
+  "family": "ABB safety - JSHD4 three positional safety device",
+  "source_page": 182
+ },
+ {
+  "model": "JSHD4-2-AB",
+  "description": "Three positional safety device, JSHD4-2 top, bottom AB: Cannon 12 male pins, cost-effective and robust | OC 2TLA019995R0200",
+  "mrp": 62660,
+  "family": "ABB safety - JSHD4 three positional safety device",
+  "source_page": 182
+ },
+ {
+  "model": "JSHD4-2-AJ-A",
+  "description": "Three positional safety device, JSHD4-2 top, bottom AJ: cable gland and 16 screw connections, full pin connection, anti-tamper | OC 2TLA019995R1100",
+  "mrp": 84740,
+  "family": "ABB safety - JSHD4 three positional safety device",
+  "source_page": 182
+ },
+ {
+  "model": "JSHD4-2-AK",
+  "description": "Three positional safety device, JSHD4-2 top, bottom AK: Cannon 12 male pins, replacement of old units | OC 2TLA019995R4800",
+  "mrp": 59920,
+  "family": "ABB safety - JSHD4 three positional safety device",
+  "source_page": 182
+ },
+ {
+  "model": "HD5-S-102",
+  "description": "HD5 handheld device, no e-stop LED/home sensor/motion sensor/flashlight, M23-12 connector, single top | OC 2TLA023001R0000",
+  "mrp": 102890,
+  "family": "ABB safety - HD5 three positional safety device",
+  "source_page": 182
+ },
+ {
+  "model": "HD5-S-104",
+  "description": "HD5 handheld device, no e-stop LED/home sensor/motion sensor/flashlight, M23-12 connector, two top | OC 2TLA023001R0200",
+  "mrp": 121030,
+  "family": "ABB safety - HD5 three positional safety device",
+  "source_page": 182
+ },
+ {
+  "model": "HD5-S-111",
+  "description": "HD5 handheld device, e-stop with LED, home position sensor, motion sensor, LED flashlight, M23-19 connector, two top | OC 2TLA023001R0100",
+  "mrp": 181530,
+  "family": "ABB safety - HD5 three positional safety device",
+  "source_page": 182
+ },
+ {
+  "model": "HD5-M-001",
+  "description": "Active holder (for home position sensor), all HD5 models | OC 2TLA920509R0001",
+  "mrp": 7320,
+  "family": "ABB safety - HD5 accessories",
+  "source_page": 182
+ },
+ {
+  "model": "HD5-M-002",
+  "description": "Passive holder, all HD5 models | OC 2TLA920509R0002",
+  "mrp": 6050,
+  "family": "ABB safety - HD5 accessories",
+  "source_page": 182
+ },
+ {
+  "model": "JSD-TK10-12",
+  "description": "10 m cable with M23-12 female connector, for HD5-S-102/104 | OC 2TLA930051R0000",
+  "mrp": 56730,
+  "family": "ABB safety - HD5 accessories",
+  "source_page": 182
+ },
+ {
+  "model": "JSD-TK5-12",
+  "description": "5 m cable with M23-12 female connector, for HD5-S-102/104 | OC 2TLA930050R0000",
+  "mrp": 43370,
+  "family": "ABB safety - HD5 accessories",
+  "source_page": 182
+ },
+ {
+  "model": "JSD-TK100S-12",
+  "description": "10 m spiral cable with M23-12 female connector, for HD5-S-102/104 | OC 2TLA930034R0000",
+  "mrp": 103920,
+  "family": "ABB safety - HD5 accessories",
+  "source_page": 182
+ },
+ {
+  "model": "Smile 11 EAR Tina",
+  "description": "Emergency stop sign, panel mounting, IP65, depth 26 mm, 1x M12-5 male, DYNlink, status LED | OC 2TLA030050R0100",
+  "mrp": 16960,
+  "family": "ABB safety - Emergency stop sign, panel mounting",
+  "source_page": 182
+ },
+ {
+  "model": "Smile 11 EAR",
+  "description": "Emergency stop sign, panel mounting, IP65, depth 26 mm, 1x M12-5 male, 2 NC, status LED | OC 2TLA030051R0100",
+  "mrp": 14740,
+  "family": "ABB safety - Emergency stop sign, panel mounting",
+  "source_page": 182
+ },
+ {
+  "model": "INCA 1 EC Tina",
+  "description": "Emergency stop sign, panel mounting, button IP65/connector IP20, depth 53 mm, removable terminal block, status LED + StatusBus | OC 2TLA030054R1400",
+  "mrp": 19820,
+  "family": "ABB safety - Emergency stop sign, panel mounting",
+  "source_page": 182
+ },
+ {
+  "model": "INCA 1",
+  "description": "Emergency stop sign, panel mounting, button IP65/connector IP20, depth 53 mm, removable terminal block, 2 NC, status LED | OC 2TLA030054R0100",
+  "mrp": 15850,
+  "family": "ABB safety - Emergency stop sign, panel mounting",
+  "source_page": 182
+ },
+ {
+  "model": "Smile 10 EA Tina",
+  "description": "Emergency stop button, compact plastic housing IP65, DYNlink, 1 m cable from bottom, status LED | OC 2TLA030050R0400",
+  "mrp": 17120,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "Smile 11 EA Tina",
+  "description": "Emergency stop button, compact plastic housing IP65, DYNlink, 1x M12-5 male, status LED | OC 2TLA030050R0000",
+  "mrp": 16470,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "Smile 11 EC Tina",
+  "description": "Emergency stop button, compact plastic housing IP65, DYNlink, 1x M12-5 male, status LED + StatusBus | OC 2TLA030050R0900",
+  "mrp": 18060,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "Smile 12 EA Tina",
+  "description": "Emergency stop button, compact plastic housing IP65, DYNlink, 2x M12-5 male, status LED | OC 2TLA030050R0200",
+  "mrp": 17910,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "Smile 10 EA",
+  "description": "Emergency stop button, compact plastic housing IP65, 2 NC, 1 m cable from bottom, status LED | OC 2TLA030051R0400",
+  "mrp": 14910,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "Smile 10 EK",
+  "description": "Emergency stop button, compact plastic housing IP65, 2 NC, 1 m leads from bottom | OC 2TLA030051R0600",
+  "mrp": 11100,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "Smile 11 EA",
+  "description": "Emergency stop button, compact plastic housing IP65, 2 NC, 1x M12-5 male, status LED | OC 2TLA030051R0000",
+  "mrp": 14270,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "Smile 12 EA",
+  "description": "Emergency stop button, compact plastic housing IP65, 2 NC, 2x M12-5 male, status LED | OC 2TLA030051R0200",
+  "mrp": 15680,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "CEPY1-1002 (Compact)",
+  "description": "Emergency stop button, plastic housing IP66/IP67/IP69K, 2 NC, 2x M20 conduits (adaptable to DYNlink with Tina) | OC 1SFA619821R1002",
+  "mrp": 5811,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "CEPY1-2002 (Compact)",
+  "description": "Emergency stop button with shroud, plastic housing IP66/IP67/IP69K, 2 NC, 2x M20 conduits | OC 1SFA619821R2002",
+  "mrp": 6224,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "EStrongZ LED",
+  "description": "Emergency stop button, metal housing IP67/IP69K, 2 NO + 2 NC, 3x M20 conduits, status LED | OC 2TLA050220R0222",
+  "mrp": 42730,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "EStrongZ",
+  "description": "Emergency stop button, metal housing IP67/IP69K, 2 NO + 2 NC, 3x M20 conduits | OC 2TLA050220R0020",
+  "mrp": 38620,
+  "family": "ABB safety - Emergency stop button, external mounting",
+  "source_page": 183
+ },
+ {
+  "model": "LineStrong1",
+  "description": "Grab wire safety switch, IP67, yellow die cast aluminium, no e-stop button, 2 NO + 2 NC, max wire 30 m (1 unit) / 50 m (2 units) | OC 2TLA050200R0030",
+  "mrp": 28300,
+  "family": "ABB safety - LineStrong emergency stop grab wire safety switches",
+  "source_page": 183
+ },
+ {
+  "model": "LineStrong2",
+  "description": "Grab wire safety switch, IP67, yellow die cast aluminium, e-stop button, 2 NO + 2 NC, max wire 60/80 m | OC 2TLA050202R0332",
+  "mrp": 40360,
+  "family": "ABB safety - LineStrong emergency stop grab wire safety switches",
+  "source_page": 183
+ },
+ {
+  "model": "LineStrong3L",
+  "description": "Grab wire safety switch, IP67, die cast, e-stop button, 2 NO + 4 NC, left hand, max wire 100/125 m | OC 2TLA050206R0332",
+  "mrp": 51220,
+  "family": "ABB safety - LineStrong emergency stop grab wire safety switches",
+  "source_page": 183
+ },
+ {
+  "model": "LineStrong3R",
+  "description": "Grab wire safety switch, IP67, die cast, e-stop button, 2 NO + 4 NC, right hand, max wire 100/125 m | OC 2TLA050208R0332",
+  "mrp": 51220,
+  "family": "ABB safety - LineStrong emergency stop grab wire safety switches",
+  "source_page": 183
+ },
+ {
+  "model": "LineStrong3D",
+  "description": "Grab wire safety switch, IP67, die cast, e-stop button, 2 NO + 4 NC, both sides, max wire 200/325 m | OC 2TLA050204R0332",
+  "mrp": 77610,
+  "family": "ABB safety - LineStrong emergency stop grab wire safety switches",
+  "source_page": 183
+ },
+ {
+  "model": "LineStrong2Z",
+  "description": "Grab wire safety switch, IP67/IP69K, stainless steel 316, e-stop button, 2 NO + 2 NC, max wire 80/100 m | OC 2TLA050202R0322",
+  "mrp": 83810,
+  "family": "ABB safety - LineStrong emergency stop grab wire safety switches",
+  "source_page": 183
+ },
+ {
+  "model": "LineStrong3LZ",
+  "description": "Grab wire safety switch, IP67/IP69K, stainless steel 316, e-stop button, 2 NO + 4 NC, left hand, max wire 100/125 m | OC 2TLA050206R0322",
+  "mrp": 97790,
+  "family": "ABB safety - LineStrong emergency stop grab wire safety switches",
+  "source_page": 183
+ },
+ {
+  "model": "LineStrong3RZ",
+  "description": "Grab wire safety switch, IP67/IP69K, stainless steel 316, e-stop button, 2 NO + 4 NC, right hand, max wire 100/125 m | OC 2TLA050208R0322",
+  "mrp": 97790,
+  "family": "ABB safety - LineStrong emergency stop grab wire safety switches",
+  "source_page": 183
+ },
+ {
+  "model": "LineStrong3DZ",
+  "description": "Grab wire safety switch, IP67/IP69K, stainless steel 316, e-stop button, 2 NO + 4 NC, both sides, max wire 200/325 m | OC 2TLA050204R0322",
+  "mrp": 124150,
+  "family": "ABB safety - LineStrong emergency stop grab wire safety switches",
+  "source_page": 183
+ },
+ {
+  "model": "Bumper ASB 60-100 black/yellow",
+  "description": "Safety bumper 60x100 mm, imitation leather, overtravel 60 mm; length in m specified on order | OC 2TLA076200R0500",
+  "mrp": null,
+  "family": "ABB safety - Safety bumper ASB",
+  "source_page": 183,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Bumper ASB 100-200 black/yellow",
+  "description": "Safety bumper 100x200 mm, imitation leather, overtravel 120 mm; length in m specified on order | OC 2TLA076200R0600",
+  "mrp": null,
+  "family": "ABB safety - Safety bumper ASB",
+  "source_page": 183,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Bumper ASB 150-300 black/yellow",
+  "description": "Safety bumper 150x300 mm, imitation leather, overtravel 180 mm; length in m specified on order | OC 2TLA076200R0700",
+  "mrp": null,
+  "family": "ABB safety - Safety bumper ASB",
+  "source_page": 183,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Bumper ASB 200-400 black/yellow",
+  "description": "Safety bumper 200x400 mm, imitation leather, overtravel 240 mm; length in m specified on order | OC 2TLA076200R0800",
+  "mrp": null,
+  "family": "ABB safety - Safety bumper ASB",
+  "source_page": 183,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Bumper production cost",
+  "description": "Bumpers production cost, including aluminum rail and cables | OC 2TLA076200R0000",
+  "mrp": null,
+  "family": "ABB safety - Safety bumper ASB",
+  "source_page": 183,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Safety mat ASK T4 750x1000mm",
+  "description": "750x1000 mm safety mat with molded ramp rail and two 5 m cables, 1x M8 male + 1x M8 female | OC 2TLA076310R1000",
+  "mrp": null,
+  "family": "ABB safety - Safety mat ASK",
+  "source_page": 184,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Safety mat ASK T4 1000x1000mm",
+  "description": "1000x1000 mm safety mat with molded ramp rail and two 5 m cables, 1x M8 male + 1x M8 female | OC 2TLA076310R1100",
+  "mrp": null,
+  "family": "ABB safety - Safety mat ASK",
+  "source_page": 184,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Safety mat ASK T4 1000x1500mm",
+  "description": "1000x1500 mm safety mat with molded ramp rail and two 5 m cables, 1x M8 male + 1x M8 female | OC 2TLA076310R1200",
+  "mrp": null,
+  "family": "ABB safety - Safety mat ASK",
+  "source_page": 184,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Safety mat ASK CM T4, base price",
+  "description": "Base price for custom made safety mat with molded ramp rail | OC 2TLA076301R0200",
+  "mrp": null,
+  "family": "ABB safety - Safety mat ASK",
+  "source_page": 184,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Safety mat ASK CM T4",
+  "description": "Order code for size (m2) and two 5 m cables; specify dimensions (width x length in mm) in text | OC 2TLA076301R0600",
+  "mrp": null,
+  "family": "ABB safety - Safety mat ASK",
+  "source_page": 184,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Safety edge TT 25-30 TPE",
+  "description": "30 mm high safety edge with 25-14 aluminum rail, TPE, overtravel 15 mm; length in m specified on order | OC 2TLA076025R3010",
+  "mrp": null,
+  "family": "ABB safety - Safety edge TT",
+  "source_page": 184,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Safety edge TT 25-45 TPE",
+  "description": "45 mm high safety edge with 25-14 aluminum rail, TPE, overtravel 22.7 mm; length in m specified on order | OC 2TLA076025R4510",
+  "mrp": null,
+  "family": "ABB safety - Safety edge TT",
+  "source_page": 184,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Safety edge production cost 2,5m cable",
+  "description": "Production cost with a 2.5 m cable in each end | OC 2TLA076010R0100",
+  "mrp": null,
+  "family": "ABB safety - Safety edge TT",
+  "source_page": 184,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Safety edge production cost 5,0m cable",
+  "description": "Production cost with a 5 m cable in each end | OC 2TLA076010R0500",
+  "mrp": null,
+  "family": "ABB safety - Safety edge TT",
+  "source_page": 184,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Safety edge production cost 10,0m cable",
+  "description": "Production cost with a 10 m cable in each end | OC 2TLA076010R1000",
+  "mrp": null,
+  "family": "ABB safety - Safety edge TT",
+  "source_page": 184,
+  "notes": "price printed 'Upon request'"
+ },
+ {
+  "model": "Eva General code",
+  "description": "Eden sensor Eva, general code (Eva is interchangeable), low code level | OC 2TLA020046R0800",
+  "mrp": 3640,
+  "family": "ABB safety - Eden sensors",
+  "source_page": 184
+ },
+ {
+  "model": "Eva Unique code",
+  "description": "Eden sensor Eva, unique code (prevents defeat/fraud), high code level | OC 2TLA020046R0900",
+  "mrp": 6190,
+  "family": "ABB safety - Eden sensors",
+  "source_page": 184
+ },
+ {
+  "model": "Adam DYN-Status M12-5",
+  "description": "Eden sensor Adam for Pluto, StatusBus, info signal, local reset, series connection, M12-5 male | OC 2TLA020051R5200",
+  "mrp": 13600,
+  "family": "ABB safety - Eden sensors",
+  "source_page": 184
+ },
+ {
+  "model": "Adam DYN-Info M12-5",
+  "description": "Eden sensor Adam for Pluto or Vital, info signal, series connection, M12-5 male | OC 2TLA020051R5100",
+  "mrp": 11980,
+  "family": "ABB safety - Eden sensors",
+  "source_page": 184
+ },
+ {
+  "model": "Adam DYN-Reset M12-5",
+  "description": "Eden sensor Adam for Pluto or Vital, local reset, series connection, M12-5 male | OC 2TLA020051R5300",
+  "mrp": 15850,
+  "family": "ABB safety - Eden sensors",
+  "source_page": 184
+ },
+ {
+  "model": "Adam OSSD-Info M12-5",
+  "description": "Eden sensor Adam, OSSD compatible (incl. Pluto and Sentry), info signal, M12-5 male | OC 2TLA020051R5400",
+  "mrp": 10320,
+  "family": "ABB safety - Eden sensors",
+  "source_page": 184
+ },
+ {
+  "model": "Adam OSSD-Reset M12-5",
+  "description": "Eden sensor Adam, OSSD compatible, local reset, M12-5 male | OC 2TLA020051R5600",
+  "mrp": 13990,
+  "family": "ABB safety - Eden sensors",
+  "source_page": 184
+ },
+ {
+  "model": "Adam OSSD-Reset M12-8",
+  "description": "Eden sensor Adam, OSSD compatible, info signal, local reset, series connection, M12-8 male | OC 2TLA020051R5900",
+  "mrp": 17130,
+  "family": "ABB safety - Eden sensors",
+  "source_page": 184
+ },
+ {
+  "model": "MKey5",
+  "description": "Key interlock switch, plastic housing, plastic head, holding force 12 N | OC 2TLA050003R0100",
+  "mrp": 8430,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185
+ },
+ {
+  "model": "MKey5+",
+  "description": "Key interlock switch, plastic housing, plastic head, holding force 40 N | OC 2TLA050003R0101",
+  "mrp": 9320,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185
+ },
+ {
+  "model": "MKey5 SSH",
+  "description": "Key interlock switch, plastic housing, stainless steel head, holding force 12 N | OC 2TLA050003R0110",
+  "mrp": 11920,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185
+ },
+ {
+  "model": "MKey5+ SSH",
+  "description": "Key interlock switch, plastic housing, stainless steel head, holding force 40 N | OC 2TLA050003R0111",
+  "mrp": 13220,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185
+ },
+ {
+  "model": "MKey5Z",
+  "description": "Key interlock switch, stainless steel housing and head, holding force 12 N, IP69K | OC 2TLA050003R0120",
+  "mrp": 34280,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185
+ },
+ {
+  "model": "MKey5+Z",
+  "description": "Key interlock switch, stainless steel housing and head, holding force 40 N, IP69K | OC 2TLA050003R0121",
+  "mrp": 38940,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185
+ },
+ {
+  "model": "MKey9M 24VDC",
+  "description": "Process lock (power to lock), plastic housing, stainless steel head, holding force 1800 N, 24 VDC | OC 2TLA050009R0112",
+  "mrp": 45900,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185,
+  "voltage": "24VDC"
+ },
+ {
+  "model": "MKey8M 24VDC",
+  "description": "Process lock (power to lock), die cast housing and head, holding force 2000 N, 24 VDC | OC 2TLA050013R0132",
+  "mrp": 63920,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185,
+  "voltage": "24VDC"
+ },
+ {
+  "model": "MKey9 24VDC",
+  "description": "Safety lock (power to unlock), plastic housing, stainless steel head, holding force 1800 N, 24 VDC | OC 2TLA050007R0112",
+  "mrp": 42760,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185,
+  "voltage": "24VDC"
+ },
+ {
+  "model": "MKey9 24VDC, No Key",
+  "description": "Safety lock (power to unlock), plastic housing, stainless steel head, 1800 N, 24 VDC, no key supplied | OC 2TLA050007R0012",
+  "mrp": 41780,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185,
+  "voltage": "24VDC"
+ },
+ {
+  "model": "MKey8 24VDC",
+  "description": "Safety lock (power to unlock), die cast housing and head, holding force 2000 N, 24 VDC | OC 2TLA050011R0132",
+  "mrp": 59190,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185,
+  "voltage": "24VDC"
+ },
+ {
+  "model": "MKey8ER 24VDC",
+  "description": "Safety lock (power to unlock), die cast, 2000 N, 24 VDC, with escape release button | OC 2TLA050015R0132",
+  "mrp": 84160,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185,
+  "voltage": "24VDC"
+ },
+ {
+  "model": "MKey8Z 24VDC",
+  "description": "Safety lock (power to unlock), stainless steel housing and head, 2000 N, 24 VDC, IP69K | OC 2TLA050011R0122",
+  "mrp": 93350,
+  "family": "ABB safety - MKey interlock switches",
+  "source_page": 185,
+  "voltage": "24VDC"
+ },
+ {
+  "model": "SB201 M-B6",
+  "description": "MCB SB200 M, 1P, B curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0065",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P",
+  "rating_a": 6,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B10",
+  "description": "MCB SB200 M, 1P, B curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0105",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P",
+  "rating_a": 10,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B16",
+  "description": "MCB SB200 M, 1P, B curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0165",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P",
+  "rating_a": 16,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B20",
+  "description": "MCB SB200 M, 1P, B curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0205",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P",
+  "rating_a": 20,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B25",
+  "description": "MCB SB200 M, 1P, B curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0255",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P",
+  "rating_a": 25,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B32",
+  "description": "MCB SB200 M, 1P, B curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0325",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P",
+  "rating_a": 32,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B40",
+  "description": "MCB SB200 M, 1P, B curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0405",
+  "mrp": 860,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P",
+  "rating_a": 40,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B6 NA",
+  "description": "MCB SB200 M, 1P+N, B curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0065",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P+N",
+  "rating_a": 6,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B10 NA",
+  "description": "MCB SB200 M, 1P+N, B curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0105",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P+N",
+  "rating_a": 10,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B16 NA",
+  "description": "MCB SB200 M, 1P+N, B curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0165",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P+N",
+  "rating_a": 16,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B20 NA",
+  "description": "MCB SB200 M, 1P+N, B curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0205",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P+N",
+  "rating_a": 20,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B25 NA",
+  "description": "MCB SB200 M, 1P+N, B curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0255",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P+N",
+  "rating_a": 25,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B32 NA",
+  "description": "MCB SB200 M, 1P+N, B curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0325",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P+N",
+  "rating_a": 32,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-B40 NA",
+  "description": "MCB SB200 M, 1P+N, B curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0405",
+  "mrp": 2170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "1P+N",
+  "rating_a": 40,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-B6",
+  "description": "MCB SB200 M, 2P, B curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0065",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "2P",
+  "rating_a": 6,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-B10",
+  "description": "MCB SB200 M, 2P, B curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0105",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "2P",
+  "rating_a": 10,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-B16",
+  "description": "MCB SB200 M, 2P, B curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0165",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "2P",
+  "rating_a": 16,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-B20",
+  "description": "MCB SB200 M, 2P, B curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0205",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "2P",
+  "rating_a": 20,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-B25",
+  "description": "MCB SB200 M, 2P, B curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0255",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "2P",
+  "rating_a": 25,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-B32",
+  "description": "MCB SB200 M, 2P, B curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0325",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "2P",
+  "rating_a": 32,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-B40",
+  "description": "MCB SB200 M, 2P, B curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0405",
+  "mrp": 2120,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 193,
+  "pole_variant": "2P",
+  "rating_a": 40,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "B",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C0.5",
+  "description": "MCB SB200 M, 1P, C curve, 0.5A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0984",
+  "mrp": 740,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 0.5,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C1",
+  "description": "MCB SB200 M, 1P, C curve, 1A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0014",
+  "mrp": 740,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 1,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C1.6",
+  "description": "MCB SB200 M, 1P, C curve, 1.6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0974",
+  "mrp": 740,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 1.6,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C2",
+  "description": "MCB SB200 M, 1P, C curve, 2A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0024",
+  "mrp": 640,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 2,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C3",
+  "description": "MCB SB200 M, 1P, C curve, 3A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0034",
+  "mrp": 640,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 3,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C4",
+  "description": "MCB SB200 M, 1P, C curve, 4A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0044",
+  "mrp": 640,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 4,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C6",
+  "description": "MCB SB200 M, 1P, C curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0064",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 6,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C10",
+  "description": "MCB SB200 M, 1P, C curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0104",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 10,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C16",
+  "description": "MCB SB200 M, 1P, C curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0164",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 16,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C20",
+  "description": "MCB SB200 M, 1P, C curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0204",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 20,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C25",
+  "description": "MCB SB200 M, 1P, C curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0254",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 25,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C32",
+  "description": "MCB SB200 M, 1P, C curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0324",
+  "mrp": 440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 32,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C40",
+  "description": "MCB SB200 M, 1P, C curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0404",
+  "mrp": 860,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 40,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C50",
+  "description": "MCB SB200 M, 1P, C curve, 50A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0504",
+  "mrp": 860,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 50,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C63",
+  "description": "MCB SB200 M, 1P, C curve, 63A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0634",
+  "mrp": 860,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P",
+  "rating_a": 63,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C0.5 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 0.5A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0984",
+  "mrp": 2210,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 0.5,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C1 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 1A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0014",
+  "mrp": 2210,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 1,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C1.6 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 1.6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0974",
+  "mrp": 2210,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 1.6,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C2 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 2A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0024",
+  "mrp": 1930,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 2,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C3 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 3A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0034",
+  "mrp": 1930,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 3,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C4 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 4A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0044",
+  "mrp": 1930,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 4,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C6 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0064",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 6,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C10 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0104",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 10,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C16 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0164",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 16,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C20 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0204",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 20,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C25 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0254",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 25,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C32 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0324",
+  "mrp": 1330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 32,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C40 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0404",
+  "mrp": 2170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 40,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C50 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 50A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0504",
+  "mrp": 2170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 50,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-C63 NA",
+  "description": "MCB SB200 M, 1P+N, C curve, 63A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271112R0634",
+  "mrp": 2170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 194,
+  "pole_variant": "1P+N",
+  "rating_a": 63,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C0.5",
+  "description": "MCB SB200 M, 2P, C curve, 0.5A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0984",
+  "mrp": 2050,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 0.5,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C1",
+  "description": "MCB SB200 M, 2P, C curve, 1A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0014",
+  "mrp": 2050,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 1,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C1.6",
+  "description": "MCB SB200 M, 2P, C curve, 1.6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0974",
+  "mrp": 2050,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 1.6,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C2",
+  "description": "MCB SB200 M, 2P, C curve, 2A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0024",
+  "mrp": 1880,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 2,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C3",
+  "description": "MCB SB200 M, 2P, C curve, 3A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0034",
+  "mrp": 1880,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 3,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C4",
+  "description": "MCB SB200 M, 2P, C curve, 4A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0044",
+  "mrp": 1880,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 4,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C6",
+  "description": "MCB SB200 M, 2P, C curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0064",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 6,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C10",
+  "description": "MCB SB200 M, 2P, C curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0104",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 10,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C16",
+  "description": "MCB SB200 M, 2P, C curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0164",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 16,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C20",
+  "description": "MCB SB200 M, 2P, C curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0204",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 20,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C25",
+  "description": "MCB SB200 M, 2P, C curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0254",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 25,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C32",
+  "description": "MCB SB200 M, 2P, C curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0324",
+  "mrp": 1320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 32,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C40",
+  "description": "MCB SB200 M, 2P, C curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0404",
+  "mrp": 2120,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 40,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C50",
+  "description": "MCB SB200 M, 2P, C curve, 50A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0504",
+  "mrp": 2120,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 50,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-C63",
+  "description": "MCB SB200 M, 2P, C curve, 63A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0634",
+  "mrp": 2120,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "2P",
+  "rating_a": 63,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C0.5",
+  "description": "MCB SB200 M, 3P, C curve, 0.5A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0984",
+  "mrp": 3160,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 0.5,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C1",
+  "description": "MCB SB200 M, 3P, C curve, 1A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0014",
+  "mrp": 3160,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 1,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C1.6",
+  "description": "MCB SB200 M, 3P, C curve, 1.6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0974",
+  "mrp": 3160,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 1.6,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C2",
+  "description": "MCB SB200 M, 3P, C curve, 2A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0024",
+  "mrp": 2890,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 2,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C3",
+  "description": "MCB SB200 M, 3P, C curve, 3A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0034",
+  "mrp": 2890,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 3,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C4",
+  "description": "MCB SB200 M, 3P, C curve, 4A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0044",
+  "mrp": 2890,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 4,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C6",
+  "description": "MCB SB200 M, 3P, C curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0064",
+  "mrp": 2170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 6,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C10",
+  "description": "MCB SB200 M, 3P, C curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0104",
+  "mrp": 2170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 10,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C16",
+  "description": "MCB SB200 M, 3P, C curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0164",
+  "mrp": 2170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 16,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C20",
+  "description": "MCB SB200 M, 3P, C curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0204",
+  "mrp": 2170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C25",
+  "description": "MCB SB200 M, 3P, C curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0254",
+  "mrp": 2170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 25,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C32",
+  "description": "MCB SB200 M, 3P, C curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0324",
+  "mrp": 2170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 32,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C40",
+  "description": "MCB SB200 M, 3P, C curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0404",
+  "mrp": 3320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 40,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C50",
+  "description": "MCB SB200 M, 3P, C curve, 50A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0504",
+  "mrp": 3320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 50,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C63",
+  "description": "MCB SB200 M, 3P, C curve, 63A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0634",
+  "mrp": 3320,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 195,
+  "pole_variant": "3P",
+  "rating_a": 63,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C0.5 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 0.5A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0984",
+  "mrp": 4670,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 0.5,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C1 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 1A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0014",
+  "mrp": 4670,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 1,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C1.6 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 1.6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0974",
+  "mrp": 4670,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 1.6,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C2 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 2A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0024",
+  "mrp": 4110,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 2,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C3 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 3A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0034",
+  "mrp": 4110,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 3,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C4 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 4A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0044",
+  "mrp": 4110,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 4,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C6 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0064",
+  "mrp": 2950,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 6,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C10 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0104",
+  "mrp": 2950,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 10,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C16 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0164",
+  "mrp": 2950,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 16,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C20 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0204",
+  "mrp": 2950,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 20,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C25 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0254",
+  "mrp": 2950,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 25,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C32 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0324",
+  "mrp": 2950,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 32,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C40 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0404",
+  "mrp": 4170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 40,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C50 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 50A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0504",
+  "mrp": 4170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 50,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-C63 NA",
+  "description": "MCB SB200 M, 3P+N, C curve, 63A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273112R0634",
+  "mrp": 4170,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "3P+N",
+  "rating_a": 63,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C0.5",
+  "description": "MCB SB200 M, 4P, C curve, 0.5A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0984",
+  "mrp": 4430,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 0.5,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C1",
+  "description": "MCB SB200 M, 4P, C curve, 1A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0014",
+  "mrp": 4430,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 1,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C1.6",
+  "description": "MCB SB200 M, 4P, C curve, 1.6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0974",
+  "mrp": 4430,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 1.6,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C2",
+  "description": "MCB SB200 M, 4P, C curve, 2A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0024",
+  "mrp": 3890,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 2,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C3",
+  "description": "MCB SB200 M, 4P, C curve, 3A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0034",
+  "mrp": 3890,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 3,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C4",
+  "description": "MCB SB200 M, 4P, C curve, 4A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0044",
+  "mrp": 3890,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 4,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C6",
+  "description": "MCB SB200 M, 4P, C curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0064",
+  "mrp": 2790,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 6,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C10",
+  "description": "MCB SB200 M, 4P, C curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0104",
+  "mrp": 2790,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 10,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C16",
+  "description": "MCB SB200 M, 4P, C curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0164",
+  "mrp": 2790,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 16,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C20",
+  "description": "MCB SB200 M, 4P, C curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0204",
+  "mrp": 2790,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C25",
+  "description": "MCB SB200 M, 4P, C curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0254",
+  "mrp": 2790,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 25,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C32",
+  "description": "MCB SB200 M, 4P, C curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0324",
+  "mrp": 2790,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 32,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C40",
+  "description": "MCB SB200 M, 4P, C curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0404",
+  "mrp": 4270,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 40,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C50",
+  "description": "MCB SB200 M, 4P, C curve, 50A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0504",
+  "mrp": 4270,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 50,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-C63",
+  "description": "MCB SB200 M, 4P, C curve, 63A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0634",
+  "mrp": 4270,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 196,
+  "pole_variant": "4P",
+  "rating_a": 63,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "C",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D0.5",
+  "description": "MCB SB200 M, 1P, D curve, 0.5A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0981",
+  "mrp": 850,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 0.5,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D1",
+  "description": "MCB SB200 M, 1P, D curve, 1A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0011",
+  "mrp": 850,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 1,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D1.6",
+  "description": "MCB SB200 M, 1P, D curve, 1.6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0971",
+  "mrp": 850,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 1.6,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D2",
+  "description": "MCB SB200 M, 1P, D curve, 2A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0021",
+  "mrp": 750,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 2,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D3",
+  "description": "MCB SB200 M, 1P, D curve, 3A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0031",
+  "mrp": 750,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 3,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D4",
+  "description": "MCB SB200 M, 1P, D curve, 4A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0041",
+  "mrp": 750,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 4,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D6",
+  "description": "MCB SB200 M, 1P, D curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0061",
+  "mrp": 610,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 6,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D10",
+  "description": "MCB SB200 M, 1P, D curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0101",
+  "mrp": 610,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 10,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D16",
+  "description": "MCB SB200 M, 1P, D curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0161",
+  "mrp": 610,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 16,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D20",
+  "description": "MCB SB200 M, 1P, D curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0201",
+  "mrp": 610,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 20,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D25",
+  "description": "MCB SB200 M, 1P, D curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0251",
+  "mrp": 610,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 25,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D32",
+  "description": "MCB SB200 M, 1P, D curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0321",
+  "mrp": 610,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 32,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D40",
+  "description": "MCB SB200 M, 1P, D curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0401",
+  "mrp": 1030,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 40,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D50",
+  "description": "MCB SB200 M, 1P, D curve, 50A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0501",
+  "mrp": 1030,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 50,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB201 M-D63",
+  "description": "MCB SB200 M, 1P, D curve, 63A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS271012R0631",
+  "mrp": 1030,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "1P",
+  "rating_a": 63,
+  "poles": 1,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D0.5",
+  "description": "MCB SB200 M, 2P, D curve, 0.5A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0981",
+  "mrp": 2430,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 0.5,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D1",
+  "description": "MCB SB200 M, 2P, D curve, 1A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0011",
+  "mrp": 2430,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 1,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D1.6",
+  "description": "MCB SB200 M, 2P, D curve, 1.6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0971",
+  "mrp": 2430,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 1.6,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D2",
+  "description": "MCB SB200 M, 2P, D curve, 2A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0021",
+  "mrp": 2130,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 2,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D3",
+  "description": "MCB SB200 M, 2P, D curve, 3A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0031",
+  "mrp": 2130,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 3,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D4",
+  "description": "MCB SB200 M, 2P, D curve, 4A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0041",
+  "mrp": 2130,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 4,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D6",
+  "description": "MCB SB200 M, 2P, D curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0061",
+  "mrp": 1520,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 6,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D10",
+  "description": "MCB SB200 M, 2P, D curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0101",
+  "mrp": 1520,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 10,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D16",
+  "description": "MCB SB200 M, 2P, D curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0161",
+  "mrp": 1520,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 16,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D20",
+  "description": "MCB SB200 M, 2P, D curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0201",
+  "mrp": 1520,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 20,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D25",
+  "description": "MCB SB200 M, 2P, D curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0251",
+  "mrp": 1520,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 25,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D32",
+  "description": "MCB SB200 M, 2P, D curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0321",
+  "mrp": 1520,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 32,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D40",
+  "description": "MCB SB200 M, 2P, D curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0401",
+  "mrp": 2500,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 40,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D50",
+  "description": "MCB SB200 M, 2P, D curve, 50A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0501",
+  "mrp": 2500,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 50,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB202 M-D63",
+  "description": "MCB SB200 M, 2P, D curve, 63A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS272012R0631",
+  "mrp": 2500,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 197,
+  "pole_variant": "2P",
+  "rating_a": 63,
+  "poles": 2,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D0.5",
+  "description": "MCB SB200 M, 3P, D curve, 0.5A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0981",
+  "mrp": 3750,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 0.5,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D1",
+  "description": "MCB SB200 M, 3P, D curve, 1A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0011",
+  "mrp": 3750,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 1,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D1.6",
+  "description": "MCB SB200 M, 3P, D curve, 1.6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0971",
+  "mrp": 3750,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 1.6,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D2",
+  "description": "MCB SB200 M, 3P, D curve, 2A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0021",
+  "mrp": 3290,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 2,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D3",
+  "description": "MCB SB200 M, 3P, D curve, 3A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0031",
+  "mrp": 3290,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 3,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D4",
+  "description": "MCB SB200 M, 3P, D curve, 4A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0041",
+  "mrp": 3290,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 4,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D6",
+  "description": "MCB SB200 M, 3P, D curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0061",
+  "mrp": 2480,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 6,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D10",
+  "description": "MCB SB200 M, 3P, D curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0101",
+  "mrp": 2480,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 10,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D16",
+  "description": "MCB SB200 M, 3P, D curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0161",
+  "mrp": 2480,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 16,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D20",
+  "description": "MCB SB200 M, 3P, D curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0201",
+  "mrp": 2480,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D25",
+  "description": "MCB SB200 M, 3P, D curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0251",
+  "mrp": 2480,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 25,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D32",
+  "description": "MCB SB200 M, 3P, D curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0321",
+  "mrp": 2480,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 32,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D40",
+  "description": "MCB SB200 M, 3P, D curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0401",
+  "mrp": 3920,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 40,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D50",
+  "description": "MCB SB200 M, 3P, D curve, 50A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0501",
+  "mrp": 3920,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 50,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB203 M-D63",
+  "description": "MCB SB200 M, 3P, D curve, 63A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS273012R0631",
+  "mrp": 3920,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "3P",
+  "rating_a": 63,
+  "poles": 3,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D0.5",
+  "description": "MCB SB200 M, 4P, D curve, 0.5A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0981",
+  "mrp": 4120,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 0.5,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D1",
+  "description": "MCB SB200 M, 4P, D curve, 1A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0011",
+  "mrp": 4120,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 1,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D1.6",
+  "description": "MCB SB200 M, 4P, D curve, 1.6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0971",
+  "mrp": 4120,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 1.6,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D2",
+  "description": "MCB SB200 M, 4P, D curve, 2A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0021",
+  "mrp": 4330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 2,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D3",
+  "description": "MCB SB200 M, 4P, D curve, 3A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0031",
+  "mrp": 4330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 3,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D4",
+  "description": "MCB SB200 M, 4P, D curve, 4A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0041",
+  "mrp": 4330,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 4,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D6",
+  "description": "MCB SB200 M, 4P, D curve, 6A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0061",
+  "mrp": 3440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 6,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D10",
+  "description": "MCB SB200 M, 4P, D curve, 10A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0101",
+  "mrp": 3440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 10,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D16",
+  "description": "MCB SB200 M, 4P, D curve, 16A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0161",
+  "mrp": 3440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 16,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D20",
+  "description": "MCB SB200 M, 4P, D curve, 20A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0201",
+  "mrp": 3440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D25",
+  "description": "MCB SB200 M, 4P, D curve, 25A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0251",
+  "mrp": 3440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 25,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D32",
+  "description": "MCB SB200 M, 4P, D curve, 32A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0321",
+  "mrp": 3440,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 32,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D40",
+  "description": "MCB SB200 M, 4P, D curve, 40A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0401",
+  "mrp": 4530,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 40,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D50",
+  "description": "MCB SB200 M, 4P, D curve, 50A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0501",
+  "mrp": 4530,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 50,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ },
+ {
+  "model": "SB204 M-D63",
+  "description": "MCB SB200 M, 4P, D curve, 63A, Icn 10 kA, IS/IEC 60898-1 | OC 1SYS274012R0631",
+  "mrp": 4530,
+  "family": "System pro M compact - MCB SB200 M",
+  "source_page": 198,
+  "pole_variant": "4P",
+  "rating_a": 63,
+  "poles": 4,
+  "icu_ka": 10,
+  "curve": "D",
+  "frame": "SB200 M"
+ }
+]

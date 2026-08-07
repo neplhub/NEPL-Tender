@@ -1,0 +1,109 @@
+{
+  "project": "OFFICE BUILDING PANEL",
+  "source": "input/WhatsApp Image 2026-07-10 at 10.14.33 AM.jpeg - a photo of a handwritten 8-line feeder note (6 numbered feeders, 2 spare lines, 1 ATS line)",
+  "transcription": [
+    "Office Building: 1) 40A FP MCB - 2 Nos.  2) 63A FP MCB - 2 Nos.",
+    "Canteen: 3) 63A FP MCB - 1 No.",
+    "Induction Hall: 4) 63A FP MCB - 1 No.",
+    "Exterior: 5) 32A FP MCB - 1 No.",
+    "Pressure Pump: 6) 25A FP MCB - 1 No.",
+    "Spare: 32A DP MCB - 3 Nos.",
+    "Spare: 40/63A FP MCB - 4 Nos.",
+    "ATS: around 160 A"
+  ],
+  "operator_decisions": [
+    "Fault level 25 kA incomer / 25 kA outgoing - confirmed by the estimator; not recoverable from the feeder list.",
+    "Client wrote 'ATS: around 160 A'. Estimator confirmed an incomer MCCB 160A FP alongside a 160A ATS.",
+    "160A is below the learned rating band of both incomer kits (MCCB 200-320A, ATS 250-320A). Estimator confirmed applying those kits at 160A; both blocks are forced by explicit kit_id and flagged REVIEW.",
+    "Spare '40/63A FP MCB - 4 Nos.' resolved by the estimator as 2 x 40A + 2 x 63A.",
+    "No capacitor / APFC bank: the client's note does not mention one and this is a ~160A distribution panel. No stages emitted."
+  ],
+  "panels": [
+    {
+      "name": "OFFICE BUILDING PANEL",
+      "archetype": "distribution-plain",
+      "params": {
+        "fault_level_ka": [
+          { "role": "incomer", "ka": 25 },
+          { "role": "outgoing", "ka": 25 }
+        ],
+        "release_type": "TM",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {
+          "role": "incomer",
+          "device": "MCCB",
+          "rating_a": 160,
+          "poles": 4,
+          "qty": 1,
+          "kit_id": "K-DISTRIBUTION-PLAIN-MCCB-INCOMER",
+          "names": ["Incomer"]
+        },
+        {
+          "role": "incomer",
+          "device": "ATS",
+          "rating_a": 160,
+          "poles": 4,
+          "qty": 1,
+          "kit_id": "K-DISTRIBUTION-PLAIN-ATS-INCOMER",
+          "names": ["Incomer ATS"]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCB",
+          "rating_a": 63,
+          "poles": 4,
+          "qty": 6,
+          "names": [
+            "Office Building",
+            "Office Building",
+            "Canteen",
+            "Induction Hall",
+            "SPARE",
+            "SPARE"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCB",
+          "rating_a": 40,
+          "poles": 4,
+          "qty": 4,
+          "names": [
+            "Office Building",
+            "Office Building",
+            "SPARE",
+            "SPARE"
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCB",
+          "rating_a": 32,
+          "poles": 4,
+          "qty": 1,
+          "names": ["Exterior"]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCB",
+          "rating_a": 25,
+          "poles": 4,
+          "qty": 1,
+          "names": ["Pressure Pump"]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCB",
+          "rating_a": 32,
+          "poles": 2,
+          "qty": 3,
+          "names": ["SPARE", "SPARE", "SPARE"]
+        }
+      ]
+    }
+  ]
+}

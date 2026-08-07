@@ -1,0 +1,12 @@
+[
+  {"model": "SL000AS10000", "description": "SL A Single Phase Ammeter, Cl 1.0, AUX 40-300V AC/DC, 96x96mm", "mrp": 920, "family": "Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 35, "notes": "CAT 3; Gen 4.0 Basic Meters (to be discontinued soon)"},
+  {"model": "SL000AS20000", "description": "SL A Single Phase Ammeter, Cl 0.5, AUX 40-300V AC/DC, 96x96mm", "mrp": 1220, "family": "Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 35, "notes": "CAT 3"},
+  {"model": "SL000AS10610", "description": "SL A Single Phase Ammeter, Cl 1.0, 60A Hanging, AUX 40-300V AC/DC, 96x96mm", "mrp": 1460, "family": "Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 35, "notes": "CAT 3"},
+  {"model": "SL003AS10000", "description": "SL 3A Three Phase Ammeter, Cl 1.0, AUX 40-300V AC/DC, 96x96mm", "mrp": 1390, "family": "Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 35, "notes": "CAT 3"},
+  {"model": "SL003AS20000", "description": "SL 3A Three Phase Ammeter, Cl 0.5, AUX 40-300V AC/DC, 96x96mm", "mrp": 1740, "family": "Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 35, "notes": "CAT 3"},
+  {"model": "SL003AS10610", "description": "SL 3A Three Phase Ammeter, Cl 1.0, 60A Hanging, AUX 40-300V AC/DC, 96x96mm", "mrp": 2600, "family": "Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 35, "notes": "CAT 3"},
+  {"model": "SL000VS10000", "description": "SL V Single Phase Voltmeter, Cl 1.0, AUX 40-300V AC/DC, 96x96mm", "mrp": 920, "family": "Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 35, "notes": "CAT 3"},
+  {"model": "SL000VS20000", "description": "SL V Single Phase Voltmeter, Cl 0.5, AUX 40-300V AC/DC, 96x96mm", "mrp": 1250, "family": "Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 35, "notes": "CAT 3"},
+  {"model": "SL003VS10000", "description": "SL 3V Three Phase Voltmeter, Cl 1.0, AUX 40-300V AC/DC, 96x96mm", "mrp": 1390, "family": "Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 35, "notes": "CAT 3"},
+  {"model": "SL003VS20000", "description": "SL 3V Three Phase Voltmeter, Cl 0.5, AUX 40-300V AC/DC, 96x96mm", "mrp": 1740, "family": "Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 35, "notes": "CAT 3"}
+]

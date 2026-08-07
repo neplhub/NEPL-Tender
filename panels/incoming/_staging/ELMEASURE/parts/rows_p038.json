@@ -1,0 +1,20 @@
+[
+  {"model": "E3MX09B", "description": "E3MX 09 3 Pole Power Contactor, AC3 9A / AC1 25A, 1 NO aux", "mrp": 1430, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 1; coil code A-110V,B-240V,C-415V AC"},
+  {"model": "E3MX12B", "description": "E3MX 12 3 Pole Power Contactor, AC3 12A / AC1 30A, 1 NO aux", "mrp": 1430, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 1"},
+  {"model": "E3MX18B", "description": "E3MX 18 3 Pole Power Contactor, AC3 18A / AC1 30A, 1 NO aux", "mrp": 1600, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 1"},
+  {"model": "E3MX25B", "description": "E3MX 25 3 Pole Power Contactor, AC3 25A / AC1 45A", "mrp": 2370, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 2; add-on blocks separate"},
+  {"model": "E3MX32B", "description": "E3MX 32 3 Pole Power Contactor, AC3 32A / AC1 55A", "mrp": 3590, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 2"},
+  {"model": "E3MX40B", "description": "E3MX 40 3 Pole Power Contactor, AC3 40A / AC1 55A", "mrp": 5460, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 2"},
+  {"model": "E3MX50B", "description": "E3MX 50 3 Pole Power Contactor, AC3 50A / AC1 85A", "mrp": 7530, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 3"},
+  {"model": "E3MX70B", "description": "E3MX 70 3 Pole Power Contactor, AC3 70A / AC1 100A", "mrp": 10040, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 3"},
+  {"model": "E3MX80B", "description": "E3MX 80 3 Pole Power Contactor, AC3 80A / AC1 100A", "mrp": 12670, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 3"},
+  {"model": "E3MX95B", "description": "E3MX 95 3 Pole Power Contactor, AC3 95A / AC1 160A, 2 NO + 2 NC aux", "mrp": 16660, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 4"},
+  {"model": "E3MX110B", "description": "E3MX 110 3 Pole Power Contactor, AC3 110A / AC1 160A, 2 NO + 2 NC aux", "mrp": 18360, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 4"},
+  {"model": "E3MX140B", "description": "E3MX 140 3 Pole Power Contactor, AC3 140A / AC1 160A, 2 NO + 2 NC aux", "mrp": 23260, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 4"},
+  {"model": "E3MX185B", "description": "E3MX 185 3 Pole Power Contactor, AC3 185A / AC1 250A, 2 NO + 2 NC aux", "mrp": 34650, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 5"},
+  {"model": "E3MX250B", "description": "E3MX 250 3 Pole Power Contactor, AC3 250A / AC1 300A, 2 NO + 2 NC aux", "mrp": 40120, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 5"},
+  {"model": "E3MX300B", "description": "E3MX 300 3 Pole Power Contactor, AC3 300A / AC1 400A, 2 NO + 2 NC aux", "mrp": 50560, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 6"},
+  {"model": "E3MX400B", "description": "E3MX 400 3 Pole Power Contactor, AC3 400A / AC1 425A, 2 NO + 2 NC aux", "mrp": 68600, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 6"},
+  {"model": "E3MX550B", "description": "E3MX 550 3 Pole Power Contactor, AC3 550A / AC1 650A, 2 NO + 2 NC aux", "mrp": 101980, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 6"},
+  {"model": "E3MX650B", "description": "E3MX 650 3 Pole Power Contactor, AC3 650A / AC1 800A, 2 NO + 2 NC aux", "mrp": 142560, "family": "E3MX 3 Pole Power Contactor", "source_page": 38, "notes": "Fr 6"}
+]

@@ -1,0 +1,4361 @@
+[
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "incomer_a": 5000,
+  "n_outgoing": null,
+  "vacant": 4.0,
+  "uplift": 1.3,
+  "wiring_total": 59150.0,
+  "bb_labour_total": 97916.81499999999,
+  "h": 1800.0,
+  "w": 8800.0,
+  "d": null,
+  "d_text": "1200/1000",
+  "stacks": [
+   350.0,
+   350.0,
+   350.0,
+   350.0,
+   400.0
+  ],
+  "widths": [
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   1300.0,
+   1100.0,
+   550.0,
+   300.0,
+   500.0,
+   500.0,
+   300.0,
+   500.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1127.48625,
+    "rate": 420.0
+   },
+   {
+    "material": "CU",
+    "kg": 92.20225,
+    "rate": 1245.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "APFC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "APFC",
+  "incomer_a": 1250,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 54730.0,
+  "bb_labour_total": 7575.900000000001,
+  "h": 2050.0,
+  "w": 3450.0,
+  "d": 800.0,
+  "d_text": null,
+  "stacks": [
+   350.0,
+   400.0,
+   400.0,
+   450.0,
+   450.0
+  ],
+  "widths": [
+   600.0,
+   450.0,
+   300.0,
+   750.0,
+   300.0,
+   450.0,
+   600.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 91.63799999999999,
+    "rate": 420.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "MCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "MCC",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 65000.0,
+  "bb_labour_total": 3304.6000000000004,
+  "h": 2000.0,
+  "w": 3400.0,
+  "d": 600.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   275.0,
+   275.0,
+   275.0,
+   275.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   275.0,
+   450.0,
+   250.0,
+   450.0,
+   275.0,
+   275.0,
+   450.0,
+   250.0,
+   450.0,
+   275.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 45.39375,
+    "rate": 400.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PDB-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PDB",
+  "incomer_a": null,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": null,
+  "wiring_total": null,
+  "bb_labour_total": null,
+  "h": 1000.0,
+  "w": 1050.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   250.0,
+   450.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 5.18095,
+    "rate": 325.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DC-COSTING_CHILLER PDB PANEL_CTX LIFESCIENCES PVT.LTD_R1_23.06.2026.xlsx",
+  "tab": "GA-PDB",
+  "estimator": "DS",
+  "date": "2026-06-23",
+  "orphan": false,
+  "cls": "PDB",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 16900.0,
+  "bb_labour_total": 3674.1240000000003,
+  "h": 1600.0,
+  "w": 2400.0,
+  "d": 400.0,
+  "d_text": null,
+  "stacks": [
+   400.0,
+   400.0,
+   400.0,
+   400.0
+  ],
+  "widths": [
+   400.0,
+   400.0,
+   400.0,
+   600.0,
+   600.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 57.86639999999999,
+    "rate": 1500.0
+   },
+   {
+    "material": "AL",
+    "kg": 3.375,
+    "rate": 480.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "tab": "GA-IMCC(MCCB) ",
+  "estimator": "DS",
+  "date": "2026-03-03",
+  "orphan": false,
+  "cls": "IMCC",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 33800.0,
+  "bb_labour_total": 2690.4000000000005,
+  "h": 2050.0,
+  "w": 2450.0,
+  "d": 700.0,
+  "d_text": null,
+  "stacks": [
+   450.0,
+   450.0,
+   450.0,
+   400.0,
+   300.0
+  ],
+  "widths": [
+   450.0,
+   300.0,
+   550.0,
+   300.0,
+   550.0,
+   300.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 29.565,
+    "rate": 400.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "tab": "GA-IMCC",
+  "estimator": "DS",
+  "date": "2026-03-03",
+  "orphan": false,
+  "cls": "IMCC",
+  "incomer_a": 1000,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 33800.0,
+  "bb_labour_total": 7436.775000000001,
+  "h": 2250.0,
+  "w": 2700.0,
+  "d": 800.0,
+  "d_text": null,
+  "stacks": [
+   490.0,
+   485.0,
+   485.0,
+   490.0,
+   300.0
+  ],
+  "widths": [
+   700.0,
+   300.0,
+   550.0,
+   300.0,
+   550.0,
+   300.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 95.20875000000001,
+    "rate": 390.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "PCC",
+  "incomer_a": 1250,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 35100.0,
+  "bb_labour_total": 19417.440000000002,
+  "h": 2100.0,
+  "w": 2400.0,
+  "d": 800.0,
+  "d_text": null,
+  "stacks": [
+   350.0,
+   350.0,
+   350.0,
+   350.0,
+   350.0,
+   350.0
+  ],
+  "widths": [
+   800.0,
+   800.0,
+   300.0,
+   500.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 168.23700000000002,
+    "rate": 470.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "MLDB",
+  "incomer_a": 250,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 37570.0,
+  "bb_labour_total": 7030.81,
+  "h": 2100.0,
+  "w": 1100.0,
+  "d": 600.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   300.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 4.5,
+    "rate": 1100.0
+   },
+   {
+    "material": "AL",
+    "kg": 22.607100000000003,
+    "rate": 470.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-MPDB",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "MPDB",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 32344.0,
+  "bb_labour_total": 7973.85,
+  "h": 1500.0,
+  "w": 1850.0,
+  "d": 600.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   300.0,
+   400.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.7567567567567566,
+    "rate": 1850.0
+   },
+   {
+    "material": "AL",
+    "kg": 27.045900000000003,
+    "rate": 470.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-IMCC",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "IMCC",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": 9.0,
+  "uplift": 1.3,
+  "wiring_total": 54730.0,
+  "bb_labour_total": 1690.5249999999999,
+  "h": 2100.0,
+  "w": 1900.0,
+  "d": 600.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   300.0,
+   450.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 4.2631578947368425,
+    "rate": 1900.0
+   },
+   {
+    "material": "AL",
+    "kg": 18.59625,
+    "rate": 480.0
+   },
+   {
+    "material": "CU",
+    "kg": 4.2631578947368425,
+    "rate": 1900.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "PCC",
+  "incomer_a": 3200,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 71500.0,
+  "bb_labour_total": 58594.512,
+  "h": 1950.0,
+  "w": 6000.0,
+  "d": 1000.0,
+  "d_text": null,
+  "stacks": [
+   350.0,
+   400.0,
+   1200.0
+  ],
+  "widths": [
+   1000.0,
+   1000.0,
+   500.0,
+   500.0,
+   500.0,
+   500.0,
+   500.0,
+   500.0,
+   500.0,
+   500.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 932.2920000000001,
+    "rate": 1355.0
+   },
+   {
+    "material": "AL",
+    "kg": 241.92000000000002,
+    "rate": 430.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-1",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 59566.0,
+  "bb_labour_total": 5615.568,
+  "h": 2100.0,
+  "w": 3000.0,
+  "d": 800.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   450.0,
+   450.0,
+   450.0,
+   450.0
+  ],
+  "widths": [
+   500.0,
+   600.0,
+   350.0,
+   600.0,
+   600.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 98.58720000000001,
+    "rate": 1355.0
+   },
+   {
+    "material": "AL",
+    "kg": 2.511,
+    "rate": 430.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-2",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 58396.0,
+  "bb_labour_total": 5615.568,
+  "h": 2100.0,
+  "w": 3000.0,
+  "d": 800.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   450.0,
+   450.0,
+   450.0,
+   450.0
+  ],
+  "widths": [
+   500.0,
+   600.0,
+   350.0,
+   600.0,
+   600.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 102.33779999999999,
+    "rate": 1355.0
+   },
+   {
+    "material": "AL",
+    "kg": 2.511,
+    "rate": 430.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-3",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 61542.0,
+  "bb_labour_total": 5615.568,
+  "h": 2100.0,
+  "w": 3000.0,
+  "d": 800.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   450.0,
+   450.0,
+   450.0,
+   450.0
+  ],
+  "widths": [
+   500.0,
+   600.0,
+   350.0,
+   600.0,
+   600.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 102.33779999999999,
+    "rate": 1355.0
+   },
+   {
+    "material": "AL",
+    "kg": 2.511,
+    "rate": 430.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-SCREW MCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "incomer_a": 250,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 22620.0,
+  "bb_labour_total": 2935.4008,
+  "h": 1600.0,
+  "w": 1700.0,
+  "d": 500.0,
+  "d_text": null,
+  "stacks": [
+   400.0,
+   400.0,
+   400.0,
+   400.0
+  ],
+  "widths": [
+   400.0,
+   500.0,
+   300.0,
+   500.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 1.7647058823529411,
+    "rate": 1700.0
+   },
+   {
+    "material": "CU",
+    "kg": 51.75828,
+    "rate": 1355.0
+   },
+   {
+    "material": "AL",
+    "kg": 1.215,
+    "rate": 430.0
+   },
+   {
+    "material": "CU",
+    "kg": 1.7647058823529411,
+    "rate": 1700.0
+   },
+   {
+    "material": "CU",
+    "kg": 19.2888,
+    "rate": 1355.0
+   },
+   {
+    "material": "AL",
+    "kg": 1.215,
+    "rate": 430.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-LIGHTING",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "LIGHTING",
+  "incomer_a": 250,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 11544.0,
+  "bb_labour_total": 184.58279999999996,
+  "h": 1500.0,
+  "w": 1600.0,
+  "d": 300.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   400.0,
+   800.0,
+   400.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.0,
+    "rate": 1600.0
+   },
+   {
+    "material": "CU",
+    "kg": 15.216719999999999,
+    "rate": 1355.0
+   },
+   {
+    "material": "AL",
+    "kg": 1.1475,
+    "rate": 430.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-APFC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "APFC",
+  "incomer_a": 250,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 20800.0,
+  "bb_labour_total": 1092.34,
+  "h": 1800.0,
+  "w": 1800.0,
+  "d": 500.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   400.0,
+   500.0,
+   450.0,
+   450.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 1.3888888888888888,
+    "rate": 1800.0
+   },
+   {
+    "material": "CU",
+    "kg": 17.860000000000003,
+    "rate": 1355.0
+   },
+   {
+    "material": "AL",
+    "kg": 1.5390000000000001,
+    "rate": 430.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "SP_COSTING_SWINTOO MAVANI_R0_02.04.2026.xlsx",
+  "tab": "GA-PDB ",
+  "estimator": "DS",
+  "date": "2026-04-02",
+  "orphan": false,
+  "cls": "PDB",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 8528.0,
+  "bb_labour_total": 1032.4,
+  "h": 1800.0,
+  "w": 900.0,
+  "d": 300.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   500.0
+  ],
+  "widths": [
+   450.0,
+   450.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 1.5,
+    "rate": 900.0
+   },
+   {
+    "material": "AL",
+    "kg": 6.21,
+    "rate": 420.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DC_COSTING_PLUG-SOCKET PANEL_DHIPL_R0_01.07.26.xlsx",
+  "tab": "GA-ELEC PANEL",
+  "estimator": "DS",
+  "date": "2026-07-01",
+  "orphan": false,
+  "cls": "ELEC",
+  "incomer_a": 63,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 13936.0,
+  "bb_labour_total": 525.92,
+  "h": 700.0,
+  "w": 600.0,
+  "d": 450.0,
+  "d_text": null,
+  "stacks": [
+   225.0,
+   250.0,
+   225.0
+  ],
+  "widths": null,
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1.08,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C1",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 320,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 26858.0,
+  "bb_labour_total": 5700.41,
+  "h": 2100.0,
+  "w": 2450.0,
+  "d": 450.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   600.0,
+   350.0,
+   450.0,
+   250.0,
+   450.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 33.0345,
+    "rate": 470.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C2",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 250,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 25428.0,
+  "bb_labour_total": 3967.92,
+  "h": 1800.0,
+  "w": 2450.0,
+  "d": 400.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   600.0,
+   350.0,
+   450.0,
+   250.0,
+   450.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 22.161600000000007,
+    "rate": 470.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "incomer_a": 4000,
+  "n_outgoing": null,
+  "vacant": 0.0,
+  "uplift": 1.3,
+  "wiring_total": 46436.0,
+  "bb_labour_total": 51068.5,
+  "h": 2100.0,
+  "w": 5550.0,
+  "d": 1000.0,
+  "d_text": null,
+  "stacks": [
+   450.0,
+   400.0,
+   400.0,
+   450.0,
+   400.0
+  ],
+  "widths": [
+   1200.0,
+   900.0,
+   850.0,
+   500.0,
+   300.0,
+   500.0,
+   500.0,
+   300.0,
+   500.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 409.34024999999997,
+    "rate": 470.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.185,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-APFC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "APFC",
+  "incomer_a": 800,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 54470.0,
+  "bb_labour_total": 3620.0000000000005,
+  "h": 2100.0,
+  "w": 2600.0,
+  "d": 800.0,
+  "d_text": null,
+  "stacks": [
+   425.0,
+   425.0,
+   350.0,
+   450.0,
+   450.0
+  ],
+  "widths": [
+   700.0,
+   450.0,
+   450.0,
+   500.0,
+   500.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 42.60600000000001,
+    "rate": 470.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "MLDB",
+  "incomer_a": 200,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 9646.0,
+  "bb_labour_total": 3883.0950000000003,
+  "h": 1700.0,
+  "w": 1350.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   250.0,
+   250.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   400.0,
+   250.0,
+   350.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 10.874250000000002,
+    "rate": 420.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-APFC (2)",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": true,
+  "cls": "APFC",
+  "incomer_a": 800,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 54470.0,
+  "bb_labour_total": 5639.599999999999,
+  "h": 2050.0,
+  "w": 3700.0,
+  "d": 800.0,
+  "d_text": null,
+  "stacks": [
+   350.0,
+   400.0,
+   400.0,
+   450.0,
+   450.0
+  ],
+  "widths": [
+   800.0,
+   500.0,
+   300.0,
+   500.0,
+   300.0,
+   500.0,
+   800.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 96.30900000000003,
+    "rate": 470.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.1,2,3,4,5,6,7,8,10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": null,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 34300.0,
+  "bb_labour_total": 78603.96,
+  "h": 2400.0,
+  "w": 3800.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   650.0,
+   650.0,
+   650.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1840.806,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 4.500719999999999,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 34300.0,
+  "bb_labour_total": 151543.12,
+  "h": 2400.0,
+  "w": 3800.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   650.0,
+   650.0,
+   650.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1280.286,
+    "rate": 500.0
+   },
+   {
+    "material": "AL",
+    "kg": 1840.806,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 1.437808427179552,
+    "rate": 1280.286
+   },
+   {
+    "material": "CU",
+    "kg": 4.500719999999999,
+    "rate": 1500.0
+   },
+   {
+    "material": "CU",
+    "kg": 4.500719999999999,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 28699.999999999996,
+  "bb_labour_total": 116563.65999999999,
+  "h": 2400.0,
+  "w": 3150.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   650.0,
+   650.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1266.8805,
+    "rate": 500.0
+   },
+   {
+    "material": "AL",
+    "kg": 1096.7805,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 3.5898599999999994,
+    "rate": 1500.0
+   },
+   {
+    "material": "CU",
+    "kg": 3.5898599999999994,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 24500.0,
+  "bb_labour_total": 57446.89000000001,
+  "h": 2400.0,
+  "w": 3050.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   1200.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1274.6565,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 3.2683799999999996,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 32339.999999999996,
+  "bb_labour_total": 83858.34,
+  "h": 2400.0,
+  "w": 4100.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   1200.0,
+   650.0,
+   400.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1697.274,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 4.607879999999999,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 42420.0,
+  "bb_labour_total": 106212.86,
+  "h": 2400.0,
+  "w": 6100.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   1000.0,
+   650.0,
+   650.0,
+   650.0,
+   650.0,
+   650.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1946.106,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 7.179719999999999,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 146440.0,
+  "bb_labour_total": 217595.11000000002,
+  "h": 2400.0,
+  "w": 11750.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   650.0,
+   650.0,
+   400.0,
+   650.0,
+   650.0,
+   400.0,
+   650.0,
+   700.0,
+   400.0,
+   700.0,
+   700.0,
+   400.0,
+   700.0,
+   700.0,
+   400.0,
+   700.0,
+   700.0,
+   400.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 3833.2035000000005,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 13.87722,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 63279.99999999999,
+  "bb_labour_total": 117357.13999999998,
+  "h": 2400.0,
+  "w": 5900.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   450.0,
+   350.0,
+   350.0,
+   300.0,
+   300.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   650.0,
+   650.0,
+   650.0,
+   400.0,
+   650.0,
+   650.0,
+   400.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 2089.5165,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 6.751079999999999,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 54880.0,
+  "bb_labour_total": 114405.23,
+  "h": 2400.0,
+  "w": 6500.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   1000.0,
+   650.0,
+   650.0,
+   650.0,
+   650.0,
+   650.0,
+   400.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1974.0105,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 7.8762599999999985,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 47320.0,
+  "bb_labour_total": 103672.80000000002,
+  "h": 2400.0,
+  "w": 6150.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   650.0,
+   650.0,
+   650.0,
+   650.0,
+   650.0,
+   650.0,
+   400.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1993.005,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 7.5012,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 40180.0,
+  "bb_labour_total": 101185.55,
+  "h": 2400.0,
+  "w": 5100.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   1200.0,
+   1000.0,
+   650.0,
+   400.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1839.7125,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 6.161699999999998,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 34300.0,
+  "bb_labour_total": 88486.45,
+  "h": 2400.0,
+  "w": 4850.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   1000.0,
+   1000.0,
+   1000.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1657.0575000000003,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 5.625899999999999,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 160,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 26130.0,
+  "bb_labour_total": 1352.1200000000001,
+  "h": 1800.0,
+  "w": 2600.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   250.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 17.037,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 37050.0,
+  "bb_labour_total": 8913.010000000002,
+  "h": 2100.0,
+  "w": 2700.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   250.0,
+   400.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 79.8255,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 30810.0,
+  "bb_labour_total": 3130.3,
+  "h": 1800.0,
+  "w": 2700.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   250.0,
+   400.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 42.5925,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 63,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 15210.0,
+  "bb_labour_total": 682.6550000000001,
+  "h": 2100.0,
+  "w": 1050.0,
+  "d": 300.0,
+  "d_text": null,
+  "stacks": [
+   500.0,
+   250.0,
+   300.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.5714285714285716,
+    "rate": 1050.0
+   },
+   {
+    "material": "AL",
+    "kg": 4.12425,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 200,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 21450.0,
+  "bb_labour_total": 813.8750000000001,
+  "h": 1600.0,
+  "w": 1800.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 1.8611111111111112,
+    "rate": 1800.0
+   },
+   {
+    "material": "AL",
+    "kg": 8.775,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 63,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 13650.0,
+  "bb_labour_total": 666.455,
+  "h": 1800.0,
+  "w": 1050.0,
+  "d": 300.0,
+  "d_text": null,
+  "stacks": [
+   500.0,
+   250.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.142857142857143,
+    "rate": 1050.0
+   },
+   {
+    "material": "AL",
+    "kg": 3.85425,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 69720.0,
+  "bb_labour_total": 37891.56,
+  "h": 2400.0,
+  "w": 4350.0,
+  "d": 1000.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   400.0,
+   100.0
+  ],
+  "widths": [
+   650.0,
+   500.0,
+   400.0,
+   500.0,
+   500.0,
+   400.0,
+   500.0,
+   400.0,
+   500.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 591.3810000000001,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 5.090099999999999,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 49980.0,
+  "bb_labour_total": 28029.520000000004,
+  "h": 2200.0,
+  "w": 3400.0,
+  "d": 1000.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   400.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   400.0,
+   100.0
+  ],
+  "widths": [
+   650.0,
+   650.0,
+   400.0,
+   650.0,
+   650.0,
+   400.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 414.072,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 3.8577599999999994,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 57260.0,
+  "bb_labour_total": 32073.880000000005,
+  "h": 2400.0,
+  "w": 3400.0,
+  "d": 1000.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   400.0,
+   100.0
+  ],
+  "widths": [
+   650.0,
+   650.0,
+   400.0,
+   650.0,
+   400.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 462.75300000000004,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 3.8577599999999994,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 6300,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 49420.0,
+  "bb_labour_total": 27771.08,
+  "h": 2400.0,
+  "w": 3400.0,
+  "d": 1000.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   400.0,
+   100.0
+  ],
+  "widths": [
+   650.0,
+   650.0,
+   400.0,
+   650.0,
+   400.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 447.363,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 3.8577599999999994,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 5000,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 53900.0,
+  "bb_labour_total": 66053.40000000001,
+  "h": 2400.0,
+  "w": 4850.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   650.0,
+   650.0,
+   650.0,
+   650.0,
+   400.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1102.005,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 5.625899999999999,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 63,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 28140.0,
+  "bb_labour_total": 1780.6100000000001,
+  "h": 2300.0,
+  "w": 2100.0,
+  "d": 400.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   100.0
+  ],
+  "widths": [
+   400.0,
+   500.0,
+   300.0,
+   500.0,
+   400.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 31.54950000000001,
+    "rate": 500.0
+   },
+   {
+    "material": "AL",
+    "kg": 2.6730000000000005,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.7",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 320,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 23100.0,
+  "bb_labour_total": 1927.5200000000002,
+  "h": 2000.0,
+  "w": 2100.0,
+  "d": 400.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   100.0
+  ],
+  "widths": [
+   400.0,
+   500.0,
+   300.0,
+   500.0,
+   400.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 28.998,
+    "rate": 500.0
+   },
+   {
+    "material": "AL",
+    "kg": 2.6730000000000005,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.8",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 63,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 14699.999999999998,
+  "bb_labour_total": 1736.8700000000001,
+  "h": 2300.0,
+  "w": 1200.0,
+  "d": 400.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   100.0
+  ],
+  "widths": [
+   400.0,
+   500.0,
+   300.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.0833333333333335,
+    "rate": 1200.0
+   },
+   {
+    "material": "AL",
+    "kg": 30.820500000000006,
+    "rate": 500.0
+   },
+   {
+    "material": "AL",
+    "kg": 1.5795000000000001,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 63,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 14699.999999999998,
+  "bb_labour_total": 1736.8700000000001,
+  "h": 2300.0,
+  "w": 1200.0,
+  "d": 400.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   100.0
+  ],
+  "widths": [
+   400.0,
+   500.0,
+   300.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 5.833333333333333,
+    "rate": 1200.0
+   },
+   {
+    "material": "AL",
+    "kg": 30.820500000000006,
+    "rate": 500.0
+   },
+   {
+    "material": "AL",
+    "kg": 1.5795000000000001,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 5000,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 38500.0,
+  "bb_labour_total": 66382.04000000001,
+  "h": 2400.0,
+  "w": 4350.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1200.0,
+   1200.0,
+   650.0,
+   650.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1078.434,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 4.875779999999999,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 1000,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 35700.0,
+  "bb_labour_total": 19838.620000000003,
+  "h": 2400.0,
+  "w": 2350.0,
+  "d": 1000.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   650.0,
+   650.0,
+   400.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 171.072,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 2.6789999999999994,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 3200,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 34300.0,
+  "bb_labour_total": 59146.689999999995,
+  "h": 2400.0,
+  "w": 3850.0,
+  "d": 1200.0,
+  "d_text": null,
+  "stacks": [
+   100.0,
+   500.0,
+   500.0,
+   750.0,
+   450.0,
+   100.0
+  ],
+  "widths": [
+   1000.0,
+   1000.0,
+   1200.0,
+   650.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1165.914,
+    "rate": 500.0
+   },
+   {
+    "material": "CU",
+    "kg": 4.339979999999999,
+    "rate": 1500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 46410.0,
+  "bb_labour_total": 5258.88,
+  "h": 2100.0,
+  "w": 3400.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0,
+   400.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 72.738,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 40170.0,
+  "bb_labour_total": 5077.44,
+  "h": 1900.0,
+  "w": 3400.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   300.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0,
+   400.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 69.714,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 23010.0,
+  "bb_labour_total": 1741.1499999999999,
+  "h": 1800.0,
+  "w": 1700.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.735294117647059,
+    "rate": 1700.0
+   },
+   {
+    "material": "AL",
+    "kg": 19.44,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 36540.0,
+  "bb_labour_total": 4888.305,
+  "h": 2100.0,
+  "w": 2650.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 66.56175,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 29250.0,
+  "bb_labour_total": 3110.05,
+  "h": 1900.0,
+  "w": 2650.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   300.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 42.255,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 37050.0,
+  "bb_labour_total": 3322.675,
+  "h": 1900.0,
+  "w": 3400.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   300.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0,
+   400.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 45.79875,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.7",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 29250.0,
+  "bb_labour_total": 3110.05,
+  "h": 1900.0,
+  "w": 2650.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   300.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 42.255,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.8",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 30810.0,
+  "bb_labour_total": 4737.24,
+  "h": 1900.0,
+  "w": 2650.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   300.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 64.044,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 27690.0,
+  "bb_labour_total": 3110.05,
+  "h": 1900.0,
+  "w": 2650.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   300.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 42.255,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 250,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 24570.0,
+  "bb_labour_total": 1128.01,
+  "h": 1800.0,
+  "w": 1700.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.735294117647059,
+    "rate": 1700.0
+   },
+   {
+    "material": "AL",
+    "kg": 12.636,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 37050.0,
+  "bb_labour_total": 5258.88,
+  "h": 1900.0,
+  "w": 3400.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   300.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0,
+   400.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 72.738,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 315,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 26130.0,
+  "bb_labour_total": 1318.05,
+  "h": 2000.0,
+  "w": 1700.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 3.235294117647059,
+    "rate": 1700.0
+   },
+   {
+    "material": "AL",
+    "kg": 14.5125,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 37050.0,
+  "bb_labour_total": 5069.745,
+  "h": 2300.0,
+  "w": 2650.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 69.58575,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 35490.0,
+  "bb_labour_total": 4918.68,
+  "h": 2100.0,
+  "w": 2650.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 67.068,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 315,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 18330.0,
+  "bb_labour_total": 1228.1399999999999,
+  "h": 1300.0,
+  "w": 1700.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   300.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 1.7352941176470589,
+    "rate": 1700.0
+   },
+   {
+    "material": "AL",
+    "kg": 13.014,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 32370.0,
+  "bb_labour_total": 4892.76,
+  "h": 2100.0,
+  "w": 2650.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 66.636,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 17550.0,
+  "bb_labour_total": 3014.3500000000004,
+  "h": 1300.0,
+  "w": 1700.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   300.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 1.7352941176470589,
+    "rate": 1700.0
+   },
+   {
+    "material": "AL",
+    "kg": 20.4795,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 32370.0,
+  "bb_labour_total": 4918.68,
+  "h": 2100.0,
+  "w": 2650.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 67.068,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 25350.0,
+  "bb_labour_total": 3945.75,
+  "h": 1750.0,
+  "w": 1700.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.4705882352941178,
+    "rate": 1700.0
+   },
+   {
+    "material": "AL",
+    "kg": 30.672,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.4,
+  "wiring_total": 31499.999999999996,
+  "bb_labour_total": 4706.865,
+  "h": 1900.0,
+  "w": 2650.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 63.53775,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 32370.0,
+  "bb_labour_total": 4918.68,
+  "h": 2100.0,
+  "w": 2650.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   300.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   300.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 67.068,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.22",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 26130.0,
+  "bb_labour_total": 4688.64,
+  "h": 1800.0,
+  "w": 2600.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0,
+   250.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 63.234,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.23,24",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 400,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 23010.0,
+  "bb_labour_total": 1573.075,
+  "h": 1750.0,
+  "w": 1700.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.735294117647059,
+    "rate": 1700.0
+   },
+   {
+    "material": "AL",
+    "kg": 16.63875,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.25",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 630,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 26130.0,
+  "bb_labour_total": 5045.75,
+  "h": 1750.0,
+  "w": 1700.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   250.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.735294117647059,
+    "rate": 1700.0
+   },
+   {
+    "material": "AL",
+    "kg": 35.5833,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.26",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 250,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 19890.0,
+  "bb_labour_total": 1856.8625,
+  "h": 1350.0,
+  "w": 1800.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   250.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   400.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 1.6388888888888888,
+    "rate": 1800.0
+   },
+   {
+    "material": "AL",
+    "kg": 10.621125,
+    "rate": 500.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-MAIN",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 160,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 5434.0,
+  "bb_labour_total": 1687.92,
+  "h": 1400.0,
+  "w": 1100.0,
+  "d": 300.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   500.0
+  ],
+  "widths": [
+   300.0,
+   450.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 1.2272727272727273,
+    "rate": 1100.0
+   },
+   {
+    "material": "AL",
+    "kg": 7.43175,
+    "rate": 470.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-SUB-1",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 100,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 20956.0,
+  "bb_labour_total": 716.675,
+  "h": 1900.0,
+  "w": 1850.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   450.0,
+   250.0,
+   450.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.4324324324324325,
+    "rate": 1850.0
+   },
+   {
+    "material": "AL",
+    "kg": 5.09625,
+    "rate": 470.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-SUB-2",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 100,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 23608.0,
+  "bb_labour_total": 716.675,
+  "h": 1900.0,
+  "w": 2000.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   250.0,
+   250.0,
+   250.0,
+   300.0,
+   250.0,
+   300.0
+  ],
+  "widths": [
+   350.0,
+   550.0,
+   250.0,
+   500.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "CU",
+    "kg": 2.6,
+    "rate": 2000.0
+   },
+   {
+    "material": "AL",
+    "kg": 5.09625,
+    "rate": 470.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-MAIN UPSDB",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "UPSDB",
+  "incomer_a": null,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 936.0,
+  "bb_labour_total": null,
+  "h": 500.0,
+  "w": 400.0,
+  "d": 200.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0
+  ],
+  "widths": [
+   200.0,
+   200.0
+  ],
+  "kg_totals": [],
+  "has_runs": false
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "incomer_a": 5000,
+  "n_outgoing": null,
+  "vacant": 4.0,
+  "uplift": 1.3,
+  "wiring_total": 59150.0,
+  "bb_labour_total": 97916.81499999999,
+  "h": 1800.0,
+  "w": 8800.0,
+  "d": null,
+  "d_text": "1200/1000",
+  "stacks": [
+   350.0,
+   350.0,
+   350.0,
+   350.0,
+   400.0
+  ],
+  "widths": [
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   1300.0,
+   1100.0,
+   550.0,
+   300.0,
+   500.0,
+   500.0,
+   300.0,
+   500.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 1127.48625,
+    "rate": 420.0
+   },
+   {
+    "material": "CU",
+    "kg": 92.20225,
+    "rate": 1245.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-APFC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "APFC",
+  "incomer_a": 1250,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 54730.0,
+  "bb_labour_total": 7575.900000000001,
+  "h": 2050.0,
+  "w": 3450.0,
+  "d": 800.0,
+  "d_text": null,
+  "stacks": [
+   350.0,
+   400.0,
+   400.0,
+   450.0,
+   450.0
+  ],
+  "widths": [
+   600.0,
+   450.0,
+   300.0,
+   750.0,
+   300.0,
+   450.0,
+   600.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 91.63799999999999,
+    "rate": 420.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "MLDB",
+  "incomer_a": 200,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.3,
+  "wiring_total": 9646.0,
+  "bb_labour_total": 3883.0950000000003,
+  "h": 1700.0,
+  "w": 1350.0,
+  "d": 350.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   250.0,
+   250.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   400.0,
+   250.0,
+   350.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 10.874250000000002,
+    "rate": 420.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 3200,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.2,
+  "wiring_total": 20088.0,
+  "bb_labour_total": 7292.475,
+  "h": 2000.0,
+  "w": 3300.0,
+  "d": 400.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   250.0,
+   250.0
+  ],
+  "widths": [
+   500.0,
+   450.0,
+   450.0,
+   350.0,
+   450.0,
+   300.0,
+   450.0,
+   350.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 473.2425000000001,
+    "rate": 300.0
+   },
+   {
+    "material": "AL",
+    "kg": 438.08850000000007,
+    "rate": 300.0
+   },
+   {
+    "material": "AL",
+    "kg": 41.46524999999999,
+    "rate": 345.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   },
+   {
+    "material": "AL",
+    "kg": 473.2425000000001,
+    "rate": 300.0
+   },
+   {
+    "material": "AL",
+    "kg": 438.08850000000007,
+    "rate": 300.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 3200,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.2,
+  "wiring_total": 6576.0,
+  "bb_labour_total": 616.4025,
+  "h": 1200.0,
+  "w": 1200.0,
+  "d": 300.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   450.0,
+   450.0,
+   300.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 2.872125,
+    "rate": 345.0
+   },
+   {
+    "material": "CU",
+    "kg": 1.5,
+    "rate": 1200.0
+   },
+   {
+    "material": "AL",
+    "kg": 473.2425000000001,
+    "rate": 300.0
+   },
+   {
+    "material": "AL",
+    "kg": 438.08850000000007,
+    "rate": 300.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   },
+   {
+    "material": "AL",
+    "kg": 473.2425000000001,
+    "rate": 300.0
+   },
+   {
+    "material": "AL",
+    "kg": 438.08850000000007,
+    "rate": 300.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "incomer_a": 3200,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.2,
+  "wiring_total": 5280.0,
+  "bb_labour_total": 616.4025,
+  "h": 1200.0,
+  "w": 1200.0,
+  "d": 300.0,
+  "d_text": null,
+  "stacks": [
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "widths": [
+   450.0,
+   450.0,
+   300.0
+  ],
+  "kg_totals": [
+   {
+    "material": "AL",
+    "kg": 2.3523750000000003,
+    "rate": 345.0
+   },
+   {
+    "material": "CU",
+    "kg": 1.125,
+    "rate": 1200.0
+   },
+   {
+    "material": "AL",
+    "kg": 473.2425000000001,
+    "rate": 300.0
+   },
+   {
+    "material": "AL",
+    "kg": 438.08850000000007,
+    "rate": 300.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   },
+   {
+    "material": "AL",
+    "kg": 473.2425000000001,
+    "rate": 300.0
+   },
+   {
+    "material": "AL",
+    "kg": 438.08850000000007,
+    "rate": 300.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   },
+   {
+    "material": "CU",
+    "kg": 40.2,
+    "rate": 895.0
+   }
+  ],
+  "has_runs": true
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-UTILITY PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "UTILITY",
+  "incomer_a": null,
+  "n_outgoing": null,
+  "vacant": null,
+  "uplift": 1.2,
+  "wiring_total": 4704.0,
+  "bb_labour_total": null,
+  "h": 900.0,
+  "w": 850.0,
+  "d": 300.0,
+  "d_text": null,
+  "stacks": [
+   250.0,
+   250.0,
+   400.0
+  ],
+  "widths": [
+   400.0,
+   450.0
+  ],
+  "kg_totals": [],
+  "has_runs": false
+ }
+]

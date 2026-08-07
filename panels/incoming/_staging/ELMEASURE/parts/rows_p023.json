@@ -1,0 +1,17 @@
+[
+  {"model": "TR1110D40XX1087", "description": "TR 1110 AC voltage Transducer, Cl 0.5, 1AO, Aux 60 to 300 V AC/DC", "mrp": 3400, "family": "Single Phase AC Voltage Transducer + 1 Output", "source_page": 23},
+  {"model": "TR1110D30XX1087", "description": "TR 1110 AC voltage Transducer, Cl 0.2, 1AO, Aux 60 to 300 V AC/DC", "mrp": 4700, "family": "Single Phase AC Voltage Transducer + 1 Output", "source_page": 23},
+  {"model": "TR1110D40001000", "description": "TR 1110 AC Current Transducer, Cl 0.5, 1AO, Aux 60 to 300V AC/DC", "mrp": 3400, "family": "Single Phase AC Current Transducer + 1 Output", "source_page": 23},
+  {"model": "TR1110D30001000", "description": "TR 1110 AC Current Transducer, Cl 0.2, 1AO, Aux 60 to 300V AC/DC", "mrp": 3720, "family": "Single Phase AC Current Transducer + 1 Output", "source_page": 23},
+  {"model": "TR1200D40XX1100", "description": "TR1200 AC voltage Transducer, Cl 0.5, 2AO, Aux 60 to 300 V AC/DC", "mrp": 5480, "family": "Single Phase AC Voltage Transducer + 2 Outputs", "source_page": 23},
+  {"model": "TR1200D40001100", "description": "TR1200 AC current transducer, Cl 0.5, 2AO, Aux 60 to 300 V AC/C", "mrp": 5480, "family": "Single Phase AC Current Transducer + 2 Outputs", "source_page": 23},
+  {"model": "TR1200D30XX11CL", "description": "TR1200 Frequency Transducer, Cl 0.2, 2AO, Aux 24 to 60 V DC", "mrp": 6070, "family": "Single Phase Frequency Transducer + 2 Outputs", "source_page": 23},
+  {"model": "TR2100D40001000", "description": "TR2100 Power/PF transducer, Cl 0.5, 1AO, Aux 60 to 300 V AC/DC", "mrp": 9480, "family": "Three Phase Power Transducer + 1 Output", "source_page": 23},
+  {"model": "TR2100D30001000", "description": "TR2100 Power/PF transducer, Cl 0.2, 1AO, Aux 60 to 300 V AC/DC", "mrp": 10080, "family": "Three Phase Power Transducer + 1 Output", "source_page": 23},
+  {"model": "TR2200D40001109", "description": "TR2200 Power/PF transducer, Cl 0.5, 2AO, Aux 60 to 300 V AC/DC", "mrp": 9460, "family": "Three Phase Power Transducer + 2 Output", "source_page": 23},
+  {"model": "TR2200D30001109", "description": "TR2200 Power/PF transducer, Cl 0.2, 2AO, Aux 60 to 300 V AC/DC", "mrp": 9990, "family": "Three Phase Power Transducer + 2 Output", "source_page": 23},
+  {"model": "TR4200D2100G", "description": "TR4200 Multifunction Transducer, Cl 0.5, RS485, 5A Inbuilt, 2 AO, display", "mrp": 19400, "family": "Programmable Multi-Function Transducer", "source_page": 23},
+  {"model": "TR4200D4100G", "description": "TR4200 Multifunction Transducer, Cl 0.2, RS485, 5A Inbuilt, 2 AO, display", "mrp": 24240, "family": "Programmable Multi-Function Transducer", "source_page": 23},
+  {"model": "TR5200D2100G", "description": "TR5200 Multifunction Transducer + energy, Cl 0.5, RS485, 5A Inbuilt, 2 AO, display", "mrp": 22380, "family": "Programmable Multifunctional Transducer + Energy", "source_page": 23},
+  {"model": "TR5200D4100G", "description": "TR5200 Multifunction Transducer + energy, Cl 0.2, RS485, 5A Inbuilt, 2 AO, display", "mrp": 27970, "family": "Programmable Multifunctional Transducer + Energy", "source_page": 23}
+]

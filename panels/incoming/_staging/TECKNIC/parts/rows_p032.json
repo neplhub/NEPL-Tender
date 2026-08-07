@@ -1,0 +1,33 @@
+[
+  {"model": "P2PLBR1L(S)", "description": "Pilot Light with Integral LED, White LED / White Lens", "mrp": 398, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR3L", "description": "Pilot Light with Integral LED, Green LED / Green Lens", "mrp": 223, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR4L", "description": "Pilot Light with Integral LED, Red LED / Red Lens", "mrp": 223, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR5L", "description": "Pilot Light with Integral LED, Amber LED / Amber Lens", "mrp": 223, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR6L", "description": "Pilot Light with Integral LED, Blue LED / Blue Lens", "mrp": 546, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR7L(S)", "description": "Pilot Light with Integral LED, White LED / Clear Lens", "mrp": 398, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR8L", "description": "Pilot Light with Integral LED, Yellow LED / Yellow Lens", "mrp": 223, "family": "PILOT LIGHTS", "source_page": 32},
+
+  {"model": "P2PLBR1LF(S)", "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, White LED Bulb / White Lens", "mrp": 398, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR3LF", "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, Green LED Bulb / Green Lens", "mrp": 223, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR4LF", "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, Red LED Bulb / Red Lens", "mrp": 223, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR5LF", "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, Amber LED Bulb / Amber Lens", "mrp": 223, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR6LF", "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, Blue LED Bulb / Blue Lens", "mrp": 546, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR7LF(S)", "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, White LED Bulb / Clear Lens", "mrp": 398, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR8LF", "description": "Pilot Light Integral LED Flasher 24V/110V/230V AC, Yellow LED Bulb / Yellow Lens", "mrp": 223, "family": "PILOT LIGHTS", "source_page": 32},
+
+  {"model": "P2PLBR1L(S)", "description": "Pilot Light with Integral LED 415VAC, White LED / White Lens", "mrp": 467, "family": "PILOT LIGHTS", "source_page": 32, "notes": "415VAC variant; same ordering code as 6-220V block but priced separately (voltage to be mentioned after code)"},
+  {"model": "P2PLBR3L", "description": "Pilot Light with Integral LED 415VAC, Green LED / Green Lens", "mrp": 276, "family": "PILOT LIGHTS", "source_page": 32, "notes": "415VAC variant; same ordering code as 6-220V block"},
+  {"model": "P2PLBR4L", "description": "Pilot Light with Integral LED 415VAC, Red LED / Red Lens", "mrp": 276, "family": "PILOT LIGHTS", "source_page": 32, "notes": "415VAC variant; same ordering code as 6-220V block"},
+  {"model": "P2PLBR5L", "description": "Pilot Light with Integral LED 415VAC, Amber LED / Amber Lens", "mrp": 276, "family": "PILOT LIGHTS", "source_page": 32, "notes": "415VAC variant; same ordering code as 6-220V block"},
+  {"model": "P2PLBR6L", "description": "Pilot Light with Integral LED 415VAC, Blue LED / Blue Lens", "mrp": 599, "family": "PILOT LIGHTS", "source_page": 32, "notes": "415VAC variant; same ordering code as 6-220V block"},
+  {"model": "P2PLBR7L(S)", "description": "Pilot Light with Integral LED 415VAC, White LED / Clear Lens", "mrp": 467, "family": "PILOT LIGHTS", "source_page": 32, "notes": "415VAC variant; same ordering code as 6-220V block"},
+  {"model": "P2PLBR8L", "description": "Pilot Light with Integral LED 415VAC, Yellow LED / Yellow Lens", "mrp": 276, "family": "PILOT LIGHTS", "source_page": 32, "notes": "415VAC variant; same ordering code as 6-220V block"},
+
+  {"model": "P2PLBR1L(S)**TL", "description": "Pilot Light Integral LED with Test Lamp, White LED / White Lens", "mrp": 557, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR3L**TL", "description": "Pilot Light Integral LED with Test Lamp, Green LED / Green Lens", "mrp": 334, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR4L**TL", "description": "Pilot Light Integral LED with Test Lamp, Red LED / Red Lens", "mrp": 334, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR5L**TL", "description": "Pilot Light Integral LED with Test Lamp, Amber LED / Amber Lens", "mrp": 334, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR6L**TL", "description": "Pilot Light Integral LED with Test Lamp, Blue LED / Blue Lens", "mrp": 705, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR7L(S)**TL", "description": "Pilot Light Integral LED with Test Lamp, White LED / Clear Lens", "mrp": 557, "family": "PILOT LIGHTS", "source_page": 32},
+  {"model": "P2PLBR8L**TL", "description": "Pilot Light Integral LED with Test Lamp, Yellow LED / Yellow Lens", "mrp": 334, "family": "PILOT LIGHTS", "source_page": 32}
+]

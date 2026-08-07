@@ -1,0 +1,334 @@
+{
+  "boq": "D:\\Agentic AI Tools\\Demos\\NE Electrical\\tenders\\categorized\\Cables\\Point-Wiring-Calculation.xlsx",
+  "tab": null,
+  "book": "D:\\Agentic AI Tools\\Demos\\NE Electrical\\pricing\\point-wiring-master.xlsx",
+  "xlsx": "D:\\Agentic AI Tools\\Demos\\NE Electrical\\Point Wiring\\jobs\\100TPM\\100TPM - MASTER PRICE LIST.xlsx",
+  "conduit_od": 25,
+  "proposed_on": null,
+  "approved": false,
+  "items": [
+    {
+      "role": "PLATE_1M",
+      "code": "679501",
+      "description": "Cover Plate - 1 Module - Classic White",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "cover_plate at 1M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "PLATE_2M",
+      "code": "679502",
+      "description": "Cover Plate - 2 Module - Classic White",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "cover_plate at 2M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "PLATE_3M",
+      "code": "679503",
+      "description": "Cover Plate - 3 Module - Classic White",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "cover_plate at 3M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "BOX_3M",
+      "code": "689008",
+      "description": "Metal Flush Box - 3 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "box_metal_flush at 3M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "BOX_4M",
+      "code": "689009",
+      "description": "Metal Flush Box - 4 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "box_metal_flush at 4M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "PLATE_4M",
+      "code": "679504",
+      "description": "Cover Plate - 4 Module - Classic White",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "cover_plate at 4M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "BOX_6M",
+      "code": "689010",
+      "description": "Metal Flush Box - 6 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "box_metal_flush at 6M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "PLATE_6M",
+      "code": "679506",
+      "description": "Cover Plate - 6 Module - Classic White",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "cover_plate at 6M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "PLATE_8M",
+      "code": "679508",
+      "description": "Cover Plate - 8 Module - Classic White",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "cover_plate at 8M (exact module size)",
+      "alternates": []
+    },
+    {
+      "role": "FAN_REGULATOR",
+      "code": "679240",
+      "description": "Fan Regulator - 100 Watts - 360\u00b0 - ISI - 2 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white fan_regulator matching 100 WATT, ISI at 2M",
+      "alternates": []
+    },
+    {
+      "role": "MCB_DP_25A",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Pricelist",
+      "confidence": 0,
+      "remark": "the price book prices no a 25 A DP modular MCB -- the loaded Legrand folios (Myrius 234-241) carry no MCBs at all. Raise a vendor inquiry or ingest the MCB folio",
+      "alternates": []
+    },
+    {
+      "role": "SOCKET_16A",
+      "code": "679230",
+      "description": "6/16A - Socket - with Shutter - ISI - 2 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white socket matching 6/16A, SHUTTER, ISI at 2M",
+      "alternates": []
+    },
+    {
+      "role": "SOCKET_25A",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Pricelist",
+      "confidence": 0,
+      "remark": "the price book prices no a 25 A socket -- Legrand's Myrius range prints 6 A, 6/16 A and 16 A sockets only, so there is no 25 A part to quote. The nearest is the 16 A 3-pin (679226); it is NOT the same rating and is not substituted",
+      "alternates": []
+    },
+    {
+      "role": "SWITCH_16A",
+      "code": "679211",
+      "description": "16A - Switch - 1 Way - with Indicator - 1 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white switch matching 16A, 1 WAY, INDICATOR at 1M",
+      "alternates": []
+    },
+    {
+      "role": "SWITCH_16A_2WAY",
+      "code": "679210",
+      "description": "16A - Switch - 2 Way - 1 Module",
+      "make": "LEGRAND",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "only classic white switch matching 16A, 2 WAY at 1M",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_FLEX_GI_19",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Pricelist",
+      "confidence": 0,
+      "remark": "no 19 mm galvanized steel flexible conduit in the book (tried PGIFC 19, PGIFC19)",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_FLEX_GI_25",
+      "code": "PGIFC 25",
+      "description": "Galvanized Steel Flexible Conduit Pipe, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm galvanized steel flexible conduit, code PGIFC 25",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_FLEX_PVC_19",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Pricelist",
+      "confidence": 0,
+      "remark": "no 19 mm corrugated PVC flexible conduit in the book (tried PCCL 19)",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_FLEX_PVC_25",
+      "code": "PCCL 25",
+      "description": "Corrugated Flexible Conduit (Pvc), 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 90,
+      "remark": "25 mm corrugated PVC flexible conduit, code PCCL 25; the book also prints PCFC 25, PCWR 25 at this size -- a different flexible range, CONFIRM",
+      "alternates": [
+        "PCFC 25",
+        "PCWR 25"
+      ]
+    },
+    {
+      "role": "PIPE_GI_19",
+      "code": null,
+      "description": null,
+      "make": null,
+      "action": "Pricelist",
+      "confidence": 0,
+      "remark": "no 19 mm G.I. conduit pipe in the book (tried PGIC 19)",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_GI_25",
+      "code": "PGIC 25",
+      "description": "G.I. Conduit Pipe, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm G.I. conduit pipe, code PGIC 25",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_HMS_19",
+      "code": "PRCS 19H",
+      "description": "Round Conduit Pvc Pipe (Socketed) - Hms, 19 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "19 mm HMS PVC conduit, code PRCS19H",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_HMS_25",
+      "code": "PRCS 25H",
+      "description": "Round Conduit Pvc Pipe (Socketed) - Hms, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm HMS PVC conduit, code PRCS25H",
+      "alternates": []
+    },
+    {
+      "role": "PIPE_MS",
+      "code": "PMSC 25",
+      "description": "M.S. Conduit Pipe, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm M.S. conduit pipe, code PMSC 25",
+      "alternates": []
+    },
+    {
+      "role": "SADDLE",
+      "code": "PRBS 25",
+      "description": "Space Bar Saddle, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm saddle, code PRBS 25",
+      "alternates": []
+    },
+    {
+      "role": "JB_1WAY",
+      "code": "PRCB 251L",
+      "description": "Circular Box With Lid & Screw - Terminal 1 Way, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm 1-way junction box, standard depth, code PRCB 251L",
+      "alternates": []
+    },
+    {
+      "role": "JB_4WAY",
+      "code": "PRCB 254L",
+      "description": "Circular Box - Intersection 4 Way, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm 4-way junction box, standard depth, code PRCB 254L",
+      "alternates": []
+    },
+    {
+      "role": "BEND",
+      "code": "PRBL 25",
+      "description": "Slip Type Long Bend, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm bend, code PRBL 25 (the LONG bend -- the team's choice on both projects)",
+      "alternates": []
+    },
+    {
+      "role": "COUPLER",
+      "code": "PCR 25",
+      "description": "Coupler, 25 mm",
+      "make": "PRECISION",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "25 mm coupler, code PCR 25",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_LSH_1.5",
+      "code": "WSFFFN\u2026L11X57",
+      "description": "Fr Lsh single core PVC insulated copper conductor 1100 V cable, 1.5 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "1.5 sq.mm FR-LSH, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_LSH_2.5",
+      "code": "WSFFFN\u2026L12X57",
+      "description": "Fr Lsh single core PVC insulated copper conductor 1100 V cable, 2.5 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "2.5 sq.mm FR-LSH, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    },
+    {
+      "role": "WIRE_FR_LSH_4",
+      "code": "WSFFFN\u2026L14X07",
+      "description": "Fr Lsh single core PVC insulated copper conductor 1100 V cable, 4.0 sq.mm, per 180 m coil",
+      "make": "HAVELLS",
+      "action": "Pricelist",
+      "confidence": 100,
+      "remark": "4 sq.mm FR-LSH, 180 m coil, rate per metre derived from the coil price",
+      "alternates": []
+    }
+  ]
+}

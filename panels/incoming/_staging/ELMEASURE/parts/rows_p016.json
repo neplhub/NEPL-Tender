@@ -1,0 +1,23 @@
+[
+  {"model": "SL000A+10000", "description": "SL A+ Single Phase Ammeter, Cl 1.0, Aux 40-300VAC/DC", "mrp": 770, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 1"},
+  {"model": "SL000A+20000", "description": "SL A+ Single Phase Ammeter, Cl 0.5, Aux 40-300VAC/DC", "mrp": 1070, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 2"},
+  {"model": "SL000A+10610", "description": "SL A+ Single Phase Ammeter, Class 1.0, 60A Hanging, AUX 40-300V AC/DC", "mrp": 1290, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 2"},
+  {"model": "SL003A+10000", "description": "SL 3A+ Three Phase Ammeter, Cl 1.0, Aux 40-300VAC/DC", "mrp": 1200, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 1"},
+  {"model": "SL003A+20000", "description": "SL 3A+ Three Phase Ammeter, Cl 0.5, Aux 40-300VAC/DC", "mrp": 1500, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 2"},
+  {"model": "SL003A+10610", "description": "SL 3A+ Three Phase Ammeter, Class 1.0, 60A Hanging, AUX 40-300V AC/DC", "mrp": 2500, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 2"},
+  {"model": "SL000V+10000", "description": "SL V+ Single Phase Voltmeter, Cl 1.0, Aux 40-300V AC/DC", "mrp": 770, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 1"},
+  {"model": "SL000V+20000", "description": "SL V+ Single Phase Voltmeter, Cl 0.5, Aux 40-300V AC/DC", "mrp": 1070, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 2"},
+  {"model": "SL003V+10000", "description": "SL 3V+ Three Phase Voltmeter, Cl 1.0, Aux 40-300VAC/DC", "mrp": 1200, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 1"},
+  {"model": "SL003V+20000", "description": "SL 3V+ Three Phase Voltmeter, Cl 0.5, Aux 40-300VAC/DC", "mrp": 1500, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 2"},
+  {"model": "SL00AV+10000", "description": "SL AV+ Volts/Amps Meter, Cl 1.0, AUX 40-300V AC/DC", "mrp": 880, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 1"},
+  {"model": "SL00AV+20000", "description": "SL AV+ Volts/Amps Meter, Cl 0.5, Aux 40-300VAC/DC", "mrp": 1270, "family": "Basic Meters - Ammeter/Voltmeter (1 Row) 96 x 96 mm", "source_page": 16, "notes": "CAT 2"},
+  {"model": "SL1330C10000", "description": "SL 1330C Three Phase Ammeter, 3 Row, Class 1.0", "mrp": 1700, "family": "Basic Meters - 3 Row Ammeter / Voltmeter, 96x96mm", "source_page": 16, "notes": "CAT 3"},
+  {"model": "SL1340C10000", "description": "SL 1340C Three Phase Voltmeter, 3 Row, Class 1.0", "mrp": 1700, "family": "Basic Meters - 3 Row Ammeter / Voltmeter, 96x96mm", "source_page": 16, "notes": "CAT 3"},
+  {"model": "SL1300C10000", "description": "SL 1300C VAF meter, Class 1.0, 5A Inbuilt", "mrp": 1500, "family": "Basic Meters - VAF Meter (3 Row), 96 x 96 mm", "source_page": 16, "notes": "CAT 1"},
+  {"model": "SL1300L20001", "description": "SL 1300L VAF meter Class 0.5, 1DO, 5A Inbuilt", "mrp": 3000, "family": "Basic Meters - VAF Meter (3 Row), 96 x 96 mm", "source_page": 16, "notes": "CAT 3, NEW"},
+  {"model": "SL1310L1000U", "description": "SL 1310L VAF meter + PF, Cl 1.0, 5A Inbuilt", "mrp": 1750, "family": "Basic Meters - VAF Meter (3 Row), 96 x 96 mm", "source_page": 16, "notes": "CAT 3, NEW"},
+  {"model": "RS485GSMOD02", "description": "RS 485 RS485 ADD ON MODULE (SLEEK)", "mrp": 1100, "family": "Basic Meters - RS-485 Module", "source_page": 16, "notes": "CAT 3, NEW"},
+  {"model": "SM003EP10000", "description": "Smart 3E Energy Meter Counter Type, Cl 1.0, 5A Inbuilt", "mrp": 2890, "family": "GD 3110 / Smart 3E Counter Type Energy Meter", "source_page": 16, "notes": "CAT 2"},
+  {"model": "SM003EP1000C", "description": "Smart 3E Energy Meter Counter Type, Cl 1.0, 5A Inbuilt, Tamper Proof", "mrp": 3190, "family": "GD 3110 / Smart 3E Counter Type Energy Meter", "source_page": 16, "notes": "CAT 2"},
+  {"model": "GD3110P10000", "description": "GD 3110 VAF+Energy, Counter + LED Type, Cl 1.0, 5A Inbuilt", "mrp": 3720, "family": "GD 3110 / Smart 3E Counter Type Energy Meter", "source_page": 16, "notes": "CAT 3"}
+]

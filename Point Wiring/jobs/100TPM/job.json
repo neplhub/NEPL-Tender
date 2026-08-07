@@ -1,0 +1,28 @@
+{
+  "job": "100TPM",
+  "boq": "tenders/categorized/Cables/Point-Wiring-Calculation.xlsx",
+  "tab": "Point-Wiring-Calculation",
+
+  "base": {
+    "wire_purchase_disc": 0.58, "wire_sell_margin": 0.35,
+    "pipe_purchase_disc": 0.00, "pipe_sell_margin": 0.35,
+    "access_purchase_disc": 0.00, "access_sell_margin": 0.35,
+    "switch_purchase_disc": 0.60, "switch_sell_margin": 0.35
+  },
+
+  "_answers": {
+    "conduit_grade": "NOT set here, on purpose -- the BOQ answers it itself. Row 5 states 'PVC insulated FRLS wire in MS Heavy Duty Conduit' twice, for the lighting points and for the LDB-to-switchboard mains alike, and each conduit section names its own pipe in its heading (8.4 GI, 8.5 GI flexible, 8.6 U-PVC heavy duty = HMS, 8.7 PVC flexible). `heading_pipe` reads all five. Putting a job-wide answer here would override four of them with one.",
+
+    "switch_on_a_point": "Row 6: 'All switchboard with switches cost not to be consider in point wiring.' Read by `ScopeRules.switch_excluded`, so the three point lines carry wire, conduit and fittings only. Section 8.2's own 1,500 board lines are exempted by TYPE and keep their switches -- they are the items the exclusion is pointing at.",
+
+    "makes": "The BOQ names Wipro North West for the modular items and Polycab / Avocab / KEI for the wire. No price list exists for either. User, 2026-08-07: price on Legrand + Havells and flag the substitution on every affected row. NOT recorded as a vendor rate -- these are real list prices for a different make, and the row says so.",
+
+    "clean_room_plate": "8.2.2 asks for an SS (304) front plate. The loaded Legrand folios carry the Classic White plate only. User, 2026-08-07: quote the white plate and flag it. The steel plate is a different product at a different price; the flag is what stops that difference being invisible.",
+
+    "discounts_and_margins": "User, 2026-08-07: same as the past sheets -- wire 58/35, pipe 0/35, accessories 0/35, switches 60/35. Written out here rather than left to `Profile.DEFAULTS` so the job records that they were ASKED and answered for THIS job, not inherited. They move the sell rate directly.",
+
+    "lumpsum": "NOT stated for this job. Left unset, so the three point rows say CONFIRM at 90% rather than asserting a figure -- the run-length band is refuted and the point/mains split is a per-job input. Give a figure and it goes in `base.lumpsum_point` / `base.lumpsum_main`.",
+
+    "labour": "Not stated. Left blank as always, with the totals wired to the empty cell so an un-costed row reads blank rather than zero."
+  }
+}

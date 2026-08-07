@@ -1,0 +1,77 @@
+{
+ "brand": "RR Kabel",
+ "effective_date": "2026-05-02",
+ "rows": [
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Cu",
+   "sheath_family": "FR-LSH",
+   "loading_value": 11.5,
+   "size_min_mm2": 0,
+   "size_max_mm2": 6,
+   "cores_scope": "ALL",
+   "source_ref": "p1 J) FR-LSH Outer Sheath (Power)",
+   "notes": "on base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Cu",
+   "sheath_family": "FR-LSH",
+   "loading_value": 6,
+   "size_min_mm2": 10,
+   "size_max_mm2": 9999,
+   "cores_scope": "ALL",
+   "source_ref": "p1 J) FR-LSH Outer Sheath (Power)"
+  },
+  {
+   "product_type": "CONTROL",
+   "conductor": "Cu",
+   "sheath_family": "FR-LSH",
+   "loading_value": 16.5,
+   "size_min_mm2": 0,
+   "size_max_mm2": 9999,
+   "cores_scope": "2-4",
+   "source_ref": "p1 K) FR-LSH control 2-4C (7.5+9)"
+  },
+  {
+   "product_type": "CONTROL",
+   "conductor": "Cu",
+   "sheath_family": "FR-LSH",
+   "loading_value": 13.5,
+   "size_min_mm2": 0,
+   "size_max_mm2": 9999,
+   "cores_scope": "5-9999",
+   "source_ref": "p1 K) FR-LSH control 5C+ (7.5+6)"
+  },
+  {
+   "product_type": "CONTROL",
+   "conductor": "Cu",
+   "sheath_family": "LSZH",
+   "loading_value": 45,
+   "size_min_mm2": 0,
+   "size_max_mm2": 9999,
+   "cores_scope": "2-10",
+   "source_ref": "p1 K) LSZH control 2-10C (22.5+22.5)"
+  },
+  {
+   "product_type": "CONTROL",
+   "conductor": "Cu",
+   "sheath_family": "LSZH",
+   "loading_value": 36,
+   "size_min_mm2": 0,
+   "size_max_mm2": 9999,
+   "cores_scope": "11-9999",
+   "source_ref": "p1 K) LSZH control 12C+ (18+18)"
+  },
+  {
+   "product_type": "HT",
+   "conductor": "Al",
+   "sheath_family": "FR-LSH",
+   "loading_value": 15,
+   "size_min_mm2": 0,
+   "size_max_mm2": 9999,
+   "cores_scope": "ALL",
+   "source_ref": "p4 FR-LSH inner+outer (7.5+7.5)"
+  }
+ ]
+}

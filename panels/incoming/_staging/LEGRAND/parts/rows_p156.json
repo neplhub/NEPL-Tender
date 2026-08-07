@@ -1,0 +1,3884 @@
+[
+ {
+  "model": "AC618MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Electronic Chime - Bell Ding Dong - 230V - 2 Module",
+  "mrp": 800,
+  "source_page": 156
+ },
+ {
+  "model": "AC615MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Buzzer - 230V - 1 Module",
+  "mrp": 2114,
+  "source_page": 156
+ },
+ {
+  "model": "AC23105MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Bell Call Indicator - 1 Module",
+  "mrp": 3070,
+  "source_page": 156
+ },
+ {
+  "model": "AC25102MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "IR Motion Sensor with Neutral - 2 Module",
+  "mrp": 12920,
+  "source_page": 156
+ },
+ {
+  "model": "AC28102MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Contactless Door Switch - 12-24-48 V - 2 Module",
+  "mrp": 7466,
+  "source_page": 156
+ },
+ {
+  "model": "AC28101MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Contactless Light Switch - 230V AC - 2 Module",
+  "mrp": 6718,
+  "source_page": 156
+ },
+ {
+  "model": "AC653MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Skirting Light - with LED - 230V - 3 Module",
+  "mrp": 1648,
+  "source_page": 156
+ },
+ {
+  "model": "AC652",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Removable Plug-in Skirting Light - 230V - 2 Module",
+  "mrp": 25012,
+  "source_page": 156
+ },
+ {
+  "model": "AC654",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Over Door Light Unit White/Red/Green/Blue - 2 Module",
+  "mrp": 762,
+  "source_page": 156
+ },
+ {
+  "model": "AC655",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Indicator Unit - with transparent & Colored Labels - 1 Module",
+  "mrp": 1234,
+  "source_page": 156
+ },
+ {
+  "model": "AC656",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Illuminated Light unit with 4 LED colours (white/red/green/blue) - 2 Module",
+  "mrp": 1360,
+  "source_page": 156
+ },
+ {
+  "model": "AC27107MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Hotel DND & MMR - Interlocked Internal DND & MMR Control Unit - 2 Module",
+  "mrp": 2364,
+  "source_page": 156
+ },
+ {
+  "model": "AC27108MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Hotel DND & MMR - External DND & MMR Control Unit - with Bell Push - 2 Module",
+  "mrp": 3298,
+  "source_page": 156
+ },
+ {
+  "model": "AC27110MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "16A - Key Card Switch - 230V - 2 Module",
+  "mrp": 9000,
+  "rating_a": 16,
+  "source_page": 156
+ },
+ {
+  "model": "AC27111MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "16A - Key Card Switch with RFID - 230V - 2 Module",
+  "mrp": 9388,
+  "rating_a": 16,
+  "source_page": 156
+ },
+ {
+  "model": "679255",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Key Fob for Key Card Switch White",
+  "mrp": 234,
+  "source_page": 156
+ },
+ {
+  "model": "076711",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Key Fob for RFID Key Card Switch",
+  "mrp": 2698,
+  "source_page": 156
+ },
+ {
+  "model": "AC361MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Shaver Socket - 230V/120 - 230V - with Earth Connector",
+  "mrp": 9354,
+  "source_page": 156
+ },
+ {
+  "model": "AC20110MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Time Delay Switch - 2 Module",
+  "mrp": 11044,
+  "source_page": 156
+ },
+ {
+  "model": "AC22114MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "20A - Master Switch - DP - 2 Way - ON/OFF - 2 Module",
+  "mrp": 812,
+  "rating_a": 20,
+  "pole_variant": "DP",
+  "source_page": 156
+ },
+ {
+  "model": "AC23115MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Master Push ON/OFF - 2 Way - 2 Module",
+  "mrp": 794,
+  "source_page": 156
+ },
+ {
+  "model": "AC21117MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "10A - Bedlight Switch - 2 Way - 2X1 - 2 Module",
+  "mrp": 778,
+  "rating_a": 10,
+  "source_page": 156
+ },
+ {
+  "model": "AC23119MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "10A - Push for Bedlight - 2 Way - 2X1 - 2 Module",
+  "mrp": 778,
+  "rating_a": 10,
+  "source_page": 156
+ },
+ {
+  "model": "AC657MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Reading Light LED - 2 Module",
+  "mrp": 4188,
+  "source_page": 156
+ },
+ {
+  "model": "AC627MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Surge Protector - 1 Module",
+  "mrp": 6692,
+  "source_page": 156
+ },
+ {
+  "model": "AC20111MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "16A - Motor Starter - 2 Module",
+  "mrp": 1332,
+  "rating_a": 16,
+  "source_page": 156
+ },
+ {
+  "model": "AC20112MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "25A - Motor Starter - 2 Module",
+  "mrp": 1368,
+  "rating_a": 25,
+  "source_page": 156
+ },
+ {
+  "model": "AC628MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "16A - SP - Modular MCB - C Curve - 1 Module",
+  "mrp": 796,
+  "rating_a": 16,
+  "poles": 1,
+  "pole_variant": "SP",
+  "curve": "C",
+  "source_page": 156
+ },
+ {
+  "model": "AC625MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "20A - SP - Modular MCB - C Curve - 1 Module",
+  "mrp": 796,
+  "rating_a": 20,
+  "poles": 1,
+  "pole_variant": "SP",
+  "curve": "C",
+  "source_page": 157
+ },
+ {
+  "model": "AC626MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "32A - SP - Modular MCB - C Curve - 1 Module",
+  "mrp": 796,
+  "rating_a": 32,
+  "poles": 1,
+  "pole_variant": "SP",
+  "curve": "C",
+  "source_page": 157
+ },
+ {
+  "model": "AC4430MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Female 3.5mm Jack - 1 Module",
+  "mrp": 6684,
+  "source_page": 157
+ },
+ {
+  "model": "AC4421MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Preterminated Sockets Female Hd15 - 1 Module",
+  "mrp": 9306,
+  "source_page": 157
+ },
+ {
+  "model": "AC4411MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Preterminated HDMI Socket - 1.4 - 1 Module",
+  "mrp": 11044,
+  "source_page": 157
+ },
+ {
+  "model": "AC4400MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Loudspeaker Socket - 1 Module",
+  "mrp": 1180,
+  "source_page": 157
+ },
+ {
+  "model": "AC4452MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Male XLR Jack - 2 Module",
+  "mrp": 9484,
+  "source_page": 157
+ },
+ {
+  "model": "AC4412MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Preterminated HDMI Socket - 1.4 - 2 Module",
+  "mrp": 11598,
+  "source_page": 157
+ },
+ {
+  "model": "AC4106MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "TV-R-SAT Socket - 2 Module",
+  "mrp": 5706,
+  "source_page": 157
+ },
+ {
+  "model": "AC4442MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Triple RCA Socket (Audio & Video) - 1 Module",
+  "mrp": 6022,
+  "source_page": 157
+ },
+ {
+  "model": "AC4362MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Preterminated USB Data Socket - 1 Module",
+  "mrp": 8322,
+  "source_page": 157
+ },
+ {
+  "model": "AC4360MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "USB Socket - 1 Module",
+  "mrp": 5268,
+  "source_page": 157
+ },
+ {
+  "model": "AC4470MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Line Dying Down - 100V (25 - 30W) - 2 Module",
+  "mrp": 17522,
+  "source_page": 157,
+  "notes": "description transcribed as printed"
+ },
+ {
+  "model": "AC4450MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Female XLR Jack - 2 Module",
+  "mrp": 10516,
+  "source_page": 157
+ },
+ {
+  "model": "AC4440MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "2 Female RCA Socket - 1 Module",
+  "mrp": 4888,
+  "source_page": 157
+ },
+ {
+  "model": "AC350MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "20A - Cable Outlet - 2 Module",
+  "mrp": 1810,
+  "rating_a": 20,
+  "source_page": 157
+ },
+ {
+  "model": "AC354MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Cord Outlet - with 8mm Diameter - 1 Module",
+  "mrp": 576,
+  "source_page": 157
+ },
+ {
+  "model": "AC150MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Blanking Plate - 1 Module",
+  "mrp": 82,
+  "source_page": 157
+ },
+ {
+  "model": "AC153MW",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Blanking Plate - 2 Module",
+  "mrp": 122,
+  "source_page": 157
+ },
+ {
+  "model": "A1401",
+  "family": "Arteor Advance Classic Matt White",
+  "description": "Panel Mounting Support - 2 Module",
+  "mrp": 500,
+  "source_page": 157
+ },
+ {
+  "model": "AC21104MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Switch - 1 Way - 1 Module",
+  "mrp": 306,
+  "rating_a": 10,
+  "source_page": 157
+ },
+ {
+  "model": "AC21106MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 558,
+  "rating_a": 10,
+  "source_page": 157
+ },
+ {
+  "model": "AC21105MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Switch - 1 Way - with Locator - 1 Module",
+  "mrp": 558,
+  "rating_a": 10,
+  "source_page": 157
+ },
+ {
+  "model": "AC22105MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Switch - 2 Way - 1 Module",
+  "mrp": 500,
+  "rating_a": 10,
+  "source_page": 157
+ },
+ {
+  "model": "AC22107MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 714,
+  "rating_a": 10,
+  "source_page": 157
+ },
+ {
+  "model": "AC21119MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Switch - 1 Way - with Indicator - 2 Module",
+  "mrp": 632,
+  "rating_a": 10,
+  "source_page": 157
+ },
+ {
+  "model": "AC21101MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "16A - Switch - 1 Way - 1 Module",
+  "mrp": 512,
+  "rating_a": 16,
+  "source_page": 157
+ },
+ {
+  "model": "AC21118MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "16A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 640,
+  "rating_a": 16,
+  "source_page": 157
+ },
+ {
+  "model": "AC22101MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "16A - Switch - 2 Way - 1 Module",
+  "mrp": 800,
+  "rating_a": 16,
+  "source_page": 157
+ },
+ {
+  "model": "AC22102MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "16A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 818,
+  "rating_a": 16,
+  "source_page": 157
+ },
+ {
+  "model": "AC21103MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "16A - Switch - 1 Way - 2 Module",
+  "mrp": 632,
+  "rating_a": 16,
+  "source_page": 157
+ },
+ {
+  "model": "AC20109MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "16A - Intermediate Switch - 230V AC - 2 Module",
+  "mrp": 3970,
+  "rating_a": 16,
+  "source_page": 157
+ },
+ {
+  "model": "AC22109MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "16A - Switch - 2 Way - 2 Module",
+  "mrp": 1036,
+  "rating_a": 16,
+  "source_page": 157
+ },
+ {
+  "model": "AC21107MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Switch - 1 Way - 1 Module",
+  "mrp": 664,
+  "rating_a": 20,
+  "source_page": 158
+ },
+ {
+  "model": "AC21108MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 768,
+  "rating_a": 20,
+  "source_page": 158
+ },
+ {
+  "model": "AC22106MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Switch - 2 Way - 1 Module",
+  "mrp": 862,
+  "rating_a": 20,
+  "source_page": 158
+ },
+ {
+  "model": "AC22108MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 958,
+  "rating_a": 20,
+  "source_page": 158
+ },
+ {
+  "model": "AC21112MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Switch - 1 Way - 2 Module",
+  "mrp": 784,
+  "rating_a": 20,
+  "source_page": 158
+ },
+ {
+  "model": "AC22119MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Switch - 2 Way - 2 Module",
+  "mrp": 924,
+  "rating_a": 20,
+  "source_page": 158
+ },
+ {
+  "model": "AC22113MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Switch - SP - 2 Way - with Indicator - 2 Module",
+  "mrp": 1030,
+  "rating_a": 20,
+  "pole_variant": "SP",
+  "source_page": 158
+ },
+ {
+  "model": "AC21312MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Switch - 3 Gang - 1 Way - 2 Module",
+  "mrp": 1894,
+  "rating_a": 20,
+  "source_page": 158
+ },
+ {
+  "model": "AC29101MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Switch - 3 Gang - 2X2 Way + 1X1 Way - 2 Module",
+  "mrp": 1984,
+  "rating_a": 20,
+  "source_page": 158
+ },
+ {
+  "model": "AC21113MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Switch - DP - 1 Way - with Indicator - 2 Module",
+  "mrp": 1534,
+  "rating_a": 20,
+  "pole_variant": "DP",
+  "source_page": 158
+ },
+ {
+  "model": "AC20105MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Switch - DP - 1 Way - with Indicator & Water Heater Marking - 2 Module",
+  "mrp": 1640,
+  "rating_a": 20,
+  "pole_variant": "DP",
+  "source_page": 158
+ },
+ {
+  "model": "AC21115MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "25A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 880,
+  "rating_a": 25,
+  "source_page": 158
+ },
+ {
+  "model": "AC20101MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "32A - Switch - DP - 1 Way - with Indicator - 2 Module",
+  "mrp": 2140,
+  "rating_a": 32,
+  "pole_variant": "DP",
+  "source_page": 158
+ },
+ {
+  "model": "AC23102MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Bell Push - 1 Way - 1 Module",
+  "mrp": 544,
+  "rating_a": 10,
+  "source_page": 158
+ },
+ {
+  "model": "AC23103MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Bell Push - 1 Way - with Locator - 1 Module",
+  "mrp": 752,
+  "rating_a": 10,
+  "source_page": 158
+ },
+ {
+  "model": "AC23111MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Bell Push - 1 Way - 2 Module",
+  "mrp": 778,
+  "rating_a": 10,
+  "source_page": 158
+ },
+ {
+  "model": "AC23112MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Bell Push - 1 Way - with Locator - 2 Module",
+  "mrp": 1048,
+  "rating_a": 10,
+  "source_page": 158
+ },
+ {
+  "model": "AC23106MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Push Button - 1 Way - 1 Module",
+  "mrp": 566,
+  "rating_a": 10,
+  "source_page": 158
+ },
+ {
+  "model": "AC23107MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Push Button - 1 Way - with Locator - 1 Module",
+  "mrp": 754,
+  "rating_a": 10,
+  "source_page": 158
+ },
+ {
+  "model": "AC23108MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Push Button - 2 Way - 1 Module",
+  "mrp": 830,
+  "rating_a": 10,
+  "source_page": 158
+ },
+ {
+  "model": "AC26104MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Electric Roller Blinds - Double Switch for Electric Shutter - 2 Module",
+  "mrp": 1376,
+  "source_page": 158
+ },
+ {
+  "model": "AC24103MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Light Dimmer - 60 to 400 Watts - 2 Module",
+  "mrp": 2304,
+  "source_page": 158
+ },
+ {
+  "model": "AC24105MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Push Dimmer 0-10V - 2 Module",
+  "mrp": 13324,
+  "source_page": 158
+ },
+ {
+  "model": "AC24101MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Push Dimmer 150W With Neutral - 1 Module",
+  "mrp": 19032,
+  "source_page": 158
+ },
+ {
+  "model": "AC24104MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Push Dimmer 125W Without Neutral - 2 Module",
+  "mrp": 12372,
+  "source_page": 158
+ },
+ {
+  "model": "AC24106MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Touch Dimmer 5-300W/75W - 2 Module",
+  "mrp": 11882,
+  "source_page": 158
+ },
+ {
+  "model": "AC24107MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Rotary Dimmer 200W LED - 2 Module",
+  "mrp": 21782,
+  "source_page": 158
+ },
+ {
+  "model": "AC661MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 1 Module",
+  "mrp": 1848,
+  "source_page": 158
+ },
+ {
+  "model": "AC662MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 2 Module",
+  "mrp": 2280,
+  "source_page": 158
+ },
+ {
+  "model": "AC665MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Fan Step Regulator - 70 Watts - ISI - 2 Module",
+  "mrp": 2420,
+  "source_page": 158
+ },
+ {
+  "model": "AC663MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Fan Step Regulator - 120 Watts - ISI - 2 Module",
+  "mrp": 2440,
+  "source_page": 158
+ },
+ {
+  "model": "AC664MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Fan Regulator - 8 Step - 100 Watts - ISI - 2 Module",
+  "mrp": 2164,
+  "source_page": 158
+ },
+ {
+  "model": "AC3163MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "6A - Socket - with Shutter - 3 Pin - ISI - 2 Module",
+  "mrp": 472,
+  "rating_a": 6,
+  "source_page": 159
+ },
+ {
+  "model": "AC3166MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "6/16A - Socket - with Shutter - 3 Pin - Indian - ISI - 2 Module",
+  "mrp": 922,
+  "source_page": 159
+ },
+ {
+  "model": "AC3167MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "6/16A - Socket - with Shutter - 3 Pin - Indian - ISI - 3 Module",
+  "mrp": 1122,
+  "source_page": 159
+ },
+ {
+  "model": "AC3408MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "USB Charger - 3000mA/15 Watts - Type A - 1 Module",
+  "mrp": 4042,
+  "source_page": 159
+ },
+ {
+  "model": "AC3410MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + A - 1 Module",
+  "mrp": 4610,
+  "source_page": 159
+ },
+ {
+  "model": "AC3411MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + C - 1 Module",
+  "mrp": 5288,
+  "source_page": 159
+ },
+ {
+  "model": "AC3412MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "USB Charger - 3000mA/15 Watts - Type C + C - 1 Module",
+  "mrp": 5778,
+  "source_page": 159
+ },
+ {
+  "model": "AC3409MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "USB Charger - Power Delivery - 20 Watts - Type C - 1 Module",
+  "mrp": 7596,
+  "source_page": 159
+ },
+ {
+  "model": "AC3406MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "USB Charger - Power Delivery - 30 Watts - Type C + C - 2 Module",
+  "mrp": 11096,
+  "source_page": 159
+ },
+ {
+  "model": "AC3401MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "USB Charger - Power Delivery - 45 Watts - Type C - 2 Module",
+  "mrp": 14322,
+  "source_page": 159
+ },
+ {
+  "model": "AC3415MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "USB Charger - Power Delivery - 65 Watts - Type C + C - 3 Module",
+  "mrp": 17542,
+  "source_page": 159
+ },
+ {
+  "model": "AC423MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Telephone Socket - Double RJ11 - 1 Module",
+  "mrp": 860,
+  "source_page": 159
+ },
+ {
+  "model": "AC424MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Telephone Socket - RJ11 - with Shutter - 1 Module",
+  "mrp": 520,
+  "source_page": 159
+ },
+ {
+  "model": "AC4306MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Information Socket - RJ45 - Cat 6A - UTP - 1 Module",
+  "mrp": 2346,
+  "source_page": 159
+ },
+ {
+  "model": "AC4315MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Information Socket - RJ45 Rear Pluggable - CAT6 - UTP - 2 Module",
+  "mrp": 5824,
+  "source_page": 159
+ },
+ {
+  "model": "AC4110MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "TV Co-axial Socket - 1 Module",
+  "mrp": 524,
+  "source_page": 159
+ },
+ {
+  "model": "AC618MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Electronic Chime - Bell Ding Dong - 230V - 2 Module",
+  "mrp": 856,
+  "source_page": 159
+ },
+ {
+  "model": "AC615MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Buzzer - 230V - 1 Module",
+  "mrp": 2318,
+  "source_page": 159
+ },
+ {
+  "model": "AC23105MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Bell Call Indicator - 1 Module",
+  "mrp": 3534,
+  "source_page": 159
+ },
+ {
+  "model": "AC25102MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "IR Motion Sensor with Neutral - 2 Module",
+  "mrp": 14862,
+  "source_page": 159
+ },
+ {
+  "model": "AC28102MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Contactless Door Switch - 12-24-48 V - 2 Module",
+  "mrp": 8586,
+  "source_page": 159
+ },
+ {
+  "model": "AC28101MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Contactless Light Switch - 230V AC - 2 Module",
+  "mrp": 7728,
+  "source_page": 159
+ },
+ {
+  "model": "AC653MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Skirting Light - with LED - 230V - 3 Module",
+  "mrp": 1900,
+  "source_page": 159
+ },
+ {
+  "model": "AC27107MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Hotel DND & MMR - Interlocked Internal DND & MMR Control Unit - 2 Module",
+  "mrp": 2734,
+  "source_page": 159
+ },
+ {
+  "model": "AC27108MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Hotel DND & MMR - External DND & MMR Control Unit - with Bell Push - 2 Module",
+  "mrp": 3778,
+  "source_page": 159
+ },
+ {
+  "model": "AC27110MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "16A - Key Card Switch - 230V - 2 Module",
+  "mrp": 9908,
+  "rating_a": 16,
+  "source_page": 159
+ },
+ {
+  "model": "AC27111MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "16A - Key Card Switch with RFID - 230V - 2 Module",
+  "mrp": 10336,
+  "rating_a": 16,
+  "source_page": 159
+ },
+ {
+  "model": "AC361MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Shaver Socket - 230V/120 - 230V - with Earth Connector",
+  "mrp": 10302,
+  "source_page": 159
+ },
+ {
+  "model": "AC20110MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Time Delay Switch - 2 Module",
+  "mrp": 12220,
+  "source_page": 159
+ },
+ {
+  "model": "AC22114MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - Master Switch - DP - 2 Way - ON/OFF - 2 Module",
+  "mrp": 948,
+  "rating_a": 20,
+  "pole_variant": "DP",
+  "source_page": 160
+ },
+ {
+  "model": "AC23115MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Master Push ON/OFF - 2 Way - 2 Module",
+  "mrp": 908,
+  "source_page": 160
+ },
+ {
+  "model": "AC21117MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Bedlight Switch - 2 Way - 2X1 - 2 Module",
+  "mrp": 908,
+  "rating_a": 10,
+  "source_page": 160
+ },
+ {
+  "model": "AC23119MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "10A - Push for Bedlight - 2 Way - 2X1 - 2 Module",
+  "mrp": 908,
+  "rating_a": 10,
+  "source_page": 160
+ },
+ {
+  "model": "AC657MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Reading Light LED - 2 Module",
+  "mrp": 4348,
+  "source_page": 160
+ },
+ {
+  "model": "AC627MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Surge Protector - 1 Module",
+  "mrp": 7364,
+  "source_page": 160
+ },
+ {
+  "model": "AC20111MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "16A - Motor Starter - 2 Module",
+  "mrp": 1566,
+  "rating_a": 16,
+  "source_page": 160
+ },
+ {
+  "model": "AC20112MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "25A - Motor Starter - 2 Module",
+  "mrp": 1604,
+  "rating_a": 25,
+  "source_page": 160
+ },
+ {
+  "model": "AC628MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "16A - SP - Modular MCB - C Curve - 1 Module",
+  "mrp": 916,
+  "rating_a": 16,
+  "poles": 1,
+  "pole_variant": "SP",
+  "curve": "C",
+  "source_page": 160
+ },
+ {
+  "model": "AC625MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "20A - SP - Modular MCB - C Curve - 1 Module",
+  "mrp": 916,
+  "rating_a": 20,
+  "poles": 1,
+  "pole_variant": "SP",
+  "curve": "C",
+  "source_page": 160
+ },
+ {
+  "model": "AC626MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "32A - SP - Modular MCB - C Curve - 1 Module",
+  "mrp": 916,
+  "rating_a": 32,
+  "poles": 1,
+  "pole_variant": "SP",
+  "curve": "C",
+  "source_page": 160
+ },
+ {
+  "model": "AC4430MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Female 3.5mm Jack - 1 Module",
+  "mrp": 7424,
+  "source_page": 160
+ },
+ {
+  "model": "AC4421MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Preterminated Sockets Female Hd15 - 1 Module",
+  "mrp": 10240,
+  "source_page": 160
+ },
+ {
+  "model": "AC4411MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Preterminated HDMI Socket - 1.4 - 1 Module",
+  "mrp": 11604,
+  "source_page": 160
+ },
+ {
+  "model": "AC4400MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Loudspeaker Socket - 1 Module",
+  "mrp": 1300,
+  "source_page": 160
+ },
+ {
+  "model": "AC4452MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Male XLR Jack - 2 Module",
+  "mrp": 10954,
+  "source_page": 160
+ },
+ {
+  "model": "AC4412MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Preterminated HDMI Socket - 1.4 - 2 Module",
+  "mrp": 12188,
+  "source_page": 160
+ },
+ {
+  "model": "AC4106MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "TV-R-SAT Socket - 2 Module",
+  "mrp": 6582,
+  "source_page": 160
+ },
+ {
+  "model": "AC4442MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Triple RCA Socket (Audio & Video) - 1 Module",
+  "mrp": 6526,
+  "source_page": 160
+ },
+ {
+  "model": "AC4362MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Preterminated USB Data Socket - 1 Module",
+  "mrp": 8754,
+  "source_page": 160
+ },
+ {
+  "model": "AC4360MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "USB Socket - 1 Module",
+  "mrp": 5882,
+  "source_page": 160
+ },
+ {
+  "model": "AC4470MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Line Dying Down - 100V (25 - 30W) - 2 Module",
+  "mrp": 20912,
+  "source_page": 160,
+  "notes": "description transcribed as printed"
+ },
+ {
+  "model": "AC4450MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Female XLR Jack - 2 Module",
+  "mrp": 13178,
+  "source_page": 160
+ },
+ {
+  "model": "AC4440MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "2 Female RCA Socket - 1 Module",
+  "mrp": 5318,
+  "source_page": 160
+ },
+ {
+  "model": "AC354MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Cord Outlet - with 8mm Diameter - 1 Module",
+  "mrp": 638,
+  "source_page": 160
+ },
+ {
+  "model": "AC150MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Blanking Plate - 1 Module",
+  "mrp": 80,
+  "source_page": 160
+ },
+ {
+  "model": "AC153MB",
+  "family": "Arteor Advance Classic Matt Black",
+  "description": "Blanking Plate - 2 Module",
+  "mrp": 138,
+  "source_page": 160
+ },
+ {
+  "model": "AC21104MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Switch - 1 Way - 1 Module",
+  "mrp": 306,
+  "rating_a": 10,
+  "source_page": 160
+ },
+ {
+  "model": "AC21106MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 558,
+  "rating_a": 10,
+  "source_page": 160
+ },
+ {
+  "model": "AC21105MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Switch - 1 Way - with Locator - 1 Module",
+  "mrp": 558,
+  "rating_a": 10,
+  "source_page": 160
+ },
+ {
+  "model": "AC22105MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Switch - 2 Way - 1 Module",
+  "mrp": 500,
+  "rating_a": 10,
+  "source_page": 160
+ },
+ {
+  "model": "AC22107MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 714,
+  "rating_a": 10,
+  "source_page": 160
+ },
+ {
+  "model": "AC21119MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Switch - 1 Way - with Indicator - 2 Module",
+  "mrp": 632,
+  "rating_a": 10,
+  "source_page": 160
+ },
+ {
+  "model": "AC21101MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "16A - Switch - 1 Way - 1 Module",
+  "mrp": 512,
+  "rating_a": 16,
+  "source_page": 161
+ },
+ {
+  "model": "AC21118MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "16A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 640,
+  "rating_a": 16,
+  "source_page": 161
+ },
+ {
+  "model": "AC22101MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "16A - Switch - 2 Way - 1 Module",
+  "mrp": 800,
+  "rating_a": 16,
+  "source_page": 161
+ },
+ {
+  "model": "AC22102MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "16A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 818,
+  "rating_a": 16,
+  "source_page": 161
+ },
+ {
+  "model": "AC21103MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "16A - Switch - 1 Way - 2 Module",
+  "mrp": 632,
+  "rating_a": 16,
+  "source_page": 161
+ },
+ {
+  "model": "AC20109MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "16A - Intermediate Switch - 230V AC - 2 Module",
+  "mrp": 3970,
+  "rating_a": 16,
+  "source_page": 161
+ },
+ {
+  "model": "AC22109MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "16A - Switch - 2 Way - 2 Module",
+  "mrp": 1036,
+  "rating_a": 16,
+  "source_page": 161
+ },
+ {
+  "model": "AC21107MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Switch - 1 Way - 1 Module",
+  "mrp": 664,
+  "rating_a": 20,
+  "source_page": 161
+ },
+ {
+  "model": "AC21108MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 768,
+  "rating_a": 20,
+  "source_page": 161
+ },
+ {
+  "model": "AC22106MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Switch - 2 Way - 1 Module",
+  "mrp": 862,
+  "rating_a": 20,
+  "source_page": 161
+ },
+ {
+  "model": "AC22108MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 958,
+  "rating_a": 20,
+  "source_page": 161
+ },
+ {
+  "model": "AC21112MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Switch - 1 Way - 2 Module",
+  "mrp": 784,
+  "rating_a": 20,
+  "source_page": 161
+ },
+ {
+  "model": "AC22119MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Switch - 2 Way - 2 Module",
+  "mrp": 924,
+  "rating_a": 20,
+  "source_page": 161
+ },
+ {
+  "model": "AC22113MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Switch - 2 Way - with Indicator - 2 Module",
+  "mrp": 1030,
+  "rating_a": 20,
+  "source_page": 161
+ },
+ {
+  "model": "AC21312MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Switch - 3 Gang - 1 Way - 2 Module",
+  "mrp": 1894,
+  "rating_a": 20,
+  "source_page": 161
+ },
+ {
+  "model": "AC29101MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Switch - 3 Gang - 2X2 Way + 1X1 Way - 2 Module",
+  "mrp": 1984,
+  "rating_a": 20,
+  "source_page": 161
+ },
+ {
+  "model": "AC21113MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Switch - DP - 1 Way - with Indicator - 2 Module",
+  "mrp": 1534,
+  "rating_a": 20,
+  "pole_variant": "DP",
+  "source_page": 161
+ },
+ {
+  "model": "AC20105MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Switch - DP - 1 Way - with Indicator & Water Heater Marking - 2 Module",
+  "mrp": 1640,
+  "rating_a": 20,
+  "pole_variant": "DP",
+  "source_page": 161
+ },
+ {
+  "model": "AC21115MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "25A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 880,
+  "rating_a": 25,
+  "source_page": 161
+ },
+ {
+  "model": "AC20101MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "32A - Switch - DP - 1 Way - with Indicator - 2 Module",
+  "mrp": 2140,
+  "rating_a": 32,
+  "pole_variant": "DP",
+  "source_page": 161
+ },
+ {
+  "model": "AC23102MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Bell Push - 1 Way - 1 Module",
+  "mrp": 544,
+  "rating_a": 10,
+  "source_page": 161
+ },
+ {
+  "model": "AC23103MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Bell Push - 1 Way - with Locator - 1 Module",
+  "mrp": 752,
+  "rating_a": 10,
+  "source_page": 161
+ },
+ {
+  "model": "AC23111MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Bell Push - 1 Way - 2 Module",
+  "mrp": 778,
+  "rating_a": 10,
+  "source_page": 161
+ },
+ {
+  "model": "AC23112MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Bell Push - 1 Way - with Locator - 2 Module",
+  "mrp": 1048,
+  "rating_a": 10,
+  "source_page": 161
+ },
+ {
+  "model": "AC23106MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Push Button - 1 Way - 1 Module",
+  "mrp": 566,
+  "rating_a": 10,
+  "source_page": 161
+ },
+ {
+  "model": "AC23107MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Push Button - 1 Way - with Locator - 1 Module",
+  "mrp": 754,
+  "rating_a": 10,
+  "source_page": 161
+ },
+ {
+  "model": "AC23108MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Push Button - 2 Way - 1 Module",
+  "mrp": 830,
+  "rating_a": 10,
+  "source_page": 161
+ },
+ {
+  "model": "AC26104MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Electric Roller Blinds - Double Switch for Electric Shutter - 2 Module",
+  "mrp": 1432,
+  "source_page": 161
+ },
+ {
+  "model": "AC24103MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Light Dimmer - 60 to 400 Watts - 2 Module",
+  "mrp": 2304,
+  "source_page": 161
+ },
+ {
+  "model": "AC24105MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Push Dimmer 0-10V - 2 Module",
+  "mrp": 13862,
+  "source_page": 161
+ },
+ {
+  "model": "AC24101MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Push Dimmer 150W With Neutral - 1 Module",
+  "mrp": 19802,
+  "source_page": 161
+ },
+ {
+  "model": "AC24104MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Push Dimmer 125W Without Neutral - 2 Module",
+  "mrp": 12872,
+  "source_page": 161
+ },
+ {
+  "model": "AC24106MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Touch Dimmer 5-300W/75W - 2 Module",
+  "mrp": 11882,
+  "source_page": 161
+ },
+ {
+  "model": "AC24107MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Rotary Dimmer 200W LED - 2 Module",
+  "mrp": 21782,
+  "source_page": 161
+ },
+ {
+  "model": "AC661MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 1 Module",
+  "mrp": 1848,
+  "source_page": 161
+ },
+ {
+  "model": "AC662MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Fan Step Regulator - 100 Watts - ISI - 2 Module",
+  "mrp": 2280,
+  "source_page": 161
+ },
+ {
+  "model": "AC665MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Fan Step Regulator - 70 Watts - ISI - 2 Module",
+  "mrp": 2420,
+  "source_page": 161
+ },
+ {
+  "model": "AC663MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Fan Step Regulator - 120 Watts - ISI - 2 Module",
+  "mrp": 2440,
+  "source_page": 161
+ },
+ {
+  "model": "AC664MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Fan Regulator - 8 Step - 100 Watts - ISI - 2 Module",
+  "mrp": 2164,
+  "source_page": 161
+ },
+ {
+  "model": "AC3163MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "6A - Socket - with Shutter - 3 Pin - ISI - 2 Module",
+  "mrp": 472,
+  "rating_a": 6,
+  "source_page": 162
+ },
+ {
+  "model": "AC3166MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "6/16A - Socket - with Shutter - 3 Pin - Indian - ISI - 2 Module",
+  "mrp": 922,
+  "source_page": 162
+ },
+ {
+  "model": "AC3167MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "6/16A - Socket - with Shutter - 3 Pin - Indian - ISI - 3 Module",
+  "mrp": 1122,
+  "source_page": 162
+ },
+ {
+  "model": "AC3408MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "USB Charger - 3000mA/15 Watts - Type A - 1 Module",
+  "mrp": 4042,
+  "source_page": 162
+ },
+ {
+  "model": "AC3410MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + A - 1 Module",
+  "mrp": 4610,
+  "source_page": 162
+ },
+ {
+  "model": "AC3411MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "USB Charger - 3000mA/15 Watts - Type A + C - 1 Module",
+  "mrp": 5288,
+  "source_page": 162
+ },
+ {
+  "model": "AC3412MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "USB Charger - 3000mA/15 Watts - Type C + C - 1 Module",
+  "mrp": 5778,
+  "source_page": 162
+ },
+ {
+  "model": "AC3409MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "USB Charger - Power Delivery - 20 Watts - Type C - 1 Module",
+  "mrp": 7596,
+  "source_page": 162
+ },
+ {
+  "model": "AC3406MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "USB Charger - Power Delivery - 30 Watts - Type C + C - 2 Module",
+  "mrp": 11096,
+  "source_page": 162
+ },
+ {
+  "model": "AC3401MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "USB Charger - Power Delivery - 45 Watts - Type C - 2 Module",
+  "mrp": 14322,
+  "source_page": 162
+ },
+ {
+  "model": "AC3415MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "USB Charger - Power Delivery - 65 Watts - Type C + C - 3 Module",
+  "mrp": 17542,
+  "source_page": 162
+ },
+ {
+  "model": "AC423MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Telephone Socket - Double RJ11 - 1 Module",
+  "mrp": 860,
+  "source_page": 162
+ },
+ {
+  "model": "AC424MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Telephone Socket - RJ11 - with Shutter - 1 Module",
+  "mrp": 520,
+  "source_page": 162
+ },
+ {
+  "model": "AC4306MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Information Socket - RJ45 - Cat 6A - UTP - 1 Module",
+  "mrp": 2346,
+  "source_page": 162
+ },
+ {
+  "model": "AC4315MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Information Socket - RJ45 Rear Pluggable - CAT6 - UTP - 2 Module",
+  "mrp": 5824,
+  "source_page": 162
+ },
+ {
+  "model": "AC4110MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "TV Co-axial Socket - 1 Module",
+  "mrp": 524,
+  "source_page": 162
+ },
+ {
+  "model": "AC618MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Electronic Chime - Bell Ding Dong - 230V - 2 Module",
+  "mrp": 856,
+  "source_page": 162
+ },
+ {
+  "model": "AC615MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Buzzer - 230V - 1 Module",
+  "mrp": 2318,
+  "source_page": 162
+ },
+ {
+  "model": "AC23105MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Bell Call Indicator - 1 Module",
+  "mrp": 3534,
+  "source_page": 162
+ },
+ {
+  "model": "AC25102MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "IR Motion Sensor with Neutral - 2 Module",
+  "mrp": 14862,
+  "source_page": 162
+ },
+ {
+  "model": "AC28102MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Contactless Door Switch - 12-24-48 V - 2 Module",
+  "mrp": 8586,
+  "source_page": 162
+ },
+ {
+  "model": "AC28101MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Contactless Light Switch - 230V AC - 2 Module",
+  "mrp": 7728,
+  "source_page": 162
+ },
+ {
+  "model": "AC653MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Skirting Light - with LED - 230V - 3 Module",
+  "mrp": 1900,
+  "source_page": 162
+ },
+ {
+  "model": "AC27107MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Hotel DND & MMR - Interlocked Internal DND & MMR Control Unit - 2 Module",
+  "mrp": 2734,
+  "source_page": 162
+ },
+ {
+  "model": "AC27108MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Hotel DND & MMR - External DND & MMR Control Unit - with Bell Push - 2 Module",
+  "mrp": 3778,
+  "source_page": 162
+ },
+ {
+  "model": "AC27110MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "16A - Key Card Switch - 230V - 2 Module",
+  "mrp": 9908,
+  "rating_a": 16,
+  "source_page": 162
+ },
+ {
+  "model": "AC27111MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "16A - Key Card Switch with RFID - 230V - 2 Module",
+  "mrp": 10336,
+  "rating_a": 16,
+  "source_page": 162
+ },
+ {
+  "model": "AC361MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Shaver Socket - 230V/120 - 230V - with Earth Connector",
+  "mrp": 10302,
+  "source_page": 162
+ },
+ {
+  "model": "AC20110MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Time Delay Switch - 2 Module",
+  "mrp": 12220,
+  "source_page": 162
+ },
+ {
+  "model": "AC22114MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - Master Switch - DP - 2 Way - ON/OFF - 2 Module",
+  "mrp": 948,
+  "rating_a": 20,
+  "pole_variant": "DP",
+  "source_page": 163
+ },
+ {
+  "model": "AC23115MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Master Push ON/OFF - 2 Way - 2 Module",
+  "mrp": 908,
+  "source_page": 163
+ },
+ {
+  "model": "AC21117MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Bedlight Switch - 2 Way - 2X1 2 Module",
+  "mrp": 908,
+  "rating_a": 10,
+  "source_page": 163
+ },
+ {
+  "model": "AC23119MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "10A - Push for Bedlight - 2 Way - 2X1 2 Module",
+  "mrp": 908,
+  "rating_a": 10,
+  "source_page": 163
+ },
+ {
+  "model": "AC627MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Surge Protector - 1 Module",
+  "mrp": 7364,
+  "source_page": 163
+ },
+ {
+  "model": "AC20111MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "16A - Motor Starter - 2 Module",
+  "mrp": 1566,
+  "rating_a": 16,
+  "source_page": 163
+ },
+ {
+  "model": "AC20112MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "25A - Motor Starter - 2 Module",
+  "mrp": 1604,
+  "rating_a": 25,
+  "source_page": 163
+ },
+ {
+  "model": "AC628MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "16A - SP - Modular MCB - C Curve - 1 Module",
+  "mrp": 916,
+  "rating_a": 16,
+  "poles": 1,
+  "pole_variant": "SP",
+  "curve": "C",
+  "source_page": 163
+ },
+ {
+  "model": "AC625MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "20A - SP - Modular MCB - C Curve - 1 Module",
+  "mrp": 916,
+  "rating_a": 20,
+  "poles": 1,
+  "pole_variant": "SP",
+  "curve": "C",
+  "source_page": 163
+ },
+ {
+  "model": "AC626MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "32A - SP - Modular MCB - C Curve - 1 Module",
+  "mrp": 916,
+  "rating_a": 32,
+  "poles": 1,
+  "pole_variant": "SP",
+  "curve": "C",
+  "source_page": 163
+ },
+ {
+  "model": "AC4430MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Female 3.5mm Jack - 1 Module",
+  "mrp": 7424,
+  "source_page": 163
+ },
+ {
+  "model": "AC4421MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Preterminated Sockets Female Hd15 - 1 Module",
+  "mrp": 10240,
+  "source_page": 163
+ },
+ {
+  "model": "AC4411MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Preterminated HDMI Socket - 1.4 - 1 Module",
+  "mrp": 11604,
+  "source_page": 163
+ },
+ {
+  "model": "AC4400MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Loudspeaker Socket - 1 Module",
+  "mrp": 1300,
+  "source_page": 163
+ },
+ {
+  "model": "AC4452MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Male XLR Jack - 2 Module",
+  "mrp": 10954,
+  "source_page": 163
+ },
+ {
+  "model": "AC4412MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Preterminated HDMI Socket - 1.4 - 2 Module",
+  "mrp": 12188,
+  "source_page": 163
+ },
+ {
+  "model": "AC4106MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "TV-R-SAT Socket - 2 Module",
+  "mrp": 6582,
+  "source_page": 163
+ },
+ {
+  "model": "AC4442MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Triple RCA Socket (Audio & Video) - 1 Module",
+  "mrp": 6526,
+  "source_page": 163
+ },
+ {
+  "model": "AC4362MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Preterminated USB Data Socket - 1 Module",
+  "mrp": 8754,
+  "source_page": 163
+ },
+ {
+  "model": "AC4360MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "USB Socket - 1 Module",
+  "mrp": 5882,
+  "source_page": 163
+ },
+ {
+  "model": "AC4470MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Line Dying Down - 100V (25 - 30W) - 2 Module",
+  "mrp": 21094,
+  "source_page": 163,
+  "notes": "description transcribed as printed"
+ },
+ {
+  "model": "AC4450MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Female XLR Jack - 2 Module",
+  "mrp": 13178,
+  "source_page": 163
+ },
+ {
+  "model": "AC4440MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "2 Female RCA Socket - 1 Module",
+  "mrp": 5318,
+  "source_page": 163
+ },
+ {
+  "model": "AC354MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Cord Outlet - with 8mm Diameter - 1 Module",
+  "mrp": 632,
+  "source_page": 163
+ },
+ {
+  "model": "AC150MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Blanking Plate - 1 Module",
+  "mrp": 80,
+  "source_page": 163
+ },
+ {
+  "model": "AC153MT",
+  "family": "Arteor Advance Classic Matt Titanium",
+  "description": "Blanking Plate - 2 Module",
+  "mrp": 138,
+  "source_page": 163
+ },
+ {
+  "model": "AA21104MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Switch - 1 Way - 1 Module",
+  "mrp": 316,
+  "rating_a": 10,
+  "source_page": 163
+ },
+ {
+  "model": "AA21106MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 586,
+  "rating_a": 10,
+  "source_page": 163
+ },
+ {
+  "model": "AA21105MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Switch - 1 Way - with Locator - 1 Module",
+  "mrp": 586,
+  "rating_a": 10,
+  "source_page": 163
+ },
+ {
+  "model": "AA21102MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Switch - 1 Way - with Locator (Blue) - 1 Module",
+  "mrp": 586,
+  "rating_a": 10,
+  "source_page": 163
+ },
+ {
+  "model": "AA22105MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Switch - 2 Way - 1 Module",
+  "mrp": 520,
+  "rating_a": 10,
+  "source_page": 163
+ },
+ {
+  "model": "AA22107MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 732,
+  "rating_a": 10,
+  "source_page": 163
+ },
+ {
+  "model": "AA21101MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "16A - Switch - 1 Way - 1 Module",
+  "mrp": 528,
+  "rating_a": 16,
+  "source_page": 164
+ },
+ {
+  "model": "AA21120MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "16A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 676,
+  "rating_a": 16,
+  "source_page": 164
+ },
+ {
+  "model": "AA22101MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "16A - Switch - 2 Way - 1 Module",
+  "mrp": 828,
+  "rating_a": 16,
+  "source_page": 164
+ },
+ {
+  "model": "AA22102MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "16A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 842,
+  "rating_a": 16,
+  "source_page": 164
+ },
+ {
+  "model": "AA21107MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "20A - Switch - 1 Way - 1 Module",
+  "mrp": 702,
+  "rating_a": 20,
+  "source_page": 164
+ },
+ {
+  "model": "AA21108MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "20A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 798,
+  "rating_a": 20,
+  "source_page": 164
+ },
+ {
+  "model": "AA22106MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "20A - Switch - 2 Way - 1 Module",
+  "mrp": 914,
+  "rating_a": 20,
+  "source_page": 164
+ },
+ {
+  "model": "AA22108MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "20A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 1016,
+  "rating_a": 20,
+  "source_page": 164
+ },
+ {
+  "model": "AA23102MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Bell Push - 1 Way - 1 Module",
+  "mrp": 582,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA23103MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Bell Push - 1 Way - with Locator - 1 Module",
+  "mrp": 772,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA23104MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Bell Push - 1 Way - with Locator (Blue) - 1 Module",
+  "mrp": 772,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA23101MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Push Button - 1 Way - 1 Module",
+  "mrp": 616,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA23108MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Push Button - 2 Way - 1 Module",
+  "mrp": 856,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA26104MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "Electric Roller Blinds - Double Switch for Electric Shutter - 2 Module",
+  "mrp": 1420,
+  "source_page": 164
+ },
+ {
+  "model": "AA24107MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "Rotary Dimmer 200W LED - 2 Module",
+  "mrp": 24158,
+  "source_page": 164
+ },
+ {
+  "model": "AA667MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "Fan Step Regulator - 70 Watts - ISI - 2 Module",
+  "mrp": 2532,
+  "source_page": 164
+ },
+ {
+  "model": "AA664MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "Fan Regulator - 8 Step - 100 Watts - ISI - 2 Module",
+  "mrp": 2264,
+  "source_page": 164
+ },
+ {
+  "model": "AA669MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "Fan Step Regulator - 120 Watts - ISI - 2 Module",
+  "mrp": 2540,
+  "source_page": 164
+ },
+ {
+  "model": "AA674MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "Temperature Room Control Unit",
+  "mrp": 20502,
+  "source_page": 164
+ },
+ {
+  "model": "AA3406MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "USB Charger - Power Delivery - 30 Watts - Type C + C - 2 Module",
+  "mrp": 12730,
+  "source_page": 164
+ },
+ {
+  "model": "AA3401MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "USB Charger - Power Delivery - 45 Watts - Type C - 2 Module",
+  "mrp": 16428,
+  "source_page": 164
+ },
+ {
+  "model": "AA27107MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "Hotel DND & MMR - Interlocked Internal DND & MMR Control Unit - 2 Module",
+  "mrp": 2838,
+  "source_page": 164
+ },
+ {
+  "model": "AA27108MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "Hotel DND & MUR - External DND & MUR Control Unit - with Bell Push - 2 Module",
+  "mrp": 3956,
+  "source_page": 164,
+  "notes": "printed 'MUR' (likely MMR typo in list)"
+ },
+ {
+  "model": "AA23115MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "Master Push ON/OFF - 2 Way - 1 Module",
+  "mrp": 954,
+  "source_page": 164
+ },
+ {
+  "model": "AA21117MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Bedlight Switch - 2 Way - 2X1 2 Module",
+  "mrp": 934,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA23119MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "10A - Push for Bedlight - 2 Way - 2X1 2 Module",
+  "mrp": 934,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA150MW",
+  "family": "Arteor Advance Elite Matt White",
+  "description": "Blanking Plate - 1 Module",
+  "mrp": 102,
+  "source_page": 164
+ },
+ {
+  "model": "AA21104MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "10A - Switch - 1 Way - 1 Module",
+  "mrp": 368,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA21106MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "10A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 668,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA21105MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "10A - Switch - 1 Way - with Locator - 1 Module",
+  "mrp": 668,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA22105MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "10A - Switch - 2 Way - 1 Module",
+  "mrp": 600,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA22107MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "10A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 856,
+  "rating_a": 10,
+  "source_page": 164
+ },
+ {
+  "model": "AA21101MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "16A - Switch - 1 Way - 1 Module",
+  "mrp": 616,
+  "rating_a": 16,
+  "source_page": 164
+ },
+ {
+  "model": "AA21120MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "16A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 768,
+  "rating_a": 16,
+  "source_page": 164
+ },
+ {
+  "model": "AA22101MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "16A - Switch - 2 Way - 1 Module",
+  "mrp": 958,
+  "rating_a": 16,
+  "source_page": 164
+ },
+ {
+  "model": "AA22102MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "16A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 984,
+  "rating_a": 16,
+  "source_page": 164
+ },
+ {
+  "model": "AA21107MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "20A - Switch - 1 Way - 1 Module",
+  "mrp": 798,
+  "rating_a": 20,
+  "source_page": 164
+ },
+ {
+  "model": "AA21108MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "20A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 920,
+  "rating_a": 20,
+  "source_page": 164
+ },
+ {
+  "model": "AA22106MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "20A - Switch - 2 Way - 1 Module",
+  "mrp": 1034,
+  "rating_a": 20,
+  "source_page": 164
+ },
+ {
+  "model": "AA22108MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "20A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 1148,
+  "rating_a": 20,
+  "source_page": 164
+ },
+ {
+  "model": "AA23102MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "10A - Bell Push - 1 Way - 1 Module",
+  "mrp": 654,
+  "rating_a": 10,
+  "source_page": 165
+ },
+ {
+  "model": "AA23103MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "10A - Bell Push - 1 Way - with Locator - 1 Module",
+  "mrp": 902,
+  "rating_a": 10,
+  "source_page": 165
+ },
+ {
+  "model": "AA23101MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "10A - Push Button - 1 Way - 1 Module",
+  "mrp": 680,
+  "rating_a": 10,
+  "source_page": 165
+ },
+ {
+  "model": "AA23108MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "10A - Push Button - 2 Way - 1 Module",
+  "mrp": 996,
+  "rating_a": 10,
+  "source_page": 165
+ },
+ {
+  "model": "AA26104MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "Electric Roller Blinds and Curtain Control - Double Switch for Electric Shutter - 2 Module",
+  "mrp": 1650,
+  "source_page": 165
+ },
+ {
+  "model": "AA24107MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "Rotary Dimmer 200W LED - 2 Module",
+  "mrp": 26138,
+  "source_page": 165
+ },
+ {
+  "model": "AA667MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "Fan Step Regulator - 70 Watts - ISI - 2 Module",
+  "mrp": 2904,
+  "source_page": 165
+ },
+ {
+  "model": "AA664MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "Fan Regulator - 8 Step - 100 Watts - ISI - 2 Module",
+  "mrp": 2598,
+  "source_page": 165
+ },
+ {
+  "model": "AA669MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "Fan Step Regulator - 120 Watts - ISI - 2 Module",
+  "mrp": 2928,
+  "source_page": 165
+ },
+ {
+  "model": "AA674MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "Temperature Room Control Unit",
+  "mrp": 23578,
+  "source_page": 165
+ },
+ {
+  "model": "AA3406MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "USB Charger - Power Delivery - 30 Watts - Type C + C - 2 Module",
+  "mrp": 13318,
+  "source_page": 165
+ },
+ {
+  "model": "AA3401MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "USB Charger - Power Delivery - 45 Watts - Type C - 2 Module",
+  "mrp": 17184,
+  "source_page": 165
+ },
+ {
+  "model": "AA27107MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "Hotel DND & MMR - Interlocked Internal DND & MMR Control Unit - 2 Module",
+  "mrp": 3278,
+  "source_page": 165
+ },
+ {
+  "model": "AA27108MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "Hotel DND & MUR - External DND & MUR Control Unit - with Bell Push - 2 Module",
+  "mrp": 4532,
+  "source_page": 165,
+  "notes": "printed 'MUR' (likely MMR typo in list)"
+ },
+ {
+  "model": "AA23115MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "Master Push ON/OFF - 2 Way - 1 Module",
+  "mrp": 1088,
+  "source_page": 165
+ },
+ {
+  "model": "AA21117MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "10A - Bedlight Switch - 2 Way - 2X1 2 Module",
+  "mrp": 1088,
+  "rating_a": 10,
+  "source_page": 165
+ },
+ {
+  "model": "AA23119MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "10A - Push for Bedlight - 2 Way - 2X1 2 Module",
+  "mrp": 1088,
+  "rating_a": 10,
+  "source_page": 165
+ },
+ {
+  "model": "AA150MB",
+  "family": "Arteor Advance Elite Matt Black",
+  "description": "Blanking Plate - 1 Module",
+  "mrp": 98,
+  "source_page": 165
+ },
+ {
+  "model": "AA21104MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "10A - Switch - 1 Way - 1 Module",
+  "mrp": 368,
+  "rating_a": 10,
+  "source_page": 165
+ },
+ {
+  "model": "AA21106MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "10A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 668,
+  "rating_a": 10,
+  "source_page": 165
+ },
+ {
+  "model": "AA21105MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "10A - Switch - 1 Way - with Locator - 1 Module",
+  "mrp": 668,
+  "rating_a": 10,
+  "source_page": 165
+ },
+ {
+  "model": "AA22105MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "10A - Switch - 2 Way - 1 Module",
+  "mrp": 600,
+  "rating_a": 10,
+  "source_page": 165
+ },
+ {
+  "model": "AA22107MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "10A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 856,
+  "rating_a": 10,
+  "source_page": 165
+ },
+ {
+  "model": "AA21101MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "16A - Switch - 1 Way - 1 Module",
+  "mrp": 616,
+  "rating_a": 16,
+  "source_page": 165
+ },
+ {
+  "model": "AA21120MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "16A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 768,
+  "rating_a": 16,
+  "source_page": 165
+ },
+ {
+  "model": "AA22101MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "16A - Switch - 2 Way - 1 Module",
+  "mrp": 958,
+  "rating_a": 16,
+  "source_page": 165
+ },
+ {
+  "model": "AA22102MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "16A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 984,
+  "rating_a": 16,
+  "source_page": 165
+ },
+ {
+  "model": "AA21107MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "20A - Switch - 1 Way - 1 Module",
+  "mrp": 798,
+  "rating_a": 20,
+  "source_page": 165
+ },
+ {
+  "model": "AA21108MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "20A - Switch - 1 Way - with Indicator - 1 Module",
+  "mrp": 920,
+  "rating_a": 20,
+  "source_page": 165
+ },
+ {
+  "model": "AA22106MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "20A - Switch - 2 Way - 1 Module",
+  "mrp": 1034,
+  "rating_a": 20,
+  "source_page": 165
+ },
+ {
+  "model": "AA22108MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "20A - Switch - 2 Way - with Indicator - 1 Module",
+  "mrp": 1148,
+  "rating_a": 20,
+  "source_page": 165
+ },
+ {
+  "model": "AA23102MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "10A - Bell Push - 1 Way - 1 Module",
+  "mrp": 654,
+  "rating_a": 10,
+  "source_page": 166
+ },
+ {
+  "model": "AA23103MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "10A - Bell Push - 1 Way - with Locator - 1 Module",
+  "mrp": 902,
+  "rating_a": 10,
+  "source_page": 166
+ },
+ {
+  "model": "AA23101MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "10A - Push Button - 1 Way - 1 Module",
+  "mrp": 680,
+  "rating_a": 10,
+  "source_page": 166
+ },
+ {
+  "model": "AA23108MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "10A - Push Button - 2 Way - 1 Module",
+  "mrp": 996,
+  "rating_a": 10,
+  "source_page": 166
+ },
+ {
+  "model": "AA26104MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "Electric Roller Blinds and Curtain Control - Double Switch for Electric Shutter - 2 Module",
+  "mrp": 1650,
+  "source_page": 166
+ },
+ {
+  "model": "AA24107MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "Rotary Dimmer 200W LED - 2 Module",
+  "mrp": 26138,
+  "source_page": 166
+ },
+ {
+  "model": "AA667MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "Fan Step Regulator - 70 Watts - ISI - 2 Module",
+  "mrp": 2904,
+  "source_page": 166
+ },
+ {
+  "model": "AA664MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "Fan Regulator - 8 Step - 100 Watts - ISI - 2 Module",
+  "mrp": 2598,
+  "source_page": 166
+ },
+ {
+  "model": "AA669MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "Fan Step Regulator - 120 Watts - ISI - 2 Module",
+  "mrp": 2928,
+  "source_page": 166
+ },
+ {
+  "model": "AA674MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "Temperature Room Control Unit",
+  "mrp": 23578,
+  "source_page": 166
+ },
+ {
+  "model": "AA3406MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "USB Charger - Power Delivery - 30 Watts - Type C + C - 2 Module",
+  "mrp": 13318,
+  "source_page": 166
+ },
+ {
+  "model": "AA3401MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "USB Charger - Power Delivery - 45 Watts - Type C - 2 Module",
+  "mrp": 17184,
+  "source_page": 166
+ },
+ {
+  "model": "AA27107MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "Hotel DND & MMR - Interlocked Internal DND & MMR Control Unit - 2 Module",
+  "mrp": 3278,
+  "source_page": 166
+ },
+ {
+  "model": "AA27108MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "Hotel DND & MUR - External DND & MUR Control Unit - with Bell Push - 2 Module",
+  "mrp": 4532,
+  "source_page": 166,
+  "notes": "printed 'MUR' (likely MMR typo in list)"
+ },
+ {
+  "model": "AA23115MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "Master Push ON/OFF - 2 Way - 1 Module",
+  "mrp": 1088,
+  "source_page": 166
+ },
+ {
+  "model": "AA21117MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "10A - Bedlight Switch - 2 Way - 2X1 2 Module",
+  "mrp": 1088,
+  "rating_a": 10,
+  "source_page": 166
+ },
+ {
+  "model": "AA23119MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "10A - Push for Bedlight - 2 Way - 2X1 2 Module",
+  "mrp": 1088,
+  "rating_a": 10,
+  "source_page": 166
+ },
+ {
+  "model": "AA150MT",
+  "family": "Arteor Advance Elite Matt Titanium",
+  "description": "Blanking Plate - 1 Module",
+  "mrp": 98,
+  "source_page": 166
+ },
+ {
+  "model": "AC1200MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - Matt White",
+  "mrp": 510,
+  "source_page": 166
+ },
+ {
+  "model": "AC1201MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Matt White",
+  "mrp": 528,
+  "source_page": 166
+ },
+ {
+  "model": "AC1202MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - Matt White",
+  "mrp": 612,
+  "source_page": 166
+ },
+ {
+  "model": "AC1203MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - Matt White",
+  "mrp": 700,
+  "source_page": 166
+ },
+ {
+  "model": "AC1205MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - Matt White",
+  "mrp": 964,
+  "source_page": 166
+ },
+ {
+  "model": "AC1207MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - Matt White",
+  "mrp": 1140,
+  "source_page": 166
+ },
+ {
+  "model": "AC1208MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*4 Module - Matt White",
+  "mrp": 1666,
+  "source_page": 166
+ },
+ {
+  "model": "AC1212MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 9 Module - Matt White",
+  "mrp": 1768,
+  "source_page": 166
+ },
+ {
+  "model": "AC1210MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*6 Module - Matt White",
+  "mrp": 2216,
+  "source_page": 166
+ },
+ {
+  "model": "AC1213MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*8 Module - Matt White",
+  "mrp": 2436,
+  "source_page": 166
+ },
+ {
+  "model": "AC1211MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3*6 Module - Matt White",
+  "mrp": 2872,
+  "source_page": 166
+ },
+ {
+  "model": "AC1136MW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Matt White",
+  "mrp": 638,
+  "source_page": 166
+ },
+ {
+  "model": "AC1200MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - Matt Black",
+  "mrp": 614,
+  "source_page": 166
+ },
+ {
+  "model": "AC1201MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Matt Black",
+  "mrp": 648,
+  "source_page": 166
+ },
+ {
+  "model": "AC1202MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - Matt Black",
+  "mrp": 686,
+  "source_page": 166
+ },
+ {
+  "model": "AC1203MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - Matt Black",
+  "mrp": 778,
+  "source_page": 166
+ },
+ {
+  "model": "AC1205MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - Matt Black",
+  "mrp": 1330,
+  "source_page": 166
+ },
+ {
+  "model": "AC1207MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - Matt Black",
+  "mrp": 1476,
+  "source_page": 167
+ },
+ {
+  "model": "AC1208MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*4 Module - Matt Black",
+  "mrp": 1872,
+  "source_page": 167
+ },
+ {
+  "model": "AC1212MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 9 Module - Matt Black",
+  "mrp": 1986,
+  "source_page": 167
+ },
+ {
+  "model": "AC1210MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*6 Module - Matt Black",
+  "mrp": 2430,
+  "source_page": 167
+ },
+ {
+  "model": "AC1213MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*8 Module - Matt Black",
+  "mrp": 2760,
+  "source_page": 167
+ },
+ {
+  "model": "AC1211MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3*6 Module - Matt Black",
+  "mrp": 3226,
+  "source_page": 167
+ },
+ {
+  "model": "AC1136MB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Matt Black",
+  "mrp": 1048,
+  "source_page": 167
+ },
+ {
+  "model": "AC1200MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - Matt Titanium",
+  "mrp": 614,
+  "source_page": 167
+ },
+ {
+  "model": "AC1201MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Matt Titanium",
+  "mrp": 648,
+  "source_page": 167
+ },
+ {
+  "model": "AC1202MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - Matt Titanium",
+  "mrp": 686,
+  "source_page": 167
+ },
+ {
+  "model": "AC1203MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - Matt Titanium",
+  "mrp": 778,
+  "source_page": 167
+ },
+ {
+  "model": "AC1205MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - Matt Titanium",
+  "mrp": 1330,
+  "source_page": 167
+ },
+ {
+  "model": "AC1207MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - Matt Titanium",
+  "mrp": 1476,
+  "source_page": 167
+ },
+ {
+  "model": "AC1208MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*4 Module - Matt Titanium",
+  "mrp": 1872,
+  "source_page": 167
+ },
+ {
+  "model": "AC1212MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 9 Module - Matt Titanium",
+  "mrp": 1986,
+  "source_page": 167
+ },
+ {
+  "model": "AC1210MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*6 Module - Matt Titanium",
+  "mrp": 2430,
+  "source_page": 167
+ },
+ {
+  "model": "AC1213MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*8 Module - Matt Titanium",
+  "mrp": 2760,
+  "source_page": 167
+ },
+ {
+  "model": "AC1211MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3*6 Module - Matt Titanium",
+  "mrp": 3226,
+  "source_page": 167
+ },
+ {
+  "model": "AC1136MT",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Matt Titanium",
+  "mrp": 1048,
+  "source_page": 167
+ },
+ {
+  "model": "AC1200FW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - Frosted White",
+  "mrp": 788,
+  "source_page": 167
+ },
+ {
+  "model": "AC1201FW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Frosted White",
+  "mrp": 842,
+  "source_page": 167
+ },
+ {
+  "model": "AC1202FW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - Frosted White",
+  "mrp": 902,
+  "source_page": 167
+ },
+ {
+  "model": "AC1203FW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - Frosted White",
+  "mrp": 960,
+  "source_page": 167
+ },
+ {
+  "model": "AC1205FW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - Frosted White",
+  "mrp": 1746,
+  "source_page": 167
+ },
+ {
+  "model": "AC1207FW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - Frosted White",
+  "mrp": 1922,
+  "source_page": 167
+ },
+ {
+  "model": "AC1208FW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*4 Module - Frosted White",
+  "mrp": 2482,
+  "source_page": 167
+ },
+ {
+  "model": "AC1210FW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*6 Module - Frosted White",
+  "mrp": 2998,
+  "source_page": 167
+ },
+ {
+  "model": "AC1136FW",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Frosted White",
+  "mrp": 1840,
+  "source_page": 167
+ },
+ {
+  "model": "AC1200FB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - Frosted Black",
+  "mrp": 788,
+  "source_page": 167
+ },
+ {
+  "model": "AC1201FB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Frosted Black",
+  "mrp": 842,
+  "source_page": 167
+ },
+ {
+  "model": "AC1202FB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - Frosted Black",
+  "mrp": 902,
+  "source_page": 167
+ },
+ {
+  "model": "AC1203FB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - Frosted Black",
+  "mrp": 960,
+  "source_page": 167
+ },
+ {
+  "model": "AC1205FB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - Frosted Black",
+  "mrp": 1746,
+  "source_page": 167
+ },
+ {
+  "model": "AC1207FB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - Frosted Black",
+  "mrp": 1922,
+  "source_page": 167
+ },
+ {
+  "model": "AC1208FB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*4 Module - Frosted Black",
+  "mrp": 2482,
+  "source_page": 167
+ },
+ {
+  "model": "AC1210FB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*6 Module - Frosted Black",
+  "mrp": 2998,
+  "source_page": 167
+ },
+ {
+  "model": "AC1136FB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Frosted Black",
+  "mrp": 1840,
+  "source_page": 167
+ },
+ {
+  "model": "AC1200BS",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - Brushed Stainless Steel",
+  "mrp": 3596,
+  "source_page": 167
+ },
+ {
+  "model": "AC1201BS",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Brushed Stainless Steel",
+  "mrp": 3844,
+  "source_page": 167
+ },
+ {
+  "model": "AC1202BS",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - Brushed Stainless Steel",
+  "mrp": 4134,
+  "source_page": 167
+ },
+ {
+  "model": "AC1203BS",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - Brushed Stainless Steel",
+  "mrp": 4388,
+  "source_page": 167
+ },
+ {
+  "model": "AC1205BS",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - Brushed Stainless Steel",
+  "mrp": 7986,
+  "source_page": 168
+ },
+ {
+  "model": "AC1207BS",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - Brushed Stainless Steel",
+  "mrp": 8782,
+  "source_page": 168
+ },
+ {
+  "model": "AC1208BS",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*4 Module - Brushed Stainless Steel",
+  "mrp": 11100,
+  "source_page": 168
+ },
+ {
+  "model": "AC1210BS",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*6 Module - Brushed Stainless Steel",
+  "mrp": 13682,
+  "source_page": 168
+ },
+ {
+  "model": "AC1136BS",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Brushed Stainless Steel",
+  "mrp": 4098,
+  "source_page": 168
+ },
+ {
+  "model": "AC1200SA",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - Solid Aluminium",
+  "mrp": 5134,
+  "source_page": 168
+ },
+ {
+  "model": "AC1201SA",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Solid Aluminium",
+  "mrp": 5494,
+  "source_page": 168
+ },
+ {
+  "model": "AC1202SA",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - Solid Aluminium",
+  "mrp": 5908,
+  "source_page": 168
+ },
+ {
+  "model": "AC1203SA",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - Solid Aluminium",
+  "mrp": 6270,
+  "source_page": 168
+ },
+ {
+  "model": "AC1205SA",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - Solid Aluminium",
+  "mrp": 11408,
+  "source_page": 168
+ },
+ {
+  "model": "AC1207SA",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - Solid Aluminium",
+  "mrp": 12544,
+  "source_page": 168
+ },
+ {
+  "model": "AC1208SA",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*4 Module - Solid Aluminium",
+  "mrp": 15856,
+  "source_page": 168
+ },
+ {
+  "model": "AC1210SA",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*6 Module - Solid Aluminium",
+  "mrp": 19546,
+  "source_page": 168
+ },
+ {
+  "model": "AC1136SA",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Solid Aluminium",
+  "mrp": 5854,
+  "source_page": 168
+ },
+ {
+  "model": "AC1200NB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - Midnight Blue",
+  "mrp": 5134,
+  "source_page": 168
+ },
+ {
+  "model": "AC1201NB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Midnight Blue",
+  "mrp": 5494,
+  "source_page": 168
+ },
+ {
+  "model": "AC1202NB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - Midnight Blue",
+  "mrp": 5908,
+  "source_page": 168
+ },
+ {
+  "model": "AC1203NB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - Midnight Blue",
+  "mrp": 6270,
+  "source_page": 168
+ },
+ {
+  "model": "AC1205NB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - Midnight Blue",
+  "mrp": 11408,
+  "source_page": 168
+ },
+ {
+  "model": "AC1207NB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - Midnight Blue",
+  "mrp": 12544,
+  "source_page": 168
+ },
+ {
+  "model": "AC1208NB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*4 Module - Midnight Blue",
+  "mrp": 15856,
+  "source_page": 168
+ },
+ {
+  "model": "AC1210NB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2*6 Module - Midnight Blue",
+  "mrp": 19546,
+  "source_page": 168
+ },
+ {
+  "model": "AC1136NB",
+  "family": "Arteor Advance Classic Cover Plate with Support Frame",
+  "description": "Cover Plate - for Shaver Socket-3 Module - Midnight Blue",
+  "mrp": 5854,
+  "source_page": 168
+ },
+ {
+  "model": "AA1202MW",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Round Plate - Cover Plate + Frame - 2 Module - Round - Matt White",
+  "mrp": 658,
+  "source_page": 168
+ },
+ {
+  "model": "AA1202MB",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Round Plate - Cover Plate + Frame - 2 Module - Round - Matt Black",
+  "mrp": 808,
+  "source_page": 168
+ },
+ {
+  "model": "AA1202MT",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Round Plate - Cover Plate + Frame - 2 Module - Round - Matt Titanium",
+  "mrp": 808,
+  "source_page": 168
+ },
+ {
+  "model": "AA1200FW",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - 1 x Elite - Frosted White",
+  "mrp": 984,
+  "source_page": 168
+ },
+ {
+  "model": "AA1201FW",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - 2 x Elite - Frosted White",
+  "mrp": 1054,
+  "source_page": 168
+ },
+ {
+  "model": "AA1202FW",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Round - Frosted White",
+  "mrp": 1054,
+  "source_page": 168
+ },
+ {
+  "model": "AA1203FW",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - 3 x Elite - Frosted White",
+  "mrp": 1130,
+  "source_page": 168
+ },
+ {
+  "model": "AA1204FW",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - 4 x Elite - Frosted White",
+  "mrp": 1248,
+  "source_page": 168,
+  "notes": "Lead time 8-10 weeks after order booking"
+ },
+ {
+  "model": "AA1200FB",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - 1 x Elite - Frosted Black",
+  "mrp": 984,
+  "source_page": 169
+ },
+ {
+  "model": "AA1201FB",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - 2 x Elite - Frosted Black",
+  "mrp": 1054,
+  "source_page": 169
+ },
+ {
+  "model": "AA1202FB",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Round - Frosted Black",
+  "mrp": 1054,
+  "source_page": 169
+ },
+ {
+  "model": "AA1203FB",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - 3 x Elite - Frosted Black",
+  "mrp": 1130,
+  "source_page": 169
+ },
+ {
+  "model": "AA1204FB",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - 4 x Elite - Frosted Black",
+  "mrp": 1248,
+  "source_page": 169,
+  "notes": "Lead time 8-10 weeks after order booking"
+ },
+ {
+  "model": "AA1200BS",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - 1 x Elite - Brushed Stainless Steel",
+  "mrp": 4492,
+  "source_page": 169
+ },
+ {
+  "model": "AA1201BS",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - 2 x Elite - Brushed Stainless Steel",
+  "mrp": 4806,
+  "source_page": 169
+ },
+ {
+  "model": "AA1202BS",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Round - Brushed Stainless Steel",
+  "mrp": 4806,
+  "source_page": 169
+ },
+ {
+  "model": "AA1203BS",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - 3 x Elite - Brushed Stainless Steel",
+  "mrp": 5170,
+  "source_page": 169
+ },
+ {
+  "model": "AA1200SA",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - 1 x Elite - Solid Aluminium",
+  "mrp": 6418,
+  "source_page": 169
+ },
+ {
+  "model": "AA1201SA",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - 2 x Elite - Solid Aluminium",
+  "mrp": 6870,
+  "source_page": 169
+ },
+ {
+  "model": "AA1202SA",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Round - Solid Aluminium",
+  "mrp": 6870,
+  "source_page": 169
+ },
+ {
+  "model": "AA1203SA",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - 3 x Elite - Solid Aluminium",
+  "mrp": 7386,
+  "source_page": 169
+ },
+ {
+  "model": "AA1204SA",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - 4 x Elite - Solid Aluminium",
+  "mrp": 8150,
+  "source_page": 169,
+  "notes": "Lead time 8-10 weeks after order booking"
+ },
+ {
+  "model": "AA1200NB",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 1 Module - 1 x Elite - Midnight Blue",
+  "mrp": 6418,
+  "source_page": 169
+ },
+ {
+  "model": "AA1201NB",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - 2 x Elite - Midnight Blue",
+  "mrp": 6870,
+  "source_page": 169
+ },
+ {
+  "model": "AA1202NB",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 2 Module - Round - Midnight Blue",
+  "mrp": 6870,
+  "source_page": 169
+ },
+ {
+  "model": "AA1203NB",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 3 Module - 3 x Elite - Midnight Blue",
+  "mrp": 7386,
+  "source_page": 169
+ },
+ {
+  "model": "AA1204NB",
+  "family": "Arteor Advance Elite Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - 4 x Elite - Midnight Blue",
+  "mrp": 8150,
+  "source_page": 169,
+  "notes": "Lead time 8-10 weeks after order booking"
+ },
+ {
+  "model": "AB1208FW",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - 2 x Classic + 2 x Elite - Frosted White",
+  "mrp": 1248,
+  "source_page": 169
+ },
+ {
+  "model": "AB1203FW",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + 2 x Elite - Frosted White",
+  "mrp": 2270,
+  "source_page": 169
+ },
+ {
+  "model": "AB1205FW",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 4 x Classic + 1 x Elite - Frosted White",
+  "mrp": 2270,
+  "source_page": 169
+ },
+ {
+  "model": "AB1202FW",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + Round - Frosted White",
+  "mrp": 2270,
+  "source_page": 169
+ },
+ {
+  "model": "AB1207FW",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - 5 x Classic + Round - Frosted White",
+  "mrp": 2498,
+  "source_page": 169
+ },
+ {
+  "model": "AB1208FB",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - 2 x Classic + 2 x Elite - Frosted Black",
+  "mrp": 1248,
+  "source_page": 169
+ },
+ {
+  "model": "AB1203FB",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + 2 x Elite - Frosted Black",
+  "mrp": 2270,
+  "source_page": 169
+ },
+ {
+  "model": "AB1205FB",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 4 x Classic + 1 x Elite - Frosted Black",
+  "mrp": 2270,
+  "source_page": 169
+ },
+ {
+  "model": "AB1202FB",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + Round - Frosted Black",
+  "mrp": 2270,
+  "source_page": 169
+ },
+ {
+  "model": "AB1207FB",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - 5 x Classic + Round - Frosted Black",
+  "mrp": 2498,
+  "source_page": 169
+ },
+ {
+  "model": "AB1208BS",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - 2 x Classic + 2 x Elite - Brushed Stainless Steel",
+  "mrp": 5704,
+  "source_page": 170
+ },
+ {
+  "model": "AB1203BS",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + 2 x Elite - Brushed Stainless Steel",
+  "mrp": 10382,
+  "source_page": 170
+ },
+ {
+  "model": "AB1205BS",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 4 x Classic + 1 x Elite - Brushed Stainless Steel",
+  "mrp": 10382,
+  "source_page": 170
+ },
+ {
+  "model": "AB1202BS",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + Round - Brushed Stainless Steel",
+  "mrp": 10382,
+  "source_page": 170
+ },
+ {
+  "model": "AB1207BS",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - 5 x Classic + Round - Brushed Stainless Steel",
+  "mrp": 11418,
+  "source_page": 170
+ },
+ {
+  "model": "AB1208SA",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - 2 x Classic + 2 x Elite - Solid Aluminium",
+  "mrp": 8150,
+  "source_page": 170
+ },
+ {
+  "model": "AB1203SA",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + 2 x Elite - Solid Aluminium",
+  "mrp": 14832,
+  "source_page": 170
+ },
+ {
+  "model": "AB1205SA",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 4 x Classic + 1 x Elite - Solid Aluminium",
+  "mrp": 14832,
+  "source_page": 170
+ },
+ {
+  "model": "AB1202SA",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + Round - Solid Aluminium",
+  "mrp": 14832,
+  "source_page": 170
+ },
+ {
+  "model": "AB1207SA",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - 5 x Classic + Round - Solid Aluminium",
+  "mrp": 16306,
+  "source_page": 170
+ },
+ {
+  "model": "AB1208NB",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 4 Module - 2 x Classic + 2 x Elite - Midnight Blue",
+  "mrp": 8150,
+  "source_page": 170
+ },
+ {
+  "model": "AB1203NB",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + 2 x Elite - Midnight Blue",
+  "mrp": 14832,
+  "source_page": 170
+ },
+ {
+  "model": "AB1205NB",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 4 x Classic + 1 x Elite - Midnight Blue",
+  "mrp": 14832,
+  "source_page": 170
+ },
+ {
+  "model": "AB1202NB",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 6 Module - 3 x Classic + Round - Midnight Blue",
+  "mrp": 14832,
+  "source_page": 170
+ },
+ {
+  "model": "AB1207NB",
+  "family": "Arteor Advance Hybrid Cover Plate with Support Frame",
+  "description": "Cover Plate + Frame - 8 Module - 5 x Classic + Round - Midnight Blue",
+  "mrp": 16306,
+  "source_page": 170
+ },
+ {
+  "model": "689007",
+  "family": "Arteor Advance Accessories - Metal Flush Boxes",
+  "description": "Metal Flush Box - 1/2 Module",
+  "mrp": 170,
+  "source_page": 170
+ },
+ {
+  "model": "689008",
+  "family": "Arteor Advance Accessories - Metal Flush Boxes",
+  "description": "Metal Flush Box - 3 Module",
+  "mrp": 170,
+  "source_page": 170
+ },
+ {
+  "model": "689009",
+  "family": "Arteor Advance Accessories - Metal Flush Boxes",
+  "description": "Metal Flush Box - 4 Module",
+  "mrp": 226,
+  "source_page": 170
+ },
+ {
+  "model": "689010",
+  "family": "Arteor Advance Accessories - Metal Flush Boxes",
+  "description": "Metal Flush Box - 6 Module",
+  "mrp": 358,
+  "source_page": 170
+ },
+ {
+  "model": "689042",
+  "family": "Arteor Advance Accessories - Metal Flush Boxes",
+  "description": "Metal Flush Box - 8 Module",
+  "mrp": 416,
+  "source_page": 170
+ },
+ {
+  "model": "689031",
+  "family": "Arteor Advance Accessories - Metal Flush Boxes",
+  "description": "Metal Flush Box - 4*2 Module",
+  "mrp": 414,
+  "source_page": 170
+ },
+ {
+  "model": "689029",
+  "family": "Arteor Advance Accessories - Metal Flush Boxes",
+  "description": "Metal Flush Box - 9 Module",
+  "mrp": 490,
+  "source_page": 170
+ },
+ {
+  "model": "689011",
+  "family": "Arteor Advance Accessories - Metal Flush Boxes",
+  "description": "Metal Flush Box - 12 Module",
+  "mrp": 624,
+  "source_page": 170
+ },
+ {
+  "model": "689013",
+  "family": "Arteor Advance Accessories - Metal Flush Boxes",
+  "description": "Metal Flush Box - 16 Module",
+  "mrp": 720,
+  "source_page": 170
+ },
+ {
+  "model": "689012",
+  "family": "Arteor Advance Accessories - Metal Flush Boxes",
+  "description": "Metal Flush Box - 18 Module",
+  "mrp": 788,
+  "source_page": 170
+ },
+ {
+  "model": "A1605WH",
+  "family": "Arteor Advance Accessories - Surface Mounting Boxes",
+  "description": "Plastic Surface Box - 1/2 Module",
+  "mrp": 166,
+  "source_page": 171
+ },
+ {
+  "model": "A1606WH",
+  "family": "Arteor Advance Accessories - Surface Mounting Boxes",
+  "description": "Plastic Surface Box - 3 Module",
+  "mrp": 202,
+  "source_page": 171
+ },
+ {
+  "model": "A1607WH",
+  "family": "Arteor Advance Accessories - Surface Mounting Boxes",
+  "description": "Plastic Surface Box - 4 Module",
+  "mrp": 238,
+  "source_page": 171
+ },
+ {
+  "model": "A1608WH",
+  "family": "Arteor Advance Accessories - Surface Mounting Boxes",
+  "description": "Plastic Surface Box - 6 Module",
+  "mrp": 298,
+  "source_page": 171
+ },
+ {
+  "model": "A1609WH",
+  "family": "Arteor Advance Accessories - Surface Mounting Boxes",
+  "description": "Plastic Surface Box - 8 Module",
+  "mrp": 336,
+  "source_page": 171
+ },
+ {
+  "model": "A1611WH",
+  "family": "Arteor Advance Accessories - Surface Mounting Boxes",
+  "description": "Plastic Surface Box - 4*2 Module",
+  "mrp": 410,
+  "source_page": 171
+ },
+ {
+  "model": "A1610WH",
+  "family": "Arteor Advance Accessories - Surface Mounting Boxes",
+  "description": "Plastic Surface Box - 9 Module",
+  "mrp": 422,
+  "source_page": 171
+ },
+ {
+  "model": "A1612WH",
+  "family": "Arteor Advance Accessories - Surface Mounting Boxes",
+  "description": "Plastic Surface Box - 12 Module",
+  "mrp": 1046,
+  "source_page": 171
+ },
+ {
+  "model": "A1614WH",
+  "family": "Arteor Advance Accessories - Surface Mounting Boxes",
+  "description": "Plastic Surface Box - 16 Module",
+  "mrp": 1078,
+  "source_page": 171
+ },
+ {
+  "model": "A1613WH",
+  "family": "Arteor Advance Accessories - Surface Mounting Boxes",
+  "description": "Plastic Surface Box - 18 Module",
+  "mrp": 1106,
+  "source_page": 171
+ },
+ {
+  "model": "AC52113MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Connected Switch - with Neutral - Wired - 1 Module",
+  "mrp": 11860,
+  "source_page": 180
+ },
+ {
+  "model": "AC52112MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Connected Switch Dimmer - with Neutral - 150 Watts - 1 Module",
+  "mrp": 13622,
+  "source_page": 180
+ },
+ {
+  "model": "AC5412MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - 16A - Connected Socket Module - 1 Module",
+  "mrp": 13508,
+  "rating_a": 16,
+  "source_page": 180
+ },
+ {
+  "model": "AC5310MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Connected Curtain/Roller Blind Switch - Wired - 1 Module",
+  "mrp": 14424,
+  "source_page": 180
+ },
+ {
+  "model": "AC5510MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Connected Step Fan Controller - with Neutral - 100W - 2 Module",
+  "mrp": 9988,
+  "source_page": 180
+ },
+ {
+  "model": "AC5110MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Connected Gateway - Wired - 2 Module",
+  "mrp": 21540,
+  "source_page": 180
+ },
+ {
+  "model": "AC5201MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - 1 Gang - Wireless Switch - 2 Module",
+  "mrp": 4914,
+  "source_page": 180
+ },
+ {
+  "model": "AC5202MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - 2 Gang - Wireless Switch - 2 Module",
+  "mrp": 5214,
+  "source_page": 180
+ },
+ {
+  "model": "AC5203MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - 3 Gang - Wireless Switch - 2 Module",
+  "mrp": 6410,
+  "source_page": 180
+ },
+ {
+  "model": "AC5700MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Wireless 4 Scenario Control Switch - 2 Module",
+  "mrp": 9000,
+  "source_page": 180
+ },
+ {
+  "model": "AC5701MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Home/Away Wireless Master Switch - 2 Module",
+  "mrp": 7206,
+  "source_page": 180
+ },
+ {
+  "model": "AC5702MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Wake Up/Sleep Wireless Scenario Control Switch - 2 Module",
+  "mrp": 5214,
+  "source_page": 180
+ },
+ {
+  "model": "AC5200MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - In-Wall - Wireless Switch - 1 Module",
+  "mrp": 6158,
+  "source_page": 180
+ },
+ {
+  "model": "AC5501MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - In Wall Wireless - Fan Control Switch - 1 Module",
+  "mrp": 8952,
+  "source_page": 180
+ },
+ {
+  "model": "AC5300MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - In Wireless - Curtain/Roller Blind Switch - 1 Module",
+  "mrp": 7104,
+  "source_page": 180
+ },
+ {
+  "model": "AC5703MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - In Wall Wake Up/Sleep Wireless Switch - 1 Module",
+  "mrp": 7206,
+  "source_page": 180
+ },
+ {
+  "model": "AC5704MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - In Wall Home/Away Wireless Switch - 1 Module",
+  "mrp": 7206,
+  "source_page": 180
+ },
+ {
+  "model": "AC5206MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Wireless - Batteryless - 1 Gang - Control Switch - 2 Module",
+  "mrp": 22226,
+  "source_page": 180
+ },
+ {
+  "model": "AC5207MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Wireless - Batteryless - 2 Gang - Control Switch - 2 Module",
+  "mrp": 25216,
+  "source_page": 180
+ },
+ {
+  "model": "AC5302MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Wireless - Batteryless - Curtain/Roller Blind Switch - 2 Module",
+  "mrp": 18470,
+  "source_page": 180
+ },
+ {
+  "model": "AC5707MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Wireless - Batteryless - Home/Away Master Switch - 2 Module",
+  "mrp": 18370,
+  "source_page": 180
+ },
+ {
+  "model": "AC5708MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Wireless - Batteryless - Wake Up/Sleep Scenario Switch - 2 Module",
+  "mrp": 18736,
+  "source_page": 180
+ },
+ {
+  "model": "AC5705MW",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt White",
+  "description": "Classic - Wireless - Batteryless - 4 Scenario Switch - 2 Module",
+  "mrp": 23400,
+  "source_page": 180
+ },
+ {
+  "model": "AC52113MT",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt Titanium",
+  "description": "Classic - Connected Switch - with Neutral - Wired - 1 Module",
+  "mrp": 13642,
+  "source_page": 180
+ },
+ {
+  "model": "AC52112MT",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt Titanium",
+  "description": "Classic - Connected Switch Dimmer - with Neutral - 150 Watts - 1 Module",
+  "mrp": 15660,
+  "source_page": 180
+ },
+ {
+  "model": "AC5412MT",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt Titanium",
+  "description": "Classic - 16A - Connected Socket Module - 1 Module",
+  "mrp": 15690,
+  "rating_a": 16,
+  "source_page": 180
+ },
+ {
+  "model": "AC5310MT",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt Titanium",
+  "description": "Classic - Connected Curtain/Roller Blind Switch - Wired - 1 Module",
+  "mrp": 16584,
+  "source_page": 180
+ },
+ {
+  "model": "AC5510MT",
+  "family": "Arteor Advance IoT Connected Homes Classic Matt Titanium",
+  "description": "Classic - Connected Step Fan Controller - with Neutral - 100W - 2 Module",
+  "mrp": 11484,
+  "source_page": 180
+ }
+]

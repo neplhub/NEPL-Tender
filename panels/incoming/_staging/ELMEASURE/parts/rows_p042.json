@@ -1,0 +1,20 @@
+[
+  {"model": "EACBA2NONC", "description": "Auxiliary Contactor 2NO+2NC, 4A/240VAC", "mrp": 1540, "family": "Auxiliary Contactors", "source_page": 42, "notes": "AC-15, 4A at 415V"},
+  {"model": "EACBA4NO", "description": "Auxiliary Contactor 4NO, 4A/240VAC", "mrp": 1600, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACBA3NO1NC", "description": "Auxiliary Contactor 3NO+1NC, 4A/240VAC", "mrp": 1660, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACDA3NO1NC", "description": "Auxiliary Contactor 3NO+1NC, 4A/110VAC", "mrp": 1630, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACDD3NO1NC", "description": "Auxiliary Contactor 3NO+1NC, 4A/110VDC", "mrp": 2250, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACCA3NO1NC", "description": "Auxiliary Contactor 3NO+1NC, 4A/415VAC", "mrp": 1500, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACBD3NO1NC", "description": "Auxiliary Contactor 3NO+1NC, 4A/220VDC", "mrp": 1900, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACAD2NONC", "description": "Auxiliary Contactor 2NO+2NC, 4A/24VDC", "mrp": 2070, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACAD4NO", "description": "Auxiliary Contactor 4NO, 4A/24VDC", "mrp": 2070, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACAA2NONC", "description": "Auxiliary Contactor 2NO+2NC, 4A/24VAC", "mrp": 1540, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACAA4NO", "description": "Auxiliary Contactor 4NO, 4A/24VAC", "mrp": 1540, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACDD4NO", "description": "Auxiliary Contactor 4NO, 4A/110VDC", "mrp": 2160, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACDA4NO", "description": "Auxiliary Contactor 4NO, 4A/110VAC", "mrp": 1520, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACDA2NONC", "description": "Auxiliary Contactor 2NO+2NC, 4A/110VAC", "mrp": 2250, "family": "Auxiliary Contactors", "source_page": 42, "notes": ""},
+  {"model": "EACTA4NC", "description": "Top Add-On Block, EX0 4NC", "mrp": 690, "family": "Add-On Block - Auxiliary Contactor", "source_page": 42, "notes": ""},
+  {"model": "EACTA1NO3NC", "description": "Top Add-On Block, EX0 1NO3NC", "mrp": 750, "family": "Add-On Block - Auxiliary Contactor", "source_page": 42, "notes": ""},
+  {"model": "EACTA4NO", "description": "Top Add-On Block, EX0 4NO", "mrp": 660, "family": "Add-On Block - Auxiliary Contactor", "source_page": 42, "notes": ""},
+  {"model": "EACTA2NONC", "description": "Top Add-On Block, EX0 2NONC", "mrp": 660, "family": "Add-On Block - Auxiliary Contactor", "source_page": 42, "notes": ""}
+]

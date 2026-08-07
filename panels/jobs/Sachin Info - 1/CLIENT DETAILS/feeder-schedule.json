@@ -1,0 +1,167 @@
+{
+  "project": "SACHIN INFO 1",
+  "source": "CLIENT DETAILS/: two WhatsApp photos of a handwritten note dated 11/11 + 'Electrical load (sachin infra).pdf' (load list, total 380.57 kW). Built purely from this job's own client details per user instruction 2026-07-16. Make LEGRAND/SCHNEIDER (client-stated pair; sub-panel kits are SCHNEIDER, inside the pair). Needed load 380+ kW -> 630A incomer is consistent (~450 kVA at 415V). I/C & O/C bottom entry, I/C cable 240 sqmm, stand 400mm(H) -> floor mounting, door, '50 inch space available' recorded as a siting constraint (NOT taken as panel width). Fault level NOT stated: incomer 36 kA by house rule (400A+ incomer -> 36 kA); outgoing 100A MCCB at 25 kA per user answer 2026-07-16. 100A MCCB poles FP and item-9 '40A ?P MCB' read as FP, both per user answer 2026-07-16. MCB/RCCB/ELCB are 10 kA-class devices by construction - the panel kA does not apply to them. Panel 2 is the client's second page: a wall-mounted 630A MCCB enclosure with R/Y/B indication only.",
+  "panels": [
+    {
+      "name": "PDB PANEL",
+      "archetype": "sub-panel",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 36},
+          {"role": "outgoing", "ka": 25}
+        ],
+        "release_type": "TM",
+        "mounting": "Floor Mounting (client: 400mm high stand)",
+        "cable_entry": "BOTTOM (client: I/C & O/C bottom; I/C cable 240 sqmm)"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 630, "poles": 4,
+         "qty": 1, "title": "630A FP MCCB (I/C)",
+         "kit_id": "K-SUB-PANEL-MCCB-INCOMER",
+         "names": ["client: 630A MCCB with handle = 1 no; poles FP assumed (metered 3-ph incomer with neutral distribution); kit forced out-of-band (largest learned incomer is 315A) - rows are rating-templated, confirm the block"],
+         "client_items": [
+           {"item": "MCCB",
+            "conf": "100%",
+            "basis": "client stated: 630A MCCB with handle; kA defaulted - house rule: 400A+ incomer -> 36 kA"},
+           {"item": "EXTENDED ROTARY HANDLE",
+            "conf": "100%", "basis": "client: 'with handle'"},
+           {"item": "LED INDICATION - R PHASE",
+            "conf": "100%", "basis": "client: R,Y,B indication"},
+           {"item": "LED INDICATION - Y PHASE",
+            "conf": "100%", "basis": "client: R,Y,B indication"},
+           {"item": "LED INDICATION - B PHASE",
+            "conf": "100%", "basis": "client: R,Y,B indication"},
+           {"item": "MFM",
+            "conf": "100%", "basis": "client: MFM meter"},
+           {"item": "AMMETER",
+            "desc": "DIGITAL AMP METER, CLASS 1, AUX. SUPPLY: 40-300V AC/DC, SIZE 96 X 96",
+            "make": "SECURE/ REPUTED", "qty": 1, "unit": "NOS.",
+            "conf": "100%",
+            "basis": "client stated: A meter (not covered by the MFM - client asked for both)"},
+           {"item": "ASS",
+            "desc": "6A", "make": "SALZER", "qty": 1, "unit": "NOS.",
+            "conf": "60%",
+            "basis": "assumed: ammeter read through a selector switch (house practice); not client-stated"},
+           {"item": "VOLTMETER",
+            "desc": "DIGITAL VOLT METER, CLASS 1, AUX. SUPPLY: 40-300V AC/DC, SIZE 96 X 96",
+            "make": "SECURE/ REPUTED", "qty": 1, "unit": "NOS.",
+            "conf": "100%",
+            "basis": "client stated: volt meter"},
+           {"item": "VSS",
+            "desc": "6A", "make": "SALZER", "qty": 1, "unit": "NOS.",
+            "conf": "60%",
+            "basis": "assumed: voltmeter read through a selector switch (house practice); not client-stated"},
+           {"item": "EARTH FAULT RELAY",
+            "desc": "ELR WITH CBCT", "make": "REPUTED", "qty": 1, "unit": "NOS.",
+            "conf": "90%",
+            "basis": "client stated: ELR; CBCT assumed as its required sensing accessory - confirm CBCT size against the 240 sqmm I/C cable"}
+         ]},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 100, "poles": 4,
+         "qty": 1, "title": "100A FP MCCB",
+         "names": ["FIRE PUMP (client bracket); poles FP + 25 kA per user answer 2026-07-16"],
+         "client_items": [
+           {"item": "MCCB",
+            "conf": "100%",
+            "basis": "client stated: 100A MCCB with on/off/trip indication; poles FP + 25 kA per user answer 2026-07-16"},
+           {"item": "LED INDICATION - ON",
+            "desc": "RED, 230V AC", "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "conf": "100%", "basis": "client: on/off/trip indication"},
+           {"item": "LED INDICATION - OFF",
+            "desc": "GREEN, 230V AC", "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "conf": "100%", "basis": "client: on/off/trip indication"},
+           {"item": "LED INDICATION - TRIP",
+            "desc": "AMBER, 230V AC", "make": "TEKNIC", "qty": 1, "unit": "NOS.",
+            "conf": "100%", "basis": "client: on/off/trip indication"},
+           {"item": "AUXILIARY CONTACT",
+            "desc": "FOR ON, OFF, TRIP", "make": "SCHNEIDER", "qty": 1, "unit": "NOS.",
+            "conf": "60%",
+            "basis": "assumed: the on/off/trip LEDs need an auxiliary contact on the MCCB; not client-stated"}
+         ]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 40, "poles": 2,
+         "qty": 2, "title": "40A DP MCB",
+         "names": ["FIRE PUMP (client bracket)"],
+         "client_items": [
+           {"item": "MCB", "conf": "100%",
+            "basis": "client stated: 40A DP MCB = 2 nos (fire pump group)"}
+         ]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 16, "poles": 2,
+         "qty": 1, "title": "16A DP MCB",
+         "names": ["FIRE PUMP (client bracket)"],
+         "client_items": [
+           {"item": "MCB", "conf": "100%",
+            "basis": "client stated: 16A DP MCB = 1 no (fire pump group)"}
+         ]},
+        {"role": "outgoing", "device": "RCCB", "rating_a": 63, "poles": 4,
+         "qty": 3, "title": "63A FP RCCB (30 MA)",
+         "names": ["AC UNITS - client: 1 indoor, 2 outdoor"],
+         "client_items": [
+           {"item": "RCCB",
+            "desc": "63A, FP, 30 MA", "make": "SCHNEIDER", "qty": 1, "unit": "NOS.",
+            "conf": "100%",
+            "basis": "client stated: 63A FP 30mA RCCB = 3 nos (1 indoor, 2 outdoor - AC)"}
+         ]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 63, "poles": 4,
+         "qty": 5, "title": "63A FP MCB",
+         "names": ["client line 5: 4 nos (unlabelled) + client line 8: 1 no SPARE"],
+         "client_items": [
+           {"item": "MCB", "conf": "100%",
+            "basis": "client stated: 63A FP MCB - 4 nos (line 5) + 1 no spare (line 8)"}
+         ]},
+        {"role": "outgoing", "device": "ELCB", "rating_a": 63, "poles": 4,
+         "qty": 1, "title": "63A FP ELCB (300 MA)",
+         "names": ["LIFT (client bracket)"],
+         "client_items": [
+           {"item": "ELCB",
+            "desc": "63A, FP, 300 MA", "make": "SCHNEIDER", "qty": 1, "unit": "NOS.",
+            "conf": "100%",
+            "basis": "client stated: 63A FP ELCB 300mA = 1 no (lift)"}
+         ]},
+        {"role": "outgoing", "device": "ELCB", "rating_a": 25, "poles": 2,
+         "qty": 1, "title": "25A DP ELCB (30 MA)",
+         "names": ["LIFT (client bracket)"],
+         "client_items": [
+           {"item": "ELCB",
+            "desc": "25A, DP, 30 MA", "make": "SCHNEIDER", "qty": 1, "unit": "NOS.",
+            "conf": "100%",
+            "basis": "client stated: 25A DP ELCB 30mA = 1 no (lift)"}
+         ]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 40, "poles": 4,
+         "qty": 3, "title": "40A FP MCB",
+         "names": ["SPARE - client line 9: 1 no (poles read FP per user answer 2026-07-16) + line 10: 2 nos"],
+         "client_items": [
+           {"item": "MCB", "conf": "100%",
+            "basis": "client stated: 40A FP MCB - 1 no (line 9, poles read FP per user answer 2026-07-16) + 2 nos (line 10), all spare"}
+         ]}
+      ]
+    },
+    {
+      "name": "630A MCCB ENCLOSURE",
+      "archetype": "distribution-plain",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 36}
+        ],
+        "release_type": "TM",
+        "mounting": "Wall Mounting (client stated)",
+        "cable_entry": "BOTTOM (assumed, as the PDB; confirm)"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 630, "poles": 4,
+         "qty": 1, "title": "630A FP MCCB (I/C)",
+         "kit_id": "K-DISTRIBUTION-PLAIN-MCCB-INCOMER",
+         "names": ["client page 2: 630A MCCB enclosure - 1 no; wall mount; poles FP assumed; kit forced out-of-band (learned band 200-320A) - rows are rating-templated, confirm the block"],
+         "client_items": [
+           {"item": "MCCB",
+            "conf": "100%",
+            "basis": "client stated: 630A MCCB (enclosure item 1); kA defaulted - house rule: 400A+ incomer -> 36 kA"},
+           {"item": "LED INDICATION - R PHASE",
+            "conf": "100%", "basis": "client: R,Y,B indication (enclosure item 2)"},
+           {"item": "LED INDICATION - Y PHASE",
+            "conf": "100%", "basis": "client: R,Y,B indication (enclosure item 2)"},
+           {"item": "LED INDICATION - B PHASE",
+            "conf": "100%", "basis": "client: R,Y,B indication (enclosure item 2)"}
+         ]}
+      ]
+    }
+  ]
+}

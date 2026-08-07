@@ -1,0 +1,6 @@
+[
+  {"model": "ET5030D11300", "description": "ET 5030 Multi Channel Load Manager, Cl 1.0, RS485 32A Inbuilt Without Display - 9 Channel", "mrp": null, "family": "Branch Circuit Monitor: EL-Tag", "source_page": 19, "notes": "Price On Request; CAT 3"},
+  {"model": "ET5030D11500", "description": "ET 5030 Multi Channel Load Manager, Cl 1.0, RS485 50A Inbuilt Without Display - 9 Channel", "mrp": null, "family": "Branch Circuit Monitor: EL-Tag", "source_page": 19, "notes": "Price On Request; CAT 3"},
+  {"model": "PN8700P1100M", "description": "PN 8700M High Profile (LCD) Multifunction Meter, Cl 1.0, RS485 (EL-Tag Master)", "mrp": null, "family": "High Profile Multifunction Meter: Master Meter, 96x96mm", "source_page": 19, "notes": "Price on Request; CAT 3"},
+  {"model": "PN8700P3R00M", "description": "PN 8700M High Profile (LCD) Multifunction Meter, Cl 0.5S, RS485+Ethernet+USB (EL-Tag Master)", "mrp": null, "family": "High Profile Multifunction Meter: Master Meter, 96x96mm", "source_page": 19, "notes": "Price on Request; CAT 3"}
+]

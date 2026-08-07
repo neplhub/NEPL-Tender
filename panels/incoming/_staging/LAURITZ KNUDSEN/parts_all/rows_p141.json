@@ -1,0 +1,2359 @@
+[
+  {
+    "model": "AUSP023P40-1500",
+    "description": "SPD Type 2, Imax 40kA, 3P, 4 Mod, Uc 1500, 800V Solar Application",
+    "family": "SPD",
+    "mrp": 17250,
+    "source_page": 141,
+    "pole_variant": "3P",
+    "voltage": "800V"
+  },
+  {
+    "model": "AUSP123P50-1360",
+    "description": "SPD Type 1+2, Iimp 12.5kA, 3P, 5 Mod, Uc 1360, 800V Solar Application",
+    "family": "SPD",
+    "mrp": 51750,
+    "source_page": 141,
+    "pole_variant": "3P",
+    "voltage": "800V"
+  },
+  {
+    "model": "AUSP123P50-880",
+    "description": "SPD Type 1+2, Iimp 12.5kA, 3P, 4 Mod, Uc 880, 800V Solar Application",
+    "family": "SPD",
+    "mrp": 35500,
+    "source_page": 141,
+    "pole_variant": "3P",
+    "voltage": "800V"
+  },
+  {
+    "model": "AUSP121PN50D",
+    "description": "SPD Type 1+2, Iimp 12.5kA, Imax 50kA, 1P+N, 2 Mod, 440V (Common+Differential)",
+    "family": "SPD",
+    "mrp": 13750,
+    "source_page": 141
+  },
+  {
+    "model": "AUSP123PN50D",
+    "description": "SPD Type 1+2, Iimp 12.5kA, Imax 50kA, 3P+N, 4 Mod, 440V (Common+Differential)",
+    "family": "SPD",
+    "mrp": 26335,
+    "source_page": 141
+  },
+  {
+    "model": "AUSP021PN40D",
+    "description": "SPD Type 2, Imax 40kA, 1P+N, 1 Mod, 440V (Common+Differential)",
+    "family": "SPD",
+    "mrp": 8595,
+    "source_page": 141
+  },
+  {
+    "model": "AUSP023PN40D",
+    "description": "SPD Type 2, Imax 40kA, 3P+N, 2 Mod, 440V (Common+Differential)",
+    "family": "SPD",
+    "mrp": 17175,
+    "source_page": 141
+  },
+  {
+    "model": "AUSP021PN15D",
+    "description": "SPD Type 2, Imax 15kA, 1P+N, 1 Mod, 440V (Common+Differential)",
+    "family": "SPD",
+    "mrp": 6875,
+    "source_page": 141
+  },
+  {
+    "model": "AUSP023PN15D",
+    "description": "SPD Type 2, Imax 15kA, 3P+N, 2 Mod, 440V (Common+Differential)",
+    "family": "SPD",
+    "mrp": 13525,
+    "source_page": 141
+  },
+  {
+    "model": "AUSP121PN100D",
+    "description": "SPD Type 1+2, Iimp 8kA, Imax 100kA, 1P+N, 2 Mod, 440V (Common+Differential)",
+    "family": "SPD",
+    "mrp": 12360,
+    "source_page": 141
+  },
+  {
+    "model": "AUSP123PN100D",
+    "description": "SPD Type 1+2, Iimp 8kA, Imax 100kA, 3P+N, 4 Mod, 440V (Common+Differential)",
+    "family": "SPD",
+    "mrp": 24290,
+    "source_page": 141
+  },
+  {
+    "model": "AUSP021PN70D",
+    "description": "SPD Type 2, Imax 70kA, 1P+N, 2 Mod, 440V (Common+Differential)",
+    "family": "SPD",
+    "mrp": 13500,
+    "source_page": 141
+  },
+  {
+    "model": "AUSP023PN70D",
+    "description": "SPD Type 2, Imax 70kA, 3P+N, 4 Mod, 440V (Common+Differential)",
+    "family": "SPD",
+    "mrp": 22485,
+    "source_page": 141
+  },
+  {
+    "model": "AUSC021PN15D",
+    "description": "SPD Cartridge for AUSP021PN15D",
+    "family": "SPD Cartridge",
+    "mrp": 3380,
+    "source_page": 141
+  },
+  {
+    "model": "AUSC021PN40D",
+    "description": "SPD Cartridge for AUSP021PN40D",
+    "family": "SPD Cartridge",
+    "mrp": 4210,
+    "source_page": 141
+  },
+  {
+    "model": "AUSC021PN70D",
+    "description": "SPD Cartridge for AUSP021PN70D / AUSP023PN70D",
+    "family": "SPD Cartridge",
+    "mrp": 4500,
+    "source_page": 141
+  },
+  {
+    "model": "AUSC023PN15D",
+    "description": "SPD Cartridge for AUSP023PN15D",
+    "family": "SPD Cartridge",
+    "mrp": 4420,
+    "source_page": 141
+  },
+  {
+    "model": "AUSC023PN40D",
+    "description": "SPD Cartridge for AUSP023PN40D",
+    "family": "SPD Cartridge",
+    "mrp": 5620,
+    "source_page": 141
+  },
+  {
+    "model": "AUSC121PN100D",
+    "description": "SPD Cartridge for AUSP121PN100D / AUSP123PN100D",
+    "family": "SPD Cartridge",
+    "mrp": 6745,
+    "source_page": 141
+  },
+  {
+    "model": "AUSC121PN50D",
+    "description": "SPD Cartridge for AUSP121PN50D / AUSP123PN50D",
+    "family": "SPD Cartridge",
+    "mrp": 7280,
+    "source_page": 141
+  },
+  {
+    "model": "AUSC023PN15DG",
+    "description": "SPD Cartridge for AUSP023PN15D",
+    "family": "SPD Cartridge",
+    "mrp": 4900,
+    "source_page": 141
+  },
+  {
+    "model": "AUSC023PN40DG",
+    "description": "SPD Cartridge for AUSP023PN40D",
+    "family": "SPD Cartridge",
+    "mrp": 5115,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030001",
+    "description": "Single Phase ACCL 30A/1A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL010301E5",
+    "description": "Single Phase ACCL 30A/1.5A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030002",
+    "description": "Single Phase ACCL 30A/2A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL010302E5",
+    "description": "Single Phase ACCL 30A/2.5A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030003",
+    "description": "Single Phase ACCL 30A/3A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030004",
+    "description": "Single Phase ACCL 30A/4A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030005",
+    "description": "Single Phase ACCL 30A/5A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030006",
+    "description": "Single Phase ACCL 30A/6A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030008",
+    "description": "Single Phase ACCL 30A/8A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030010",
+    "description": "Single Phase ACCL 30A/10A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030012",
+    "description": "Single Phase ACCL 30A/12A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030015",
+    "description": "Single Phase ACCL 30A/15A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030020",
+    "description": "Single Phase ACCL 30A/20A, 4 Mod",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL01030030",
+    "description": "Single Phase ACCL 30A/30A, 4 Mod (non-current limiting variant)",
+    "family": "ACCL Single Phase",
+    "mrp": 3045,
+    "source_page": 141,
+    "notes": "cat printed as 'AUCL01030030*'; * = non-current limiting variant"
+  },
+  {
+    "model": "AUCL03032032",
+    "description": "Three Phase ACCL (AC-1) EB/DG 32A / 32A",
+    "family": "ACCL Three Phase",
+    "mrp": 18415,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL03040032",
+    "description": "Three Phase ACCL (AC-1) EB/DG 40A / 32A",
+    "family": "ACCL Three Phase",
+    "mrp": 18975,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL03040040",
+    "description": "Three Phase ACCL (AC-1) EB/DG 40A / 40A",
+    "family": "ACCL Three Phase",
+    "mrp": 20540,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL03050050",
+    "description": "Three Phase ACCL (AC-1) EB/DG 50A / 50A",
+    "family": "ACCL Three Phase",
+    "mrp": 29275,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL03063050",
+    "description": "Three Phase ACCL (AC-1) EB/DG 63A / 50A",
+    "family": "ACCL Three Phase",
+    "mrp": 32300,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL03063063",
+    "description": "Three Phase ACCL (AC-1) EB/DG 63A / 63A",
+    "family": "ACCL Three Phase",
+    "mrp": 36590,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL03080080",
+    "description": "Three Phase ACCL (AC-1) EB/DG 80A / 80A",
+    "family": "ACCL Three Phase",
+    "mrp": 55765,
+    "source_page": 141
+  },
+  {
+    "model": "AUCL03125125",
+    "description": "Three Phase ACCL (AC-1) EB/DG 125A / 125A",
+    "family": "ACCL Three Phase",
+    "mrp": 93870,
+    "source_page": 141
+  },
+  {
+    "model": "AUC00202500",
+    "description": "Changeover Switch Double Pole 25A, 2 Mod",
+    "family": "Changeover Switch",
+    "mrp": 2270,
+    "source_page": 142,
+    "rating_a": 25,
+    "pole_variant": "DP"
+  },
+  {
+    "model": "AUC00204000",
+    "description": "Changeover Switch Double Pole 40A, 2 Mod",
+    "family": "Changeover Switch",
+    "mrp": 3475,
+    "source_page": 142,
+    "rating_a": 40,
+    "pole_variant": "DP"
+  },
+  {
+    "model": "AUC00206300",
+    "description": "Changeover Switch Double Pole 63A, 3 Mod",
+    "family": "Changeover Switch",
+    "mrp": 4040,
+    "source_page": 142,
+    "rating_a": 63,
+    "pole_variant": "DP"
+  },
+  {
+    "model": "AUC00404000",
+    "description": "Changeover Switch Four Pole 40A, 4 Mod",
+    "family": "Changeover Switch",
+    "mrp": 5985,
+    "source_page": 142,
+    "rating_a": 40,
+    "pole_variant": "FP"
+  },
+  {
+    "model": "AUC00406300",
+    "description": "Changeover Switch Four Pole 63A, 6 Mod",
+    "family": "Changeover Switch",
+    "mrp": 6785,
+    "source_page": 142,
+    "rating_a": 63,
+    "pole_variant": "FP"
+  },
+  {
+    "model": "AUAXAC240",
+    "description": "Auxiliary Contact 1NO+1NC, 0.5 Mod, 240V AC / 24V DC",
+    "family": "Accessories",
+    "mrp": 1255,
+    "source_page": 142,
+    "voltage": "240V AC / 24V DC"
+  },
+  {
+    "model": "AUATAC240",
+    "description": "AUX/TAC 1NO+1NC, 0.5 Mod, 240V AC / 24V DC",
+    "family": "Accessories",
+    "mrp": 1470,
+    "source_page": 142,
+    "voltage": "240V AC / 24V DC"
+  },
+  {
+    "model": "AUATAC240HR",
+    "description": "HR AUX/TAC 1NO+1NC, 0.5 Mod, 240V AC / 24V DC",
+    "family": "Accessories",
+    "mrp": 1470,
+    "source_page": 142,
+    "voltage": "240V AC / 24V DC"
+  },
+  {
+    "model": "AUUVAC240",
+    "description": "Undervoltage Release, 1 Mod, 240V AC",
+    "family": "Accessories",
+    "mrp": 2965,
+    "source_page": 142,
+    "voltage": "240V AC"
+  },
+  {
+    "model": "AUUVDC024",
+    "description": "Undervoltage Release, 1 Mod, 24V DC",
+    "family": "Accessories",
+    "mrp": 2965,
+    "source_page": 142,
+    "voltage": "24V DC"
+  },
+  {
+    "model": "AUOVAC240",
+    "description": "Overvoltage Release, 1 Mod, 240V AC",
+    "family": "Accessories",
+    "mrp": 3665,
+    "source_page": 142,
+    "voltage": "240V AC"
+  },
+  {
+    "model": "AUSRAC240",
+    "description": "Shunt Release, 1 Mod, 240V AC",
+    "family": "Accessories",
+    "mrp": 3400,
+    "source_page": 142,
+    "voltage": "240V AC"
+  },
+  {
+    "model": "AUSRDC024",
+    "description": "Shunt Release, 1 Mod, 24V DC",
+    "family": "Accessories",
+    "mrp": 3400,
+    "source_page": 142,
+    "voltage": "24V DC"
+  },
+  {
+    "model": "AUPD01",
+    "description": "Padlock suitable for 1Pole=1Mod devices: RCCBs, RCBOs, Changeover Switches up to 40A (Lock Hasp 3.5-5mm dia.)",
+    "family": "Accessories",
+    "mrp": 670,
+    "source_page": 142
+  },
+  {
+    "model": "AUPD02",
+    "description": "Padlock suitable for 1Pole=1.5Mod devices: MCBs 80A-125A, Changeover Switch 63A (Lock Hasp 3.5-5mm dia.)",
+    "family": "Accessories",
+    "mrp": 755,
+    "source_page": 142
+  },
+  {
+    "model": "AUMC1002501",
+    "description": "Modular Contactor 25A-1NO (AC-1), 1 Mod",
+    "family": "Modular Contactor",
+    "mrp": 2545,
+    "source_page": 142,
+    "rating_a": 25
+  },
+  {
+    "model": "AUMC2002501",
+    "description": "Modular Contactor 25A-2NO (AC-1), 1 Mod",
+    "family": "Modular Contactor",
+    "mrp": 3195,
+    "source_page": 142,
+    "rating_a": 25
+  },
+  {
+    "model": "AUMC2004003",
+    "description": "Modular Contactor 40A-2NO (AC-1), 3 Mod",
+    "family": "Modular Contactor",
+    "mrp": 5465,
+    "source_page": 142,
+    "rating_a": 40
+  },
+  {
+    "model": "AUMC3004003",
+    "description": "Modular Contactor 40A-3NO (AC-1), 3 Mod",
+    "family": "Modular Contactor",
+    "mrp": 7830,
+    "source_page": 142,
+    "rating_a": 40
+  },
+  {
+    "model": "AUMC4004003",
+    "description": "Modular Contactor 40A-4NO (AC-1), 3 Mod",
+    "family": "Modular Contactor",
+    "mrp": 9185,
+    "source_page": 142,
+    "rating_a": 40
+  },
+  {
+    "model": "AUMC2206303",
+    "description": "Modular Contactor 63A-2NO+2NC (AC-1), 3 Mod",
+    "family": "Modular Contactor",
+    "mrp": 9710,
+    "source_page": 142,
+    "rating_a": 63
+  },
+  {
+    "model": "AUMC3006303",
+    "description": "Modular Contactor 63A-3NO (AC-1), 3 Mod",
+    "family": "Modular Contactor",
+    "mrp": 9950,
+    "source_page": 142,
+    "rating_a": 63
+  },
+  {
+    "model": "AUMC4006303",
+    "description": "Modular Contactor 63A-4NO (AC-1), 3 Mod",
+    "family": "Modular Contactor",
+    "mrp": 10955,
+    "source_page": 142,
+    "rating_a": 63
+  },
+  {
+    "model": "AUMCAUX240",
+    "description": "Modular Contactor Accessory: Auxiliary Contact 2NO, 0.5 Mod",
+    "family": "Modular Contactor",
+    "mrp": 2380,
+    "source_page": 142
+  },
+  {
+    "model": "WD401010OOOO",
+    "description": "Energy Meter Single Phase 60A, 2 Mod, Class 1.0",
+    "family": "Energy Meter",
+    "mrp": 3580,
+    "source_page": 142,
+    "notes": "cat ends in OOOO; O/0 ambiguous"
+  },
+  {
+    "model": "WD402010OOOO",
+    "description": "Energy Meter Three Phase 80A, 5 Mod, Class 1.0",
+    "family": "Energy Meter",
+    "mrp": 7755,
+    "source_page": 142,
+    "notes": "cat ends in OOOO; O/0 ambiguous"
+  },
+  {
+    "model": "WD401011OOOO",
+    "description": "Energy Meter Single Phase 60A with RS485, 2 Mod, Class 1.0",
+    "family": "Energy Meter",
+    "mrp": 5295,
+    "source_page": 142,
+    "notes": "cat ends in OOOO; O/0 ambiguous"
+  },
+  {
+    "model": "WD402011OOOO",
+    "description": "Energy Meter Three Phase 80A with RS485, 5 Mod, Class 1.0",
+    "family": "Energy Meter",
+    "mrp": 11700,
+    "source_page": 142,
+    "notes": "cat ends in OOOO; O/0 ambiguous"
+  },
+  {
+    "model": "AUIL01RED00",
+    "description": "Indicating Light RED, 1 Mod",
+    "family": "Indicating Light",
+    "mrp": 1465,
+    "source_page": 142,
+    "notes": "cat ends in 00; O/0 ambiguous"
+  },
+  {
+    "model": "AUIL01YEL00",
+    "description": "Indicating Light YELLOW, 1 Mod",
+    "family": "Indicating Light",
+    "mrp": 1465,
+    "source_page": 142,
+    "notes": "cat ends in 00; O/0 ambiguous"
+  },
+  {
+    "model": "AUIL01BLU00",
+    "description": "Indicating Light BLUE, 1 Mod",
+    "family": "Indicating Light",
+    "mrp": 1465,
+    "source_page": 142,
+    "notes": "cat ends in 00; O/0 ambiguous"
+  },
+  {
+    "model": "AUIL01GRE00",
+    "description": "Indicating Light GREEN, 1 Mod",
+    "family": "Indicating Light",
+    "mrp": 1465,
+    "source_page": 142,
+    "notes": "cat ends in 00; O/0 ambiguous"
+  },
+  {
+    "model": "AUIL01RYB00",
+    "description": "Indicating Light RED-YELLOW-BLUE, 1 Mod",
+    "family": "Indicating Light",
+    "mrp": 1780,
+    "source_page": 142,
+    "notes": "cat ends in 00; O/0 ambiguous"
+  },
+  {
+    "model": "BZA11006",
+    "description": "Exora MCB Auxiliary Contact - 6A, 240V AC, (1NO+1NC), 0.5 Mod",
+    "family": "Exora MCB Accessories",
+    "mrp": 1205,
+    "source_page": 142,
+    "voltage": "240V AC"
+  },
+  {
+    "model": "BZS00240",
+    "description": "Exora MCB Shunt Release - 240V AC, 1 Mod",
+    "family": "Exora MCB Accessories",
+    "mrp": 3295,
+    "source_page": 142,
+    "voltage": "240V AC"
+  },
+  {
+    "model": "BZT11006",
+    "description": "Exora MCB Trip Alarm Contact - 6A, 240V AC, (1NO+1NC), 0.5 Mod",
+    "family": "Exora MCB Accessories",
+    "mrp": 1405,
+    "source_page": 142,
+    "voltage": "240V AC"
+  },
+  {
+    "model": "PSKPM30164",
+    "description": "Plug IP44, 16A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 700,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKPM30324",
+    "description": "Plug IP44, 32A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1105,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKPM40164",
+    "description": "Plug IP44, 16A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 895,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKPM40324",
+    "description": "Plug IP44, 32A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1305,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKPM50164",
+    "description": "Plug IP44, 16A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 945,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKPM50324",
+    "description": "Plug IP44, 32A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1260,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKPM30167",
+    "description": "Plug IP67, 16A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1560,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKPM30327",
+    "description": "Plug IP67, 32A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 2200,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKPM30637",
+    "description": "Plug IP67, 63A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 6250,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKPM40167",
+    "description": "Plug IP67, 16A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1760,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKPM40327",
+    "description": "Plug IP67, 32A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 2785,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKPM40637",
+    "description": "Plug IP67, 63A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 5950,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKPM50327",
+    "description": "Plug IP67, 32A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 2400,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKPM50637",
+    "description": "Plug IP67, 63A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 5965,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKPM51257",
+    "description": "Plug IP67, 125A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 18215,
+    "source_page": 143,
+    "rating_a": 125
+  },
+  {
+    "model": "PSKPM50167",
+    "description": "Plug IP67, 16A, 3P + N + F",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1885,
+    "source_page": 143,
+    "rating_a": 16,
+    "notes": "description printed '3P + N + F'; likely typo for 3P+N+E"
+  },
+  {
+    "model": "PSKSM30164",
+    "description": "Socket IP44, 16A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 970,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSM30324",
+    "description": "Socket IP44, 32A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1355,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSM40164",
+    "description": "Socket IP44, 16A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1140,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSM50164",
+    "description": "Socket IP44, 16A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1240,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSM50324",
+    "description": "Socket IP44, 32A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1660,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSM30167",
+    "description": "Socket IP67, 16A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1830,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSM30327",
+    "description": "Socket IP67, 32A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 2515,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSM30637",
+    "description": "Socket IP67, 63A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 6800,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKSM40167",
+    "description": "Socket IP67, 16A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 2295,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSM40637",
+    "description": "Socket IP67, 63A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 6865,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKSM50167",
+    "description": "Socket IP67, 16A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 2400,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSM50327",
+    "description": "Socket IP67, 32A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 2805,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSM50637",
+    "description": "Socket IP67, 63A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 6975,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKSM51257",
+    "description": "Socket IP67, 125A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 21895,
+    "source_page": 143,
+    "rating_a": 125
+  },
+  {
+    "model": "PSKSA30164",
+    "description": "Socket Angled IP44, 16A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 755,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSA30324",
+    "description": "Socket Angled IP44, 32A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1335,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSA40164",
+    "description": "Socket Angled IP44, 16A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1140,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSA40324",
+    "description": "Socket Angled IP44, 32A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1575,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSA50164",
+    "description": "Socket Angled IP44, 16A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1215,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSA50324",
+    "description": "Socket Angled IP44, 32A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1540,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSA30167",
+    "description": "Socket Angled IP67, 16A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1440,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSA30327",
+    "description": "Socket Angled IP67, 32A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1875,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSA30637",
+    "description": "Socket Angled IP67, 63A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 6140,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKSA40327",
+    "description": "Socket Angled IP67, 32A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 2785,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSA40637",
+    "description": "Socket Angled IP67, 63A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 6150,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKSA50327",
+    "description": "Socket Angled IP67, 32A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 2220,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSA50637",
+    "description": "Socket Angled IP67, 63A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 6275,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKSA51257",
+    "description": "Socket Angled IP67, 125A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 20820,
+    "source_page": 143,
+    "rating_a": 125
+  },
+  {
+    "model": "PSKSS30164",
+    "description": "Socket Straight IP44, 16A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 860,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSS30324",
+    "description": "Socket Straight IP44, 32A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1370,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSS50324",
+    "description": "Socket Straight IP44, 32A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1715,
+    "source_page": 143,
+    "rating_a": 32
+  },
+  {
+    "model": "PSKSS30167",
+    "description": "Socket Straight IP67, 16A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 1450,
+    "source_page": 143,
+    "rating_a": 16
+  },
+  {
+    "model": "PSKSS30637",
+    "description": "Socket Straight IP67, 63A, 2P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 7435,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKSS40637",
+    "description": "Socket Straight IP67, 63A, 3P+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 6210,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKSS50637",
+    "description": "Socket Straight IP67, 63A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 6210,
+    "source_page": 143,
+    "rating_a": 63
+  },
+  {
+    "model": "PSKSS51257",
+    "description": "Socket Straight IP67, 125A, 3P+N+E",
+    "family": "Industrial Plugs & Sockets",
+    "mrp": 20820,
+    "source_page": 143,
+    "rating_a": 125
+  },
+  {
+    "model": "LTSD04M",
+    "description": "SPN DB for Aluminum Shuttering (Mivan), 4 way (2+2), IP43 Metal Door",
+    "family": "DB Aluminum Shuttering",
+    "mrp": null,
+    "source_page": 144,
+    "notes": "price printed '*'; for details contact nearest branch office"
+  },
+  {
+    "model": "LTSD06M",
+    "description": "SPN DB for Aluminum Shuttering (Mivan), 6 way (2+4), IP43 Metal Door",
+    "family": "DB Aluminum Shuttering",
+    "mrp": null,
+    "source_page": 144,
+    "notes": "price printed '*'; for details contact nearest branch office"
+  },
+  {
+    "model": "LTSD08M",
+    "description": "SPN DB for Aluminum Shuttering (Mivan), 8 way (2+6), IP43 Metal Door",
+    "family": "DB Aluminum Shuttering",
+    "mrp": null,
+    "source_page": 144,
+    "notes": "price printed '*'; for details contact nearest branch office"
+  },
+  {
+    "model": "LTSD12M",
+    "description": "SPN DB for Aluminum Shuttering (Mivan), 12 way (2+10), IP43 Metal Door",
+    "family": "DB Aluminum Shuttering",
+    "mrp": null,
+    "source_page": 144,
+    "notes": "price printed '*'; for details contact nearest branch office"
+  },
+  {
+    "model": "LTSD16M",
+    "description": "SPN DB for Aluminum Shuttering (Mivan), 16 way (2+14), IP43 Metal Door",
+    "family": "DB Aluminum Shuttering",
+    "mrp": null,
+    "source_page": 144,
+    "notes": "price printed '*'; for details contact nearest branch office"
+  },
+  {
+    "model": "LTTD04M",
+    "description": "TPN DB for Aluminum Shuttering (Mivan), 4 way (4+4+4), IP43 Metal Door",
+    "family": "DB Aluminum Shuttering",
+    "mrp": null,
+    "source_page": 144,
+    "notes": "price printed '*'; for details contact nearest branch office"
+  },
+  {
+    "model": "LTTD06M",
+    "description": "TPN DB for Aluminum Shuttering (Mivan), 6 way (6+6+6), IP43 Metal Door",
+    "family": "DB Aluminum Shuttering",
+    "mrp": null,
+    "source_page": 144,
+    "notes": "price printed '*'; for details contact nearest branch office"
+  },
+  {
+    "model": "LTTD08M",
+    "description": "TPN DB for Aluminum Shuttering (Mivan), 8 way (8+8+8), IP43 Metal Door",
+    "family": "DB Aluminum Shuttering",
+    "mrp": null,
+    "source_page": 144,
+    "notes": "price printed '*'; for details contact nearest branch office"
+  },
+  {
+    "model": "DESPN004SDS",
+    "description": "SPN DB 4 way (2+2), IP30 Single Door",
+    "family": "SPN DB",
+    "mrp": 2060,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN006SDS",
+    "description": "SPN DB 6 way (2+4), IP30 Single Door",
+    "family": "SPN DB",
+    "mrp": 2155,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN008SDS",
+    "description": "SPN DB 8 way (2+6), IP30 Single Door",
+    "family": "SPN DB",
+    "mrp": 2485,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN012SDS",
+    "description": "SPN DB 12 way (2+10), IP30 Single Door",
+    "family": "SPN DB",
+    "mrp": 2950,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN016SDS",
+    "description": "SPN DB 16 way (2+14), IP30 Single Door",
+    "family": "SPN DB",
+    "mrp": 3610,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN018SDS",
+    "description": "SPN DB 18 way (2+16), IP30 Single Door",
+    "family": "SPN DB",
+    "mrp": 4200,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN004DDS",
+    "description": "SPN DB 4 way (2+2), IP43 Metal Door",
+    "family": "SPN DB",
+    "mrp": 2680,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN006DDS",
+    "description": "SPN DB 6 way (2+4), IP43 Metal Door",
+    "family": "SPN DB",
+    "mrp": 3090,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN008DDS",
+    "description": "SPN DB 8 way (2+6), IP43 Metal Door",
+    "family": "SPN DB",
+    "mrp": 3305,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN012DDS",
+    "description": "SPN DB 12 way (2+10), IP43 Metal Door",
+    "family": "SPN DB",
+    "mrp": 3965,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN016DDS",
+    "description": "SPN DB 16 way (2+14), IP43 Metal Door",
+    "family": "SPN DB",
+    "mrp": 5015,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN018DDS",
+    "description": "SPN DB 18 way (2+16), IP43 Metal Door",
+    "family": "SPN DB",
+    "mrp": 5250,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN004GDS",
+    "description": "SPN DB 4 way (2+2), IP43 Glazed Door",
+    "family": "SPN DB",
+    "mrp": 3590,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN006GDS",
+    "description": "SPN DB 6 way (2+4), IP43 Glazed Door",
+    "family": "SPN DB",
+    "mrp": 3820,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN008GDS",
+    "description": "SPN DB 8 way (2+6), IP43 Glazed Door",
+    "family": "SPN DB",
+    "mrp": 4150,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN012GDS",
+    "description": "SPN DB 12 way (2+10), IP43 Glazed Door",
+    "family": "SPN DB",
+    "mrp": 5055,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN016GDS",
+    "description": "SPN DB 16 way (2+14), IP43 Glazed Door",
+    "family": "SPN DB",
+    "mrp": 6280,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN018GDS",
+    "description": "SPN DB 18 way (2+16), IP43 Glazed Door",
+    "family": "SPN DB",
+    "mrp": 6645,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN00454S",
+    "description": "SPN DB 4 way (2+2), IP54 Metal Door",
+    "family": "SPN DB",
+    "mrp": 9355,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN00654S",
+    "description": "SPN DB 6 way (2+4), IP54 Metal Door",
+    "family": "SPN DB",
+    "mrp": 10430,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN00854S",
+    "description": "SPN DB 8 way (2+6), IP54 Metal Door",
+    "family": "SPN DB",
+    "mrp": 11090,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN01254S",
+    "description": "SPN DB 12 way (2+10), IP54 Metal Door",
+    "family": "SPN DB",
+    "mrp": 12735,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN01654S",
+    "description": "SPN DB 16 way (2+14), IP54 Metal Door",
+    "family": "SPN DB",
+    "mrp": 14180,
+    "source_page": 146
+  },
+  {
+    "model": "DESPN01854S",
+    "description": "SPN DB 18 way (2+16), IP54 Metal Door",
+    "family": "SPN DB",
+    "mrp": 14495,
+    "source_page": 146
+  },
+  {
+    "model": "DETPE004SDS",
+    "description": "TPN DB 4 way (4+4+4), Incomer 4 Mod, IP30 Single Door",
+    "family": "TPN DB",
+    "mrp": 5360,
+    "source_page": 146
+  },
+  {
+    "model": "DETPE006SDS",
+    "description": "TPN DB 6 way (6+6+6), Incomer 4 Mod, IP30 Single Door",
+    "family": "TPN DB",
+    "mrp": 6580,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN004SDS",
+    "description": "TPN DB 4 way (4+4+4), Incomer 8 Mod, IP30 Single Door",
+    "family": "TPN DB",
+    "mrp": 5645,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN006SDS",
+    "description": "TPN DB 6 way (6+6+6), Incomer 8 Mod, IP30 Single Door",
+    "family": "TPN DB",
+    "mrp": 6990,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN008SDS",
+    "description": "TPN DB 8 way (8+8+8), Incomer 8 Mod, IP30 Single Door",
+    "family": "TPN DB",
+    "mrp": 8245,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN012SDS",
+    "description": "TPN DB 12 way (12+12+12), Incomer 8 Mod, IP30 Single Door",
+    "family": "TPN DB",
+    "mrp": 11880,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN016SDS",
+    "description": "TPN DB 16 way (16+16+16), Incomer 8 Mod, IP30 Single Door",
+    "family": "TPN DB",
+    "mrp": 14485,
+    "source_page": 146
+  },
+  {
+    "model": "DETPE004DDS",
+    "description": "TPN DB 4 way (4+4+4), Incomer 4 Mod, IP43 Metal Door",
+    "family": "TPN DB",
+    "mrp": 6300,
+    "source_page": 146
+  },
+  {
+    "model": "DETPE006DDS",
+    "description": "TPN DB 6 way (6+6+6), Incomer 4 Mod, IP43 Metal Door",
+    "family": "TPN DB",
+    "mrp": 7830,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN004DDS",
+    "description": "TPN DB 4 way (4+4+4), Incomer 8 Mod, IP43 Metal Door",
+    "family": "TPN DB",
+    "mrp": 6590,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN006DDS",
+    "description": "TPN DB 6 way (6+6+6), Incomer 8 Mod, IP43 Metal Door",
+    "family": "TPN DB",
+    "mrp": 8210,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN008DDS",
+    "description": "TPN DB 8 way (8+8+8), Incomer 8 Mod, IP43 Metal Door",
+    "family": "TPN DB",
+    "mrp": 9855,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN012DDS",
+    "description": "TPN DB 12 way (12+12+12), Incomer 8 Mod, IP43 Metal Door",
+    "family": "TPN DB",
+    "mrp": 14695,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN016DDS",
+    "description": "TPN DB 16 way (16+16+16), Incomer 8 Mod, IP43 Metal Door",
+    "family": "TPN DB",
+    "mrp": 18240,
+    "source_page": 146
+  },
+  {
+    "model": "DETPE004GDS",
+    "description": "TPN DB 4 way (4+4+4), Incomer 4 Mod, IP43 Glazed Door",
+    "family": "TPN DB",
+    "mrp": 8555,
+    "source_page": 146
+  },
+  {
+    "model": "DETPE006GDS",
+    "description": "TPN DB 6 way (6+6+6), Incomer 4 Mod, IP43 Glazed Door",
+    "family": "TPN DB",
+    "mrp": 10285,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN004GDS",
+    "description": "TPN DB 4 way (4+4+4), Incomer 8 Mod, IP43 Glazed Door",
+    "family": "TPN DB",
+    "mrp": 8905,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN006GDS",
+    "description": "TPN DB 6 way (6+6+6), Incomer 8 Mod, IP43 Glazed Door",
+    "family": "TPN DB",
+    "mrp": 10840,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN008GDS",
+    "description": "TPN DB 8 way (8+8+8), Incomer 8 Mod, IP43 Glazed Door",
+    "family": "TPN DB",
+    "mrp": 12850,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN012GDS",
+    "description": "TPN DB 12 way (12+12+12), Incomer 8 Mod, IP43 Glazed Door",
+    "family": "TPN DB",
+    "mrp": 19715,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN016GDS",
+    "description": "TPN DB 16 way (16+16+16), Incomer 8 Mod, IP43 Glazed Door",
+    "family": "TPN DB",
+    "mrp": 23695,
+    "source_page": 146
+  },
+  {
+    "model": "DETPE00454S",
+    "description": "TPN DB 4 way (4+4+4), Incomer 4 Mod, IP54 Metal Door",
+    "family": "TPN DB",
+    "mrp": 21375,
+    "source_page": 146
+  },
+  {
+    "model": "DETPE00654S",
+    "description": "TPN DB 6 way (6+6+6), Incomer 4 Mod, IP54 Metal Door",
+    "family": "TPN DB",
+    "mrp": 24980,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN00454S",
+    "description": "TPN DB 4 way (4+4+4), Incomer 8 Mod, IP54 Metal Door",
+    "family": "TPN DB",
+    "mrp": 22590,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN00654S",
+    "description": "TPN DB 6 way (6+6+6), Incomer 8 Mod, IP54 Metal Door",
+    "family": "TPN DB",
+    "mrp": 27205,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN00854S",
+    "description": "TPN DB 8 way (8+8+8), Incomer 8 Mod, IP54 Metal Door",
+    "family": "TPN DB",
+    "mrp": 29740,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN01254S",
+    "description": "TPN DB 12 way (12+12+12), Incomer 8 Mod, IP54 Metal Door",
+    "family": "TPN DB",
+    "mrp": 41920,
+    "source_page": 146
+  },
+  {
+    "model": "DETPN01654S",
+    "description": "TPN DB 16 way (16+16+16), Incomer 8 Mod, IP54 Metal Door",
+    "family": "TPN DB",
+    "mrp": 50305,
+    "source_page": 146
+  },
+  {
+    "model": "DEHPI004DD",
+    "description": "Horizontal PPI DB 4 way (4+4+4), Incomer 8, Sub-Incomer 2+2+2, IP43 Metal Door",
+    "family": "PPI DB Horizontal",
+    "mrp": 11720,
+    "source_page": 147
+  },
+  {
+    "model": "DEHPI006DD",
+    "description": "Horizontal PPI DB 6 way (6+6+6), Incomer 8, Sub-Incomer 2+2+2, IP43 Metal Door",
+    "family": "PPI DB Horizontal",
+    "mrp": 13875,
+    "source_page": 147
+  },
+  {
+    "model": "DEHPI008DD",
+    "description": "Horizontal PPI DB 8 way (8+8+8), Incomer 8, Sub-Incomer 2+2+2, IP43 Metal Door",
+    "family": "PPI DB Horizontal",
+    "mrp": 16640,
+    "source_page": 147
+  },
+  {
+    "model": "DEHPI012DD",
+    "description": "Horizontal PPI DB 12 way (12+12+12), Incomer 8, Sub-Incomer 2+2+2, IP43 Metal Door",
+    "family": "PPI DB Horizontal",
+    "mrp": 22930,
+    "source_page": 147
+  },
+  {
+    "model": "DEHPI016DD",
+    "description": "Horizontal PPI DB 16 way (16+16+16), Incomer 8, Sub-Incomer 2+2+2, IP43 Metal Door",
+    "family": "PPI DB Horizontal",
+    "mrp": 27510,
+    "source_page": 147
+  },
+  {
+    "model": "DETPI006DD",
+    "description": "Tier PPI DB 6 way (6+6+6), Incomer 8, Sub-Incomer 2+2+2, IP43 Metal Door",
+    "family": "PPI DB Tier",
+    "mrp": 14360,
+    "source_page": 147
+  },
+  {
+    "model": "DETPI008DD",
+    "description": "Tier PPI DB 8 way (8+8+8), Incomer 8, Sub-Incomer 2+2+2, IP43 Metal Door",
+    "family": "PPI DB Tier",
+    "mrp": 18005,
+    "source_page": 147
+  },
+  {
+    "model": "DETPI010DD",
+    "description": "Tier PPI DB 10 way (10+10+10), Incomer 8, Sub-Incomer 2+2+2, IP43 Metal Door",
+    "family": "PPI DB Tier",
+    "mrp": 18870,
+    "source_page": 147
+  },
+  {
+    "model": "DETPI012DD",
+    "description": "Tier PPI DB 12 way (12+12+12), Incomer 8, Sub-Incomer 2+2+2, IP43 Metal Door",
+    "family": "PPI DB Tier",
+    "mrp": 19995,
+    "source_page": 147
+  },
+  {
+    "model": "DETPI016DD",
+    "description": "Tier PPI DB 16 way (16+16+16), Incomer 8, Sub-Incomer 2+2+2, IP43 Metal Door",
+    "family": "PPI DB Tier",
+    "mrp": 22795,
+    "source_page": 147
+  },
+  {
+    "model": "DETPL012DD",
+    "description": "Tier PPI DB 12 way (12+12+12), MCCB Incomer, Sub-Incomer 2+2+2, IP43 Metal Door",
+    "family": "PPI DB Tier",
+    "mrp": 21385,
+    "source_page": 147,
+    "notes": "MCCB incomer: 3P & 4P DU100H, DU100D, DN0-100D, DN0-100C"
+  },
+  {
+    "model": "DEPSG004DD",
+    "description": "TPN Phase Segregated DB with Modular Incomer 4 way (4+4+4), Incomer 8, Sub-Incomer 4+4+4, IP43 Metal Door",
+    "family": "TPN Phase Segregated DB",
+    "mrp": 17210,
+    "source_page": 147
+  },
+  {
+    "model": "DEPSG006DD",
+    "description": "TPN Phase Segregated DB with Modular Incomer 6 way (6+6+6), Incomer 8, Sub-Incomer 4+4+4, IP43 Metal Door",
+    "family": "TPN Phase Segregated DB",
+    "mrp": 19405,
+    "source_page": 147
+  },
+  {
+    "model": "DEPSG008DD",
+    "description": "TPN Phase Segregated DB with Modular Incomer 8 way (8+8+8), Incomer 8, Sub-Incomer 4+4+4, IP43 Metal Door",
+    "family": "TPN Phase Segregated DB",
+    "mrp": 21650,
+    "source_page": 147
+  },
+  {
+    "model": "DEPSG012DD",
+    "description": "TPN Phase Segregated DB with Modular Incomer 12 way (12+12+12), Incomer 8, Sub-Incomer 4+4+4, IP43 Metal Door",
+    "family": "TPN Phase Segregated DB",
+    "mrp": 26860,
+    "source_page": 147
+  },
+  {
+    "model": "DEPGL004DD",
+    "description": "TPN Phase Segregated DB with MCCB Incomer 4 way (4+4+4), Sub-Incomer 4+4+4, IP43 Metal Door",
+    "family": "TPN Phase Segregated DB",
+    "mrp": 23675,
+    "source_page": 147,
+    "notes": "MCCB incomer: 3P & 4P DU100H, DU100D, DN0-100D, DN0-100C"
+  },
+  {
+    "model": "DEPGL006DD",
+    "description": "TPN Phase Segregated DB with MCCB Incomer 6 way (6+6+6), Sub-Incomer 4+4+4, IP43 Metal Door",
+    "family": "TPN Phase Segregated DB",
+    "mrp": 27070,
+    "source_page": 147,
+    "notes": "MCCB incomer: 3P & 4P DU100H, DU100D, DN0-100D, DN0-100C"
+  },
+  {
+    "model": "DEPGL008DD",
+    "description": "TPN Phase Segregated DB with MCCB Incomer 8 way (8+8+8), Sub-Incomer 4+4+4, IP43 Metal Door",
+    "family": "TPN Phase Segregated DB",
+    "mrp": 31310,
+    "source_page": 147,
+    "notes": "MCCB incomer: 3P & 4P DU100H, DU100D, DN0-100D, DN0-100C"
+  },
+  {
+    "model": "DEPGL012DD",
+    "description": "TPN Phase Segregated DB with MCCB Incomer 12 way (12+12+12), Sub-Incomer 4+4+4, IP43 Metal Door",
+    "family": "TPN Phase Segregated DB",
+    "mrp": 35310,
+    "source_page": 147,
+    "notes": "MCCB incomer: 3P & 4P DU100H, DU100D, DN0-100D, DN0-100C"
+  },
+  {
+    "model": "DEVTL004DD",
+    "description": "Vertical TPN DB up to 125A MCCB Incomer 4 way (4+4+4), IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 19205,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DZ0 MCCB"
+  },
+  {
+    "model": "DEVTL006DD",
+    "description": "Vertical TPN DB up to 125A MCCB Incomer 6 way (6+6+6), IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 21825,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DZ0 MCCB"
+  },
+  {
+    "model": "DEVTL008DD",
+    "description": "Vertical TPN DB up to 125A MCCB Incomer 8 way (8+8+8), IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 24030,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DZ0 MCCB"
+  },
+  {
+    "model": "DEVTL012DD",
+    "description": "Vertical TPN DB up to 125A MCCB Incomer 12 way (12+12+12), IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 32690,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DZ0 MCCB"
+  },
+  {
+    "model": "DEVTL016DD",
+    "description": "Vertical TPN DB up to 125A MCCB Incomer 16 way (16+16+16), IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 38995,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DZ0 MCCB"
+  },
+  {
+    "model": "DEVTL00454",
+    "description": "Vertical TPN DB up to 125A MCCB Incomer 4 way (4+4+4), IP54 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 39780,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DZ0 MCCB"
+  },
+  {
+    "model": "DEVTL00654",
+    "description": "Vertical TPN DB up to 125A MCCB Incomer 6 way (6+6+6), IP54 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 45360,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DZ0 MCCB"
+  },
+  {
+    "model": "DEVTL00854",
+    "description": "Vertical TPN DB up to 125A MCCB Incomer 8 way (8+8+8), IP54 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 49105,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DZ0 MCCB"
+  },
+  {
+    "model": "DEVTM004DD",
+    "description": "Vertical TPN DB with Modular Incomer 4 way (4+4+4), Incomer 8, IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 16240,
+    "source_page": 148
+  },
+  {
+    "model": "DEVTM006DD",
+    "description": "Vertical TPN DB with Modular Incomer 6 way (6+6+6), Incomer 8, IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 18090,
+    "source_page": 148
+  },
+  {
+    "model": "DEVTM008DD",
+    "description": "Vertical TPN DB with Modular Incomer 8 way (8+8+8), Incomer 8, IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 21000,
+    "source_page": 148
+  },
+  {
+    "model": "DEVTM012DD",
+    "description": "Vertical TPN DB with Modular Incomer 12 way (12+12+12), Incomer 8, IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 28325,
+    "source_page": 148
+  },
+  {
+    "model": "DEVTM016DD",
+    "description": "Vertical TPN DB with Modular Incomer 16 way (16+16+16), Incomer 8, IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 33795,
+    "source_page": 148
+  },
+  {
+    "model": "DEVTM00454",
+    "description": "Vertical TPN DB with Modular Incomer 4 way (4+4+4), Incomer 8, IP54 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 34330,
+    "source_page": 148
+  },
+  {
+    "model": "DEVTM00654",
+    "description": "Vertical TPN DB with Modular Incomer 6 way (6+6+6), Incomer 8, IP54 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 37450,
+    "source_page": 148
+  },
+  {
+    "model": "DEVTM00854",
+    "description": "Vertical TPN DB with Modular Incomer 8 way (8+8+8), Incomer 8, IP54 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 41355,
+    "source_page": 148
+  },
+  {
+    "model": "DEVTH004DD",
+    "description": "Vertical TPN DB up to 250A MCCB Incomer 4 way (4+4+4), IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 24955,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DU250, DU250C, DN1 MCCB"
+  },
+  {
+    "model": "DEVTH006DD",
+    "description": "Vertical TPN DB up to 250A MCCB Incomer 6 way (6+6+6), IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 27945,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DU250, DU250C, DN1 MCCB"
+  },
+  {
+    "model": "DEVTH008DD",
+    "description": "Vertical TPN DB up to 250A MCCB Incomer 8 way (8+8+8), IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 30735,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DU250, DU250C, DN1 MCCB"
+  },
+  {
+    "model": "DEVTH012DD",
+    "description": "Vertical TPN DB up to 250A MCCB Incomer 12 way (12+12+12), IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 37195,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DU250, DU250C, DN1 MCCB"
+  },
+  {
+    "model": "DEVTH016DD",
+    "description": "Vertical TPN DB up to 250A MCCB Incomer 16 way (16+16+16), IP43 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 49985,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DU250, DU250C, DN1 MCCB"
+  },
+  {
+    "model": "DEVTH00454",
+    "description": "Vertical TPN DB up to 250A MCCB Incomer 4 way (4+4+4), IP54 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 45655,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DU250, DU250C, DN1 MCCB"
+  },
+  {
+    "model": "DEVTH00654",
+    "description": "Vertical TPN DB up to 250A MCCB Incomer 6 way (6+6+6), IP54 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 49845,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DU250, DU250C, DN1 MCCB"
+  },
+  {
+    "model": "DEVTH00854",
+    "description": "Vertical TPN DB up to 250A MCCB Incomer 8 way (8+8+8), IP54 Metal Door",
+    "family": "Vertical TPN DB",
+    "mrp": 51555,
+    "source_page": 148,
+    "notes": "MCCB incomer: 3P & 4P DU250, DU250C, DN1 MCCB"
+  },
+  {
+    "model": "DEROW228DD",
+    "description": "Flexi/Row DB 2 Row 28 Module (14 modules/row), IP43 Metal Door",
+    "family": "Flexi/Row DB",
+    "mrp": 8390,
+    "source_page": 148
+  },
+  {
+    "model": "DEROW342DD",
+    "description": "Flexi/Row DB 3 Row 42 Module (14 modules/row), IP43 Metal Door",
+    "family": "Flexi/Row DB",
+    "mrp": 10055,
+    "source_page": 148
+  },
+  {
+    "model": "DEROW456DD",
+    "description": "Flexi/Row DB 4 Row 56 Module (14 modules/row), IP43 Metal Door",
+    "family": "Flexi/Row DB",
+    "mrp": 10935,
+    "source_page": 148
+  },
+  {
+    "model": "DEROW464DD",
+    "description": "Flexi/Row DB 4 Row 64 Module (16 modules/row), IP43 Metal Door",
+    "family": "Flexi/Row DB",
+    "mrp": 12720,
+    "source_page": 148
+  },
+  {
+    "model": "DEPSR004DD",
+    "description": "TPN Phase Selector DB 4 way (4+4+4), Incomer 8, IP43 Metal Door",
+    "family": "TPN Phase Selector DB",
+    "mrp": 21135,
+    "source_page": 149
+  },
+  {
+    "model": "DEPSR006DD",
+    "description": "TPN Phase Selector DB 6 way (6+6+6), Incomer 8, IP43 Metal Door",
+    "family": "TPN Phase Selector DB",
+    "mrp": 21475,
+    "source_page": 149
+  },
+  {
+    "model": "DEPSR008DD",
+    "description": "TPN Phase Selector DB 8 way (8+8+8), Incomer 8, IP43 Metal Door",
+    "family": "TPN Phase Selector DB",
+    "mrp": 23005,
+    "source_page": 149
+  },
+  {
+    "model": "DEPSR010DD",
+    "description": "TPN Phase Selector DB 10 way (10+10+10), Incomer 8, IP43 Metal Door",
+    "family": "TPN Phase Selector DB",
+    "mrp": 24580,
+    "source_page": 149
+  },
+  {
+    "model": "DEPSR012DD",
+    "description": "TPN Phase Selector DB 12 way (12+12+12), Incomer 8, IP43 Metal Door",
+    "family": "TPN Phase Selector DB",
+    "mrp": 25915,
+    "source_page": 149
+  },
+  {
+    "model": "DEEVC002LD",
+    "description": "EV Charging DB, 2 way EVDB, 2 Mod, 3.3 kW",
+    "family": "EV Charging DB",
+    "mrp": null,
+    "source_page": 149,
+    "notes": "price printed '*'; for details contact nearest branch office"
+  },
+  {
+    "model": "DEEVC004LD",
+    "description": "EV Charging DB, 4 way EVDB, 4 Mod, 3.3 kW",
+    "family": "EV Charging DB",
+    "mrp": null,
+    "source_page": 149,
+    "notes": "price printed '*'; for details contact nearest branch office"
+  },
+  {
+    "model": "DEENC002SD",
+    "description": "Enclosure 2 way, 2 Mod, IP30 Metal Door",
+    "family": "Enclosure",
+    "mrp": 1045,
+    "source_page": 149
+  },
+  {
+    "model": "DEENC003SD",
+    "description": "Enclosure 3 way, 3 Mod, IP30 Metal Door",
+    "family": "Enclosure",
+    "mrp": 1045,
+    "source_page": 149
+  },
+  {
+    "model": "DEENC004SD",
+    "description": "Enclosure 4 way, 4 Mod, IP30 Metal Door",
+    "family": "Enclosure",
+    "mrp": 1045,
+    "source_page": 149
+  },
+  {
+    "model": "DEENC006SD",
+    "description": "Enclosure 6 way, 6 Mod, IP30 Metal Door",
+    "family": "Enclosure",
+    "mrp": 1620,
+    "source_page": 149
+  },
+  {
+    "model": "DEMPS110SD",
+    "description": "Metal Plug & Socket DB 10A, 2 Pin+SC, P+N, 1 Mod",
+    "family": "Plug & Socket DB",
+    "mrp": 2595,
+    "source_page": 149,
+    "rating_a": 10,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "DEMPS120SD",
+    "description": "Metal Plug & Socket DB 20A, 2 Pin+SC, P+N, 1 Mod",
+    "family": "Plug & Socket DB",
+    "mrp": 2790,
+    "source_page": 149,
+    "rating_a": 20,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "DEMPS220SD",
+    "description": "Metal Plug & Socket DB 20A, 2 Pin+SC, P+N, 2 Mod",
+    "family": "Plug & Socket DB",
+    "mrp": 3025,
+    "source_page": 149,
+    "rating_a": 20,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "DEMPS320SD",
+    "description": "Metal Plug & Socket DB 20A, 3 Pin+SC, 3P, 3 Mod",
+    "family": "Plug & Socket DB",
+    "mrp": 5125,
+    "source_page": 149,
+    "rating_a": 20,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "DEMPS332SD",
+    "description": "Metal Plug & Socket DB 32A, 3 Pin+SC, 3P, 3 Mod",
+    "family": "Plug & Socket DB",
+    "mrp": 6065,
+    "source_page": 149,
+    "rating_a": 32,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "DEMPS432SD",
+    "description": "Metal Plug & Socket DB 32A, 3 Pin+SC, 3P, 4 Mod",
+    "family": "Plug & Socket DB",
+    "mrp": 6450,
+    "source_page": 149,
+    "rating_a": 32,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "DEMPS463SD",
+    "description": "Metal Plug & Socket DB 63A, 5 Pin+SC, 3P+N+E, 4 Mod",
+    "family": "Plug & Socket DB",
+    "mrp": 21860,
+    "source_page": 149,
+    "rating_a": 63,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "DEPPS316SD",
+    "description": "Plastic Plug & Socket DB 16A, 3 Pin, P+N+E, 2 Mod",
+    "family": "Plug & Socket DB",
+    "mrp": 4245,
+    "source_page": 149,
+    "rating_a": 16
+  },
+  {
+    "model": "DEPPS332SD",
+    "description": "Plastic Plug & Socket DB 32A, 3 Pin, P+N+E, 4 Mod",
+    "family": "Plug & Socket DB",
+    "mrp": 4575,
+    "source_page": 149,
+    "rating_a": 32
+  },
+  {
+    "model": "DEPPS532SD",
+    "description": "Plastic Plug & Socket DB 32A, 5 Pin, 3P+N+E, 8 Mod",
+    "family": "Plug & Socket DB",
+    "mrp": 7645,
+    "source_page": 149,
+    "rating_a": 32
+  },
+  {
+    "model": "DEPPS563SD",
+    "description": "Plastic Plug & Socket DB 63A, 5 Pin, 3P+N+E, 8 Mod",
+    "family": "Plug & Socket DB",
+    "mrp": 19160,
+    "source_page": 149,
+    "rating_a": 63
+  },
+  {
+    "model": "MPS210P",
+    "description": "Metal Plug 10A, 2 Pin+SC, P+N",
+    "family": "Metal Plug",
+    "mrp": 320,
+    "source_page": 149,
+    "rating_a": 10,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "MPS220P",
+    "description": "Metal Plug 20A, 2 Pin+SC, P+N",
+    "family": "Metal Plug",
+    "mrp": 340,
+    "source_page": 149,
+    "rating_a": 20,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "MPS320P",
+    "description": "Metal Plug 20A, 3 Pin+SC, 3P",
+    "family": "Metal Plug",
+    "mrp": 450,
+    "source_page": 149,
+    "rating_a": 20,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "MPS332P",
+    "description": "Metal Plug 32A, 3 Pin+SC, 3P",
+    "family": "Metal Plug",
+    "mrp": 855,
+    "source_page": 149,
+    "rating_a": 32,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "MPS210S",
+    "description": "Metal Socket 10A, 2 Pin+SC, P+N",
+    "family": "Metal Socket",
+    "mrp": 335,
+    "source_page": 149,
+    "rating_a": 10,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "MPS220S",
+    "description": "Metal Socket 20A, 2 Pin+SC, P+N",
+    "family": "Metal Socket",
+    "mrp": 370,
+    "source_page": 149,
+    "rating_a": 20,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "MPS320S",
+    "description": "Metal Socket 20A, 3 Pin+SC, 3P",
+    "family": "Metal Socket",
+    "mrp": 505,
+    "source_page": 149,
+    "rating_a": 20,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "MPS332S",
+    "description": "Metal Socket 32A, 3 Pin+SC, 3P",
+    "family": "Metal Socket",
+    "mrp": 855,
+    "source_page": 149,
+    "rating_a": 32,
+    "notes": "SC = Scraping Earth"
+  },
+  {
+    "model": "DESPN006DDTV",
+    "description": "SPN DB with TV/Telephone splitter provision 6 way (2+4), IP43 Metal Door",
+    "family": "DB TV/Telephone splitter",
+    "mrp": 5835,
+    "source_page": 150
+  },
+  {
+    "model": "DESPN008DDTV",
+    "description": "SPN DB with TV/Telephone splitter provision 8 way (2+6), IP43 Metal Door",
+    "family": "DB TV/Telephone splitter",
+    "mrp": 6275,
+    "source_page": 150
+  },
+  {
+    "model": "DESPN012DDTV",
+    "description": "SPN DB with TV/Telephone splitter provision 12 way (2+10), IP43 Metal Door",
+    "family": "DB TV/Telephone splitter",
+    "mrp": 7720,
+    "source_page": 150
+  },
+  {
+    "model": "DESPN016DDTV",
+    "description": "SPN DB with TV/Telephone splitter provision 16 way (2+14), IP43 Metal Door",
+    "family": "DB TV/Telephone splitter",
+    "mrp": 8960,
+    "source_page": 150
+  },
+  {
+    "model": "DESPN018DDTV",
+    "description": "SPN DB with TV/Telephone splitter provision 18 way (2+16), IP43 Metal Door",
+    "family": "DB TV/Telephone splitter",
+    "mrp": 10595,
+    "source_page": 150
+  },
+  {
+    "model": "DETPN004DDTV",
+    "description": "TPN DB with TV/Telephone splitter provision 4 way (4+4+4), IP43 Metal Door",
+    "family": "DB TV/Telephone splitter",
+    "mrp": 11470,
+    "source_page": 150
+  },
+  {
+    "model": "DETPN006DDTV",
+    "description": "TPN DB with TV/Telephone splitter provision 6 way (6+6+6), IP43 Metal Door",
+    "family": "DB TV/Telephone splitter",
+    "mrp": 13255,
+    "source_page": 150
+  },
+  {
+    "model": "DETPN008DDTV",
+    "description": "TPN DB with TV/Telephone splitter provision 8 way (8+8+8), IP43 Metal Door",
+    "family": "DB TV/Telephone splitter",
+    "mrp": 15800,
+    "source_page": 150
+  },
+  {
+    "model": "DECOM01DD",
+    "description": "Communication DB (provision for 2 ONT, Spike guard, Data switch, TV/Telephone splitters)",
+    "family": "DB TV/Telephone splitter",
+    "mrp": null,
+    "source_page": 150,
+    "notes": "price printed '*'; for details contact nearest branch office"
+  },
+  {
+    "model": "DESPN004CBS",
+    "description": "Cable End Box - CEB-SPN Double Door, 4 way",
+    "family": "Cable End Box",
+    "mrp": 1145,
+    "source_page": 150
+  },
+  {
+    "model": "DESPN006CBS",
+    "description": "Cable End Box - CEB-SPN Double Door, 6 way",
+    "family": "Cable End Box",
+    "mrp": 1235,
+    "source_page": 150
+  },
+  {
+    "model": "DESPN008CBS",
+    "description": "Cable End Box - CEB-SPN Double Door, 8 way",
+    "family": "Cable End Box",
+    "mrp": 1380,
+    "source_page": 150
+  },
+  {
+    "model": "DESPN012CBS",
+    "description": "Cable End Box - CEB-SPN Double Door, 12 way",
+    "family": "Cable End Box",
+    "mrp": 1535,
+    "source_page": 150
+  },
+  {
+    "model": "DESPN016CBS",
+    "description": "Cable End Box - CEB-SPN Double Door, 16 way",
+    "family": "Cable End Box",
+    "mrp": 2160,
+    "source_page": 150
+  },
+  {
+    "model": "DESPN018CBS",
+    "description": "Cable End Box - CEB-SPN Double Door, 18 way",
+    "family": "Cable End Box",
+    "mrp": 2230,
+    "source_page": 150
+  },
+  {
+    "model": "DETPE004CBS",
+    "description": "Cable End Box - CEB-TPE Double Door, 4 way",
+    "family": "Cable End Box",
+    "mrp": 1480,
+    "source_page": 150
+  },
+  {
+    "model": "DETPE006CBS",
+    "description": "Cable End Box - CEB-TPE Double Door, 6 way",
+    "family": "Cable End Box",
+    "mrp": 2110,
+    "source_page": 150
+  },
+  {
+    "model": "DETPN004CBS",
+    "description": "Cable End Box - CEB-TPN Double Door, 4 way",
+    "family": "Cable End Box",
+    "mrp": 1550,
+    "source_page": 150
+  },
+  {
+    "model": "DETPN006CBS",
+    "description": "Cable End Box - CEB-TPN Double Door, 6 way",
+    "family": "Cable End Box",
+    "mrp": 2175,
+    "source_page": 150
+  },
+  {
+    "model": "DETPN008CBS",
+    "description": "Cable End Box - CEB-TPN Double Door, 8 way",
+    "family": "Cable End Box",
+    "mrp": 2735,
+    "source_page": 150
+  },
+  {
+    "model": "DETPN012CBS",
+    "description": "Cable End Box - CEB-TPN Double Door, 12 way",
+    "family": "Cable End Box",
+    "mrp": 4550,
+    "source_page": 150
+  },
+  {
+    "model": "DETPN016CBS",
+    "description": "Cable End Box - CEB-TPN Double Door, 16 way",
+    "family": "Cable End Box",
+    "mrp": 4595,
+    "source_page": 150
+  },
+  {
+    "model": "DEHPI004CB",
+    "description": "Cable End Box - CEB-Horz. PPI Double Door, 4 way",
+    "family": "Cable End Box",
+    "mrp": 2295,
+    "source_page": 150
+  },
+  {
+    "model": "DEHPI006CB",
+    "description": "Cable End Box - CEB-Horz. PPI Double Door, 6 way",
+    "family": "Cable End Box",
+    "mrp": 2865,
+    "source_page": 150
+  },
+  {
+    "model": "DEHPI008CB",
+    "description": "Cable End Box - CEB-Horz. PPI Double Door, 8 way",
+    "family": "Cable End Box",
+    "mrp": 3595,
+    "source_page": 150
+  },
+  {
+    "model": "DEHPI012CB",
+    "description": "Cable End Box - CEB-Horz. PPI Double Door, 12 way",
+    "family": "Cable End Box",
+    "mrp": 4510,
+    "source_page": 150
+  },
+  {
+    "model": "DEHPI016CB",
+    "description": "Cable End Box - CEB-Horz. PPI Double Door, 16 way",
+    "family": "Cable End Box",
+    "mrp": 4905,
+    "source_page": 150
+  },
+  {
+    "model": "DEPSG004CB",
+    "description": "Cable End Box - CEB-PSG Double Door, 4 way",
+    "family": "Cable End Box",
+    "mrp": 4025,
+    "source_page": 150
+  },
+  {
+    "model": "DEPSG006CB",
+    "description": "Cable End Box - CEB-PSG Double Door, 6 way",
+    "family": "Cable End Box",
+    "mrp": 4795,
+    "source_page": 150
+  },
+  {
+    "model": "DEPSG008CB",
+    "description": "Cable End Box - CEB-PSG Double Door, 8 way",
+    "family": "Cable End Box",
+    "mrp": 5295,
+    "source_page": 150
+  },
+  {
+    "model": "DEPSG012CB",
+    "description": "Cable End Box - CEB-PSG Double Door, 12 way",
+    "family": "Cable End Box",
+    "mrp": 5895,
+    "source_page": 150
+  },
+  {
+    "model": "DEVTMXXXCB",
+    "description": "Cable End Box - CEB-VTPN Double Door, Modular Incomer",
+    "family": "Cable End Box",
+    "mrp": 1535,
+    "source_page": 150,
+    "notes": "cat contains 'XXX' placeholder as printed"
+  },
+  {
+    "model": "DEVTXXXXCB",
+    "description": "Cable End Box - CEB-VTPN Double Door, MCCB Incomer",
+    "family": "Cable End Box",
+    "mrp": 5420,
+    "source_page": 150,
+    "notes": "cat contains 'XXXX' placeholder as printed"
+  },
+  {
+    "model": "BSP13",
+    "description": "Busbar Fork Type SP 13 Mod, Copper",
+    "family": "Busbar Fork Type",
+    "mrp": 510,
+    "source_page": 150
+  },
+  {
+    "model": "BSP56",
+    "description": "Busbar Fork Type SP 56 Mod, Copper",
+    "family": "Busbar Fork Type",
+    "mrp": 2095,
+    "source_page": 150
+  },
+  {
+    "model": "BDP12",
+    "description": "Busbar Fork Type DP 12 Mod, Copper",
+    "family": "Busbar Fork Type",
+    "mrp": 910,
+    "source_page": 150
+  },
+  {
+    "model": "BTP12",
+    "description": "Busbar Fork Type TP 12 Mod, Copper",
+    "family": "Busbar Fork Type",
+    "mrp": 985,
+    "source_page": 150
+  },
+  {
+    "model": "BFP12",
+    "description": "Busbar Fork Type FP 12 Mod, Copper",
+    "family": "Busbar Fork Type",
+    "mrp": 1945,
+    "source_page": 150
+  },
+  {
+    "model": "ECP01",
+    "description": "Busbar Fork Type End Caps for SP, Copper",
+    "family": "Busbar Fork Type",
+    "mrp": 35,
+    "source_page": 150
+  },
+  {
+    "model": "ECP03",
+    "description": "Busbar Fork Type End Caps for DP/TP, Copper",
+    "family": "Busbar Fork Type",
+    "mrp": 70,
+    "source_page": 150
+  },
+  {
+    "model": "ECP04",
+    "description": "Busbar Fork Type End Caps for FP, Copper",
+    "family": "Busbar Fork Type",
+    "mrp": 115,
+    "source_page": 150
+  },
+  {
+    "model": "BKP10",
+    "description": "Blanking Plate One Module",
+    "family": "Blanking Plates",
+    "mrp": 35,
+    "source_page": 150
+  },
+  {
+    "model": "BKP05",
+    "description": "Blanking Plate Half Module",
+    "family": "Blanking Plates",
+    "mrp": 35,
+    "source_page": 150
+  },
+  {
+    "model": "PDK02",
+    "description": "Padlock Lock and Key Kit (standard lock, common key)",
+    "family": "Padlock",
+    "mrp": 890,
+    "source_page": 150
+  }
+]

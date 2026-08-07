@@ -1,0 +1,86 @@
+[
+  {
+    "archetype": "APFC",
+    "description": "",
+    "source_tabs": "BOQ3/APFC PANEL, LTCLRX/APFC, SLD2/APFC PANEL",
+    "notes": ""
+  },
+  {
+    "archetype": "IMCC",
+    "description": "",
+    "source_tabs": "LTYASH/IMCC",
+    "notes": ""
+  },
+  {
+    "archetype": "IMCC-DT",
+    "description": "",
+    "source_tabs": "LTIMCC/FINAL IMCC-MCCB-1, LTIMCC/IMCC-ACB (2), LTIMCC/REFF",
+    "notes": ""
+  },
+  {
+    "archetype": "MCC",
+    "description": "",
+    "source_tabs": "ALLREF/MCC, LTCLRX/MCC-1, LTCLRX/MCC-2, LTCLRX/MCC-3, LTCLRX/SCREW-MCC",
+    "notes": ""
+  },
+  {
+    "archetype": "PCC-metered",
+    "description": "",
+    "source_tabs": "BOQ3/PCC PANEL, LTCLRX/PCC, LTYASH/PCC, SLD2/PCC PANEL",
+    "notes": ""
+  },
+  {
+    "archetype": "PDB",
+    "description": "",
+    "source_tabs": "ALLREF/PDB",
+    "notes": ""
+  },
+  {
+    "archetype": "PDB-DC",
+    "description": "",
+    "source_tabs": "LTCHLR/BOM, LTCHLR/PDB PANEL",
+    "notes": ""
+  },
+  {
+    "archetype": "PDB-SP",
+    "description": "",
+    "source_tabs": "LTPDB/PDB PANEL",
+    "notes": ""
+  },
+  {
+    "archetype": "distribution-metered",
+    "description": "",
+    "source_tabs": "LTYASH/MLDB, LTYASH/MPDB",
+    "notes": ""
+  },
+  {
+    "archetype": "distribution-plain",
+    "description": "",
+    "source_tabs": "BOQ1/COMMON-1, BOQ1/COMMON-2, BOQ3/MLDB, SLD2/MLDB",
+    "notes": ""
+  },
+  {
+    "archetype": "lighting",
+    "description": "",
+    "source_tabs": "LTCLRX/LIGHTING",
+    "notes": ""
+  },
+  {
+    "archetype": "plug-socket",
+    "description": "",
+    "source_tabs": "BOQ2/COSTING",
+    "notes": ""
+  },
+  {
+    "archetype": "plug-socket-DC",
+    "description": "",
+    "source_tabs": "LTPLUG/BOM-1, LTPLUG/BOM-2, LTPLUG/ELEC PANEL",
+    "notes": ""
+  },
+  {
+    "archetype": "sub-panel",
+    "description": "",
+    "source_tabs": "SLD1/MAIN, SLD1/MAIN UPSDB, SLD1/SUB-1, SLD1/SUB-2, SLD3/ADMIN SUB LT PANEL, SLD3/HOSTEL SUB LT PANEL, SLD3/MAIN LT PANEL, SLD3/UTILITY PANEL",
+    "notes": ""
+  }
+]

@@ -1,0 +1,10 @@
+[
+ {"model": "2AF1", "mrp": 95},
+ {"model": "2AF2", "mrp": 95},
+ {"model": "2AF1A", "mrp": 123},
+ {"model": "2AP1", "mrp": 95},
+ {"model": "2AF1RR", "mrp": 128},
+ {"model": "2AF1RH", "mrp": 155},
+ {"model": "2AB2", "mrp": 179},
+ {"model": "2AB8", "mrp": 179}
+]

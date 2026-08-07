@@ -1,0 +1,112 @@
+{
+  "project": "YASH CHEMICALS - LT PANELS",
+  "source": "CLIENT DETAIL/PCC,MLDB,MPDB FEEDER DETAIL.xlsx (4 tabs) + Gmail enquiry PDF. Fault levels (Ic) and cable entry are the client's own; make notes: L&T for PCC/MLDB/MPDB, SCHNEIDER for IMCC, CONSERVE/SCHNEIDER meters.",
+  "panels": [
+    {
+      "name": "PCC PANEL",
+      "archetype": "PCC-metered",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 50},
+          {"role": "outgoing", "ka": 50}
+        ],
+        "release_type": "TM",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "TOP & BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "ACB", "rating_a": 1250, "poles": 4,
+         "qty": 1, "names": ["MAIN I/C - GEB (EDO, electrical+mechanical interlock with the genset ACB)"]},
+        {"role": "incomer", "device": "ACB", "rating_a": 1250, "poles": 4,
+         "qty": 1, "names": ["DG I/C (EDO, interlocked with GEB ACB)"]},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 630, "poles": 4,
+         "qty": 1, "names": ["APFC FEEDER - client sheet says ACB, 630A thermal @50kA reads as MCCB; REVIEW"]},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 400, "poles": 4,
+         "qty": 2, "names": ["MPDB", "SPARE"]},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 250, "poles": 4,
+         "qty": 2, "names": ["UPS - 1", "UPS - 2 (microprocessor release per client)"]},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 250, "poles": 4,
+         "qty": 5, "names": ["MLDB", "AIR COMP - 1", "AIR COMP - 2", "SPARE", "SPARE"]}
+      ]
+    },
+    {
+      "name": "MLDB",
+      "archetype": "distribution-metered",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 30},
+          {"role": "outgoing", "ka": 30}
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "TOP & BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 250, "poles": 3,
+         "qty": 1, "names": ["MAIN MCCB (microprocessor release)"]},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 63, "poles": 4,
+         "qty": 12, "names": ["client: every feeder gets timer + auto/manual switch, MFM, ON/OFF/TRIP LEDs"]}
+      ]
+    },
+    {
+      "name": "MPDB",
+      "archetype": "distribution-metered",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 30},
+          {"role": "outgoing", "ka": 30}
+        ],
+        "release_type": "TM",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "TOP & BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 400, "poles": 3,
+         "qty": 1, "names": ["MAIN MCCB (microprocessor release)"]},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 100, "poles": 4,
+         "qty": 1, "names": ["thermal release"]},
+        {"role": "outgoing", "device": "MCCB", "rating_a": 63, "poles": 4,
+         "qty": 12, "names": ["microprocessor release per client"]},
+        {"role": "outgoing", "device": "MCB", "rating_a": 63, "poles": 4,
+         "qty": 12, "names": []}
+      ]
+    },
+    {
+      "name": "IMCC PANEL",
+      "archetype": "IMCC",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 50},
+          {"role": "outgoing", "ka": 50}
+        ],
+        "release_type": "TM",
+        "busbar_material": "AL (CD-0.8)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "TOP & BOTTOM"
+      },
+      "feeders": [
+        {"role": "incomer", "device": "MCCB", "rating_a": 400, "poles": 3,
+         "qty": 1, "names": ["MAIN MCCB (thermal)"]},
+        {"role": "incomer", "device": "CONTROL_TRANSFORMER", "kva": 2, "qty": 1,
+         "title": "CONTROL X'MER : 2 KVA",
+         "names": ["auto: house practice - client note asks 24V DC control supply"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 3, "qty": 5, "title": "3HP DOL STARTER",
+         "names": ["client: LTMR & MPCB in Yash scope"]},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 5, "qty": 5, "title": "5 HP DOL STARTER", "names": []},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 7.5, "qty": 2, "title": "7.5 HP DOL STARTER", "names": []},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 10, "qty": 2, "title": "10 HP DOL STARTER", "names": []},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 15, "qty": 1, "title": "15 HP DOL STARTER", "names": []},
+        {"role": "outgoing", "device": "STARTER", "starter_type": "DOL",
+         "hp": 20, "qty": 1, "title": "20 HP DOL STARTER", "names": []}
+      ]
+    }
+  ]
+}

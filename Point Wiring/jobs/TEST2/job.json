@@ -1,0 +1,27 @@
+{
+  "job": "TEST2",
+  "boq": "Point Wiring/Inputs/03-08-26/Inputs/Point Wiring Test 2.xlsx",
+  "tab": "Sheet1",
+
+  "base": {
+    "conduit_grade": "MS",
+    "lumpsum_point": 15,
+    "lumpsum_main": 15
+  },
+
+  "vendor_rates": {
+    "PIPE_MS": null,
+    "PIPE_GI": null,
+    "SADDLE": null,
+    "BEND": null,
+    "COUPLER": null,
+    "JB_4WAY": null
+  },
+
+  "_answers": {
+    "conduit_grade": "The main line ('Cable wiring - From LDB to Switchbox / control MCB ... and cable tray on wall Surface') names no pipe. User, 2026-08-03: 25 mm MS conduit. An INPUT, not a reading -- applied in walk_specs, so the spec still records that the line itself named none.",
+    "PIPE_MS/PIPE_GI": "No price list exists for metal conduit. User, 2026-08-03: raise a vendor enquiry, leave blank. Rates stay null; those rows are REVIEW and blank, never zero, and never substituted with PVC.",
+    "fittings": "Not asked -- already settled by the standing rule that an accessory matches its conduit's MATERIAL. Every run on this job is MS or GI, so the saddle, bend, 4-way JB and coupler are the METAL ones: Vendor Inquiry, rate null pending the same enquiry as the pipes. The Precision PVC parts are not used here.",
+    "lumpsum": "Rs 15 for a point and Rs 15 for a mains run. User, 2026-08-03: confirmed. A stated job input, so the row no longer says CONFIRM. The run-length band stays refuted -- this is the job's own figure, not a rule."
+  }
+}

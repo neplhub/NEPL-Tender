@@ -1,0 +1,18 @@
+[
+  {"model": "MTS063O008X0096", "description": "MTS 63A - 63A 4 Pole Manual Transfer Switch", "mrp": 6700, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MTS100O00AX0096", "description": "MTS 100A - 100A 4 Pole Manual Transfer Switch", "mrp": 8800, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MTS125O00CX0096", "description": "MTS 125A - 125A 4 Pole Manual Transfer Switch", "mrp": 12500, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MTS160O00KX0096", "description": "MTS 160A - 160A 4 Pole Manual Transfer Switch", "mrp": 14000, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MTS200O00DX0096", "description": "MTS 200A - 200A 4 Pole Manual Transfer Switch", "mrp": 16650, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MTS250O00EX0096", "description": "MTS 250A - 250A 4 Pole Manual Transfer Switch", "mrp": 24200, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MTS315O00RX0096", "description": "MTS 315A - 315A 4 Pole Manual Transfer Switch", "mrp": 25000, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MTS400O00FX0096", "description": "MTS 400A - 400A 4 Pole Manual Transfer Switch", "mrp": 36850, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MTS630O00GX0096", "description": "MTS 630A - 630A 4 Pole Manual Transfer Switch", "mrp": 44950, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MTS800OX0HX0096", "description": "MTS 800A - 800A 4 Pole Manual Transfer Switch", "mrp": 104500, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MT1000O00000096", "description": "MTS 1000A - 1000A 4 Pole Manual Transfer Switch", "mrp": 110000, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MT1250O00000096", "description": "MTS 1250A - 1250A 4 Pole Manual Transfer Switch", "mrp": 145200, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MT1600OX0XX0096", "description": "MTS 1600A - 1600A 4 Pole Manual Transfer Switch", "mrp": 165000, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MT2000O00000096", "description": "MTS 2000A - 2000A 4 Pole Manual Transfer Switch", "mrp": 275000, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MT2500OX0VX0096", "description": "MTS 2500A - 2500A 4 Pole Manual Transfer Switch", "mrp": 280500, "family": "4 Pole Manual Transfer Switch", "source_page": 32},
+  {"model": "MT3200OX0LX0096", "description": "MTS 3200A - 3200A 4 Pole Manual Transfer Switch", "mrp": 495000, "family": "4 Pole Manual Transfer Switch", "source_page": 32}
+]

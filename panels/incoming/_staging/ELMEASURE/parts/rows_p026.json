@@ -1,0 +1,10 @@
+[
+  {"model": "NV-4NAN1I", "description": "NANOVIP ONE + 3000A TrueFlex CT", "mrp": 152460, "family": "NANOVIP ONE - Handy PQ analyzer for balanced loads", "source_page": 26},
+  {"model": "NV-4NAN1E", "description": "NANOVIP ONE + 1000A Clamp CT", "mrp": 152460, "family": "NANOVIP ONE - Handy PQ analyzer for balanced loads", "source_page": 26},
+  {"model": "NV-4NAN1A", "description": "NANOVIP ONE + 200A Clamp CT", "mrp": 152460, "family": "NANOVIP ONE - Handy PQ analyzer for balanced loads", "source_page": 26},
+  {"model": "NV-4NAN1", "description": "NANOVIP ONE + 100A Clamp CT", "mrp": 116430, "family": "NANOVIP ONE - Handy PQ analyzer for balanced loads", "source_page": 26},
+  {"model": "NV-4NAN1F", "description": "NANOVIP ONE + 5A Clamp CT", "mrp": 180180, "family": "NANOVIP ONE - Handy PQ analyzer for balanced loads", "source_page": 26},
+  {"model": "NV-4NAN2N", "description": "NANOVIP TWO without Clamp CTs", "mrp": 186780, "family": "NANOVIP TWO - Feature-rich PQ analyzer for balanced loads", "source_page": 26},
+  {"model": "NV-4NAN3N", "description": "NANOVIP CUBE without Clamp CTs", "mrp": 249480, "family": "NANOVIP CUBE - Feature-rich PQ analyzer for balanced loads", "source_page": 26},
+  {"model": "NV-4NAN3WFN", "description": "NANOVIP CUBE + Wi-Fi connectivity, without Clamp CTs", "mrp": 257000, "family": "NANOVIP CUBE - Feature-rich PQ analyzer for balanced loads", "source_page": 26}
+]

@@ -1,0 +1,300 @@
+{
+  "project": "GOPIN - SUBSTATION 2 POWER PANELS (C01-PP-111 + C01-PP-115)",
+  "source": "CLIENT DETAILS/: two SLD PDFs. C01-PP-111 (CL=410 kW, RL=246 KVA) fed from a TAP OFF 630A BOX; C01-PP-115 (CL=205 kW, RL=123 KVA) fed from a TAP OFF 315A BOX; both off the 10#DAB busduct in Substation 2. Both are MCCB-incomer metered power panels feeding the same machine set (Loader C01-12.1, Buffer C01-12.6, Flipper C01-12.7, Drying Ovens C01-12.8/9/10) plus spares. All MCCBs (incomer + outgoing) are 'uP BASED WITH INBUILT O/L, S/C, E/F RELEASES, 36 kA for 1 Sec (TYP.)' - so fault level is CLIENT-STATED at 36 kA (not defaulted). Busbar AL, FP, N=100%, 36 kA 1 sec. Incomer metered by an MFM through 3 phase CTs (600/5A on 111, 300/5A on 115, CL.0.5 10VA) with ON/OFF/TRIP indication on the incomer ('ON MCCBs'). Outgoing feeders are TPN MCCBs, plain (no per-feeder metering or indication drawn). Switchgear make NOT stated by the client -> defaulted to SCHNEIDER (reviewer to confirm; panel-boq-pricing routes on MAKE). Outgoing/incoming CABLES shown on the SLD are field cables (cable BOQ scope), not panel-internal components, so they are not costed here.",
+  "panels": [
+    {
+      "name": "C01-PP-111",
+      "archetype": "distribution-metered",
+      "params": {
+        "fault_level_ka": [
+          {
+            "role": "incomer",
+            "ka": 36
+          },
+          {
+            "role": "outgoing",
+            "ka": 36
+          }
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "AL",
+        "mounting": "Floor Mounting",
+        "cable_entry": "TOP"
+      },
+      "feeders": [
+        {
+          "role": "incomer",
+          "device": "MCCB",
+          "rating_a": 630,
+          "poles": 4,
+          "qty": 1,
+          "spec": "630A, FP, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 630A FP MCCB, uP release (O/L, S/C, E/F), 36 kA 1 sec",
+          "names": [
+            "MAIN I/C from TAP OFF 630A BOX (1R x 4C x 150+70 sqmm field cable)"
+          ],
+          "client_items": [
+            {
+              "item": "MFM",
+              "desc": "MULTI FUNCTION METER (V, A, PF, kW, kWh, Hz), CLASS 0.5",
+              "make": "SECURE/ REPUTED",
+              "qty": 1,
+              "unit": "NOS.",
+              "basis": "client stated: MFM on incomer; class matched to the CT (CL 0.5)"
+            },
+            {
+              "item": "CT FOR METER",
+              "desc": "600/5A, 10 VA, CLASS 0.5",
+              "make": "REPUTED",
+              "qty": 3,
+              "unit": "NOS.",
+              "basis": "client stated: C.T 600/5A, CL.0.5, 10VA, R-Y-B (one per phase)"
+            },
+            {
+              "item": "LED INDICATION - R PHASE",
+              "desc": "RED, 230V AC",
+              "make": "TEKNIC",
+              "qty": 1,
+              "unit": "NOS.",
+              "basis": "client stated: R-Y-B phase indication at the meter"
+            },
+            {
+              "item": "LED INDICATION - Y PHASE",
+              "desc": "YELLOW, 230V AC",
+              "make": "TEKNIC",
+              "qty": 1,
+              "unit": "NOS.",
+              "basis": "client stated: R-Y-B phase indication at the meter"
+            },
+            {
+              "item": "LED INDICATION - B PHASE",
+              "desc": "BLUE, 230V AC",
+              "make": "TEKNIC",
+              "qty": 1,
+              "unit": "NOS.",
+              "basis": "client stated: R-Y-B phase indication at the meter"
+            }
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 63,
+          "poles": 4,
+          "qty": 2,
+          "spec": "63A, TPN, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 63A TPN MCCB, uP release, 36 kA (typ.)",
+          "names": [
+            "Loader C01-12.1 (F2, F9) - 20 kW each"
+          ],
+          "title": "63A TPN MCCB"
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 40,
+          "poles": 4,
+          "qty": 6,
+          "spec": "40A, TPN, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 40A TPN MCCB, uP release, 36 kA (typ.)",
+          "names": [
+            "Buffer C01-12.6 (F3, F5, F10, F12) + Flipper C01-12.7 (F4, F11) - 16-17 kW"
+          ],
+          "title": "40A TPN MCCB"
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 100,
+          "poles": 4,
+          "qty": 6,
+          "spec": "100A, TPN, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 100A TPN MCCB, uP release, 36 kA (typ.)",
+          "names": [
+            "Drying Ovens C01-12.8/9/10 (F6-F8, F13-F15) - 41-47 kW"
+          ],
+          "title": "100A TPN MCCB"
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 25,
+          "poles": 4,
+          "qty": 1,
+          "spec": "25A, TPN, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 25A TPN MCCB spare, uP release, 36 kA (typ.)",
+          "names": [
+            "SPARE (F16)"
+          ],
+          "title": "25A TPN MCCB"
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 20,
+          "poles": 4,
+          "qty": 3,
+          "spec": "20A, TPN, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 20A TPN MCCB spare, uP release, 36 kA (typ.)",
+          "names": [
+            "SPARE (F17, F18, F19)"
+          ],
+          "title": "20A TPN MCCB"
+        }
+      ]
+    },
+    {
+      "name": "C01-PP-115",
+      "archetype": "distribution-metered",
+      "params": {
+        "fault_level_ka": [
+          {
+            "role": "incomer",
+            "ka": 36
+          },
+          {
+            "role": "outgoing",
+            "ka": 36
+          }
+        ],
+        "release_type": "Microprocessor",
+        "busbar_material": "AL",
+        "mounting": "Floor Mounting",
+        "cable_entry": "TOP"
+      },
+      "feeders": [
+        {
+          "role": "incomer",
+          "device": "MCCB",
+          "rating_a": 315,
+          "poles": 4,
+          "qty": 1,
+          "spec": "315A, FP, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 315A FP MCCB, uP release (O/L, S/C, E/F), 36 kA 1 sec",
+          "names": [
+            "MAIN I/C from TAP OFF 315A BOX (1R x 4C x 150+70 sqmm field cable)"
+          ],
+          "client_items": [
+            {
+              "item": "MFM",
+              "desc": "MULTI FUNCTION METER (V, A, PF, kW, kWh, Hz), CLASS 0.5",
+              "make": "SECURE/ REPUTED",
+              "qty": 1,
+              "unit": "NOS.",
+              "basis": "client stated: MFM on incomer; class matched to the CT (CL 0.5)"
+            },
+            {
+              "item": "CT FOR METER",
+              "desc": "300/5A, 10 VA, CLASS 0.5",
+              "make": "REPUTED",
+              "qty": 3,
+              "unit": "NOS.",
+              "basis": "client stated: C.T 300/5A, CL.0.5, 10VA, R-Y-B (one per phase)"
+            },
+            {
+              "item": "LED INDICATION - R PHASE",
+              "desc": "RED, 230V AC",
+              "make": "TEKNIC",
+              "qty": 1,
+              "unit": "NOS.",
+              "basis": "client stated: R-Y-B phase indication at the meter"
+            },
+            {
+              "item": "LED INDICATION - Y PHASE",
+              "desc": "YELLOW, 230V AC",
+              "make": "TEKNIC",
+              "qty": 1,
+              "unit": "NOS.",
+              "basis": "client stated: R-Y-B phase indication at the meter"
+            },
+            {
+              "item": "LED INDICATION - B PHASE",
+              "desc": "BLUE, 230V AC",
+              "make": "TEKNIC",
+              "qty": 1,
+              "unit": "NOS.",
+              "basis": "client stated: R-Y-B phase indication at the meter"
+            }
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 63,
+          "poles": 4,
+          "qty": 1,
+          "spec": "63A, TPN, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 63A TPN MCCB, uP release, 36 kA (typ.)",
+          "names": [
+            "Loader C01-12.1 (F2) - 20 kW"
+          ],
+          "title": "63A TPN MCCB"
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 40,
+          "poles": 4,
+          "qty": 3,
+          "spec": "40A, TPN, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 40A TPN MCCB, uP release, 36 kA (typ.)",
+          "names": [
+            "Buffer C01-12.6 (F3, F5) + Flipper C01-12.7 (F4) - 16-17 kW"
+          ],
+          "title": "40A TPN MCCB"
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 100,
+          "poles": 4,
+          "qty": 3,
+          "spec": "100A, TPN, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 100A TPN MCCB, uP release, 36 kA (typ.)",
+          "names": [
+            "Drying Ovens C01-12.8/9/10 (F6-F8) - 41-47 kW"
+          ],
+          "title": "100A TPN MCCB"
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 25,
+          "poles": 4,
+          "qty": 1,
+          "spec": "25A, TPN, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 25A TPN MCCB spare, uP release, 36 kA (typ.)",
+          "names": [
+            "SPARE (F9)"
+          ],
+          "title": "25A TPN MCCB"
+        },
+        {
+          "role": "outgoing",
+          "device": "MCCB",
+          "rating_a": 20,
+          "poles": 4,
+          "qty": 3,
+          "spec": "20A, TPN, 36 KA FOR 1 SEC, MICROPROCESSOR RELEASE WITH INBUILT O/L, S/C, E/F",
+          "device_conf": "100%",
+          "device_basis": "client stated: 20A TPN MCCB spare, uP release, 36 kA (typ.)",
+          "names": [
+            "SPARE (F10, F11, F12)"
+          ],
+          "title": "20A TPN MCCB"
+        }
+      ]
+    }
+  ]
+}

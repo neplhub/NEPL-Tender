@@ -1,0 +1,30 @@
+{
+ "brand": "EPCOS",
+ "effective_date": "2026-05-01",
+ "source_pdf": "Nutanvij Price - 2026 new.pdf",
+ "rows": [
+  {"model": "PHICAP NORMAL 5KVAR", "family": "Capacitors", "description": "PHICAP capacitor, Normal duty, 5 kVAr | rate per kVAr", "mrp": 124, "uom": "Rs/kVAr", "voltage": 440, "source_page": 1, "notes": "dealer rate sheet (Everest Electricals, Nutanvij), not published MRP; GST extra"},
+  {"model": "PHICAP NORMAL 6KVAR AND ABOVE", "family": "Capacitors", "description": "PHICAP capacitor, Normal duty, 6 kVAr & above | rate per kVAr", "mrp": 124, "uom": "Rs/kVAr", "voltage": 440, "source_page": 1, "notes": "dealer rate sheet (Everest Electricals, Nutanvij), not published MRP; GST extra"},
+  {"model": "PHICAP HEAVY 5KVAR", "family": "Capacitors", "description": "PHICAP capacitor, Heavy duty, 5 kVAr | rate per kVAr", "mrp": 150, "uom": "Rs/kVAr", "voltage": 440, "source_page": 1, "notes": "dealer rate sheet (Everest Electricals, Nutanvij), not published MRP; GST extra"},
+  {"model": "PHICAP HEAVY 6KVAR AND ABOVE", "family": "Capacitors", "description": "PHICAP capacitor, Heavy duty, 6 kVAr & above | rate per kVAr", "mrp": 155, "uom": "Rs/kVAr", "voltage": 440, "source_page": 1, "notes": "dealer rate sheet (Everest Electricals, Nutanvij), not published MRP; GST extra"},
+  {"model": "PHASECAP ENERGY PLUS SHD 5-7.5KVAR", "family": "Capacitors", "description": "PHASECAP ENERGY PLUS SHD capacitor, 5 & 7.5 kVAr | rate per kVAr", "mrp": 234, "uom": "Rs/kVAr", "voltage": 440, "source_page": 1, "notes": "dealer rate sheet (Everest Electricals, Nutanvij), not published MRP; GST extra"},
+  {"model": "PHASECAP ENERGY PLUS SHD 10-33.1KVAR", "family": "Capacitors", "description": "PHASECAP ENERGY PLUS SHD capacitor, 10 to 33.1 kVAr | rate per kVAr", "mrp": 185, "uom": "Rs/kVAr", "voltage": 440, "source_page": 1, "notes": "dealer rate sheet (Everest Electricals, Nutanvij), not published MRP; GST extra"},
+  {"model": "CAP DUTY CONTACTOR 7KVAR 230V", "family": "Capacitor duty contactors", "description": "7 kVAr capacitor duty contactor, 230V coil", "mrp": 1340, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, no catalogue no. printed; keyed on description"},
+  {"model": "CAP DUTY CONTACTOR 10KVAR 230V", "family": "Capacitor duty contactors", "description": "10 kVAr capacitor duty contactor, 230V coil", "mrp": 1390, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, no catalogue no. printed; keyed on description"},
+  {"model": "CAP DUTY CONTACTOR 12.5KVAR 230V", "family": "Capacitor duty contactors", "description": "12.5 kVAr capacitor duty contactor, 230V coil", "mrp": 1510, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, no catalogue no. printed; keyed on description"},
+  {"model": "CAP DUTY CONTACTOR 16KVAR 230V", "family": "Capacitor duty contactors", "description": "16 kVAr capacitor duty contactor, 230V coil", "mrp": 1930, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, no catalogue no. printed; keyed on description"},
+  {"model": "CAP DUTY CONTACTOR 20KVAR 230V", "family": "Capacitor duty contactors", "description": "20 kVAr capacitor duty contactor, 230V coil", "mrp": 2310, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, no catalogue no. printed; keyed on description"},
+  {"model": "CAP DUTY CONTACTOR 25KVAR 230V", "family": "Capacitor duty contactors", "description": "25 kVAr capacitor duty contactor, 230V coil", "mrp": 2640, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, no catalogue no. printed; keyed on description"},
+  {"model": "CAP DUTY CONTACTOR 33KVAR 230V", "family": "Capacitor duty contactors", "description": "33 kVAr capacitor duty contactor, 230V coil", "mrp": 5330, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, no catalogue no. printed; keyed on description"},
+  {"model": "CAP DUTY CONTACTOR 60KVAR 230V", "family": "Capacitor duty contactors", "description": "60 kVAr capacitor duty contactor, 230V coil", "mrp": 7630, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, no catalogue no. printed; keyed on description"},
+  {"model": "BR2100-06", "family": "APFC controllers", "description": "BR2100-06 stage APFE controller, 230V", "mrp": 6810, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, not published MRP"},
+  {"model": "BR2100-08", "family": "APFC controllers", "description": "BR2100-08 stage APFE controller, 230V", "mrp": 7740, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, not published MRP"},
+  {"model": "BR2100-12", "family": "APFC controllers", "description": "BR2100-12 stage APFE controller, 230V", "mrp": 8360, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, not published MRP"},
+  {"model": "BR4000S-04", "family": "APFC controllers", "description": "BR4000S-04 stage APFE controller, 240V, with 144x144 adaptor plate", "mrp": 3580, "voltage": 240, "source_page": 1, "notes": "dealer rate sheet, not published MRP"},
+  {"model": "BR4000S-06", "family": "APFC controllers", "description": "BR4000S-06 stage APFE controller, 240V, with 144x144 adaptor plate", "mrp": 4070, "voltage": 240, "source_page": 1, "notes": "dealer rate sheet, not published MRP"},
+  {"model": "BR4000S-08", "family": "APFC controllers", "description": "BR4000S-08 stage APFE controller, 240V, with 144x144 adaptor plate", "mrp": 4430, "voltage": 240, "source_page": 1, "notes": "dealer rate sheet, not published MRP"},
+  {"model": "BR5600-16", "family": "APFC controllers", "description": "BR5600-16 stage APFE controller, 415V relay O/P", "mrp": 16650, "voltage": 415, "source_page": 1, "notes": "dealer rate sheet, not published MRP"},
+  {"model": "BR6000-06", "family": "APFC controllers", "description": "BR6000-06 stage APFE controller, 230V", "mrp": 7550, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, not published MRP"},
+  {"model": "BR6000-12", "family": "APFC controllers", "description": "BR6000-12 stage APFE controller, 230V", "mrp": 9260, "voltage": 230, "source_page": 1, "notes": "dealer rate sheet, not published MRP"}
+ ]
+}

@@ -1,0 +1,5 @@
+[
+  {"model": "EFR100P10000", "description": "EFR 100 Earth Fault Relay, Cl 1.0", "mrp": 4100, "family": "Earth Fault Relay (EFR)", "source_page": 22, "notes": "CAT 3"},
+  {"model": "PFC800P11J06", "description": "APFC 800 Automatic Power Factor Controller, Class 1.0, RS485, 6 Stage", "mrp": 9400, "family": "Automatic Power Factor Controller : 96x96mm", "source_page": 22, "notes": "CAT 2, NEW; single CT applications"},
+  {"model": "PFC800P11J00", "description": "APFC 800 Automatic Power Factor Controller, Class 1.0, RS485, 8 Stage", "mrp": 10200, "family": "Automatic Power Factor Controller : 96x96mm", "source_page": 22, "notes": "CAT 2, NEW; single CT applications"}
+]

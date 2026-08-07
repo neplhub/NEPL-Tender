@@ -1,0 +1,4408 @@
+[
+ {
+  "model": "MC1A310AT1",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 5HP/4kW, 1NO aux, coil 24V | OC 1SAL102617R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1A301AT1",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 5HP/4kW, 1NC aux, coil 24V | OC 1SAL102638R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1A310ATJ",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 5HP/4kW, 1NO aux, coil 110-115V | OC 1SAL100213R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "110-115 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1A301ATJ",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 5HP/4kW, 1NC aux, coil 110-115V | OC 1SAL100223R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "110-115 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1A310ATN",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 5HP/4kW, 1NO aux, coil 220-240V | OC 1SAL100214R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "220-240 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1A301ATN",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 5HP/4kW, 1NC aux, coil 220-240V | OC 1SAL100224R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "220-240 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2A310AT1",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 7.5HP/5.5kW, 1NO aux, coil 24V | OC 1SAL103577R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2A301AT1",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 7.5HP/5.5kW, 1NC aux, coil 24V | OC 1SAL103569R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2A310ATJ",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 7.5HP/5.5kW, 1NO aux, coil 110-115V | OC 1SAL103573R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "110-115 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2A301ATJ",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 7.5HP/5.5kW, 1NC aux, coil 110-115V | OC 1SAL103565R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "110-115 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2A310ATN",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 7.5HP/5.5kW, 1NO aux, coil 220-240V | OC 1SAL103574R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "220-240 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2A301ATN",
+  "description": "Mini contactor 3P AC operated, 20A AC1, 7.5HP/5.5kW, 1NC aux, coil 220-240V | OC 1SAL103566R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "220-240 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1C310ATB",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 5HP/4kW, 1NO aux, coil 12V DC | OC 1SAL100210R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "12 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1C301ATB",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 5HP/4kW, 1NC aux, coil 12V DC | OC 1SAL100220R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "12 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1C310ATD",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 5HP/4kW, 1NO aux, coil 24V DC | OC 1SAL100216R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1C301ATD",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 5HP/4kW, 1NC aux, coil 24V DC | OC 1SAL100226R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1C310ATDD",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 5HP/4kW, 1NO aux, coil 24V DC with diode | OC 1SAL113312R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V DC coil with diode",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1C301ATDD",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 5HP/4kW, 1NC aux, coil 24V DC with diode | OC 1SAL113328R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V DC coil with diode",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2C310ATB",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 7.5HP/5.5kW, 1NO aux, coil 12V DC | OC 1SAL103588R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "12 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2C301ATB",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 7.5HP/5.5kW, 1NC aux, coil 12V DC | OC 1SAL103589R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "12 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2C310ATD",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 7.5HP/5.5kW, 1NO aux, coil 24V DC | OC 1SAL103584R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2C301ATD",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 7.5HP/5.5kW, 1NC aux, coil 24V DC | OC 1SAL103580R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2C310ATDD",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 7.5HP/5.5kW, 1NO aux, coil 24V DC with diode | OC 1SAL101926R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V DC coil with diode",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2C301ATDD",
+  "description": "Mini contactor 3P DC operated, 20A AC1, 7.5HP/5.5kW, 1NC aux, coil 24V DC with diode | OC 1SAL101955R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "3P",
+  "rating_a": 20,
+  "poles": 3,
+  "voltage": "24 V DC coil with diode",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1A400AT1",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 5HP/4kW, 4NO, coil 24V | OC 1SAL102986R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "24 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1AB00AT1",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 5HP/4kW, 2NO+2NC, coil 24V | OC 1SAL103007R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "24 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1A400ATJ",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 5HP/4kW, 4NO, coil 110-115V | OC 1SAL100363R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "110-115 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1AB00ATJ",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 5HP/4kW, 2NO+2NC, coil 110-115V | OC 1SAL100373R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "110-115 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1A400ATN",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 5HP/4kW, 4NO, coil 220-240V | OC 1SAL100364R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "220-240 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1AB00ATN",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 5HP/4kW, 2NO+2NC, coil 220-240V | OC 1SAL100374R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "220-240 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2A400AT1",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 7.5HP/5.5kW, 4NO, coil 24V | OC 1SAL101645R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "24 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2AB00AT1",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 7.5HP/5.5kW, 2NO+2NC, coil 24V | OC 1SAL101648R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "24 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2A400ATJ",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 7.5HP/5.5kW, 4NO, coil 110-115V | OC 1SAL116184R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "110-115 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2AB00ATJ",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 7.5HP/5.5kW, 2NO+2NC, coil 110-115V | OC 1SAL110548R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "110-115 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2A400ATN",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 7.5HP/5.5kW, 4NO, coil 220-240V | OC 1SAL116177R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "220-240 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2AB00ATN",
+  "description": "Mini contactor 4P AC operated, 20A AC1, 7.5HP/5.5kW, 2NO+2NC, coil 220-240V | OC 1SAL135699R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "220-240 V coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1C400ATWD",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 5HP/4kW, 4NO, coil 24V DC | OC 1SAL220344R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "24 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1CB00ATWD",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 5HP/4kW, 2NO+2NC, coil 24V DC | OC 1SAL220345R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "24 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1C400ATWJ",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 5HP/4kW, 4NO, coil 110V DC | OC 1SAL220342R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "110 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1CB00ATWJ",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 5HP/4kW, 2NO+2NC, coil 110V DC | OC 1SAL220343R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "110 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1C400ATWN",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 5HP/4kW, 4NO, coil 220V DC | OC 1SAL220340R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "220 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC1CB00ATWN",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 5HP/4kW, 2NO+2NC, coil 220V DC | OC 1SAL220341R9901",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "220 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2C400ATWD",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 7.5HP/5.5kW, 4NO, coil 24V DC | OC 1SAL101961R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "24 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2CB00ATWD",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 7.5HP/5.5kW, 2NO+2NC, coil 24V DC | OC 1SAL101965R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "24 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2C400ATWJ",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 7.5HP/5.5kW, 4NO, coil 110V DC | OC 1SAL101963R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "110 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2CB00ATWJ",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 7.5HP/5.5kW, 2NO+2NC, coil 110V DC | OC 1SAL101967R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "110 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2C400ATWN",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 7.5HP/5.5kW, 4NO, coil 220V DC | OC 1SAL100445R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "220 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "MC2CB00ATWN",
+  "description": "Mini contactor 4P DC operated, 20A AC1, 7.5HP/5.5kW, 2NO+2NC, coil 220V DC | OC 1SAL101968R9902",
+  "mrp": null,
+  "family": "M Mini contactors",
+  "pole_variant": "4P",
+  "rating_a": 20,
+  "poles": 4,
+  "voltage": "220 V DC coil",
+  "source_page": 142,
+  "notes": "printed Upon request"
+ },
+ {
+  "model": "HF0.6-DOL-24VDC",
+  "description": "Electronic compact starter, direct-on-line, 0.6A, 24V DC control | OC 1SAT112000R1011",
+  "mrp": 34680,
+  "family": "HF electronic compact starters",
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF2.4-DOL-24VDC",
+  "description": "Electronic compact starter, direct-on-line, 2.4A, 24V DC control | OC 1SAT122000R1011",
+  "mrp": 34680,
+  "family": "HF electronic compact starters",
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF9-DOL-24VDC",
+  "description": "Electronic compact starter, direct-on-line, 9A, 24V DC control | OC 1SAT142000R1011",
+  "mrp": 34680,
+  "family": "HF electronic compact starters",
+  "rating_a": 9,
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF0.6-ROL-24VDC",
+  "description": "Electronic compact starter, reversing on-line, 0.6A, 24V DC control | OC 1SAT115000R1011",
+  "mrp": 38140,
+  "family": "HF electronic compact starters",
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF2.4-ROL-24VDC",
+  "description": "Electronic compact starter, reversing on-line, 2.4A, 24V DC control | OC 1SAT125000R1011",
+  "mrp": 38140,
+  "family": "HF electronic compact starters",
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF9-ROL-24VDC",
+  "description": "Electronic compact starter, reversing on-line, 9A, 24V DC control | OC 1SAT145000R1011",
+  "mrp": 38140,
+  "family": "HF electronic compact starters",
+  "rating_a": 9,
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF0.6-DOLE-24VDC",
+  "description": "Electronic compact starter, DOL with emergency stop function, 0.6A, 24V DC | OC 1SAT113000R1011",
+  "mrp": 42770,
+  "family": "HF electronic compact starters",
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF2.4-DOLE-24VDC",
+  "description": "Electronic compact starter, DOL with emergency stop function, 2.4A, 24V DC | OC 1SAT123000R1011",
+  "mrp": 42770,
+  "family": "HF electronic compact starters",
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF9-DOLE-24VDC",
+  "description": "Electronic compact starter, DOL with emergency stop function, 9A, 24V DC | OC 1SAT143000R1011",
+  "mrp": 42770,
+  "family": "HF electronic compact starters",
+  "rating_a": 9,
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF0.6-ROLE-24VDC",
+  "description": "Electronic compact starter, ROL with emergency stop function, 0.6A, 24V DC | OC 1SAT116000R1011",
+  "mrp": 46240,
+  "family": "HF electronic compact starters",
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF2.4-ROLE-24VDC",
+  "description": "Electronic compact starter, ROL with emergency stop function, 2.4A, 24V DC | OC 1SAT126000R1011",
+  "mrp": 46240,
+  "family": "HF electronic compact starters",
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF9-ROLE-24VDC",
+  "description": "Electronic compact starter, ROL with emergency stop function, 9A, 24V DC | OC 1SAT146000R1011",
+  "mrp": 46240,
+  "family": "HF electronic compact starters",
+  "rating_a": 9,
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "HF9-R-VDC-24VDC",
+  "description": "Electronic compact starter HF9-R-VDC, 9A, 24V DC | OC 1SAT144000R1011",
+  "mrp": 35830,
+  "family": "HF electronic compact starters",
+  "rating_a": 9,
+  "voltage": "24 V DC",
+  "source_page": 143
+ },
+ {
+  "model": "CP1-10-10",
+  "description": "Non-illuminated flush pushbutton, momentary, 1NO, black bezel, pack 1x10 | OC 1SFA619100R101",
+  "mrp": 183,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP1-10 and appended to OC"
+ },
+ {
+  "model": "CP1-10-20",
+  "description": "Non-illuminated flush pushbutton, momentary, 2NO, black bezel, pack 1x10 | OC 1SFA619100R102",
+  "mrp": 280,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP1-10 and appended to OC"
+ },
+ {
+  "model": "CP1-10-01",
+  "description": "Non-illuminated flush pushbutton, momentary, 1NC, black bezel, pack 1x10 | OC 1SFA619100R104",
+  "mrp": 183,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP1-10 and appended to OC"
+ },
+ {
+  "model": "CP1-10-02",
+  "description": "Non-illuminated flush pushbutton, momentary, 2NC, black bezel, pack 1x10 | OC 1SFA619100R105",
+  "mrp": 280,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP1-10 and appended to OC"
+ },
+ {
+  "model": "CP1-10-11",
+  "description": "Non-illuminated flush pushbutton, momentary, 1NO+1NC, black bezel, pack 1x10 | OC 1SFA619100R107",
+  "mrp": 280,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP1-10 and appended to OC"
+ },
+ {
+  "model": "CP2-10-10",
+  "description": "Non-illuminated flush pushbutton, maintained, 1NO, black bezel, pack 1x10 | OC 1SFA619101R101",
+  "mrp": 268,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP2-10 and appended to OC"
+ },
+ {
+  "model": "CP2-10-20",
+  "description": "Non-illuminated flush pushbutton, maintained, 2NO, black bezel, pack 1x10 | OC 1SFA619101R102",
+  "mrp": 305,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP2-10 and appended to OC"
+ },
+ {
+  "model": "CP2-10-01",
+  "description": "Non-illuminated flush pushbutton, maintained, 1NC, black bezel, pack 1x10 | OC 1SFA619101R104",
+  "mrp": 257,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP2-10 and appended to OC"
+ },
+ {
+  "model": "CP2-10-02",
+  "description": "Non-illuminated flush pushbutton, maintained, 2NC, black bezel, pack 1x10 | OC 1SFA619101R105",
+  "mrp": 305,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP2-10 and appended to OC"
+ },
+ {
+  "model": "CP2-10-11",
+  "description": "Non-illuminated flush pushbutton, maintained, 1NO+1NC, black bezel, pack 1x10 | OC 1SFA619101R107",
+  "mrp": 330,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP2-10 and appended to OC"
+ },
+ {
+  "model": "CP3-10-10",
+  "description": "Non-illuminated extended pushbutton, momentary, 1NO, black bezel, pack 1x10 | OC 1SFA619102R101",
+  "mrp": 208,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP3-10 and appended to OC"
+ },
+ {
+  "model": "CP3-10-20",
+  "description": "Non-illuminated extended pushbutton, momentary, 2NO, black bezel, pack 1x10 | OC 1SFA619102R102",
+  "mrp": 305,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP3-10 and appended to OC"
+ },
+ {
+  "model": "CP3-10-01",
+  "description": "Non-illuminated extended pushbutton, momentary, 1NC, black bezel, pack 1x10 | OC 1SFA619102R104",
+  "mrp": 232,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP3-10 and appended to OC"
+ },
+ {
+  "model": "CP3-10-02",
+  "description": "Non-illuminated extended pushbutton, momentary, 2NC, black bezel, pack 1x10 | OC 1SFA619102R105",
+  "mrp": 305,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP3-10 and appended to OC"
+ },
+ {
+  "model": "CP3-10-11",
+  "description": "Non-illuminated extended pushbutton, momentary, 1NO+1NC, black bezel, pack 1x10 | OC 1SFA619102R107",
+  "mrp": 330,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP3-10 and appended to OC"
+ },
+ {
+  "model": "CP4-10-10",
+  "description": "Non-illuminated extended pushbutton, maintained, 1NO, black bezel, pack 1x10 | OC 1SFA619103R101",
+  "mrp": 268,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP4-10 and appended to OC"
+ },
+ {
+  "model": "CP4-10-20",
+  "description": "Non-illuminated extended pushbutton, maintained, 2NO, black bezel, pack 1x10 | OC 1SFA619103R102",
+  "mrp": 305,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP4-10 and appended to OC"
+ },
+ {
+  "model": "CP4-10-01",
+  "description": "Non-illuminated extended pushbutton, maintained, 1NC, black bezel, pack 1x10 | OC 1SFA619103R104",
+  "mrp": 268,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP4-10 and appended to OC"
+ },
+ {
+  "model": "CP4-10-02",
+  "description": "Non-illuminated extended pushbutton, maintained, 2NC, black bezel, pack 1x10 | OC 1SFA619103R105",
+  "mrp": 317,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP4-10 and appended to OC"
+ },
+ {
+  "model": "CP4-10-11",
+  "description": "Non-illuminated extended pushbutton, maintained, 1NO+1NC, black bezel, pack 1x10 | OC 1SFA619103R107",
+  "mrp": 353,
+  "family": "Pilot devices - Compact range",
+  "source_page": 147,
+  "notes": "colour code to be inserted after CP4-10 and appended to OC"
+ },
+ {
+  "model": "CL2-506R",
+  "description": "Pilot light with integrated LED, red, 6.3V DC, pack 1x10 | OC 1SFA619403R5061",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "6.3 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-506G",
+  "description": "Pilot light with integrated LED, green, 6.3V DC, pack 1x10 | OC 1SFA619403R5062",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "6.3 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-506iY",
+  "description": "Pilot light with integrated LED, yellow, 6.3V DC, pack 1x10 | OC 1SFA619403R5060",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "6.3 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-506L",
+  "description": "Pilot light with integrated LED, blue, 6.3V DC, pack 1x10 | OC 1SFA619403R5064",
+  "mrp": 606,
+  "family": "Pilot devices - Compact range",
+  "voltage": "6.3 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-506C",
+  "description": "Pilot light with integrated LED, clear, 6.3V DC, pack 1x10 | OC 1SFA619403R5068",
+  "mrp": 334,
+  "family": "Pilot devices - Compact range",
+  "voltage": "6.3 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-506A",
+  "description": "Pilot light with integrated LED, amber, 6.3V DC, pack 1x10 | OC 1SFA619403R5069",
+  "mrp": 302,
+  "family": "Pilot devices - Compact range",
+  "voltage": "6.3 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-501R",
+  "description": "Pilot light with integrated LED, red, 12V DC, pack 1x10 | OC 1SFA619403R5011",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "12 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-501G",
+  "description": "Pilot light with integrated LED, green, 12V DC, pack 1x10 | OC 1SFA619403R5012",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "12 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-501iY",
+  "description": "Pilot light with integrated LED, yellow, 12V DC, pack 1x10 | OC 1SFA619403R5010",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "12 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-501L",
+  "description": "Pilot light with integrated LED, blue, 12V DC, pack 1x10 | OC 1SFA619403R5014",
+  "mrp": 606,
+  "family": "Pilot devices - Compact range",
+  "voltage": "12 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-501C",
+  "description": "Pilot light with integrated LED, clear, 12V DC, pack 1x10 | OC 1SFA619403R5018",
+  "mrp": 323,
+  "family": "Pilot devices - Compact range",
+  "voltage": "12 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-501A",
+  "description": "Pilot light with integrated LED, amber, 12V DC, pack 1x10 | OC 1SFA619403R5019",
+  "mrp": 302,
+  "family": "Pilot devices - Compact range",
+  "voltage": "12 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-502R",
+  "description": "Pilot light with integrated LED, red, 24V AC/DC, pack 1x10 | OC 1SFA619403R5021",
+  "mrp": 290,
+  "family": "Pilot devices - Compact range",
+  "voltage": "24 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-502G",
+  "description": "Pilot light with integrated LED, green, 24V AC/DC, pack 1x10 | OC 1SFA619403R5022",
+  "mrp": 290,
+  "family": "Pilot devices - Compact range",
+  "voltage": "24 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-502iY",
+  "description": "Pilot light with integrated LED, yellow, 24V AC/DC, pack 1x10 | OC 1SFA619403R5020",
+  "mrp": 290,
+  "family": "Pilot devices - Compact range",
+  "voltage": "24 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-502L",
+  "description": "Pilot light with integrated LED, blue, 24V AC/DC, pack 1x10 | OC 1SFA619403R5024",
+  "mrp": 362,
+  "family": "Pilot devices - Compact range",
+  "voltage": "24 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-502C",
+  "description": "Pilot light with integrated LED, clear, 24V AC/DC, pack 1x10 | OC 1SFA619403R5028",
+  "mrp": 290,
+  "family": "Pilot devices - Compact range",
+  "voltage": "24 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-502A",
+  "description": "Pilot light with integrated LED, amber, 24V AC/DC, pack 1x10 | OC 1SFA619403R5029",
+  "mrp": 290,
+  "family": "Pilot devices - Compact range",
+  "voltage": "24 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-507R",
+  "description": "Pilot light with integrated LED, red, 48-60V AC/DC, pack 1x10 | OC 1SFA619403R5071",
+  "mrp": 279,
+  "family": "Pilot devices - Compact range",
+  "voltage": "48-60 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-507G",
+  "description": "Pilot light with integrated LED, green, 48-60V AC/DC, pack 1x10 | OC 1SFA619403R5072",
+  "mrp": 279,
+  "family": "Pilot devices - Compact range",
+  "voltage": "48-60 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-507iY",
+  "description": "Pilot light with integrated LED, yellow, 48-60V AC/DC, pack 1x10 | OC 1SFA619403R5070",
+  "mrp": 279,
+  "family": "Pilot devices - Compact range",
+  "voltage": "48-60 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-507L",
+  "description": "Pilot light with integrated LED, blue, 48-60V AC/DC, pack 1x10 | OC 1SFA619403R5074",
+  "mrp": 500,
+  "family": "Pilot devices - Compact range",
+  "voltage": "48-60 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-507C",
+  "description": "Pilot light with integrated LED, clear, 48-60V AC/DC, pack 1x10 | OC 1SFA619403R5078",
+  "mrp": 279,
+  "family": "Pilot devices - Compact range",
+  "voltage": "48-60 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-507A",
+  "description": "Pilot light with integrated LED, amber, 48-60V AC/DC, pack 1x10 | OC 1SFA619403R5079",
+  "mrp": 279,
+  "family": "Pilot devices - Compact range",
+  "voltage": "48-60 V AC/DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-513R",
+  "description": "Pilot light with integrated LED, red, 110-130V AC, pack 1x10 | OC 1SFA619403R5131",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-513G",
+  "description": "Pilot light with integrated LED, green, 110-130V AC, pack 1x10 | OC 1SFA619403R5132",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-513iY",
+  "description": "Pilot light with integrated LED, yellow, 110-130V AC, pack 1x10 | OC 1SFA619403R5130",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-513L",
+  "description": "Pilot light with integrated LED, blue, 110-130V AC, pack 1x10 | OC 1SFA619403R5134",
+  "mrp": 585,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-513C",
+  "description": "Pilot light with integrated LED, clear, 110-130V AC, pack 1x10 | OC 1SFA619403R5138",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-513A",
+  "description": "Pilot light with integrated LED, amber, 110-130V AC, pack 1x10 | OC 1SFA619403R5139",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-515R",
+  "description": "Pilot light with integrated LED, red, 110-130V DC, pack 1x10 | OC 1SFA619403R5151",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-515G",
+  "description": "Pilot light with integrated LED, green, 110-130V DC, pack 1x10 | OC 1SFA619403R5152",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-515iY",
+  "description": "Pilot light with integrated LED, yellow, 110-130V DC, pack 1x10 | OC 1SFA619403R5150",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-515L",
+  "description": "Pilot light with integrated LED, blue, 110-130V DC, pack 1x10 | OC 1SFA619403R5154",
+  "mrp": 563,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-515C",
+  "description": "Pilot light with integrated LED, clear, 110-130V DC, pack 1x10 | OC 1SFA619403R5158",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-515A",
+  "description": "Pilot light with integrated LED, amber, 110-130V DC, pack 1x10 | OC 1SFA619403R5159",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-520R",
+  "description": "Pilot light with integrated LED, red, 220V DC, pack 1x10 | OC 1SFA619403R5201",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "220 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-520G",
+  "description": "Pilot light with integrated LED, green, 220V DC, pack 1x10 | OC 1SFA619403R5202",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "220 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-520iY",
+  "description": "Pilot light with integrated LED, yellow, 220V DC, pack 1x10 | OC 1SFA619403R5200",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "220 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-520L",
+  "description": "Pilot light with integrated LED, blue, 220V DC, pack 1x10 | OC 1SFA619403R5204",
+  "mrp": 563,
+  "family": "Pilot devices - Compact range",
+  "voltage": "220 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-520C",
+  "description": "Pilot light with integrated LED, clear, 220V DC, pack 1x10 | OC 1SFA619403R5208",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "220 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-520A",
+  "description": "Pilot light with integrated LED, amber, 220V DC, pack 1x10 | OC 1SFA619403R5209",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "220 V DC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-523R",
+  "description": "Pilot light with integrated LED, red, 230V AC, pack 1x10 | OC 1SFA619403R5231",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-523G",
+  "description": "Pilot light with integrated LED, green, 230V AC, pack 1x10 | OC 1SFA619403R5232",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-523iY",
+  "description": "Pilot light with integrated LED, yellow, 230V AC, pack 1x10 | OC 1SFA619403R5230",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-523L",
+  "description": "Pilot light with integrated LED, blue, 230V AC, pack 1x10 | OC 1SFA619403R5234",
+  "mrp": 606,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-523C",
+  "description": "Pilot light with integrated LED, clear, 230V AC, pack 1x10 | OC 1SFA619403R5238",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-523A",
+  "description": "Pilot light with integrated LED, amber, 230V AC, pack 1x10 | OC 1SFA619403R5239",
+  "mrp": 313,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-542R",
+  "description": "Pilot light with integrated LED, red, 380-415V AC, pack 1x10 | OC 1SFA619403R5421",
+  "mrp": 323,
+  "family": "Pilot devices - Compact range",
+  "voltage": "380-415 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-542G",
+  "description": "Pilot light with integrated LED, green, 380-415V AC, pack 1x10 | OC 1SFA619403R5422",
+  "mrp": 323,
+  "family": "Pilot devices - Compact range",
+  "voltage": "380-415 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-542iY",
+  "description": "Pilot light with integrated LED, yellow, 380-415V AC, pack 1x10 | OC 1SFA619403R5420",
+  "mrp": 323,
+  "family": "Pilot devices - Compact range",
+  "voltage": "380-415 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-542L",
+  "description": "Pilot light with integrated LED, blue, 380-415V AC, pack 1x10 | OC 1SFA619403R5424",
+  "mrp": 606,
+  "family": "Pilot devices - Compact range",
+  "voltage": "380-415 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-542C",
+  "description": "Pilot light with integrated LED, clear, 380-415V AC, pack 1x10 | OC 1SFA619403R5428",
+  "mrp": 323,
+  "family": "Pilot devices - Compact range",
+  "voltage": "380-415 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-542A",
+  "description": "Pilot light with integrated LED, amber, 380-415V AC, pack 1x10 | OC 1SFA619403R5429",
+  "mrp": 323,
+  "family": "Pilot devices - Compact range",
+  "voltage": "380-415 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-623R",
+  "description": "Pilot light with integrated LED, red, 230V AC with 60V anti-inductive voltage, pack 1x10 | OC 1SFA619403R6231",
+  "mrp": 357,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-623G",
+  "description": "Pilot light with integrated LED, green, 230V AC with 60V anti-inductive voltage, pack 1x10 | OC 1SFA619403R6232",
+  "mrp": 357,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-623iY",
+  "description": "Pilot light with integrated LED, yellow, 230V AC with 60V anti-inductive voltage, pack 1x10 | OC 1SFA619403R6230",
+  "mrp": 357,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-623L",
+  "description": "Pilot light with integrated LED, blue, 230V AC with 60V anti-inductive voltage, pack 1x10 | OC 1SFA619403R6234",
+  "mrp": 616,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "CL2-623C",
+  "description": "Pilot light with integrated LED, clear, 230V AC with 60V anti-inductive voltage, pack 1x10 | OC 1SFA619403R6238",
+  "mrp": 357,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 148
+ },
+ {
+  "model": "C2SS1-10B-10",
+  "description": "Selector switch, maintained, two-positions, 1NO, black, pack 1x10 | OC 1SFA619200R1016",
+  "mrp": 463,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS1-10B-20",
+  "description": "Selector switch, maintained, two-positions, 2NO, black, pack 1x10 | OC 1SFA619200R1026",
+  "mrp": 500,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS1-10B-01",
+  "description": "Selector switch, maintained, two-positions, 1NC, black, pack 1x10 | OC 1SFA619200R1046",
+  "mrp": 463,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS1-10B-02",
+  "description": "Selector switch, maintained, two-positions, 2NC, black, pack 1x10 | OC 1SFA619200R1056",
+  "mrp": 520,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS1-10B-11",
+  "description": "Selector switch, maintained, two-positions, 1NO+1NC, black, pack 1x10 | OC 1SFA619200R1076",
+  "mrp": 520,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS2-10B-10",
+  "description": "Selector switch, maintained, two-positions, 1NO, black, pack 1x10 | OC 1SFA619201R1016",
+  "mrp": 463,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS2-10B-20",
+  "description": "Selector switch, maintained, two-positions, 2NO, black, pack 1x10 | OC 1SFA619201R1026",
+  "mrp": 500,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS2-10B-01",
+  "description": "Selector switch, maintained, two-positions, 1NC, black, pack 1x10 | OC 1SFA619201R1046",
+  "mrp": 463,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS2-10B-02",
+  "description": "Selector switch, maintained, two-positions, 2NC, black, pack 1x10 | OC 1SFA619201R1056",
+  "mrp": 520,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS2-10B-11",
+  "description": "Selector switch, maintained, two-positions, 1NO+1NC, black, pack 1x10 | OC 1SFA619201R1076",
+  "mrp": 520,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS3-10B-10",
+  "description": "Selector switch, momentary, two-positions, 1NO, black, pack 1x10 | OC 1SFA619202R1016",
+  "mrp": 438,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS3-10B-20",
+  "description": "Selector switch, momentary, two-positions, 2NO, black, pack 1x10 | OC 1SFA619202R1026",
+  "mrp": 500,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS3-10B-01",
+  "description": "Selector switch, momentary, two-positions, 1NC, black, pack 1x10 | OC 1SFA619202R1046",
+  "mrp": 438,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS3-10B-02",
+  "description": "Selector switch, momentary, two-positions, 2NC, black, pack 1x10 | OC 1SFA619202R1056",
+  "mrp": 511,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C2SS3-10B-11",
+  "description": "Selector switch, momentary, two-positions, 1NO+1NC, black, pack 1x10 | OC 1SFA619202R1076",
+  "mrp": 511,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C3SS1-10B-20",
+  "description": "Selector switch, maintained, three-positions, 2NO, black, pack 1x10 | OC 1SFA619210R1026",
+  "mrp": 511,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C3SS1-10B-02",
+  "description": "Selector switch, maintained, three-positions, 2NC, black, pack 1x10 | OC 1SFA619210R1056",
+  "mrp": 511,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C3SS1-10B-11",
+  "description": "Selector switch, maintained, three-positions, 1NO+1NC, black, pack 1x10 | OC 1SFA619210R1076",
+  "mrp": 511,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C3SS2-10B-20",
+  "description": "Selector switch, momentary, three-positions, 2NO, black, pack 1x10 | OC 1SFA619211R1026",
+  "mrp": 511,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C3SS2-10B-02",
+  "description": "Selector switch, momentary, three-positions, 2NC, black, pack 1x10 | OC 1SFA619211R1056",
+  "mrp": 511,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C3SS2-10B-11",
+  "description": "Selector switch, momentary, three-positions, 1NO+1NC, black, pack 1x10 | OC 1SFA619211R1076",
+  "mrp": 511,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C3SS3-10B-20",
+  "description": "Selector switch, momentary, three-positions, 2NO, black, pack 1x10 | OC 1SFA619212R1026",
+  "mrp": 511,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C3SS3-10B-02",
+  "description": "Selector switch, momentary, three-positions, 2NC, black, pack 1x10 | OC 1SFA619212R1056",
+  "mrp": 511,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "C3SS3-10B-11",
+  "description": "Selector switch, momentary, three-positions, 1NO+1NC, black | OC 1SFA619212R1076",
+  "mrp": 511,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE3T-10R-01",
+  "description": "Emergency stop pushbutton red, twist release, 30mm, 1NC | OC 1SFA619500R1041",
+  "mrp": 330,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE3T-10R-02",
+  "description": "Emergency stop pushbutton red, twist release, 30mm, 2NC | OC 1SFA619500R1051",
+  "mrp": 426,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE3T-10R-11",
+  "description": "Emergency stop pushbutton red, twist release, 30mm, 1NO+1NC | OC 1SFA619500R1071",
+  "mrp": 402,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE3P-10R-02",
+  "description": "Emergency stop pushbutton red, pull release, 30mm, 2NC | OC 1SFA619501R1051",
+  "mrp": 402,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE3P-10R-11",
+  "description": "Emergency stop pushbutton red, pull release, 30mm, 1NO+1NC | OC 1SFA619501R1071",
+  "mrp": 487,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE3K1-10R-02",
+  "description": "Emergency stop pushbutton red, key release Ronis 455 code 71, 30mm, 2NC | OC 1SFA619502R1051",
+  "mrp": 1275,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE3K1-10R-11",
+  "description": "Emergency stop pushbutton red, key release Ronis 455 code 71, 30mm, 1NO+1NC | OC 1SFA619502R1071",
+  "mrp": 1275,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE4T-10R-01",
+  "description": "Emergency stop pushbutton red, twist release, 40mm, 1NC | OC 1SFA619550R1041",
+  "mrp": 342,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE4T-10R-02",
+  "description": "Emergency stop pushbutton red, twist release, 40mm, 2NC | OC 1SFA619550R1051",
+  "mrp": 451,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE4T-10R-11",
+  "description": "Emergency stop pushbutton red, twist release, 40mm, 1NO+1NC | OC 1SFA619550R1071",
+  "mrp": 451,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE4P-10R-02",
+  "description": "Emergency stop pushbutton red, pull release, 40mm, 2NC | OC 1SFA619551R1051",
+  "mrp": 451,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE4P-10R-11",
+  "description": "Emergency stop pushbutton red, pull release, 40mm, 1NO+1NC | OC 1SFA619551R1071",
+  "mrp": 451,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE4K1-10R-02",
+  "description": "Emergency stop pushbutton red, key release Ronis 455 code 71, 40mm, 2NC | OC 1SFA619552R1051",
+  "mrp": 1350,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE4K1-10R-11",
+  "description": "Emergency stop pushbutton red, key release Ronis 455 code 71, 40mm, 1NO+1NC | OC 1SFA619552R1071",
+  "mrp": 1350,
+  "family": "Pilot devices - Compact range",
+  "source_page": 149
+ },
+ {
+  "model": "CE3T-10B-11",
+  "description": "Machine stop pushbutton black, twist release, 30mm, 1NO+1NC | OC 1SFA619500R1076",
+  "mrp": 418,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CE3P-10B-11",
+  "description": "Machine stop pushbutton black, pull release, 30mm, 1NO+1NC | OC 1SFA619501R1076",
+  "mrp": 959,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CE3K1-10B-11",
+  "description": "Machine stop pushbutton black, key release Ronis 455 code 71, 30mm, 1NO+1NC | OC 1SFA619502R1076",
+  "mrp": 1339,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CE4T-10B-11",
+  "description": "Machine stop pushbutton black, twist release, 40mm, 1NO+1NC | OC 1SFA619550R1076",
+  "mrp": 418,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CE4P-10B-11",
+  "description": "Machine stop pushbutton black, pull release, 40mm, 1NO+1NC | OC 1SFA619551R1076",
+  "mrp": 959,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CE4K1-10B-11",
+  "description": "Machine stop pushbutton black, key release Ronis 455 code 71, 40mm, 1NO+1NC | OC 1SFA619552R1076",
+  "mrp": 1339,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CB1-620B",
+  "description": "Buzzer black, continuous sound, 40mA, rated 24V AC/DC | OC 1SFA619600R6206",
+  "mrp": 1897,
+  "family": "Pilot devices - Compact range",
+  "voltage": "24 V AC/DC",
+  "source_page": 150
+ },
+ {
+  "model": "CB1-630B",
+  "description": "Buzzer black, pulsating sound, 48mA, rated 24V AC/DC | OC 1SFA619600R6306",
+  "mrp": 1897,
+  "family": "Pilot devices - Compact range",
+  "voltage": "24 V AC/DC",
+  "source_page": 150
+ },
+ {
+  "model": "CB1-623B",
+  "description": "Buzzer black, continuous sound, 40mA, rated 230V AC | OC 1SFA619600R6236",
+  "mrp": 1897,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 150
+ },
+ {
+  "model": "CB1-633B",
+  "description": "Buzzer black, pulsating sound, 40mA, rated 230V AC | OC 1SFA619600R6336",
+  "mrp": 1897,
+  "family": "Pilot devices - Compact range",
+  "voltage": "230 V AC",
+  "source_page": 150
+ },
+ {
+  "model": "CB1-622B",
+  "description": "Buzzer black, continuous sound, 15mA, rated 110-130V DC | OC 1SFA619600R6226",
+  "mrp": 1897,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V DC",
+  "source_page": 150
+ },
+ {
+  "model": "CB1-632B",
+  "description": "Buzzer black, pulsating sound, 15mA, rated 110-130V DC | OC 1SFA619600R6326",
+  "mrp": 1897,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V DC",
+  "source_page": 150
+ },
+ {
+  "model": "CB1-621B",
+  "description": "Buzzer black, continuous sound, 40mA, rated 110-130V AC | OC 1SFA619600R6216",
+  "mrp": 1897,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V AC",
+  "source_page": 150
+ },
+ {
+  "model": "CB1-631B",
+  "description": "Buzzer black, pulsating sound, 45mA, rated 110-130V AC | OC 1SFA619600R6316",
+  "mrp": 1897,
+  "family": "Pilot devices - Compact range",
+  "voltage": "110-130 V AC",
+  "source_page": 150
+ },
+ {
+  "model": "CEPY1-1001",
+  "description": "Assembled emergency stop enclosure, 1-seat plastic yellow, twist release, red button 2NC | OC 1SFA619821R1001",
+  "mrp": 5811,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CEPY1-1002",
+  "description": "Assembled emergency stop enclosure, 1-seat plastic yellow, pull release, red button 2NC | OC 1SFA619821R1002",
+  "mrp": 5811,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CEPY1-2002",
+  "description": "Assembled emergency stop enclosure with shroud, twist release, red button 2NC | OC 1SFA619821R2002",
+  "mrp": 6224,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CEPY1-2001",
+  "description": "Assembled emergency stop enclosure with shroud, pull release, red button 2NC | OC 1SFA619821R2001",
+  "mrp": 6224,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CEP1-1001",
+  "description": "Assembled 1-seat enclosure dark grey, black mushroom pushbutton, twist release, 1NO+1NC | OC 1SFA619811R1001",
+  "mrp": 4692,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CEP1-1002",
+  "description": "Assembled 1-seat enclosure dark grey, black mushroom pushbutton, pull release, 1NO+1NC | OC 1SFA619811R1002",
+  "mrp": 2626,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CEP1-2001",
+  "description": "Machine stop enclosure with shroud, twist release, black button 1NO+1NC | OC 1SFA619811R2001",
+  "mrp": 5155,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "CEP1-2002",
+  "description": "Machine stop enclosure with shroud, pull release, black button 1NO+1NC | OC 1SFA619811R2002",
+  "mrp": 3076,
+  "family": "Pilot devices - Compact range",
+  "source_page": 150
+ },
+ {
+  "model": "MP1-10",
+  "description": "Modular flush non-illuminated pushbutton operator, momentary, pack 1x10 | OC 1SFA611100R100",
+  "mrp": 98,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "colour code to be appended to type and OC"
+ },
+ {
+  "model": "MP2-10",
+  "description": "Modular flush non-illuminated pushbutton operator, maintained, pack 1x10 | OC 1SFA611101R100",
+  "mrp": 147,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "colour code to be appended to type and OC"
+ },
+ {
+  "model": "MP3-10",
+  "description": "Modular extended non-illuminated pushbutton operator, momentary, pack 1x10 | OC 1SFA611102R100",
+  "mrp": 147,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "colour code to be appended to type and OC"
+ },
+ {
+  "model": "MP4-10",
+  "description": "Modular extended non-illuminated pushbutton operator, maintained, pack 1x10 | OC 1SFA611103R100",
+  "mrp": 147,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "colour code to be appended to type and OC"
+ },
+ {
+  "model": "MP1-11",
+  "description": "Modular flush illuminated pushbutton operator, momentary, pack 1x10 | OC 1SFA611100R110",
+  "mrp": 135,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "colour code to be appended to type and OC; LED block from MLBL range separate"
+ },
+ {
+  "model": "MP1-11AN",
+  "description": "Modular flush illuminated pushbutton operator, momentary, amber, pack 1x10 | OC 1SIN611100R1109",
+  "mrp": 135,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "LED block from MLBL range separate"
+ },
+ {
+  "model": "MP2-11",
+  "description": "Modular flush illuminated pushbutton operator, maintained, pack 1x10 | OC 1SFA611101R110",
+  "mrp": 172,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "colour code to be appended to type and OC; LED block from MLBL range separate"
+ },
+ {
+  "model": "MP2-11AN",
+  "description": "Modular flush illuminated pushbutton operator, maintained, amber, pack 1x10 | OC 1SIN611101R1109",
+  "mrp": 172,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "LED block from MLBL range separate"
+ },
+ {
+  "model": "MP3-11",
+  "description": "Modular extended illuminated pushbutton operator, momentary, pack 1x10 | OC 1SFA611102R110",
+  "mrp": 172,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "colour code to be appended to type and OC; LED block from MLBL range separate"
+ },
+ {
+  "model": "MP3-11AN",
+  "description": "Modular extended illuminated pushbutton operator, momentary, amber, pack 1x10 | OC 1SIN611102R1109",
+  "mrp": 172,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "LED block from MLBL range separate"
+ },
+ {
+  "model": "MP4-11",
+  "description": "Modular extended illuminated pushbutton operator, maintained, pack 1x10 | OC 1SFA611103R110",
+  "mrp": 172,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "colour code to be appended to type and OC; LED block from MLBL range separate"
+ },
+ {
+  "model": "MP4-11AN",
+  "description": "Modular extended illuminated pushbutton operator, maintained, amber, pack 1x10 | OC 1SIN611103R1109",
+  "mrp": 172,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152,
+  "notes": "LED block from MLBL range separate"
+ },
+ {
+  "model": "MCBH-00",
+  "description": "Separate holder for three contact blocks, pack 1x10 | OC 1SFA611605R1100",
+  "mrp": 50,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152
+ },
+ {
+  "model": "MCB-10",
+  "description": "Contact block only (without holder), 1NO, pack 1x10 | OC 1SFA611610R1001",
+  "mrp": 110,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152
+ },
+ {
+  "model": "MCB-01",
+  "description": "Contact block only (without holder), 1NC, pack 1x10 | OC 1SFA611610R1010",
+  "mrp": 110,
+  "family": "Pilot devices - Modular range",
+  "source_page": 152
+ },
+ {
+  "model": "ML1-100R",
+  "description": "Pilot light operator, red, pack 1x10 | OC 1SFA611400R1001",
+  "mrp": 110,
+  "family": "Pilot devices - Modular range",
+  "source_page": 153
+ },
+ {
+  "model": "ML1-100G",
+  "description": "Pilot light operator, green, pack 1x10 | OC 1SFA611400R1002",
+  "mrp": 110,
+  "family": "Pilot devices - Modular range",
+  "source_page": 153
+ },
+ {
+  "model": "ML1-100Y",
+  "description": "Pilot light operator, yellow, pack 1x10 | OC 1SFA611400R1003",
+  "mrp": 110,
+  "family": "Pilot devices - Modular range",
+  "source_page": 153
+ },
+ {
+  "model": "ML1-100L",
+  "description": "Pilot light operator, blue, pack 1x10 | OC 1SFA611400R1004",
+  "mrp": 110,
+  "family": "Pilot devices - Modular range",
+  "source_page": 153
+ },
+ {
+  "model": "ML1-100W",
+  "description": "Pilot light operator, white, pack 1x10 | OC 1SFA611400R1005",
+  "mrp": 110,
+  "family": "Pilot devices - Modular range",
+  "source_page": 153
+ },
+ {
+  "model": "ML1-100AN",
+  "description": "Pilot light operator, amber, pack 1x10 | OC 1SIN611400R1009",
+  "mrp": 110,
+  "family": "Pilot devices - Modular range",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-01R",
+  "description": "Lamp block with integrated LED, red, 24V AC/DC, pack 1x10 | OC 1SFA611621R1011",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "24 V AC/DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-01G",
+  "description": "Lamp block with integrated LED, green, 24V AC/DC, pack 1x10 | OC 1SFA611621R1012",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "24 V AC/DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-01YN",
+  "description": "Lamp block with integrated LED, yellow, 24V AC/DC, pack 1x10 | OC 1SIN611621R1013",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "24 V AC/DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-01L",
+  "description": "Lamp block with integrated LED, blue, 24V AC/DC, pack 1x10 | OC 1SFA611621R1014",
+  "mrp": 536,
+  "family": "Pilot devices - Modular range",
+  "voltage": "24 V AC/DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-01W",
+  "description": "Lamp block with integrated LED, white, 24V AC/DC, pack 1x10 | OC 1SFA611621R1015",
+  "mrp": 257,
+  "family": "Pilot devices - Modular range",
+  "voltage": "24 V AC/DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-01A",
+  "description": "Lamp block with integrated LED, amber, 24V AC/DC, pack 1x10 | OC 1SFA611621R1016",
+  "mrp": 257,
+  "family": "Pilot devices - Modular range",
+  "voltage": "24 V AC/DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-04R",
+  "description": "Lamp block with integrated LED, red, 110-130V AC, pack 1x10 | OC 1SFA611621R1041",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-04G",
+  "description": "Lamp block with integrated LED, green, 110-130V AC, pack 1x10 | OC 1SFA611621R1042",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-04YN",
+  "description": "Lamp block with integrated LED, yellow, 110-130V AC, pack 1x10 | OC 1SIN611621R1043",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-04L",
+  "description": "Lamp block with integrated LED, blue, 110-130V AC, pack 1x10 | OC 1SFA611621R1044",
+  "mrp": 511,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-04W",
+  "description": "Lamp block with integrated LED, white, 110-130V AC, pack 1x10 | OC 1SFA611621R1045",
+  "mrp": 260,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-04A",
+  "description": "Lamp block with integrated LED, amber, 110-130V AC, pack 1x10 | OC 1SFA611621R1046",
+  "mrp": 260,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-05R",
+  "description": "Lamp block with integrated LED, red, 110-130V DC, pack 1x10 | OC 1SFA611621R1051",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-05G",
+  "description": "Lamp block with integrated LED, green, 110-130V DC, pack 1x10 | OC 1SFA611621R1052",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-05YN",
+  "description": "Lamp block with integrated LED, yellow, 110-130V DC, pack 1x10 | OC 1SIN611621R1053",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-05L",
+  "description": "Lamp block with integrated LED, blue, 110-130V DC, pack 1x10 | OC 1SFA611621R1054",
+  "mrp": 536,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-05W",
+  "description": "Lamp block with integrated LED, white, 110-130V DC, pack 1x10 | OC 1SFA611621R1055",
+  "mrp": 257,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-05A",
+  "description": "Lamp block with integrated LED, amber, 110-130V DC, pack 1x10 | OC 1SFA611621R1056",
+  "mrp": 257,
+  "family": "Pilot devices - Modular range",
+  "voltage": "110-130 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-06R",
+  "description": "Lamp block with integrated LED, red, 220V DC, pack 1x10 | OC 1SFA611621R1061",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "220 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-06G",
+  "description": "Lamp block with integrated LED, green, 220V DC, pack 1x10 | OC 1SFA611621R1062",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "220 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-06YN",
+  "description": "Lamp block with integrated LED, yellow, 220V DC, pack 1x10 | OC 1SIN611621R1063",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "220 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-06L",
+  "description": "Lamp block with integrated LED, blue, 220V DC, pack 1x10 | OC 1SFA611621R1064",
+  "mrp": 523,
+  "family": "Pilot devices - Modular range",
+  "voltage": "220 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-06W",
+  "description": "Lamp block with integrated LED, white, 220V DC, pack 1x10 | OC 1SFA611621R1065",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "220 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-06A",
+  "description": "Lamp block with integrated LED, amber, 220V DC, pack 1x10 | OC 1SFA611621R1066",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "220 V DC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-07R",
+  "description": "Lamp block with integrated LED, red, 230V AC, pack 1x10 | OC 1SFA611621R1071",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "230 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-07G",
+  "description": "Lamp block with integrated LED, green, 230V AC, pack 1x10 | OC 1SFA611621R1072",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "230 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-07YN",
+  "description": "Lamp block with integrated LED, yellow, 230V AC, pack 1x10 | OC 1SIN611621R1073",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "230 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-07L",
+  "description": "Lamp block with integrated LED, blue, 230V AC, pack 1x10 | OC 1SFA611621R1074",
+  "mrp": 523,
+  "family": "Pilot devices - Modular range",
+  "voltage": "230 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-07W",
+  "description": "Lamp block with integrated LED, white, 230V AC, pack 1x10 | OC 1SFA611621R1075",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "230 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MLBL-07A",
+  "description": "Lamp block with integrated LED, amber, 230V AC, pack 1x10 | OC 1SFA611621R1076",
+  "mrp": 232,
+  "family": "Pilot devices - Modular range",
+  "voltage": "230 V AC",
+  "source_page": 153
+ },
+ {
+  "model": "MPET3-10R",
+  "description": "Emergency stop pushbutton operator red, 30mm non-illuminated, twist release | OC 1SFA611520R1001",
+  "mrp": 633,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPEP3-10R",
+  "description": "Emergency stop pushbutton operator red, 30mm non-illuminated, pull release | OC 1SFA611521R1001",
+  "mrp": 633,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPEK3-11R",
+  "description": "Emergency stop pushbutton operator red, 30mm non-illuminated, key release code 71/Ronis 455 | OC 1SFA611522R1101",
+  "mrp": 1204,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPEK3-12R",
+  "description": "Emergency stop pushbutton operator red, 30mm non-illuminated, key release code 72/Ronis 421 | OC 1SFA611522R1201",
+  "mrp": 1204,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPEK3-13R",
+  "description": "Emergency stop pushbutton operator red, 30mm non-illuminated, key release code 73/Ronis 3433-E | OC 1SFA611522R1301",
+  "mrp": 1204,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPET4-10R",
+  "description": "Emergency stop pushbutton operator red, 40mm non-illuminated, twist release | OC 1SFA611523R1001",
+  "mrp": 548,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPEP4-10R",
+  "description": "Emergency stop pushbutton operator red, 40mm non-illuminated, pull release | OC 1SFA611524R1001",
+  "mrp": 1144,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPEK4-11R",
+  "description": "Emergency stop pushbutton operator red, 40mm non-illuminated, key release code 71/Ronis 455 | OC 1SFA611525R1101",
+  "mrp": 1168,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPEK4-12R",
+  "description": "Emergency stop pushbutton operator red, 40mm non-illuminated, key release code 72/Ronis 421 | OC 1SFA611525R1201",
+  "mrp": 1168,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPEK4-13R",
+  "description": "Emergency stop pushbutton operator red, 40mm non-illuminated, key release code 73/Ronis 3433-E | OC 1SFA611525R1301",
+  "mrp": 1168,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPMT4-10R",
+  "description": "Emergency stop pushbutton operator red, 60mm non-illuminated, twist release | OC 1SFA611513R1001",
+  "mrp": 973,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPMP4-10R",
+  "description": "Emergency stop pushbutton operator red, 60mm non-illuminated, pull release | OC 1SFA611514R1001",
+  "mrp": 791,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPMT3-11R",
+  "description": "Emergency stop pushbutton operator red, 40mm illuminated, twist release | OC 1SFA611510R1101",
+  "mrp": 924,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPMP3-11R",
+  "description": "Emergency stop pushbutton operator red, 40mm illuminated, pull release | OC 1SFA611511R1101",
+  "mrp": 755,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPMT4-11R",
+  "description": "Emergency stop pushbutton operator red, 60mm illuminated, twist release | OC 1SFA611513R1101",
+  "mrp": 1277,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPMP4-11R",
+  "description": "Emergency stop pushbutton operator red, 60mm illuminated, pull release | OC 1SFA611514R1101",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPET3-10B",
+  "description": "Machine stop pushbutton operator black, 30mm, twist release | OC 1SFA611520R1006",
+  "mrp": 645,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPEP3-10B",
+  "description": "Machine stop pushbutton operator black, 30mm, pull release | OC 1SFA611521R1006",
+  "mrp": 645,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPEK3-10B",
+  "description": "Machine stop pushbutton operator black, 30mm, key release | OC 1SFA611522R1106",
+  "mrp": 645,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPET4-10B",
+  "description": "Machine stop pushbutton operator black, 40mm, twist release | OC 1SFA611523R1006",
+  "mrp": 645,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPEP4-10B",
+  "description": "Machine stop pushbutton operator black, 40mm, pull release | OC 1SFA611524R1006",
+  "mrp": 645,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPD13-11B",
+  "description": "Double pushbutton operator I/O, green upper/red extended lower, non-illuminated | OC 1SFA611142R1106",
+  "mrp": 670,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPD15-11B",
+  "description": "Double pushbutton operator START/STOP, green upper/red extended lower, non-illuminated | OC 1SFA611144R1106",
+  "mrp": 670,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPD13-11C",
+  "description": "Double pushbutton operator I/O, green upper/red extended lower, illuminated | OC 1SFA611142R1108",
+  "mrp": 998,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPD15-11C",
+  "description": "Double pushbutton operator START/STOP, green upper/red extended lower, illuminated | OC 1SFA611144R1108",
+  "mrp": 998,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "MPD17-11B",
+  "description": "Double pushbutton operator I/O, white upper/black extended lower, non-illuminated | OC 1SFA611146R1106",
+  "mrp": 670,
+  "family": "Pilot devices - Modular range",
+  "source_page": 154
+ },
+ {
+  "model": "M2SS1-10B",
+  "description": "Non-illuminated black two-position selector switch operator, maintained, short handle | OC 1SFA611200R1006",
+  "mrp": 438,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M2SS2-10B",
+  "description": "Non-illuminated black two-position selector switch operator, maintained, short handle | OC 1SFA611201R1006",
+  "mrp": 438,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M2SS3-10B",
+  "description": "Non-illuminated black two-position selector switch operator, momentary, short handle, spring return C to B | OC 1SFA611202R1006",
+  "mrp": 451,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M2SS4-10B",
+  "description": "Non-illuminated black two-position selector switch operator, maintained, long handle | OC 1SFA611203R1006",
+  "mrp": 1302,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M2SS5-10B",
+  "description": "Non-illuminated black two-position selector switch operator, maintained, long handle | OC 1SFA611204R1006",
+  "mrp": 1302,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M2SS6-10B",
+  "description": "Non-illuminated black two-position selector switch operator, momentary, long handle, spring return C to B | OC 1SFA611205R1006",
+  "mrp": 1326,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SS1-10B",
+  "description": "Non-illuminated black three-position selector switch operator, maintained, short handle | OC 1SFA611210R1006",
+  "mrp": 438,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SS2-10B",
+  "description": "Non-illuminated black three-position selector switch, momentary, short handle, spring return A to B and C to B | OC 1SFA611211R1006",
+  "mrp": 451,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SS3-10B",
+  "description": "Non-illuminated black three-position selector switch, momentary, short handle, spring return C to B | OC 1SFA611212R1006",
+  "mrp": 451,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M2SS7-10B",
+  "description": "Non-illuminated black selector switch, momentary, short handle, spring return A to B | OC 1SFA611216R1006",
+  "mrp": 451,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SS4-10B",
+  "description": "Non-illuminated black three-position selector switch operator, maintained, long handle | OC 1SFA611213R1006",
+  "mrp": 1302,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SS5-10B",
+  "description": "Non-illuminated black three-position selector switch, momentary, long handle, spring return A to B and C to B | OC 1SFA611214R1006",
+  "mrp": 1326,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SS6-10B",
+  "description": "Non-illuminated black three-position selector switch, momentary, long handle, spring return C to B | OC 1SFA611215R1006",
+  "mrp": 1654,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M2SS8-10B",
+  "description": "Non-illuminated black selector switch, momentary, long handle, spring return A to B | OC 1SFA611217R1006",
+  "mrp": 1216,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SSC1-10B",
+  "description": "Non-illuminated black three-position selector switch with operation of center position, short handle | OC 1SFA611250R1006",
+  "mrp": 475,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SSC2-10B",
+  "description": "Non-illuminated black three-position selector switch with operation of center position, short handle | OC 1SFA611251R1006",
+  "mrp": 475,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SSC3-10B",
+  "description": "Non-illuminated black three-position selector switch with operation of center position, short handle | OC 1SFA611252R1006",
+  "mrp": 475,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SSC7-10B",
+  "description": "Non-illuminated black three-position selector switch with operation of center position, short handle | OC 1SFA611256R1006",
+  "mrp": 475,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SSC4-10B",
+  "description": "Non-illuminated black three-position selector switch with operation of center position, long handle | OC 1SFA611253R1006",
+  "mrp": 1374,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SSC5-10B",
+  "description": "Non-illuminated black three-position selector switch with operation of center position, long handle | OC 1SFA611254R1006",
+  "mrp": 1374,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M3SSC6-10B",
+  "description": "Non-illuminated black three-position selector switch with operation of center position, long handle | OC 1SFA611255R1006",
+  "mrp": 1374,
+  "family": "Pilot devices - Modular range",
+  "source_page": 155
+ },
+ {
+  "model": "M2SSK1-101",
+  "description": "Key operated selector switch black, maintained, two positions, key removable both positions, key 71/Ronis 455 | OC 1SFA611280R1001",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M2SSK1-102",
+  "description": "Key operated selector switch black, maintained, two positions, key removable both positions, key 72/Ronis 421 | OC 1SFA611280R1002",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M2SSK1-103",
+  "description": "Key operated selector switch black, maintained, two positions, key removable both positions, key 73/Ronis 3433-E | OC 1SFA611280R1003",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M2SSK1-104",
+  "description": "Key operated selector switch black, maintained, two positions, key removable both positions, random key | OC 1SFA611280R1004",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M2SSK2-101",
+  "description": "Key operated selector switch black, maintained, two positions, key removable position B only, key 71/Ronis 455 | OC 1SFA611281R1001",
+  "mrp": 998,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M2SSK2-102",
+  "description": "Key operated selector switch black, maintained, two positions, key removable position B only, key 72/Ronis 421 | OC 1SFA611281R1002",
+  "mrp": 998,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M2SSK2-103",
+  "description": "Key operated selector switch black, maintained, two positions, key removable position B only, key 73/Ronis 3433-E | OC 1SFA611281R1003",
+  "mrp": 998,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M2SSK2-104",
+  "description": "Key operated selector switch black, maintained, two positions, key removable position B only, random key | OC 1SFA611281R1004",
+  "mrp": 998,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M2SSK3-101",
+  "description": "Key operated selector switch black, momentary, two positions, spring return C to B, key 71/Ronis 455 | OC 1SFA611282R1001",
+  "mrp": 1107,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M2SSK3-102",
+  "description": "Key operated selector switch black, momentary, two positions, spring return C to B, key 72/Ronis 421 | OC 1SFA611282R1002",
+  "mrp": 1107,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M2SSK3-103",
+  "description": "Key operated selector switch black, momentary, two positions, spring return C to B, key 73/Ronis 3433-E | OC 1SFA611282R1003",
+  "mrp": 1107,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M2SSK3-104",
+  "description": "Key operated selector switch black, momentary, two positions, spring return C to B, random key | OC 1SFA611282R1004",
+  "mrp": 1107,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M3SSK1-101",
+  "description": "Key operated selector switch black, maintained, three positions, key removable both positions, key 71/Ronis 455 | OC 1SFA611283R1001",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M3SSK1-102",
+  "description": "Key operated selector switch black, maintained, three positions, key removable both positions, key 72/Ronis 421 | OC 1SFA611283R1002",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M3SSK1-103",
+  "description": "Key operated selector switch black, maintained, three positions, key removable both positions, key 73/Ronis 3433-E | OC 1SFA611283R1003",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M3SSK1-104",
+  "description": "Key operated selector switch black, maintained, three positions, key removable both positions, random key | OC 1SFA611280R1004",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156,
+  "notes": "OC as printed duplicates M2SSK1-104 ordering code; possible catalogue misprint"
+ },
+ {
+  "model": "M3SSK2-101",
+  "description": "Key operated selector switch black, maintained, three positions, key removable position B only, key 71/Ronis 455 | OC 1SFA611284R1001",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M3SSK2-102",
+  "description": "Key operated selector switch black, maintained, three positions, key removable position B only, key 72/Ronis 421 | OC 1SFA611284R1002",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M3SSK2-103",
+  "description": "Key operated selector switch black, maintained, three positions, key removable position B only, key 73/Ronis 3433-E | OC 1SFA611284R1003",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M3SSK2-104",
+  "description": "Key operated selector switch black, maintained, three positions, key removable position B only, random key | OC 1SFA611284R1004",
+  "mrp": 1009,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M3SSK3-101",
+  "description": "Key operated selector switch black, momentary, three positions, spring return C to B, key 71/Ronis 455 | OC 1SFA611285R1001",
+  "mrp": 1107,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M3SSK3-102",
+  "description": "Key operated selector switch black, momentary, three positions, spring return C to B, key 72/Ronis 421 | OC 1SFA611285R1002",
+  "mrp": 1107,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M3SSK3-103",
+  "description": "Key operated selector switch black, momentary, three positions, spring return C to B, key 73/Ronis 3433-E | OC 1SFA611285R1003",
+  "mrp": 1107,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "M3SSK3-104",
+  "description": "Key operated selector switch black, momentary, three positions, spring return C to B, random key | OC 1SFA611285R1004",
+  "mrp": 1107,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "MT-105B",
+  "description": "Potentiometer black plastic with resistor 5 kohm | OC 1SFA611410R1056",
+  "mrp": 5313,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "MT-110B",
+  "description": "Potentiometer black plastic with resistor 10 kohm | OC 1SFA611410R1106",
+  "mrp": 5313,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "MT-150B",
+  "description": "Potentiometer black plastic with resistor 50 kohm | OC 1SFA611410R1506",
+  "mrp": 5981,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "MTS1-10B",
+  "description": "Toggle switch black plastic, maintained, two-positions | OC 1SFA611300R1006",
+  "mrp": 949,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "MTS2-10B",
+  "description": "Toggle switch black plastic, momentary, three-positions | OC 1SFA611301R1006",
+  "mrp": 1229,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "MTS3-10B",
+  "description": "Toggle switch black plastic, maintained, three-positions | OC 1SFA611302R1006",
+  "mrp": 949,
+  "family": "Pilot devices - Modular range",
+  "source_page": 156
+ },
+ {
+  "model": "MJS1-60B",
+  "description": "Joystick black, maintained, 2-position, holder included | OC 1SFA611701R6006",
+  "mrp": 5142,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MJS5-60B",
+  "description": "Joystick black, maintained, 4-position, holder included | OC 1SFA611705R6006",
+  "mrp": 5653,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MJS2-60B",
+  "description": "Joystick black, spring return, 2-position, holder included | OC 1SFA611702R6006",
+  "mrp": 5142,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MJS6-60B",
+  "description": "Joystick black, spring return, 4-position, holder included | OC 1SFA611706R6006",
+  "mrp": 5653,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MJS7-60B",
+  "description": "Joystick black, maintained with latching function, 2-position, holder included | OC 1SFA611707R6006",
+  "mrp": 5653,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MJS11-60B",
+  "description": "Joystick black, maintained with latching function, 4-position, holder included | OC 1SFA611711R6006",
+  "mrp": 6538,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MJS8-60B",
+  "description": "Joystick black, spring return with latching function, 2-position, holder included | OC 1SFA611708R6006",
+  "mrp": 5653,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MJS12-60B",
+  "description": "Joystick black, spring return with latching function, 4-position, holder included | OC 1SFA611712R6006",
+  "mrp": 6528,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MA6-1240",
+  "description": "Legend plate for joystick, 2-position | OC 1SFA611930R1240",
+  "mrp": 451,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MA6-1241",
+  "description": "Legend plate for joystick, 2-position | OC 1SFA611930R1241",
+  "mrp": 451,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MA6-1242",
+  "description": "Legend plate for joystick, 4-position | OC 1SFA611930R1242",
+  "mrp": 451,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MCBL-10",
+  "description": "Micro switch block, 1NO | OC 1SFA611612R1010",
+  "mrp": 803,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MCBL-01",
+  "description": "Micro switch block, 1NC | OC 1SFA611612R1001",
+  "mrp": 803,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "KP6-40",
+  "description": "Extreme duty pushbutton for 30mm mounting hole | OC 1SFA616105R400",
+  "mrp": 2153,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157,
+  "notes": "colour code to be appended to type and OC"
+ },
+ {
+  "model": "KPR3-100",
+  "description": "Reset pushbutton with shaft, no text | OC 1SFA616162R100",
+  "mrp": 681,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157,
+  "notes": "colour code to be appended to type and OC"
+ },
+ {
+  "model": "KPR1-100",
+  "description": "Reset pushbutton without shaft, no text | OC 1SFA616160R100",
+  "mrp": 523,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157,
+  "notes": "colour code to be appended to type and OC"
+ },
+ {
+  "model": "KA1-8046",
+  "description": "Reset pushbutton accessory: shaft, black | OC 1SFA616920R8046",
+  "mrp": 220,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MA1-8015",
+  "description": "Mounting tool | OC 1SFA611920R8015",
+  "mrp": 487,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "KA1-8052",
+  "description": "Membrane of silicone, flush button | OC 1SFA611920R8052",
+  "mrp": 319,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "KA1-8002",
+  "description": "Membrane of silicone, extended button | OC 1SFA611920R8002",
+  "mrp": 573,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MA1-8019",
+  "description": "Locking nut | OC 1SFA611920R8019",
+  "mrp": 365,
+  "family": "Pilot devices - Modular range",
+  "source_page": 157
+ },
+ {
+  "model": "MEPY1-0",
+  "description": "Empty plastic enclosure for modular range, 1-seat, yellow | OC 1SFA611821R1000",
+  "mrp": 2711,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "MEP1-0",
+  "description": "Empty plastic enclosure for modular range, 1-seat, grey | OC 1SFA611811R1000",
+  "mrp": 2663,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "MEP2-0",
+  "description": "Empty plastic enclosure for modular range, 2-seat, grey | OC 1SFA611812R1000",
+  "mrp": 2456,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "MEP3-0",
+  "description": "Empty plastic enclosure for modular range, 3-seat, grey | OC 1SFA611813R1000",
+  "mrp": 3477,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "MEP4-0",
+  "description": "Empty plastic enclosure for modular range, 4-seat, grey | OC 1SFA611814R1000",
+  "mrp": 4705,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "MEP6-0",
+  "description": "Empty plastic enclosure for modular range, 6-seat, grey | OC 1SFA611816R1000",
+  "mrp": 7160,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "MA1-8053",
+  "description": "Shroud for modular range push button operator, yellow | OC 1SFA611920R8053",
+  "mrp": 791,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "MA1-8128",
+  "description": "Shroud for modular range push button operator, grey | OC 1SFA611920R8128",
+  "mrp": 2286,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "CEPY1-0",
+  "description": "Empty enclosure for compact range, yellow/light grey | OC 1SFA619821R1000",
+  "mrp": 2310,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "CEP1-0",
+  "description": "Empty enclosure for compact range, dark grey/light grey | OC 1SFA619811R1000",
+  "mrp": 1897,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "CA1-8053",
+  "description": "Shroud for compact range push buttons, yellow | OC 1SFA619920R8053",
+  "mrp": 500,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "CA1-8054",
+  "description": "Shroud for compact range push buttons, grey | OC 1SFA619920R8054",
+  "mrp": 500,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "MA1-8131",
+  "description": "DIN-rail adaptor | OC 1SFA611920R8131",
+  "mrp": 1374,
+  "family": "Pilot devices - Enclosures",
+  "source_page": 158
+ },
+ {
+  "model": "CT-ERX.14",
+  "description": "Time relay ON-delay, 240V AC 50Hz / 24V DC/AC 50Hz, 0.3s-30h, 1 CO | OC 1SVR507100R2000",
+  "mrp": 1920,
+  "family": "CT-X time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-AHX.14",
+  "description": "Time relay OFF-delay, 240V AC 50Hz / 24V DC/AC 50Hz, 0.3s-30h, 1 CO | OC 1SVR507110R2000",
+  "mrp": 2050,
+  "family": "CT-X time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-SDX.25",
+  "description": "Time relay star-delta, 240V AC 50Hz, 3s-120s, 1NO+1NO | OC 1SVR507210R4100",
+  "mrp": 2100,
+  "family": "CT-X time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-MKC.31",
+  "description": "Time relay multifunction, 12-240V AC/DC, 7 ranges 0.05s-100h, solid state output | OC 1SVR508010R1300",
+  "mrp": 4820,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-MFC.12",
+  "description": "Time relay multifunction, 24-240V AC / 24-48V DC, 7 ranges 0.05s-100h, 1 c/o | OC 1SVR508020R0000",
+  "mrp": 4400,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-MFC.21",
+  "description": "Time relay multifunction, 12-240V AC/DC, 7 ranges 0.05s-100h, 2 c/o | OC 1SVR508020R1100",
+  "mrp": 12240,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-ARC.12",
+  "description": "Time relay dual-function, 24-240V AC / 24-48V DC, 7 ranges 0.05s-10min, 1 c/o | OC 1SVR508120R0000",
+  "mrp": 4820,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-ERC.12",
+  "description": "Time relay ON-delay, 24-240V AC / 24-48V DC, 7 ranges 0.05s-100h, 1 c/o | OC 1SVR508100R0000",
+  "mrp": 3590,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-ERC.22",
+  "description": "Time relay ON-delay, 24-240V AC / 24-48V DC, 7 ranges 0.05s-100h, 2 c/o | OC 1SVR508100R0100",
+  "mrp": 7090,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-AHC.12",
+  "description": "Time relay OFF-delay, 24-240V AC / 24-48V DC, 7 ranges 0.05s-100h, 1 c/o | OC 1SVR508110R0000",
+  "mrp": 4190,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-AHC.22",
+  "description": "Time relay OFF-delay, 24-240V AC / 24-48V DC, 7 ranges 0.05s-100h, 2 c/o | OC 1SVR508110R0100",
+  "mrp": 7590,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-VWC.12",
+  "description": "Time relay impulse-ON, 24-240V AC / 24-48V DC, 7 ranges 0.05s-100h, 1 c/o | OC 1SVR508130R0000",
+  "mrp": 6360,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-EBC.12",
+  "description": "Time relay flasher, 24-240V AC / 24-48V DC, 7 ranges 0.05s-100h, 1 c/o | OC 1SVR508150R0000",
+  "mrp": 4650,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-TGC.12",
+  "description": "Time relay pulse generator, 24-240V AC / 24-48V DC, 2x7 ranges 0.05s-100h, 1 c/o | OC 1SVR508160R0000",
+  "mrp": 7650,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-TGC.22",
+  "description": "Time relay pulse generator, 24-240V AC / 24-48V DC, 2x7 ranges 0.05s-100h, 2 c/o | OC 1SVR508160R0100",
+  "mrp": 9200,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-SDC.22",
+  "description": "Time relay star-delta changeover, 24-240V AC / 24-48V DC, 2x7 ranges 0.05s-100h, 2 NO, 50ms fixed transition | OC 1SVR508211R0100",
+  "mrp": 4820,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-SAC.22",
+  "description": "Time relay star-delta changeover, 24-240V AC / 24-48V DC, 2x7 ranges 0.05s-100h, 2 NO, adjustable transition | OC 1SVR508210R0100",
+  "mrp": 4990,
+  "family": "CT-C time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-MFS.21S",
+  "description": "Time relay multifunction CT-S, 24-240V AC/DC, 10 ranges 0.05s-300h | OC 1SVR730010R0200",
+  "mrp": 17750,
+  "family": "CT-S time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CT-ERS.22S",
+  "description": "Time relay ON-delay accumulative, 2 c/o, 24-48V DC / 24-240V AC, 10 ranges 0.05s-300h | OC 1SVR730100R3300",
+  "mrp": 10890,
+  "family": "CT-S time relays",
+  "source_page": 160
+ },
+ {
+  "model": "CM-PBE (with neutral monitoring)",
+  "description": "Phase failure monitoring relay, 3x380-440V AC, 220-240V AC, with neutral monitoring | OC 1SVR550881R9400",
+  "mrp": 8860,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x380-440 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PBE (without neutral monitoring)",
+  "description": "Phase failure monitoring relay, 3x380-440V AC, without neutral monitoring | OC 1SVR550882R9500",
+  "mrp": 8860,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x380-440 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PVE (with neutral monitoring)",
+  "description": "Over/undervoltage and phase failure monitoring relay, 3x320-460V AC, 185-265V AC, with neutral monitoring | OC 1SVR550870R9400",
+  "mrp": 8610,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x320-460 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PVE (without neutral monitoring)",
+  "description": "Over/undervoltage and phase failure monitoring relay, 3x320-460V AC, without neutral monitoring | OC 1SVR550871R9500",
+  "mrp": 8610,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x320-460 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PFS.S",
+  "description": "Phase sequence and phase failure monitoring relay, 3x200-500V AC | OC 1SVR730824R9300",
+  "mrp": 6550,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x200-500 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PVS.31P",
+  "description": "Three phase over/undervoltage monitoring relay, adjustable thresholds, 3x160-300V AC, push-in | OC 1SVR740794R1300",
+  "mrp": 29810,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x160-300 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PVS.31S",
+  "description": "Three phase over/undervoltage monitoring relay, adjustable thresholds, 3x160-300V AC, screw | OC 1SVR730794R1300",
+  "mrp": 24600,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x160-300 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PVS.41P",
+  "description": "Three phase over/undervoltage monitoring relay, adjustable thresholds, 3x300-500V AC, push-in | OC 1SVR740794R3300",
+  "mrp": 31850,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x300-500 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PVS.41S",
+  "description": "Three phase over/undervoltage monitoring relay, adjustable thresholds, 3x300-500V AC, screw | OC 1SVR730794R3300",
+  "mrp": 26540,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x300-500 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PAS.31P",
+  "description": "Three phase monitoring relay for phase unbalance, 3x160-300V AC, push-in | OC 1SVR740774R1300",
+  "mrp": 28360,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x160-300 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PAS.31S",
+  "description": "Three phase monitoring relay for phase unbalance, 3x160-300V AC, screw | OC 1SVR730774R1300",
+  "mrp": 24600,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x160-300 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PAS.41P",
+  "description": "Three phase monitoring relay for phase unbalance, 3x300-500V AC, push-in | OC 1SVR740774R3300",
+  "mrp": 28360,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x300-500 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-PAS.41S",
+  "description": "Three phase monitoring relay for phase unbalance, 3x300-500V AC, screw | OC 1SVR730774R3300",
+  "mrp": 24600,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x300-500 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-MPS.11P",
+  "description": "Multi-functional three phase monitoring relay, 3x90-170V AC, with interrupted neutral monitoring, push-in | OC 1SVR740885R1300",
+  "mrp": 29520,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x90-170 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-MPS.11S",
+  "description": "Multi-functional three phase monitoring relay, 3x90-170V AC, with interrupted neutral monitoring, screw | OC 1SVR730885R1300",
+  "mrp": 27520,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x90-170 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-MPS.21P",
+  "description": "Multi-functional three phase monitoring relay, 3x180-280V AC, with interrupted neutral monitoring, push-in | OC 1SVR740885R3300",
+  "mrp": 28520,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x180-280 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-MPS.21S",
+  "description": "Multi-functional three phase monitoring relay, 3x180-280V AC, with interrupted neutral monitoring, screw | OC 1SVR730885R3300",
+  "mrp": 27090,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x180-280 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-MPS.41S",
+  "description": "Multi-functional three phase monitoring relay, 3x300-500V AC, without interrupted neutral monitoring, screw | OC 1SVR730884R3300",
+  "mrp": 20350,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x300-500 V AC",
+  "source_page": 161
+ },
+ {
+  "model": "CM-MPS.23P",
+  "description": "Multi-functional 3-phase monitoring relay, window monitoring, 3x180-280V AC, with interrupted neutral monitoring, push-in | OC 1SVR740885R4300",
+  "mrp": 36180,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x180-280 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MPS.23S",
+  "description": "Multi-functional 3-phase monitoring relay, window monitoring, 3x180-280V AC, with interrupted neutral monitoring, screw | OC 1SVR730885R4300",
+  "mrp": 31860,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x180-280 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MPS.43P",
+  "description": "Multi-functional 3-phase monitoring relay, window monitoring, 3x300-500V AC, without interrupted neutral monitoring, push-in | OC 1SVR740884R4300",
+  "mrp": 34900,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x300-500 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MPS.43S",
+  "description": "Multi-functional 3-phase monitoring relay, window monitoring, 3x300-500V AC, without interrupted neutral monitoring, screw | OC 1SVR730884R4300",
+  "mrp": 28890,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x300-500 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MPN.52P",
+  "description": "Multi-functional 3-phase monitoring relay, window monitoring, 3x350-580V AC, push-in | OC 1SVR760487R8300",
+  "mrp": 39720,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x350-580 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MPN.52S",
+  "description": "Multi-functional 3-phase monitoring relay, window monitoring, 3x350-580V AC, screw | OC 1SVR750487R8300",
+  "mrp": 33740,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x350-580 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MPN.62P",
+  "description": "Multi-functional 3-phase monitoring relay, window monitoring, 3x450-720V AC, push-in | OC 1SVR760488R8300",
+  "mrp": 39720,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x450-720 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MPN.62S",
+  "description": "Multi-functional 3-phase monitoring relay, window monitoring, 3x450-720V AC, screw | OC 1SVR750488R8300",
+  "mrp": 34900,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x450-720 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MPN.72P",
+  "description": "Multi-functional 3-phase monitoring relay, window monitoring, 3x530-820V AC, push-in | OC 1SVR760489R8300",
+  "mrp": 39720,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x530-820 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MPN.72S",
+  "description": "Multi-functional 3-phase monitoring relay, window monitoring, 3x530-820V AC, screw | OC 1SVR750489R8300",
+  "mrp": 34900,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "3x530-820 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-IWS.1P",
+  "description": "Insulation monitor for unearthed supply systems, Un 0-250V AC / 0-300V DC, supply 24-240V AC/DC, push-in | OC 1SVR740660R0100",
+  "mrp": 45510,
+  "family": "CM measuring and monitoring relays",
+  "source_page": 162
+ },
+ {
+  "model": "CM-IWS.1S",
+  "description": "Insulation monitor for unearthed supply systems, Un 0-250V AC / 0-300V DC, supply 24-240V AC/DC, screw | OC 1SVR730660R0100",
+  "mrp": 43830,
+  "family": "CM measuring and monitoring relays",
+  "source_page": 162
+ },
+ {
+  "model": "CM-IWS.2P",
+  "description": "Insulation monitor for unearthed supply systems, Un 0-400V AC, supply 24-240V AC/DC, push-in | OC 1SVR740670R0200",
+  "mrp": 40320,
+  "family": "CM measuring and monitoring relays",
+  "source_page": 162
+ },
+ {
+  "model": "CM-IWS.2S",
+  "description": "Insulation monitor for unearthed supply systems, Un 0-400V AC, supply 24-240V AC/DC, screw | OC 1SVR730670R0200",
+  "mrp": 36020,
+  "family": "CM measuring and monitoring relays",
+  "source_page": 162
+ },
+ {
+  "model": "CM-IWN.1P",
+  "description": "Insulation monitor for unearthed supply systems, Un 0-400V AC / 0-600V DC, supply 24-240V AC/DC, push-in | OC 1SVR760660R0200",
+  "mrp": 114510,
+  "family": "CM measuring and monitoring relays",
+  "source_page": 162
+ },
+ {
+  "model": "CM-IWN.1S",
+  "description": "Insulation monitor for unearthed supply systems, Un 0-400V AC / 0-600V DC, supply 24-240V AC/DC, screw | OC 1SVR750660R0200",
+  "mrp": 83370,
+  "family": "CM measuring and monitoring relays",
+  "source_page": 162
+ },
+ {
+  "model": "CM-IVN.S",
+  "description": "Coupling unit for insulation monitor, passive device, 0-690V AC / 0-1000V DC, screw | OC 1SVR750669R9400",
+  "mrp": 43610,
+  "family": "CM measuring and monitoring relays",
+  "source_page": 162
+ },
+ {
+  "model": "CM-IVN.P",
+  "description": "Coupling unit for insulation monitor, passive device, 0-690V AC / 0-1000V DC, push-in | OC 1SVR760669R9400",
+  "mrp": 53080,
+  "family": "CM measuring and monitoring relays",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MSE (24 V AC)",
+  "description": "Thermistor motor protection relay, supply 24V AC | OC 1SVR550805R9300",
+  "mrp": 9690,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "24 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MSE (110-130 V AC)",
+  "description": "Thermistor motor protection relay, supply 110-130V AC | OC 1SVR550800R9300",
+  "mrp": 7390,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "110-130 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MSE (220-240 V AC)",
+  "description": "Thermistor motor protection relay, supply 220-240V AC | OC 1SVR550801R9300",
+  "mrp": 9690,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "220-240 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MSS.12S",
+  "description": "Thermistor motor protection relay, supply 24V AC/DC, screw | OC 1SVR730700R0100",
+  "mrp": 12310,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "24 V AC/DC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MSS.12P",
+  "description": "Thermistor motor protection relay, supply 24V AC/DC, push-in | OC 1SVR740700R0100",
+  "mrp": 13000,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "24 V AC/DC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MSS.13S",
+  "description": "Thermistor motor protection relay, supply 110-130V AC/220-240V AC, screw | OC 1SVR730700R2100",
+  "mrp": 11600,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "110-130/220-240 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MSS.13P",
+  "description": "Thermistor motor protection relay, supply 110-130V AC/220-240V AC, push-in | OC 1SVR740700R2100",
+  "mrp": 13000,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "110-130/220-240 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MSS.22S",
+  "description": "Thermistor motor protection relay, supply 24V AC/DC, screw | OC 1SVR730700R0200",
+  "mrp": 12380,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "24 V AC/DC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MSS.22P",
+  "description": "Thermistor motor protection relay, supply 24V AC/DC, push-in | OC 1SVR740700R0200",
+  "mrp": 14230,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "24 V AC/DC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MSS.23S",
+  "description": "Thermistor motor protection relay, supply 110-130V AC/220-240V AC, screw | OC 1SVR730700R2200",
+  "mrp": 12380,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "110-130/220-240 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CM-MSS.23P",
+  "description": "Thermistor motor protection relay, supply 110-130V AC/220-240V AC, push-in | OC 1SVR740700R2200",
+  "mrp": 14230,
+  "family": "CM measuring and monitoring relays",
+  "voltage": "110-130/220-240 V AC",
+  "source_page": 162
+ },
+ {
+  "model": "CR-M012DC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 12V DC | OC 1SVR405611R4000",
+  "mrp": 1040,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "12 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M024DC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 24V DC | OC 1SVR405611R1000",
+  "mrp": 1040,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "24 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M048DC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 48V DC | OC 1SVR405611R6000",
+  "mrp": 1040,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "48 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M060DC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 60V DC | OC 1SVR405611R4200",
+  "mrp": 1040,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "60 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M110DC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 110V DC | OC 1SVR405611R8000",
+  "mrp": 1150,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "110 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M125DC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 125V DC | OC 1SVR405611R8200",
+  "mrp": 1150,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "125 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M220DC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 220V DC | OC 1SVR405611R9000",
+  "mrp": 1080,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "220 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M024AC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 24V AC | OC 1SVR405611R0000",
+  "mrp": 1080,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "24 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M048AC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 48V AC | OC 1SVR405611R5000",
+  "mrp": 1080,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "48 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M110AC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 110V AC | OC 1SVR405611R7000",
+  "mrp": 1080,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "110 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M120AC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 120V AC | OC 1SVR405611R2000",
+  "mrp": 1080,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "120 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M230AC2",
+  "description": "Pluggable interface relay CR-M without LED, 2 c/o SPDT, coil 230V AC | OC 1SVR405611R3000",
+  "mrp": 1200,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "230 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M012DC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 12V DC | OC 1SVR405611R4100",
+  "mrp": 1040,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "12 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M024DC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 24V DC | OC 1SVR405611R1100",
+  "mrp": 1060,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "24 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M048DC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 48V DC | OC 1SVR405611R6100",
+  "mrp": 1090,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "48 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M060DC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 60V DC | OC 1SVR405611R4300",
+  "mrp": 1090,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "60 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M110DC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 110V DC | OC 1SVR405611R8100",
+  "mrp": 1240,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "110 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M125DC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 125V DC | OC 1SVR405611R8300",
+  "mrp": 1240,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "125 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M220DC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 220V DC | OC 1SVR405611R9100",
+  "mrp": 1280,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "220 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M024AC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 24V AC | OC 1SVR405611R0100",
+  "mrp": 1230,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "24 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M048AC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 48V AC | OC 1SVR405611R5100",
+  "mrp": 1110,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "48 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M110AC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 110V AC | OC 1SVR405611R7100",
+  "mrp": 1230,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "110 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M120AC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 120V AC | OC 1SVR405611R2100",
+  "mrp": 1240,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "120 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M230AC2L",
+  "description": "Pluggable interface relay CR-M with LED, 2 c/o SPDT, coil 230V AC | OC 1SVR405611R3100",
+  "mrp": 1290,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "230 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M012DC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 12V DC | OC 1SVR405613R4000",
+  "mrp": 1040,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "12 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M024DC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 24V DC | OC 1SVR405613R1000",
+  "mrp": 1040,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "24 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M048DC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 48V DC | OC 1SVR405613R6000",
+  "mrp": 1090,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "48 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M060DC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 60V DC | OC 1SVR405613R4200",
+  "mrp": 1050,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "60 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M110DC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 110V DC | OC 1SVR405613R8000",
+  "mrp": 1200,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "110 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M125DC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 125V DC | OC 1SVR405613R8200",
+  "mrp": 1210,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "125 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M220DC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 220V DC | OC 1SVR405613R9000",
+  "mrp": 1270,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "220 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M024AC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 24V AC | OC 1SVR405613R0000",
+  "mrp": 1210,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "24 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M048AC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 48V AC | OC 1SVR405613R5000",
+  "mrp": 1140,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "48 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M110AC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 110V AC | OC 1SVR405613R7000",
+  "mrp": 1210,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "110 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M120AC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 120V AC | OC 1SVR405613R2000",
+  "mrp": 1210,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "120 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M230AC4",
+  "description": "Pluggable interface relay CR-M without LED, 4 c/o SPDT, coil 230V AC | OC 1SVR405613R3000",
+  "mrp": 1270,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "230 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M012DC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 12V DC | OC 1SVR405613R4100",
+  "mrp": 1320,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "12 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M024DC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 24V DC | OC 1SVR405613R1100",
+  "mrp": 1320,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "24 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M048DC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 48V DC | OC 1SVR405613R6100",
+  "mrp": 1320,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "48 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M060DC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 60V DC | OC 1SVR405613R4300",
+  "mrp": 1170,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "60 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M110DC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 110V DC | OC 1SVR405613R8100",
+  "mrp": 1450,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "110 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M125DC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 125V DC | OC 1SVR405613R8300",
+  "mrp": 1450,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "125 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M220DC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 220V DC | OC 1SVR405613R9100",
+  "mrp": 1540,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "220 V DC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M024AC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 24V AC | OC 1SVR405613R0100",
+  "mrp": 1450,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "24 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M048AC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 48V AC | OC 1SVR405613R5100",
+  "mrp": 1450,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "48 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M110AC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 110V AC | OC 1SVR405613R7100",
+  "mrp": 1450,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "110 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M120AC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 120V AC | OC 1SVR405613R2100",
+  "mrp": 1320,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "120 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M230AC4L",
+  "description": "Pluggable interface relay CR-M with LED, 4 c/o SPDT, coil 230V AC | OC 1SVR405613R3100",
+  "mrp": 1530,
+  "family": "CR-M pluggable interface relays",
+  "voltage": "230 V AC",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M2SS",
+  "description": "Standard socket for CR-M 2 c/o | OC 1SVR405651R1000",
+  "mrp": 650,
+  "family": "CR-M pluggable interface relays",
+  "source_page": 163
+ },
+ {
+  "model": "CR-M4SS",
+  "description": "Standard socket for CR-M 2/4 c/o | OC 1SVR405651R3000",
+  "mrp": 700,
+  "family": "CR-M pluggable interface relays",
+  "source_page": 163
+ },
+ {
+  "model": "CR-MH",
+  "description": "Plastic holder for CR-M | OC 1SVR405659R1000",
+  "mrp": 110,
+  "family": "CR-M pluggable interface relays",
+  "source_page": 163
+ },
+ {
+  "model": "CR-MH1",
+  "description": "Metal holder for CR-M | OC 1SVR405659R1100",
+  "mrp": 90,
+  "family": "CR-M pluggable interface relays",
+  "source_page": 163
+ },
+ {
+  "model": "CR-MX012DC2L",
+  "description": "Pluggable interface relay CR-MX with LED, 2 c/o SPDT 250V 7A, coil 12V DC | OC 1SVR405631R4100",
+  "mrp": 440,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "12 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX024DC2L",
+  "description": "Pluggable interface relay CR-MX with LED, 2 c/o SPDT 250V 7A, coil 24V DC | OC 1SVR405631R1100",
+  "mrp": 480,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "24 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX048DC2L",
+  "description": "Pluggable interface relay CR-MX with LED, 2 c/o SPDT 250V 7A, coil 48V DC | OC 1SVR405631R6100",
+  "mrp": 520,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "48 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX110DC2L",
+  "description": "Pluggable interface relay CR-MX with LED, 2 c/o SPDT 250V 7A, coil 110V DC | OC 1SVR405631R8100",
+  "mrp": 480,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "110 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX220DC2L",
+  "description": "Pluggable interface relay CR-MX with LED, 2 c/o SPDT 250V 7A, coil 220V DC | OC 1SVR405631R9100",
+  "mrp": 860,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "220 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX024AC2L",
+  "description": "Pluggable interface relay CR-MX with LED, 2 c/o SPDT 250V 7A, coil 24V AC | OC 1SVR405631R0100",
+  "mrp": 440,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "24 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX110AC2L",
+  "description": "Pluggable interface relay CR-MX with LED, 2 c/o SPDT 250V 7A, coil 110V AC | OC 1SVR405631R7100",
+  "mrp": 440,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "110 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX230AC2L",
+  "description": "Pluggable interface relay CR-MX with LED, 2 c/o SPDT 250V 7A, coil 230V AC | OC 1SVR405631R3100",
+  "mrp": 520,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "230 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX012DC2LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 2 c/o SPDT 250V 7A, coil 12V DC | OC 1SVR405641R4100",
+  "mrp": 550,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "12 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX024DC2LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 2 c/o SPDT 250V 7A, coil 24V DC | OC 1SVR405641R1100",
+  "mrp": 580,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "24 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX048DC2LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 2 c/o SPDT 250V 7A, coil 48V DC | OC 1SVR405641R6100",
+  "mrp": 600,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "48 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX110DC2LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 2 c/o SPDT 250V 7A, coil 110V DC | OC 1SVR405641R8100",
+  "mrp": 600,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "110 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX220DC2LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 2 c/o SPDT 250V 7A, coil 220V DC | OC 1SVR405641R9100",
+  "mrp": 930,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "220 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX024AC2LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 2 c/o SPDT 250V 7A, coil 24V AC | OC 1SVR405641R0100",
+  "mrp": 600,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "24 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX110AC2LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 2 c/o SPDT 250V 7A, coil 110V AC | OC 1SVR405641R7100",
+  "mrp": 630,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "110 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX230AC2LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 2 c/o SPDT 250V 7A, coil 230V AC | OC 1SVR405641R3100",
+  "mrp": 670,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "230 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX012DC4L",
+  "description": "Pluggable interface relay CR-MX with LED, 4 c/o SPDT 250V 5A, coil 12V DC | OC 1SVR405633R4100",
+  "mrp": 520,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "12 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX024DC4L",
+  "description": "Pluggable interface relay CR-MX with LED, 4 c/o SPDT 250V 5A, coil 24V DC | OC 1SVR405633R1100",
+  "mrp": 540,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "24 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX048DC4L",
+  "description": "Pluggable interface relay CR-MX with LED, 4 c/o SPDT 250V 5A, coil 48V DC | OC 1SVR405633R6100",
+  "mrp": 550,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "48 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX110DC4L",
+  "description": "Pluggable interface relay CR-MX with LED, 4 c/o SPDT 250V 5A, coil 110V DC | OC 1SVR405633R8100",
+  "mrp": 550,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "110 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX220DC4L",
+  "description": "Pluggable interface relay CR-MX with LED, 4 c/o SPDT 250V 5A, coil 220V DC | OC 1SVR405633R9100",
+  "mrp": 920,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "220 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX024AC4L",
+  "description": "Pluggable interface relay CR-MX with LED, 4 c/o SPDT 250V 5A, coil 24V AC | OC 1SVR405633R0100",
+  "mrp": 550,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "24 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX110AC4L",
+  "description": "Pluggable interface relay CR-MX with LED, 4 c/o SPDT 250V 5A, coil 110V AC | OC 1SVR405633R7100",
+  "mrp": 600,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "110 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX230AC4L",
+  "description": "Pluggable interface relay CR-MX with LED, 4 c/o SPDT 250V 5A, coil 230V AC | OC 1SVR405633R3100",
+  "mrp": 600,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "230 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX012DC4LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 4 c/o SPDT 250V 5A, coil 12V DC | OC 1SVR405643R4100",
+  "mrp": 630,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "12 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX024DC4LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 4 c/o SPDT 250V 5A, coil 24V DC | OC 1SVR405643R1100",
+  "mrp": 650,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "24 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX048DC4LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 4 c/o SPDT 250V 5A, coil 48V DC | OC 1SVR405643R6100",
+  "mrp": 670,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "48 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX110DC4LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 4 c/o SPDT 250V 5A, coil 110V DC | OC 1SVR405643R8100",
+  "mrp": 680,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "110 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX220DC4LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 4 c/o SPDT 250V 5A, coil 220V DC | OC 1SVR405643R9100",
+  "mrp": 1070,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "220 V DC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX024AC4LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 4 c/o SPDT 250V 5A, coil 24V AC | OC 1SVR405643R0100",
+  "mrp": 680,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "24 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX110AC4LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 4 c/o SPDT 250V 5A, coil 110V AC | OC 1SVR405643R7100",
+  "mrp": 700,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "110 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MX230AC4LT",
+  "description": "Pluggable interface relay CR-MX with integrated LED and test button, 4 c/o SPDT 250V 5A, coil 230V AC | OC 1SVR405643R3100",
+  "mrp": 700,
+  "family": "CR-MX pluggable interface relays",
+  "voltage": "230 V AC",
+  "source_page": 164
+ },
+ {
+  "model": "CR-M2SFB",
+  "description": "Socket for CR-MX, for 2 c/o SPDT contacts, black | OC 1SVR405651R1400",
+  "mrp": 260,
+  "family": "CR-MX pluggable interface relays",
+  "source_page": 164
+ },
+ {
+  "model": "CR-M4SFB",
+  "description": "Socket for CR-MX, for 2 or 4 c/o SPDT contacts, black | OC 1SVR405651R3400",
+  "mrp": 330,
+  "family": "CR-MX pluggable interface relays",
+  "source_page": 164
+ },
+ {
+  "model": "CR-MH1 (CR-MX accessories table)",
+  "description": "Metal holder | OC 1SVR405659R1100",
+  "mrp": 90,
+  "family": "CR-MX pluggable interface relays",
+  "source_page": 164,
+  "notes": "same part also listed on page 163"
+ },
+ {
+  "model": "CP-S.3 24/5.0",
+  "description": "Power supply CP-S.3, input 3x320-575V AC, output 24V DC / 5A | OC 1SVR340567R1000",
+  "mrp": 21670,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-S.3 24/10.0",
+  "description": "Power supply CP-S.3, input 3x320-575V AC, output 24V DC / 10A | OC 1SVR340667R1000",
+  "mrp": 33770,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-S.3 24/20.0",
+  "description": "Power supply CP-S.3, input 3x320-575V AC, output 24V DC / 20A | OC 1SVR340767R1000",
+  "mrp": 38820,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-S.3 24/40.0",
+  "description": "Power supply CP-S.3, input 3x320-575V AC, output 24V DC / 40A | OC 1SVR340867R1000",
+  "mrp": 62790,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-S.DC 24/20.0",
+  "description": "Power supply CP-S.DC, input 420-870V DC, output 24V DC / 20A | OC 1SVR320766R1000",
+  "mrp": 64420,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-C.1 24/5.0",
+  "description": "Power supply CP-C.1, input 100-240V AC / 90-300V DC, output 24V DC / 5A | OC 1SVR360563R1001",
+  "mrp": 36280,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-C.1 24/10.0",
+  "description": "Power supply CP-C.1, input 100-240V AC / 90-300V DC, output 24V DC / 10A | OC 1SVR360663R1001",
+  "mrp": 57610,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-C.1 24/20.0",
+  "description": "Power supply CP-C.1, input 100-240V AC / 90-300V DC, output 24V DC / 20A | OC 1SVR360763R1001",
+  "mrp": 89950,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-S.1 24/3.0",
+  "description": "Power supply CP-S.1, input 100-240V AC / 100-250V DC, output 24V DC / 3A | OC 1SVR320361R1000",
+  "mrp": 14700,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-S.1 24/5.0",
+  "description": "Power supply CP-S.1, input 100-240V AC / 100-250V DC, output 24V DC / 5A | OC 1SVR320561R1000",
+  "mrp": 18790,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-S.1 24/10.0",
+  "description": "Power supply CP-S.1, input 100-240V AC / 100-250V DC, output 24V DC / 10A | OC 1SVR320661R1000",
+  "mrp": 31440,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-S.1 24/20.0",
+  "description": "Power supply CP-S.1, input 100-240V AC / 100-250V DC, output 24V DC / 20A | OC 1SVR320761R1000",
+  "mrp": 50540,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-S.1 24/40.0",
+  "description": "Power supply CP-S.1, input 110-240V AC / 110-250V DC, output 24V DC / 40A | OC 1SVR320861R1000",
+  "mrp": 108600,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-C.1-A-RU",
+  "description": "Redundancy unit, input 10-58V DC, 12-48V DC 2x20A or 1x40A | OC 1SVR360060R1001",
+  "mrp": 23860,
+  "family": "CP power supplies",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 5/3.0",
+  "description": "Power supply CP-E, input 100-240V AC, output 5V DC / 3A | OC 1SVR427033R3000",
+  "mrp": 10490,
+  "family": "CP power supplies",
+  "voltage": "5 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 12/2.5",
+  "description": "Power supply CP-E, input 100-240V AC, output 12V DC / 2.5A | OC 1SVR427032R1000",
+  "mrp": 10860,
+  "family": "CP power supplies",
+  "voltage": "12 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 12/10.0",
+  "description": "Power supply CP-E, input 115/230V AC auto select, output 12V DC / 10A | OC 1SVR427035R1000",
+  "mrp": 19960,
+  "family": "CP power supplies",
+  "voltage": "12 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 24/0.75",
+  "description": "Power supply CP-E, input 100-240V AC, output 24V DC / 0.75A | OC 1SVR427030R0000",
+  "mrp": 8040,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 24/1.25",
+  "description": "Power supply CP-E, input 100-240V AC, output 24V DC / 1.25A | OC 1SVR427031R0000",
+  "mrp": 8750,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 24/2.5",
+  "description": "Power supply CP-E, input 100-240V AC, output 24V DC / 2.5A | OC 1SVR427032R0000",
+  "mrp": 9020,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 24/5.0",
+  "description": "Power supply CP-E, input 115/230V AC auto select, output 24V DC / 5A | OC 1SVR427034R0000",
+  "mrp": 16280,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 24/10.0",
+  "description": "Power supply CP-E, input 115/230V AC auto select, output 24V DC / 10A | OC 1SVR427035R0000",
+  "mrp": 23600,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 24/20.0",
+  "description": "Power supply CP-E, input 115/230V AC, output 24V DC / 20A | OC 1SVR427036R0000",
+  "mrp": 42080,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 48/0.62",
+  "description": "Power supply CP-E, input 100-240V AC, output 48V DC / 0.625A | OC 1SVR427030R2000",
+  "mrp": 11190,
+  "family": "CP power supplies",
+  "voltage": "48 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 48/1.25",
+  "description": "Power supply CP-E, input 100-240V AC, output 48V DC / 1.25A | OC 1SVR427031R2000",
+  "mrp": 14200,
+  "family": "CP power supplies",
+  "voltage": "48 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 48/5.0",
+  "description": "Power supply CP-E, input 115/230V AC auto select, output 48V DC / 5A | OC 1SVR427034R2000",
+  "mrp": 28700,
+  "family": "CP power supplies",
+  "voltage": "48 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-E 48/10.0",
+  "description": "Power supply CP-E, input 115/230V AC, output 48V DC / 10A | OC 1SVR427035R2000",
+  "mrp": 40900,
+  "family": "CP power supplies",
+  "voltage": "48 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-PX 24/2.2",
+  "description": "Panel mounted power supply CP-PX, input 90-264V AC, output 24V DC / 2.2A / 25W, MOQ 20 | OC 1SVR427091R0020",
+  "mrp": 3040,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-PX 24/4.5",
+  "description": "Panel mounted power supply CP-PX, input 90-132/180-264V AC by dip switch, output 24V DC / 4.5A / 100W, MOQ 20 | OC 1SVR427091R0040",
+  "mrp": 4520,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-PX 24/6.5",
+  "description": "Panel mounted power supply CP-PX, input 90-132/180-264V AC by dip switch, output 24V DC / 6.5A / 150W, MOQ 20 | OC 1SVR427091R0050",
+  "mrp": 5390,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-PX 24/10.5",
+  "description": "Panel mounted power supply CP-PX, input 90-132/180-264V AC by dip switch, output 24V DC / 10.5A / 250W, MOQ 10 | OC 1SVR427091R0060",
+  "mrp": 8200,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-PX 24/14.6",
+  "description": "Panel mounted power supply CP-PX, input 90-132/180-264V AC by dip switch, output 24V DC / 14.6A / 350W, MOQ 10 | OC 1SVR427091R0070",
+  "mrp": 13240,
+  "family": "CP power supplies",
+  "voltage": "24 V DC output",
+  "source_page": 167
+ },
+ {
+  "model": "CP-PX-A-DINCLIP",
+  "description": "DIN-rail mounting feet for CP-PX flat rail mounting, incl screws, MOQ 10 | OC 1SVR427091R9000",
+  "mrp": 120,
+  "family": "CP power supplies",
+  "source_page": 167
+ },
+ {
+  "model": "CP-PX-A-LBR.03",
+  "description": "Vertical mounting L-bracket for CP-PX 24V DC / 2.2A, MOQ 10 | OC 1SVR427091R9120",
+  "mrp": 260,
+  "family": "CP power supplies",
+  "source_page": 167
+ },
+ {
+  "model": "CP-PX-A-LBR.05",
+  "description": "Vertical mounting L-bracket for CP-PX 24V DC / 4.5A, MOQ 10 | OC 1SVR427091R9140",
+  "mrp": 340,
+  "family": "CP power supplies",
+  "source_page": 167
+ },
+ {
+  "model": "CP-PX-A-LBR.06",
+  "description": "Vertical mounting L-bracket for CP-PX 24V DC / 6.5A, MOQ 10 | OC 1SVR427091R9150",
+  "mrp": 370,
+  "family": "CP power supplies",
+  "source_page": 167
+ },
+ {
+  "model": "CP-PX-A-LBR.07",
+  "description": "Vertical mounting L-bracket for CP-PX 24V DC / 10.5A and 14.6A, MOQ 10 | OC 1SVR427091R9160",
+  "mrp": 440,
+  "family": "CP power supplies",
+  "source_page": 167
+ }
+]

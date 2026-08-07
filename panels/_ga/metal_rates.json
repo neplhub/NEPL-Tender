@@ -1,0 +1,303 @@
+[
+ {
+  "material": "AL",
+  "rate": 345.0,
+  "effective_date": "2025-12-15",
+  "source": "learned:DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 300.0,
+  "effective_date": "2025-12-15",
+  "source": "learned:DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 895.0,
+  "effective_date": "2025-12-15",
+  "source": "learned:DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1200.0,
+  "effective_date": "2025-12-15",
+  "source": "learned:DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 400.0,
+  "effective_date": "2026-03-03",
+  "source": "learned:AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 390.0,
+  "effective_date": "2026-03-03",
+  "source": "learned:AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 430.0,
+  "effective_date": "2026-03-26",
+  "source": "learned:DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1355.0,
+  "effective_date": "2026-03-26",
+  "source": "learned:DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1700.0,
+  "effective_date": "2026-03-26",
+  "source": "learned:DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1600.0,
+  "effective_date": "2026-03-26",
+  "source": "learned:DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1800.0,
+  "effective_date": "2026-03-26",
+  "source": "learned:DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 420.0,
+  "effective_date": "2026-04-02",
+  "source": "learned:SP_COSTING_SWINTOO MAVANI_R0_02.04.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 900.0,
+  "effective_date": "2026-04-02",
+  "source": "learned:SP_COSTING_SWINTOO MAVANI_R0_02.04.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 420.0,
+  "effective_date": "2026-04-15",
+  "source": "learned:DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1245.0,
+  "effective_date": "2026-04-15",
+  "source": "learned:DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 470.0,
+  "effective_date": "2026-04-30",
+  "source": "learned:DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1500.0,
+  "effective_date": "2026-04-30",
+  "source": "learned:DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 420.0,
+  "effective_date": "2026-04-30",
+  "source": "learned:DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 470.0,
+  "effective_date": "2026-05-15",
+  "source": "learned:DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 470.0,
+  "effective_date": "2026-05-18",
+  "source": "learned:DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1100.0,
+  "effective_date": "2026-05-18",
+  "source": "learned:DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1850.0,
+  "effective_date": "2026-05-18",
+  "source": "learned:DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 2000.0,
+  "effective_date": "2026-05-18",
+  "source": "learned:DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 470.0,
+  "effective_date": "2026-06-22",
+  "source": "learned:DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1100.0,
+  "effective_date": "2026-06-22",
+  "source": "learned:DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1850.0,
+  "effective_date": "2026-06-22",
+  "source": "learned:DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 480.0,
+  "effective_date": "2026-06-22",
+  "source": "learned:DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1900.0,
+  "effective_date": "2026-06-22",
+  "source": "learned:DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "CU",
+  "rate": 1500.0,
+  "effective_date": "2026-06-23",
+  "source": "learned:DC-COSTING_CHILLER PDB PANEL_CTX LIFESCIENCES PVT.LTD_R1_23.06.2026.xlsx",
+  "superseded": false
+ },
+ {
+  "material": "AL",
+  "rate": 480.0,
+  "effective_date": "2026-06-23",
+  "source": "learned:DC-COSTING_CHILLER PDB PANEL_CTX LIFESCIENCES PVT.LTD_R1_23.06.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "AL",
+  "rate": 500.0,
+  "effective_date": "2026-07-01",
+  "source": "learned:DC_COSTING_PLUG-SOCKET PANEL_DHIPL_R0_01.07.26.xlsx",
+  "superseded": false
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 145.0,
+  "effective_date": "2026-03-03",
+  "source": "learned:AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 160.0,
+  "effective_date": "2026-03-26",
+  "source": "learned:DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 195.0,
+  "effective_date": "2026-03-26",
+  "source": "learned:DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 160.0,
+  "effective_date": "2026-04-02",
+  "source": "learned:SP_COSTING_SWINTOO MAVANI_R0_02.04.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 160.0,
+  "effective_date": "2026-04-15",
+  "source": "learned:DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 160.0,
+  "effective_date": "2026-04-30",
+  "source": "learned:DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 160.0,
+  "effective_date": "2026-05-15",
+  "source": "learned:DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 160.0,
+  "effective_date": "2026-05-18",
+  "source": "learned:DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 145.0,
+  "effective_date": "2026-05-18",
+  "source": "learned:DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 160.0,
+  "effective_date": "2026-06-22",
+  "source": "learned:DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 160.0,
+  "effective_date": "2026-06-23",
+  "source": "learned:DC-COSTING_CHILLER PDB PANEL_CTX LIFESCIENCES PVT.LTD_R1_23.06.2026.xlsx",
+  "superseded": true
+ },
+ {
+  "material": "FAB_POWDER",
+  "rate": 150.0,
+  "effective_date": "2026-07-01",
+  "source": "learned:DC_COSTING_PLUG-SOCKET PANEL_DHIPL_R0_01.07.26.xlsx",
+  "superseded": false
+ }
+]

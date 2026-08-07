@@ -1,0 +1,15 @@
+[
+  {"model": "P2AMLS2", "description": "Mushroom Head Actuator, Latching Ø30mm, Black (Plastic Series)", "mrp": 159, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AMLS4", "description": "Mushroom Head Actuator, Latching Ø30mm, Red (Plastic Series)", "mrp": 159, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AM2", "description": "Mushroom Head Actuator, Momentary Ø40mm, Black (Plastic Series)", "mrp": 117, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AM3", "description": "Mushroom Head Actuator, Momentary Ø40mm, Green (Plastic Series)", "mrp": 117, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AM4", "description": "Mushroom Head Actuator, Momentary Ø40mm, Red (Plastic Series)", "mrp": 117, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AM6", "description": "Mushroom Head Actuator, Momentary Ø40mm, Blue (Plastic Series)", "mrp": 117, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AM8", "description": "Mushroom Head Actuator, Momentary Ø40mm, Yellow (Plastic Series)", "mrp": 117, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AMPP2", "description": "Mushroom Head Actuator, Push-Pull Ø40mm, Black (Plastic Series)", "mrp": 159, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AMPP4", "description": "Mushroom Head Actuator, Push-Pull Ø40mm, Red (Plastic Series)", "mrp": 159, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AML2", "description": "Mushroom Head Actuator, Latching Ø40mm, Black (Plastic Series)", "mrp": 159, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AML4", "description": "Mushroom Head Actuator, Latching Ø40mm, Red (Plastic Series)", "mrp": 159, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AMLKB2", "description": "Mushroom Head Actuator, Latching with Key Ø40mm, Black (Plastic Series)", "mrp": 313, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23},
+  {"model": "P2AMLKB4", "description": "Mushroom Head Actuator, Latching with Key Ø40mm, Red (Plastic Series)", "mrp": 313, "family": "MUSHROOM HEAD ACTUATORS", "source_page": 23}
+]

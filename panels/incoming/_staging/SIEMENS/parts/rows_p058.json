@@ -1,0 +1,4776 @@
+[
+ {
+  "model": "3RV19261B-Z",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "Door-coupling rotary operating mechanism with door interlock, defeat & padlocking facility, extension shaft 300mm (fixed coupler), breaker operating kit & front drive, size S00/S0",
+  "mrp": 5050,
+  "source_page": 58,
+  "frame": "S00/S0",
+  "notes": "one set = breaker operator kit + 8UC front drive together"
+ },
+ {
+  "model": "3RV19361B-Z",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "Door-coupling rotary operating mechanism with door interlock, defeat & padlocking facility, extension shaft 300mm (fixed coupler), breaker operating kit & front drive, size S2",
+  "mrp": 5575,
+  "source_page": 58,
+  "frame": "S2",
+  "notes": "one set = breaker operator kit + 8UC front drive together"
+ },
+ {
+  "model": "3RV19461B-Z",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "Door-coupling rotary operating mechanism with door interlock, defeat & padlocking facility, extension shaft 300mm (fixed coupler), breaker operating kit & front drive, size S3",
+  "mrp": 7335,
+  "source_page": 58,
+  "frame": "S3",
+  "notes": "one set = kit + 8UC front drive; on 3RV2 S3 knob attachment must be disassembled"
+ },
+ {
+  "model": "8UC626",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "Front drive - fixed coupler (available as spare) for 3RV2/3RV1 size S00, S0, S2, S3",
+  "mrp": 1615,
+  "source_page": 58,
+  "frame": "S00-S3",
+  "notes": "price printed as MRP (# footnote), not LP"
+ },
+ {
+  "model": "3RV2925-5AB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase infeed terminal, connection from top, 2.5-25mm2 solid/stranded, for 3RV2 size S00/S0",
+  "mrp": 2445,
+  "source_page": 58,
+  "frame": "S00/S0"
+ },
+ {
+  "model": "3RV2935-5A",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase infeed terminal, connection from top, up to 2x(2.5-50)/1x(2.5-70)mm2, for 3RV2 size S2",
+  "mrp": 2575,
+  "source_page": 58,
+  "frame": "S2",
+  "notes": "price cell merged with 3RV2915-5B row - checked at 250 dpi"
+ },
+ {
+  "model": "3RV2915-5B",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase infeed terminal, connection from bottom, 2.5-25mm2, for 3RV2 size S00/S0 (fitted in place of a switch)",
+  "mrp": 2575,
+  "source_page": 58,
+  "frame": "S00/S0",
+  "notes": "price cell merged with 3RV2935-5A row - checked at 250 dpi; REVIEW if exact split matters"
+ },
+ {
+  "model": "3RV1915-1AB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 45mm spacing, 2 MPCBs w/o lateral accessories, 63A at 690V",
+  "mrp": 2075,
+  "source_page": 59,
+  "frame": "S00/S0",
+  "rating_a": 63
+ },
+ {
+  "model": "3RV1915-1BB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 45mm spacing, 3 MPCBs w/o lateral accessories, 63A at 690V",
+  "mrp": 2215,
+  "source_page": 59,
+  "frame": "S00/S0",
+  "rating_a": 63
+ },
+ {
+  "model": "3RV1915-1CB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 45mm spacing, 4 MPCBs w/o lateral accessories, 63A at 690V",
+  "mrp": 3145,
+  "source_page": 59,
+  "frame": "S00/S0",
+  "rating_a": 63
+ },
+ {
+  "model": "3RV1915-1DB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 45mm spacing, 5 MPCBs w/o lateral accessories, 63A at 690V",
+  "mrp": 3560,
+  "source_page": 59,
+  "frame": "S00/S0",
+  "rating_a": 63
+ },
+ {
+  "model": "3RV1915-2AB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 55mm spacing, 2 MPCBs with lateral auxiliary switch, 63A at 690V",
+  "mrp": 2115,
+  "source_page": 59,
+  "frame": "S00/S0",
+  "rating_a": 63
+ },
+ {
+  "model": "3RV1915-2BB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 55mm spacing, 3 MPCBs with lateral auxiliary switch, 63A at 690V",
+  "mrp": 2215,
+  "source_page": 59,
+  "frame": "S00/S0",
+  "rating_a": 63
+ },
+ {
+  "model": "3RV1915-2CB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 55mm spacing, 4 MPCBs with lateral auxiliary switch, 63A at 690V",
+  "mrp": 3020,
+  "source_page": 59,
+  "frame": "S00/S0",
+  "rating_a": 63
+ },
+ {
+  "model": "3RV1915-2DB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 55mm spacing, 5 MPCBs with lateral auxiliary switch, 63A at 690V",
+  "mrp": 3560,
+  "source_page": 59,
+  "frame": "S00/S0",
+  "rating_a": 63
+ },
+ {
+  "model": "3RV1935-1A",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 55mm spacing, 2 MPCBs w/o lateral accessories, 108A at 690V",
+  "mrp": 3040,
+  "source_page": 59,
+  "frame": "S2",
+  "rating_a": 108
+ },
+ {
+  "model": "3RV1935-1B",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 55mm spacing, 3 MPCBs w/o lateral accessories, 108A at 690V",
+  "mrp": 3820,
+  "source_page": 59,
+  "frame": "S2",
+  "rating_a": 108
+ },
+ {
+  "model": "3RV1935-1C",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 55mm spacing, 4 MPCBs w/o lateral accessories, 108A at 690V",
+  "mrp": 4675,
+  "source_page": 59,
+  "frame": "S2",
+  "rating_a": 108
+ },
+ {
+  "model": "3RV1915-3AB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 63mm spacing, 2 MPCBs incl. auxiliary release, 63A at 690V",
+  "mrp": 2735,
+  "source_page": 59,
+  "frame": "S00/S0",
+  "rating_a": 63
+ },
+ {
+  "model": "3RV1915-3CB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 63mm spacing, 4 MPCBs incl. auxiliary release, 63A at 690V",
+  "mrp": 3570,
+  "source_page": 59,
+  "frame": "S00/S0",
+  "rating_a": 63
+ },
+ {
+  "model": "3RV1935-3A",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 75mm spacing, 2 MPCBs with lateral aux switch incl. auxiliary release, 108A at 690V",
+  "mrp": 4675,
+  "source_page": 59,
+  "frame": "S2",
+  "rating_a": 108
+ },
+ {
+  "model": "3RV1935-3B",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 75mm spacing, 3 MPCBs with lateral aux switch incl. auxiliary release, 108A at 690V",
+  "mrp": 4350,
+  "source_page": 59,
+  "frame": "S2",
+  "rating_a": 108
+ },
+ {
+  "model": "3RV1935-3C",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "3-phase busbar system, 75mm spacing, 4 MPCBs with lateral aux switch incl. auxiliary release, 108A at 690V",
+  "mrp": 6150,
+  "source_page": 59,
+  "frame": "S2",
+  "rating_a": 108
+ },
+ {
+  "model": "3RV1915-6AB",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "Covers for connection tags (touch protection for empty positions), size S00/S0",
+  "mrp": 315,
+  "source_page": 59,
+  "frame": "S00/S0",
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "3RV1935-6A",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "Covers for connection tags (touch protection for empty positions), size S2",
+  "mrp": 565,
+  "source_page": 59,
+  "frame": "S2",
+  "notes": "std pkg 5"
+ },
+ {
+  "model": "3RV2908-0P",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "Scale covers for covering the set current scale, for 3RV20/3RV21/3RV24 size S00-S2",
+  "mrp": 180,
+  "source_page": 59,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "3RT2936-4EA2",
+  "family": "Accessories for 3RV2/3RV1",
+  "description": "Covers for devices with box terminals, 2 units required per device (main current level), 3RV2 S2",
+  "mrp": 310,
+  "source_page": 59
+ },
+ {
+  "model": "3VS1300-0MB00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 0.1 - 0.16A, w/o aux. contact",
+  "mrp": 5520,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1MB00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 0.1 - 0.16A, with 1NO+1NC aux. contact",
+  "mrp": 6615,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-0MC00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 0.16 - 0.24A, w/o aux. contact",
+  "mrp": 5520,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1MC00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 0.16 - 0.24A, with 1NO+1NC aux. contact",
+  "mrp": 6615,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-0MD00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 0.24 - 0.4A, w/o aux. contact",
+  "mrp": 5520,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1MD00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 0.24 - 0.4A, with 1NO+1NC aux. contact",
+  "mrp": 6685,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VS1300-0ME00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 0.4 - 0.6A, w/o aux. contact",
+  "mrp": 6425,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1ME00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 0.4 - 0.6A, with 1NO+1NC aux. contact",
+  "mrp": 7525,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VS1300-0MF00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 0.6 - 1A, w/o aux. contact",
+  "mrp": 6425,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1MF00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 0.6 - 1A, with 1NO+1NC aux. contact",
+  "mrp": 7815,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VS1300-0MG00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 1 - 1.6A, w/o aux. contact",
+  "mrp": 6475,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1MG00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 1 - 1.6A, with 1NO+1NC aux. contact",
+  "mrp": 7890,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-0MH00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 1.6 - 2.4A, w/o aux. contact",
+  "mrp": 6475,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1MH00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 1.6 - 2.4A, with 1NO+1NC aux. contact",
+  "mrp": 7890,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-0NH00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 2 - 3.2A, w/o aux. contact",
+  "mrp": 6775,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1NH00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 2 - 3.2A, with 1NO+1NC aux. contact",
+  "mrp": 7960,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-0MJ00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 2.4 - 4A, w/o aux. contact",
+  "mrp": 6775,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1MJ00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 2.4 - 4A, with 1NO+1NC aux. contact",
+  "mrp": 7960,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-0NJ00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 3.2 - 5A, w/o aux. contact",
+  "mrp": 6775,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1NJ00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 3.2 - 5A, with 1NO+1NC aux. contact",
+  "mrp": 7960,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-0MK00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 4 - 6A, w/o aux. contact",
+  "mrp": 6775,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1MK00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 4 - 6A, with 1NO+1NC aux. contact",
+  "mrp": 7960,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-0NK00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 5 - 8A, w/o aux. contact",
+  "mrp": 6775,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-1NK00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 5 - 8A, with 1NO+1NC aux. contact",
+  "mrp": 8040,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-0ML00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 6 - 10A, w/o aux. contact",
+  "mrp": 6840,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VS1300-1ML00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 6 - 10A, with 1NO+1NC aux. contact",
+  "mrp": 8040,
+  "source_page": 60,
+  "poles": 3,
+  "notes": "merged price cell spanning several release ranges - read at 250 dpi"
+ },
+ {
+  "model": "3VS1300-0NL00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 8 - 13A, w/o aux. contact",
+  "mrp": 7860,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VS1300-1NL00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 8 - 13A, with 1NO+1NC aux. contact",
+  "mrp": 8825,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VS1300-0MM00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 10 - 16A, w/o aux. contact",
+  "mrp": 8230,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VS1300-1MM00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 10 - 16A, with 1NO+1NC aux. contact",
+  "mrp": 9235,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VS1300-0MN00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 14 - 20A, w/o aux. contact",
+  "mrp": 8385,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VS1300-1MN00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 14 - 20A, with 1NO+1NC aux. contact",
+  "mrp": 9410,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VS1300-0MP00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 18 - 25A, w/o aux. contact",
+  "mrp": 9355,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VS1300-1MP00",
+  "family": "3VS Motor Protection Circuit Breakers",
+  "description": "3VS1300 MPCB for motor protection, overload release range 18 - 25A, with 1NO+1NC aux. contact",
+  "mrp": 10040,
+  "source_page": 60,
+  "poles": 3
+ },
+ {
+  "model": "3VU9131-3AA00",
+  "family": "Accessories for 3VS",
+  "description": "Add-on auxiliary block 1NO+1NC for 3VS",
+  "mrp": 1715,
+  "source_page": 61
+ },
+ {
+  "model": "3VU9131-7AA00",
+  "family": "Accessories for 3VS",
+  "description": "Short-circuit signalling switch 1NO+1NC for 3VS",
+  "mrp": 1980,
+  "source_page": 61
+ },
+ {
+  "model": "3VU9168-0KA00",
+  "family": "Accessories for 3VS",
+  "description": "Toggle padlocking device, locking in Off position, for 3VS",
+  "mrp": 1265,
+  "source_page": 61
+ },
+ {
+  "model": "3VU9135-1AB02",
+  "family": "Accessories for 3VS",
+  "description": "Three-phase busbar for 3VS13 only, busbars for 2 MPCBs",
+  "mrp": 1885,
+  "source_page": 61
+ },
+ {
+  "model": "3VU9135-1AB03",
+  "family": "Accessories for 3VS",
+  "description": "Three-phase busbar for 3VS13 only, busbars for 3 MPCBs",
+  "mrp": 2275,
+  "source_page": 61
+ },
+ {
+  "model": "3VU9135-1AB04",
+  "family": "Accessories for 3VS",
+  "description": "Three-phase busbar for 3VS13 only, busbars for 4 MPCBs",
+  "mrp": 2920,
+  "source_page": 61
+ },
+ {
+  "model": "3VU9135-1AB05",
+  "family": "Accessories for 3VS",
+  "description": "Three-phase busbar for 3VS13 only, busbars for 5 MPCBs",
+  "mrp": 3290,
+  "source_page": 61
+ },
+ {
+  "model": "3VU9133-Z",
+  "family": "Accessories for 3VS",
+  "description": "Door operating mechanism with door interlock, defeat & padlocking facility, extension shaft 300mm - breaker operating kit & front drive (fixed coupler) for 3VS13",
+  "mrp": 4430,
+  "source_page": 61,
+  "notes": "one set = breaker operator kit + 8UC front drive together"
+ },
+ {
+  "model": "3VU9163-Z",
+  "family": "Accessories for 3VS",
+  "description": "Door operating mechanism with door interlock, defeat & padlocking facility, extension shaft 300mm - breaker operating kit & front drive (fixed coupler) for 3VS16",
+  "mrp": 4720,
+  "source_page": 61,
+  "notes": "one set = breaker operator kit + 8UC front drive together"
+ },
+ {
+  "model": "8UC616",
+  "family": "Accessories for 3VS",
+  "description": "Front drive for 3VS, fixed coupler",
+  "mrp": 1355,
+  "source_page": 61,
+  "notes": "price printed as MRP (# footnote), not LP"
+ },
+ {
+  "model": "3TS9001-8K",
+  "family": "3TF-3VS Connector",
+  "description": "Connector for 3VS13 MPCB (0.16-20A) with 3TF30/31 contactor (9/12A AC3)",
+  "mrp": 535,
+  "source_page": 61
+ },
+ {
+  "model": "3TS9002-8K",
+  "family": "3TF-3VS Connector",
+  "description": "Connector for 3VS13 MPCB (6-25A) with 3TF32/33 contactor (16/22A AC3)",
+  "mrp": 640,
+  "source_page": 61
+ },
+ {
+  "model": "3RW3013-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 1.5kW at 415V, Ie 3.6/3.3/3A (40/50/60C)",
+  "mrp": 23650,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3014-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 3kW at 415V, Ie 6.5/6/5.5A (40/50/60C)",
+  "mrp": 27445,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3016-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 4kW at 415V, Ie 9/8/7A (40/50/60C)",
+  "mrp": 31450,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3017-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 5.5kW at 415V, Ie 12.5/12/11A (40/50/60C)",
+  "mrp": 37255,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3018-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 7.5kW at 415V, Ie 17.6/17/14A (40/50/60C)",
+  "mrp": 44840,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3026-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 11kW at 415V, Ie 25.3/23/21A (40/50/60C)",
+  "mrp": 49525,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3027-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 15kW at 415V, Ie 32.2/29/26A (40/50/60C)",
+  "mrp": 64685,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3028-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 18.5kW at 415V, Ie 38/34/31A (40/50/60C)",
+  "mrp": 80765,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3036-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 22kW at 415V, Ie 45/42/39A (40/50/60C)",
+  "mrp": 87890,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3037-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 30kW at 415V, Ie 65/58/53A (40/50/60C)",
+  "mrp": 119555,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3038-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 37kW at 415V, Ie 72/62.1/60A (40/50/60C)",
+  "mrp": 147210,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3046-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 45kW at 415V, Ie 80/73/66A (40/50/60C)",
+  "mrp": 165060,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW3047-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW30 soft starter, 200-480V, motor 55kW at 415V, Ie 106/98/90A (40/50/60C)",
+  "mrp": 182910,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW4024-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW40 soft starter, 200-480V, motor 5.5kW at 415V, Ie 12.5/11/10A (40/50/60C)",
+  "mrp": 65070,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW4026-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW40 soft starter, 200-480V, motor 11kW at 415V, Ie 25/23/21A (40/50/60C)",
+  "mrp": 80395,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW4027-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW40 soft starter, 200-480V, motor 15kW at 415V, Ie 32/29/26A (40/50/60C)",
+  "mrp": 99580,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW4028-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW40 soft starter, 200-480V, motor 18.5kW at 415V, Ie 38/34/31A (40/50/60C)",
+  "mrp": 122560,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW4036-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW40 soft starter, 200-480V, motor 22kW at 415V, Ie 45/42/39A (40/50/60C)",
+  "mrp": 138950,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW4037-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW40 soft starter, 200-480V, motor 30kW at 415V, Ie 63/58/53A (40/50/60C)",
+  "mrp": 164105,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW4038-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW40 soft starter, 200-480V, motor 37kW at 415V, Ie 72/62/60A (40/50/60C)",
+  "mrp": 185970,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW4046-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW40 soft starter, 200-480V, motor 45kW at 415V, Ie 80/73/66A (40/50/60C)",
+  "mrp": 209680,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW4047-1BB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW40 soft starter, 200-480V, motor 55kW at 415V, Ie 106/98/90A (40/50/60C)",
+  "mrp": 233400,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW5055-6AB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW50 soft starter, 200-480V, motor 75kW at 415V, Ie 143/128A (40/50C)",
+  "mrp": 263940,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW5056-6AB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW50 soft starter, 200-480V, motor 90kW at 415V, Ie 171/153A (40/50C)",
+  "mrp": 326060,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW5072-6AB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW50 soft starter, 200-480V, motor 110kW at 415V, Ie 210/186A (40/50C)",
+  "mrp": 363145,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW5073-6AB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW50 soft starter, 200-480V, motor 132kW at 415V, Ie 250/220A (40/50C)",
+  "mrp": 372620,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW5074-6AB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW50 soft starter, 200-480V, motor 160kW at 415V, Ie 315/279A (40/50C)",
+  "mrp": 450270,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW5075-6AB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW50 soft starter, 200-480V, motor 200kW at 415V, Ie 370/328A (40/50C)",
+  "mrp": 496830,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW5076-6AB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW50 soft starter, 200-480V, motor 250kW at 415V, Ie 470/416A (40/50C)",
+  "mrp": 543410,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW5077-6AB$4",
+  "family": "Digital soft starters SIRIUS 3RW30/40/50",
+  "description": "3RW50 soft starter, 200-480V, motor 315kW at 415V, Ie 570/504A (40/50C)",
+  "mrp": 580890,
+  "source_page": 64,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-supply-voltage code replaces $ (0=24V AC/DC, 1=110...230V AC/DC)"
+ },
+ {
+  "model": "3RW5213-1AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 5.5kW in-line / 11kW inside-delta at 415V, Ie 13/11.5A",
+  "mrp": 109900,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5214-1AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 7.5kW in-line / 15kW inside-delta at 415V, Ie 18/15.9A",
+  "mrp": 122120,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5215-1AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 11kW in-line / 18.5kW inside-delta at 415V, Ie 25/22.3A",
+  "mrp": 140420,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5216-1AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 15kW in-line / 22kW inside-delta at 415V, Ie 32/28.4A",
+  "mrp": 148410,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5217-1AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 18.5kW in-line / 30kW inside-delta at 415V, Ie 38/33.5A",
+  "mrp": 174925,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5224-1AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 22kW in-line / 45kW inside-delta at 415V, Ie 47/41.6A",
+  "mrp": 185510,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5225-1AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 30kW in-line / 55kW inside-delta at 415V, Ie 63/55.5A",
+  "mrp": 222630,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5226-1AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 37kW in-line / 75kW inside-delta at 415V, Ie 77/68A",
+  "mrp": 265020,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5227-1AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 45kW in-line / 90kW inside-delta at 415V, Ie 93/82.5A",
+  "mrp": 333900,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5234-6AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 55kW in-line / 110kW inside-delta at 415V, Ie 113/101A",
+  "mrp": 386920,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5235-6AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 75kW in-line / 132kW inside-delta at 415V, Ie 143/128A",
+  "mrp": 424025,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5236-6AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 90kW in-line / 160kW inside-delta at 415V, Ie 171/151A",
+  "mrp": 437695,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5243-6AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 110kW in-line / 200kW inside-delta at 415V, Ie 210/186A",
+  "mrp": 452460,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5244-6AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 132kW in-line / 250kW inside-delta at 415V, Ie 250/220A",
+  "mrp": 491255,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5245-6AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 160kW in-line / 315kW inside-delta at 415V, Ie 315/279A",
+  "mrp": 530020,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5246-6AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 200kW in-line / 355kW inside-delta at 415V, Ie 370/328A",
+  "mrp": 625430,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5247-6AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 250kW in-line / 400kW inside-delta at 415V, Ie 470/416A",
+  "mrp": 711030,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5248-6AC$4",
+  "family": "SIRIUS 3RW52 soft starters - standard applications",
+  "description": "3RW52 soft starter, 200-480V, motor 315kW in-line / 560kW inside-delta at 415V, Ie 570/504A",
+  "mrp": 901020,
+  "source_page": 65,
+  "voltage": "200-480V AC",
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=110...250V AC)"
+ },
+ {
+  "model": "3RW5513-1HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 5.5kW in-line / 11kW inside-delta at 415V, Ie 13/11.5A",
+  "mrp": 135000,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5514-1HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 7.5kW in-line / 15kW inside-delta at 415V, Ie 18/15.9A",
+  "mrp": 143615,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5515-1HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 11kW in-line / 18.5kW inside-delta at 415V, Ie 25/22.3A",
+  "mrp": 168965,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5516-1HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 15kW in-line / 22kW inside-delta at 415V, Ie 32/28.4A",
+  "mrp": 198780,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5517-1HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 18.5kW in-line / 30kW inside-delta at 415V, Ie 38/33.5A",
+  "mrp": 234300,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5524-1HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 22kW in-line / 45kW inside-delta at 415V, Ie 47/41.6A",
+  "mrp": 248480,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5525-1HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 30kW in-line / 55kW inside-delta at 415V, Ie 63/55.5A",
+  "mrp": 298180,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5526-1HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 37kW in-line / 75kW inside-delta at 415V, Ie 77/68A",
+  "mrp": 354965,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5527-1HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 45kW in-line / 90kW inside-delta at 415V, Ie 93/82.5A",
+  "mrp": 447250,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5534-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 55kW in-line / 110kW inside-delta at 415V, Ie 113/101A",
+  "mrp": 518245,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5535-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 75kW in-line / 132kW inside-delta at 415V, Ie 143/128A",
+  "mrp": 567970,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5536-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 90kW in-line / 160kW inside-delta at 415V, Ie 171/151A",
+  "mrp": 586260,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5543-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 110kW in-line / 200kW inside-delta at 415V, Ie 210/186A",
+  "mrp": 606050,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5544-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 132kW in-line / 250kW inside-delta at 415V, Ie 250/220A",
+  "mrp": 658000,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5545-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 160kW in-line / 315kW inside-delta at 415V, Ie 315/279A",
+  "mrp": 709915,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5546-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 200kW in-line / 355kW inside-delta at 415V, Ie 370/328A",
+  "mrp": 837715,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5547-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 250kW in-line / 400kW inside-delta at 415V, Ie 470/416A",
+  "mrp": 952380,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5548-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 315kW in-line / 560kW inside-delta at 415V, Ie 570/504A",
+  "mrp": 1206870,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5552-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 355kW in-line / 630kW inside-delta at 415V, Ie 630/561A",
+  "mrp": 1595200,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC)"
+ },
+ {
+  "model": "3RW5553-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 400kW in-line / 710kW inside-delta at 415V, Ie 720/641A",
+  "mrp": null,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC); price printed 'Upon Request'"
+ },
+ {
+  "model": "3RW5554-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 450kW in-line / 800kW inside-delta at 415V, Ie 840/748A",
+  "mrp": null,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC); price printed 'Upon Request'"
+ },
+ {
+  "model": "3RW5556-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 560kW in-line / 1000kW inside-delta at 415V, Ie 1100/979A",
+  "mrp": null,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC); price printed 'Upon Request'"
+ },
+ {
+  "model": "3RW5558-6HA$4",
+  "family": "SIRIUS 3RW55 soft starters - heavy duty / high end",
+  "description": "3RW55 soft starter, motor 710kW in-line / 1200kW inside-delta at 415V, Ie 1280/1139A",
+  "mrp": null,
+  "source_page": 66,
+  "notes": "order-code: control-voltage code replaces $ (0=24V AC/DC, 1=115...250V AC); price printed 'Upon Request'"
+ },
+ {
+  "model": "3RW5980-0CP00",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "Profibus communication module",
+  "mrp": 69330,
+  "source_page": 66
+ },
+ {
+  "model": "3RW5980-0CS00",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "ProfiNET communication module",
+  "mrp": 78000,
+  "source_page": 66
+ },
+ {
+  "model": "3RW5980-0CT00",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "Modbus TCP communication module",
+  "mrp": 69330,
+  "source_page": 66
+ },
+ {
+  "model": "3RW5980-0HS00",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "External display - Standard HMI",
+  "mrp": 24290,
+  "source_page": 66
+ },
+ {
+  "model": "3RW5980-0HF00",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "External display - High Featured HMI",
+  "mrp": 70150,
+  "source_page": 66
+ },
+ {
+  "model": "3RW5950-0CH00",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "PROFINET High-Feature module, 3RW55 system redundancy S2",
+  "mrp": 92460,
+  "source_page": 66
+ },
+ {
+  "model": "3RW5980-0HC60",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "Connection cable for door mounting of HMI display module, 5 mtr flat",
+  "mrp": 16840,
+  "source_page": 66
+ },
+ {
+  "model": "3UF7931-0AA00-0",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "Connection cable for door mounting of HMI display module, 0.1 mtr flat",
+  "mrp": 2005,
+  "source_page": 66
+ },
+ {
+  "model": "3UF7932-0BA00-0",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "Connection cable for door mounting of HMI display module, 0.5 mtr flat",
+  "mrp": 6000,
+  "source_page": 66
+ },
+ {
+  "model": "3UF7937-0BA00-0",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "Connection cable for door mounting of HMI display module, 1 mtr round",
+  "mrp": 6665,
+  "source_page": 66
+ },
+ {
+  "model": "3UF7933-0BA00-0",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "Connection cable for door mounting of HMI display module, 2.5 mtr round",
+  "mrp": 7170,
+  "source_page": 66
+ },
+ {
+  "model": "3ZS1320-6CC14-0YA5",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "SIRIUS Soft Starter ES V18 Professional, license key on USB flash drive",
+  "mrp": 176495,
+  "source_page": 66
+ },
+ {
+  "model": "3ZS1320-6CE15-0YB5",
+  "family": "Accessories for 3RW55/3RW52",
+  "description": "SIRIUS Soft Starter ES V19 Professional, license key downloaded",
+  "mrp": 167210,
+  "source_page": 66
+ },
+ {
+  "model": "3RM10011AA.4",
+  "family": "SIRIUS 3RM1 Motor Starter",
+  "description": "3RM1 compact starter DOL, upto 0.12kW, 48-500V",
+  "mrp": 44215,
+  "source_page": 68,
+  "voltage": "48-500V",
+  "notes": "order-code: control-voltage code replaces the printed '.' placeholder (0=24V AC/DC, 1=110...230V AC/110V DC, @50Hz)"
+ },
+ {
+  "model": "3RM10021AA.4",
+  "family": "SIRIUS 3RM1 Motor Starter",
+  "description": "3RM1 compact starter DOL, 0.09 to 0.75kW, 48-500V",
+  "mrp": 44215,
+  "source_page": 68,
+  "voltage": "48-500V",
+  "notes": "order-code: control-voltage code replaces the printed '.' placeholder (0=24V AC/DC, 1=110...230V AC/110V DC, @50Hz)"
+ },
+ {
+  "model": "3RM10071AA.4",
+  "family": "SIRIUS 3RM1 Motor Starter",
+  "description": "3RM1 compact starter DOL, 0.55 to 3kW, 48-500V",
+  "mrp": 44215,
+  "source_page": 68,
+  "voltage": "48-500V",
+  "notes": "order-code: control-voltage code replaces the printed '.' placeholder (0=24V AC/DC, 1=110...230V AC/110V DC, @50Hz)"
+ },
+ {
+  "model": "3RM12011AA.4",
+  "family": "SIRIUS 3RM1 Motor Starter",
+  "description": "3RM1 compact starter RDOL (reversing), upto 0.12kW, 48-500V",
+  "mrp": 48130,
+  "source_page": 68,
+  "voltage": "48-500V",
+  "notes": "order-code: control-voltage code replaces the printed '.' placeholder (0=24V AC/DC, 1=110...230V AC/110V DC, @50Hz)"
+ },
+ {
+  "model": "3RM12021AA.4",
+  "family": "SIRIUS 3RM1 Motor Starter",
+  "description": "3RM1 compact starter RDOL (reversing), 0.09 to 0.75kW, 48-500V",
+  "mrp": 48130,
+  "source_page": 68,
+  "voltage": "48-500V",
+  "notes": "order-code: control-voltage code replaces the printed '.' placeholder (0=24V AC/DC, 1=110...230V AC/110V DC, @50Hz)"
+ },
+ {
+  "model": "3RM12071AA.4",
+  "family": "SIRIUS 3RM1 Motor Starter",
+  "description": "3RM1 compact starter RDOL (reversing), 0.55 to 3kW, 48-500V",
+  "mrp": 48130,
+  "source_page": 68,
+  "voltage": "48-500V",
+  "notes": "order-code: control-voltage code replaces the printed '.' placeholder (0=24V AC/DC, 1=110...230V AC/110V DC, @50Hz)"
+ },
+ {
+  "model": "3RM19101AA",
+  "family": "SIRIUS 3RM1 Motor Starter",
+  "description": "3-phase busbar for 2 3RM1",
+  "mrp": null,
+  "source_page": 68,
+  "notes": "price printed 'Upon Request'"
+ },
+ {
+  "model": "3RM19101BA",
+  "family": "SIRIUS 3RM1 Motor Starter",
+  "description": "3-phase busbar for 3 3RM1",
+  "mrp": null,
+  "source_page": 68,
+  "notes": "price printed 'Upon Request'"
+ },
+ {
+  "model": "3RM19101DA",
+  "family": "SIRIUS 3RM1 Motor Starter",
+  "description": "3-phase busbar for 5 3RM1",
+  "mrp": null,
+  "source_page": 68,
+  "notes": "price printed 'Upon Request'"
+ },
+ {
+  "model": "3RM19106AA",
+  "family": "SIRIUS 3RM1 Motor Starter",
+  "description": "CAP for busbar of 3RM1",
+  "mrp": null,
+  "source_page": 68,
+  "notes": "price printed 'Upon Request'"
+ },
+ {
+  "model": "3RM19201AA",
+  "family": "SIRIUS 3RM1 Motor Starter",
+  "description": "3-phase feed-in terminal 3RM1",
+  "mrp": null,
+  "source_page": 68,
+  "notes": "price printed 'Upon Request'"
+ },
+ {
+  "model": "3TW72911A.64",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "DOL starter in S.S. housing incl. birelay with SPP, motor 0.33HP/0.25kW at 415V 3ph 50Hz, relay range 0.63-1A",
+  "mrp": 3575,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, D=260-460V, W=332-456V AC, 50Hz)"
+ },
+ {
+  "model": "3TW72911A.66",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "DOL starter in S.S. housing incl. birelay with SPP, motor 0.75HP/0.55kW at 415V 3ph 50Hz, relay range 1-1.6A",
+  "mrp": 3575,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, D=260-460V, W=332-456V AC, 50Hz)"
+ },
+ {
+  "model": "3TW72911A.68",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "DOL starter in S.S. housing incl. birelay with SPP, motor 1HP/0.75kW at 415V 3ph 50Hz, relay range 1.6-2.5A",
+  "mrp": 3575,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, D=260-460V, W=332-456V AC, 50Hz)"
+ },
+ {
+  "model": "3TW72911A.69",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "DOL starter in S.S. housing incl. birelay with SPP, motor 1.5HP/1.1kW at 415V 3ph 50Hz, relay range 2-3.2A",
+  "mrp": 3575,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, D=260-460V, W=332-456V AC, 50Hz)"
+ },
+ {
+  "model": "3TW72911A.71",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "DOL starter in S.S. housing incl. birelay with SPP, motor 2HP/1.5kW at 415V 3ph 50Hz, relay range 3.2-5A",
+  "mrp": 3575,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, D=260-460V, W=332-456V AC, 50Hz)"
+ },
+ {
+  "model": "3TW72911A.72",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "DOL starter in S.S. housing incl. birelay with SPP, motor 3HP/2.2kW at 415V 3ph 50Hz, relay range 4-6.3A",
+  "mrp": 3575,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, D=260-460V, W=332-456V AC, 50Hz)"
+ },
+ {
+  "model": "3TW72911A.74",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "DOL starter in S.S. housing incl. birelay with SPP, motor 5HP/3.7kW at 415V 3ph 50Hz, relay range 6.3-10A",
+  "mrp": 3575,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, D=260-460V, W=332-456V AC, 50Hz)"
+ },
+ {
+  "model": "3TW72911A.75",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "DOL starter in S.S. housing incl. birelay with SPP, motor (rating not stated) at 415V 3ph 50Hz, relay range 8-12.5A",
+  "mrp": 3575,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, D=260-460V, W=332-456V AC, 50Hz)"
+ },
+ {
+  "model": "3TW72911A.77",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "DOL starter in S.S. housing incl. birelay with SPP, motor 7.5HP/5.5kW at 415V 3ph 50Hz, relay range 10-16A",
+  "mrp": 3815,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, D=260-460V, W=332-456V AC, 50Hz)"
+ },
+ {
+  "model": "3TW72911A.78",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "DOL starter in S.S. housing incl. birelay with SPP, motor 10HP/7.5kW at 415V 3ph 50Hz, relay range 12.5-20A",
+  "mrp": 3955,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, D=260-460V, W=332-456V AC, 50Hz)"
+ },
+ {
+  "model": "3TE72910AW74",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "Star Delta automatic starter (ASD) in S.S. housing incl. birelay with SPP, motor 10HP/7.5kW at 415V 3ph 50Hz, relay range 6.3-10A",
+  "mrp": 15785,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; W = 415V coil"
+ },
+ {
+  "model": "3TE72910A.75",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "Star Delta automatic starter (ASD) in S.S. housing incl. birelay with SPP, motor 12.5HP/9.3kW at 415V 3ph 50Hz, relay range 8-12.5A",
+  "mrp": 16560,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, W=415V, 50Hz)"
+ },
+ {
+  "model": "3TE72910A.77",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "Star Delta automatic starter (ASD) in S.S. housing incl. birelay with SPP, motor 15HP/11kW at 415V 3ph 50Hz, relay range 10-16A",
+  "mrp": 16995,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, W=415V, 50Hz)"
+ },
+ {
+  "model": "3TE72910A.78",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "Star Delta automatic starter (ASD) in S.S. housing incl. birelay with SPP, motor 20HP/15kW at 415V 3ph 50Hz, relay range 12.5-20A",
+  "mrp": 19955,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, W=415V, 50Hz)"
+ },
+ {
+  "model": "3TE72910A.79",
+  "family": "Agriculture Starters (RAJA+)",
+  "description": "Star Delta automatic starter (ASD) in S.S. housing incl. birelay with SPP, motor 25HP/18.5kW at 415V 3ph 50Hz, relay range 16-25A",
+  "mrp": 22895,
+  "source_page": 71,
+  "col_label": "Unit MRP",
+  "notes": "price printed as Unit MRP, not LP; coil-voltage code replaces printed '.' (B=200-400V, W=415V, 50Hz)"
+ },
+ {
+  "model": "3TW7493-2AR0*",
+  "family": "Industrial Starters",
+  "description": "DOL starter in S.S. housing (without birelay - order separately), motor 15HP/11kW, recommended birelay 3US5200-2C8K (16-25A)",
+  "mrp": 10400,
+  "source_page": 71,
+  "notes": "only 415V 50Hz coil available; '*' as printed"
+ },
+ {
+  "model": "3TW7494-2A..",
+  "family": "Industrial Starters",
+  "description": "DOL starter in S.S. housing (without birelay - order separately), motor 20HP/15kW, recommended birelay 3US5600-2D8K (20-32A)",
+  "mrp": 13150,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TW7495-2A..",
+  "family": "Industrial Starters",
+  "description": "DOL starter in S.S. housing (without birelay - order separately), motor 25HP/18.5kW, recommended birelay 3US5600-2Q8K (25-36A)",
+  "mrp": 15020,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TW7496-2A..",
+  "family": "Industrial Starters",
+  "description": "DOL starter in S.S. housing (without birelay - order separately), motor 30HP/22kW, recommended birelay 3US5800-2F8K (32-50A)",
+  "mrp": 18530,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TW7497-2A..",
+  "family": "Industrial Starters",
+  "description": "DOL starter in S.S. housing (without birelay - order separately), motor 40HP/30kW, recommended birelay 3US5800-2T8K (40-57A)",
+  "mrp": 23625,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TW7498-2A..",
+  "family": "Industrial Starters",
+  "description": "DOL starter in S.S. housing (without birelay - order separately), motor 50HP/37kW, recommended birelay 3US5800-2V8K (57-70A)",
+  "mrp": 30640,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TW7499-2A..",
+  "family": "Industrial Starters",
+  "description": "DOL starter in S.S. housing (without birelay - order separately), motor 60HP/45kW, recommended birelay 3US5800-8Y8K (70-95A)",
+  "mrp": 34295,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TW7590-2A..",
+  "family": "Industrial Starters",
+  "description": "DOL starter in S.S. housing (without birelay - order separately), motor 75HP/55kW, recommended birelay 3US5800-5C8K (85-105A)",
+  "mrp": 42965,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TE7493-2A..",
+  "family": "Industrial Starters",
+  "description": "Automatic Star Delta starter (ASD) in S.S. housing (without birelay - order separately), motor 30HP/22kW, recommended birelay 3US5600-2C8K (16-25A)",
+  "mrp": 37035,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TE7494-2A..",
+  "family": "Industrial Starters",
+  "description": "Automatic Star Delta starter (ASD) in S.S. housing (without birelay - order separately), motor 40HP/30kW, recommended birelay 3US5600-2D8K (20-32A)",
+  "mrp": 39915,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TE7495-2A..",
+  "family": "Industrial Starters",
+  "description": "Automatic Star Delta starter (ASD) in S.S. housing (without birelay - order separately), motor 50HP/37kW, recommended birelay 3US5600-2R8K (32-40A)",
+  "mrp": 55735,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TE7496-2A..",
+  "family": "Industrial Starters",
+  "description": "Automatic Star Delta starter (ASD) in S.S. housing (without birelay - order separately), motor 60HP/45kW, recommended birelay 3US5800-2F8K (32-50A)",
+  "mrp": 79065,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TE7497-2A..",
+  "family": "Industrial Starters",
+  "description": "Automatic Star Delta starter (ASD) in S.S. housing (without birelay - order separately), motor 75HP/55kW, recommended birelay 3US5800-2T8K (40-57A)",
+  "mrp": 96745,
+  "source_page": 71,
+  "notes": "coil-voltage code replaces printed '..' (R0=415V, P0=230V, 50Hz)"
+ },
+ {
+  "model": "3TE7594-2AR0*",
+  "family": "Industrial Starters",
+  "description": "Automatic Star Delta starter (ASD) in S.S. housing with in-built birelay, motor 100HP/75kW, birelay 3US5800-8Y8K (70-95A)",
+  "mrp": 137680,
+  "source_page": 71,
+  "notes": "'*' as printed; 3TE75 have in-built birelay"
+ },
+ {
+  "model": "3TE7595-2AR0*",
+  "family": "Industrial Starters",
+  "description": "Automatic Star Delta starter (ASD) in S.S. housing with in-built birelay, motor 125HP/90kW, birelay 3US5800-8Y8K (70-95A)",
+  "mrp": 141745,
+  "source_page": 71,
+  "notes": "'*' as printed; 3TE75 have in-built birelay"
+ },
+ {
+  "model": "3TE7596-2AR0*",
+  "family": "Industrial Starters",
+  "description": "Automatic Star Delta starter (ASD) in S.S. housing with in-built birelay, motor 150HP/110kW, birelay 3US5800-5D8K (95-120A)",
+  "mrp": 143760,
+  "source_page": 71,
+  "notes": "'*' as printed; 3TE75 have in-built birelay"
+ },
+ {
+  "model": "3TE7597-2AR0*",
+  "family": "Industrial Starters",
+  "description": "Automatic Star Delta starter (ASD) in S.S. housing with in-built birelay, motor 180HP/132kW, birelay 3US6220-5B8K (115-180A)",
+  "mrp": 153880,
+  "source_page": 71,
+  "notes": "'*' as printed; 3TE75 have in-built birelay"
+ },
+ {
+  "model": "3TS3010-0AZ608KA0",
+  "family": "Spares for 3TW7 Starters",
+  "description": "Contactor for 200-400V (spare for 3TW7 starters)",
+  "mrp": 1920,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price printed as MRP"
+ },
+ {
+  "model": "3TS3210-0AZ608KA0",
+  "family": "Spares for 3TW7 Starters",
+  "description": "Contactor for 200-400V (spare for 3TW7 starters)",
+  "mrp": 2505,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price printed as MRP"
+ },
+ {
+  "model": "3TS3010-0AR008KA0",
+  "family": "Spares for 3TW7 Starters",
+  "description": "Contactor for 415V (spare for 3TW7 starters)",
+  "mrp": 1920,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price printed as MRP"
+ },
+ {
+  "model": "3TS3210-0AR008KA0",
+  "family": "Spares for 3TW7 Starters",
+  "description": "Contactor for 415V (spare for 3TW7 starters)",
+  "mrp": 2505,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price printed as MRP"
+ },
+ {
+  "model": "3UW5102-##",
+  "family": "Spares for 3TW7 Starters",
+  "description": "Relay (spare for 3TW7/3TE7 starters)",
+  "mrp": null,
+  "source_page": 72,
+  "notes": "price on request; '##' = relay-range code per printed table (0J=0.63-1A ... 2C=16-25A); also listed under 3TE7 spares"
+ },
+ {
+  "model": "3TY7403-0AZ6",
+  "family": "Spares for 3TW7 Starters",
+  "description": "Coil for 200-400V (spare for 3TW7/3TE7 starters)",
+  "mrp": null,
+  "source_page": 72,
+  "notes": "price on request; std pkg 10; also listed under 3TE7 spares"
+ },
+ {
+  "model": "3TY7403-0AR0",
+  "family": "Spares for 3TW7 Starters",
+  "description": "Coil for 415V (spare for 3TW7/3TE7 starters)",
+  "mrp": null,
+  "source_page": 72,
+  "notes": "price on request; std pkg 10; also listed under 3TE7 spares"
+ },
+ {
+  "model": "3TS3010-0AZ608K",
+  "family": "Spares for 3TE7 Starters",
+  "description": "Contactor for 200-400V (spare for 3TE7 starters)",
+  "mrp": 1815,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price printed as MRP"
+ },
+ {
+  "model": "3TS3010-0AR008K",
+  "family": "Spares for 3TE7 Starters",
+  "description": "Contactor for 415V (spare for 3TE7 starters)",
+  "mrp": 1815,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price printed as MRP"
+ },
+ {
+  "model": "3TS3210-0AZ608K",
+  "family": "Spares for 3TE7 Starters",
+  "description": "Contactor for 200-400V (spare for 3TE7 starters)",
+  "mrp": 2390,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price printed as MRP"
+ },
+ {
+  "model": "3TS3210-0AR008K",
+  "family": "Spares for 3TE7 Starters",
+  "description": "Contactor for 415V (spare for 3TE7 starters)",
+  "mrp": 2245,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price printed as MRP"
+ },
+ {
+  "model": "3TS3300-0AZ608K",
+  "family": "Spares for 3TE7 Starters",
+  "description": "Contactor for 200-400V (spare for 3TE7 starters)",
+  "mrp": 3190,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price printed as MRP"
+ },
+ {
+  "model": "3TS3300-0AR008K",
+  "family": "Spares for 3TE7 Starters",
+  "description": "Contactor for 415V (spare for 3TE7 starters)",
+  "mrp": 2880,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price printed as MRP"
+ },
+ {
+  "model": "3UW5202##",
+  "family": "Spares for 3TE7 Starters",
+  "description": "Relay (spare for 3TE7 starters)",
+  "mrp": null,
+  "source_page": 72,
+  "notes": "price on request; '##' = relay-range code per printed table; printed without dash"
+ },
+ {
+  "model": "3US5200-2C8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 16-25A",
+  "mrp": 3445,
+  "source_page": 72
+ },
+ {
+  "model": "3US5600-2D8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 20-32A",
+  "mrp": 5415,
+  "source_page": 72
+ },
+ {
+  "model": "3US5600-2Q8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 25-36A",
+  "mrp": 5415,
+  "source_page": 72
+ },
+ {
+  "model": "3US5800-2T8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 40-57A",
+  "mrp": 7285,
+  "source_page": 72
+ },
+ {
+  "model": "3US5800-2V8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 57-70A",
+  "mrp": 9110,
+  "source_page": 72
+ },
+ {
+  "model": "3US5800-8Y8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 70-95A",
+  "mrp": 9110,
+  "source_page": 72
+ },
+ {
+  "model": "3US5800-5C8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 85-105A",
+  "mrp": 9670,
+  "source_page": 72
+ },
+ {
+  "model": "3US5600-2C8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 16-25A",
+  "mrp": 5060,
+  "source_page": 72
+ },
+ {
+  "model": "3US5600-2R8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 32-40A",
+  "mrp": 5665,
+  "source_page": 72
+ },
+ {
+  "model": "3US5800-2F8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 32-50A",
+  "mrp": 6930,
+  "source_page": 72
+ },
+ {
+  "model": "3US5800-5D8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 95-120A",
+  "mrp": 9210,
+  "source_page": 72
+ },
+ {
+  "model": "3US6220-5B8K",
+  "family": "Bi Relay for 3TW74 & 3TE74 Starters",
+  "description": "Bi-relay for 3TW74 & 3TE74 starters, range 115-180A",
+  "mrp": 16430,
+  "source_page": 72
+ },
+ {
+  "model": "7UG0885-1JU20",
+  "family": "Water level controller",
+  "description": "Water level controller relay, 110-240V AC/DC, single tank (suction or filling) or dual tank monitoring",
+  "mrp": 2805,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price printed as MRP; also listed p75 at same price (as LP)"
+ },
+ {
+  "model": "7UG0985-0YY00",
+  "family": "Water level controller",
+  "description": "Sensor for water level controller relay, pack of 3 sensors",
+  "mrp": 840,
+  "source_page": 72,
+  "col_label": "Unit MRP",
+  "notes": "price per pack of 3; printed as MRP; also listed p75 at same price"
+ },
+ {
+  "model": "3RP1511-1AQ308K",
+  "family": "Electronic timers 3RP",
+  "description": "On-delay 1C/O, 0.5-10 sec, 24/100-127V AC, 24V DC",
+  "mrp": 3415,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1511-1AP308K",
+  "family": "Electronic timers 3RP",
+  "description": "On-delay 1C/O, 0.5-10 sec, 24/200-240V AC, 24V DC",
+  "mrp": 3415,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1513-1AQ308K",
+  "family": "Electronic timers 3RP",
+  "description": "On-delay 1C/O, 5-100 sec, 24/100-127V AC, 24V DC",
+  "mrp": 3430,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1513-1AP308K",
+  "family": "Electronic timers 3RP",
+  "description": "On-delay 1C/O, 5-100 sec, 24/200-240V AC, 24V DC",
+  "mrp": 3430,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1525-1AQ308K",
+  "family": "Electronic timers 3RP",
+  "description": "On-delay 1C/O, 0.05 sec to 100 hrs (15 ranges), 24/100-127V AC, 24V DC",
+  "mrp": 5035,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1525-1AP308K",
+  "family": "Electronic timers 3RP",
+  "description": "On-delay 1C/O, 0.05 sec to 100 hrs (15 ranges), 24/200-240V AC, 24V DC",
+  "mrp": 5035,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1525-1BW308K",
+  "family": "Electronic timers 3RP",
+  "description": "On-delay 2C/O, 0.05 sec to 100 hrs (15 ranges), 24-240V AC/DC",
+  "mrp": 6795,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1531-1AQ308K",
+  "family": "Electronic timers 3RP",
+  "description": "Off-delay 1C/O, 0.5-10 sec, 24/100-127V AC, 24V DC",
+  "mrp": 4530,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1531-1AP308K",
+  "family": "Electronic timers 3RP",
+  "description": "Off-delay 1C/O, 0.5-10 sec, 24/200-240V AC, 24V DC",
+  "mrp": 4530,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1533-1AQ308K",
+  "family": "Electronic timers 3RP",
+  "description": "Off-delay 1C/O, 5-100 sec, 24/100-127V AC, 24V DC",
+  "mrp": 4605,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1533-1AP308K",
+  "family": "Electronic timers 3RP",
+  "description": "Off-delay 1C/O, 5-100 sec, 24/200-240V AC, 24V DC",
+  "mrp": 4605,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1505-1AW308K",
+  "family": "Electronic timers 3RP",
+  "description": "Multi-function timer 1C/O, 0.05 sec to 100 hrs (15 ranges), 24-240V AC/DC",
+  "mrp": 7015,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1901-0A8K",
+  "family": "Electronic timers 3RP",
+  "description": "Label set - 8 functions for multi-function timer (1 pack = 1 label set)",
+  "mrp": 1475,
+  "source_page": 73,
+  "notes": "price per pack"
+ },
+ {
+  "model": "3RP1574-1NM208K",
+  "family": "Electronic timers 3RP",
+  "description": "Star-Delta timer 1NO inst & 1NO delayed, 1-20 sec, 200-240/380-440V AC",
+  "mrp": 3460,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1576-1NQ308K",
+  "family": "Electronic timers 3RP",
+  "description": "Star-Delta timer 1NO inst & 1NO delayed, 3-60 sec, 24/100-127V AC, 24V DC",
+  "mrp": 3540,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1576-1NP308K",
+  "family": "Electronic timers 3RP",
+  "description": "Star-Delta timer 1NO inst & 1NO delayed, 3-60 sec, 24/200-240V AC, 24V DC",
+  "mrp": 3540,
+  "source_page": 73
+ },
+ {
+  "model": "3RP1576-1NM208K",
+  "family": "Electronic timers 3RP",
+  "description": "Star-Delta timer 1NO inst & 1NO delayed, 3-60 sec, 200-240/380-440V AC",
+  "mrp": 3645,
+  "source_page": 73,
+  "notes": "price printed at MRP (@ footnote)"
+ },
+ {
+  "model": "3RP1576-1NP208K",
+  "family": "Electronic timers 3RP",
+  "description": "Star-Delta timer 1NO inst & 1NO delayed, 3-60 sec, 230-400V AC",
+  "mrp": 3645,
+  "source_page": 73,
+  "notes": "price printed at MRP (@ footnote)"
+ },
+ {
+  "model": "3RP19038K",
+  "family": "Electronic timers 3RP",
+  "description": "Push-in lug for mounting 3RP timer with screws (1 pack = 10 pcs)",
+  "mrp": 310,
+  "source_page": 73,
+  "notes": "price per pack of 10"
+ },
+ {
+  "model": "3RR2141-1AA30",
+  "family": "3RR2 Current monitoring relays",
+  "description": "Basic version, S00, 1.6-16A, 24V AC/DC, screw terminals",
+  "mrp": 20930,
+  "source_page": 73
+ },
+ {
+  "model": "3RR2141-1AW30",
+  "family": "3RR2 Current monitoring relays",
+  "description": "Basic version, S00, 1.6-16A, 24-240V AC/DC, screw terminals",
+  "mrp": 22795,
+  "source_page": 73
+ },
+ {
+  "model": "3RR2142-1AA30",
+  "family": "3RR2 Current monitoring relays",
+  "description": "Basic version, S0, 4-40A, 24V AC/DC, screw terminals",
+  "mrp": 26340,
+  "source_page": 73
+ },
+ {
+  "model": "3RR2142-1AW30",
+  "family": "3RR2 Current monitoring relays",
+  "description": "Basic version, S0, 4-40A, 24-240V AC/DC, screw terminals",
+  "mrp": 28145,
+  "source_page": 73
+ },
+ {
+  "model": "3RR2241-1FA30",
+  "family": "3RR2 Current monitoring relays",
+  "description": "Standard version, S00, 1.6-16A, 24V AC/DC, screw terminals",
+  "mrp": 42700,
+  "source_page": 73
+ },
+ {
+  "model": "3RR2241-1FW30",
+  "family": "3RR2 Current monitoring relays",
+  "description": "Standard version, S00, 1.6-16A, 24-240V AC/DC, screw terminals",
+  "mrp": 46510,
+  "source_page": 73
+ },
+ {
+  "model": "3RR2242-1FA30",
+  "family": "3RR2 Current monitoring relays",
+  "description": "Standard version, S0, 4-40A, 24V AC/DC, screw terminals",
+  "mrp": 50340,
+  "source_page": 73
+ },
+ {
+  "model": "3RR2242-1FW30",
+  "family": "3RR2 Current monitoring relays",
+  "description": "Standard version, S0, 4-40A, 24-240V AC/DC, screw terminals",
+  "mrp": 53375,
+  "source_page": 73
+ },
+ {
+  "model": "3UG5512-1AR20",
+  "family": "Line monitoring relays 3UG",
+  "description": "Line monitoring relay: phase sequence, phase failure, 10% imbalance, 1 CO, 160-690V",
+  "mrp": 25630,
+  "source_page": 73,
+  "voltage": "160-690V"
+ },
+ {
+  "model": "3UG5514-1BR20",
+  "family": "Line monitoring relays 3UG",
+  "description": "Line monitoring relay: phase sequence, phase failure, 20% imbalance, under voltage 160-690V, off delay 0.1-20s, 2 CO",
+  "mrp": 38705,
+  "source_page": 73,
+  "voltage": "160-690V"
+ },
+ {
+  "model": "3UG5616-1CR20",
+  "family": "Line monitoring relays 3UG",
+  "description": "Line monitoring relay: phase sequence, failure, imbalance, under/over voltage 90-690V, off delay 0.1-30s, display, 2 CO",
+  "mrp": 44005,
+  "source_page": 73,
+  "voltage": "90-690V",
+  "notes": "also listed p74 at same price"
+ },
+ {
+  "model": "3UG5511-1AR20",
+  "family": "3UG Monitoring Relays",
+  "description": "Phase sequence monitoring 3 phase, 1 CO, 200-690V AC",
+  "mrp": 25295,
+  "source_page": 74
+ },
+ {
+  "model": "3UG5511-1BR20",
+  "family": "3UG Monitoring Relays",
+  "description": "Phase sequence monitoring 3 phase, 2 CO, 200-690V AC",
+  "mrp": 28205,
+  "source_page": 74
+ },
+ {
+  "model": "3UG5512-1BR20",
+  "family": "3UG Monitoring Relays",
+  "description": "Monitoring of phase sequence, phase failure and phase unbalance, 2 CO, 200-690V AC",
+  "mrp": 29645,
+  "source_page": 74
+ },
+ {
+  "model": "3UG5643-1CS20",
+  "family": "3UG Monitoring Relays",
+  "description": "Digital monitoring relay: current, active current, voltage, cos-phi, performance monitoring 90-690V AC/DC, 0.05-10A, ON/tripping delay 0.1-999.9s, 2 CO, screw terminal",
+  "mrp": 40685,
+  "source_page": 74
+ },
+ {
+  "model": "3UG5533-1AL30",
+  "family": "3UG Monitoring Relays",
+  "description": "Analog monitoring relay: voltage monitoring 17-275V AC/DC, self-supplied, ON/tripping delay 0.1-999.9s, 1 CO, screw terminal",
+  "mrp": 31970,
+  "source_page": 74
+ },
+ {
+  "model": "3UG5642-1CW30",
+  "family": "3UG Monitoring Relays",
+  "description": "Digital monitoring relay: current, active current, voltage, cos-phi, performance up to 690V AC/DC, up to 10A, supply 24-240V AC/DC, 1 CO, screw terminal",
+  "mrp": 40685,
+  "source_page": 74
+ },
+ {
+  "model": "3UG5501-1AW30",
+  "family": "3UG Monitoring Relays",
+  "description": "Analog monitoring relay: level/resistance monitoring 0.5-500 kohm, supply 24-240V AC/DC, tripping delay 0.5-30s, 1 CO, screw terminal",
+  "mrp": 22720,
+  "source_page": 74
+ },
+ {
+  "model": "3RN2000-1AW30",
+  "family": "Thermistor motor protection relay 3RN2",
+  "description": "Thermistor motor protection relay, PTC type A, auto reset, 1 CO, 24-240V AC/DC",
+  "mrp": 12110,
+  "source_page": 74
+ },
+ {
+  "model": "3UG4581-1AW31",
+  "family": "Insulation monitoring relay 3UG",
+  "description": "Insulation monitor for ungrounded AC networks, 0-400V AC, 1-110 kohm, supply 24-240V AC/DC",
+  "mrp": 58805,
+  "source_page": 74
+ },
+ {
+  "model": "3UG4582-1AW31",
+  "family": "Insulation monitoring relay 3UG",
+  "description": "Insulation monitor for ungrounded AC networks, 0-250V AC, 1-110 kohm, supply 24-240V AC/DC",
+  "mrp": 54390,
+  "source_page": 74
+ },
+ {
+  "model": "3UG4583-1CW31",
+  "family": "Insulation monitoring relay 3UG",
+  "description": "Insulation monitor for ungrounded DC & AC networks, 0-400V AC / 0-600V DC, 1-110 kohm",
+  "mrp": 119840,
+  "source_page": 74
+ },
+ {
+  "model": "3UG4983-1AA01",
+  "family": "Insulation monitoring relay 3UG",
+  "description": "Voltage reducer module extending mains voltage range to max 690V AC and 1000V DC",
+  "mrp": 64175,
+  "source_page": 74
+ },
+ {
+  "model": "7UG0712-1AA20",
+  "family": "7UG0 monitoring relays",
+  "description": "Line monitoring relay, self powered, 3Ph-3W",
+  "mrp": 2010,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0814-1CA20",
+  "family": "7UG0 monitoring relays",
+  "description": "Line monitoring relay, self powered, 1Ph-2W / 3Ph-3W / 3Ph-4W",
+  "mrp": 4705,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0818-1CA20",
+  "family": "7UG0 monitoring relays",
+  "description": "Line monitoring relay, self powered, 3Ph-3W / 3Ph-4W",
+  "mrp": 4310,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0753-1AA20",
+  "family": "7UG0 monitoring relays",
+  "description": "Voltage monitoring relay, self powered, 3Ph-3W",
+  "mrp": 3425,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0822-1AD20",
+  "family": "7UG0 monitoring relays",
+  "description": "Current monitoring relay, 230V AC, 1Ph-2W",
+  "mrp": 5310,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0831-1AB20",
+  "family": "7UG0 monitoring relays",
+  "description": "Current monitoring relay, 110V AC, 1Ph-2W / 3Ph-3W / 3Ph-4W",
+  "mrp": 6775,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0832-1AD20",
+  "family": "7UG0 monitoring relays",
+  "description": "Current monitoring relay, 230V AC, 1Ph-2W / 3Ph-3W / 3Ph-4W",
+  "mrp": 6450,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0841-1CB20",
+  "family": "7UG0 monitoring relays",
+  "description": "Earth leakage relay, 110V AC, 1Ph-2W / 3Ph-3W / 3Ph-4W",
+  "mrp": 7150,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0842-1CD20",
+  "family": "7UG0 monitoring relays",
+  "description": "Earth leakage relay, 230V AC, 1Ph-2W / 3Ph-3W / 3Ph-4W",
+  "mrp": 7225,
+  "source_page": 75
+ },
+ {
+  "model": "7UG09-96",
+  "family": "7UG0 monitoring relays",
+  "description": "CBCT for ELR, 35mm",
+  "mrp": 2600,
+  "source_page": 75
+ },
+ {
+  "model": "7UG09-97",
+  "family": "7UG0 monitoring relays",
+  "description": "CBCT for ELR, 70mm",
+  "mrp": 2975,
+  "source_page": 75
+ },
+ {
+  "model": "7UG09-99",
+  "family": "7UG0 monitoring relays",
+  "description": "CBCT for ELR, 120mm",
+  "mrp": 5065,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0994",
+  "family": "7UG0 monitoring relays",
+  "description": "CBCT for ELR, 210mm",
+  "mrp": 9740,
+  "source_page": 75,
+  "notes": "printed '7UG0 994*' - spaces collapsed; * = Non RoHS and CE"
+ },
+ {
+  "model": "7UG0995",
+  "family": "7UG0 monitoring relays",
+  "description": "CBCT for ELR, 310mm",
+  "mrp": 14520,
+  "source_page": 75,
+  "notes": "printed '7UG0 995*' - spaces collapsed; * = Non RoHS and CE"
+ },
+ {
+  "model": "7UG0861-1BU20",
+  "family": "7UG0 monitoring relays",
+  "description": "Earth fault monitoring relay, 1Ph-2W / 3Ph-3W / 3Ph-4W",
+  "mrp": 7390,
+  "source_page": 75
+ },
+ {
+  "model": "7UG09910",
+  "family": "7UG0 monitoring relays",
+  "description": "CBCT for EFR: Core Balance CT 160 frame, 3P",
+  "mrp": 2550,
+  "source_page": 75
+ },
+ {
+  "model": "7UG09911",
+  "family": "7UG0 monitoring relays",
+  "description": "CBCT for EFR: Core Balance CT 160 frame, 4P",
+  "mrp": 2910,
+  "source_page": 75
+ },
+ {
+  "model": "7UG09912",
+  "family": "7UG0 monitoring relays",
+  "description": "CBCT for EFR: Core Balance CT 250 frame, 3P",
+  "mrp": 3080,
+  "source_page": 75
+ },
+ {
+  "model": "7UG09913",
+  "family": "7UG0 monitoring relays",
+  "description": "CBCT for EFR: Core Balance CT 250 frame, 4P",
+  "mrp": 3630,
+  "source_page": 75
+ },
+ {
+  "model": "7UG09914",
+  "family": "7UG0 monitoring relays",
+  "description": "CBCT for EFR: Core Balance CT 630 frame, 3P",
+  "mrp": 4540,
+  "source_page": 75
+ },
+ {
+  "model": "7UG09915",
+  "family": "7UG0 monitoring relays",
+  "description": "CBCT for EFR: Core Balance CT 630 frame, 4P",
+  "mrp": 4915,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0571-1FT20",
+  "family": "7UG0 monitoring relays",
+  "description": "APFC relay (automatic power factor correction), 8 stage with LCD display",
+  "mrp": 28310,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0572-1GT20",
+  "family": "7UG0 monitoring relays",
+  "description": "APFC relay, 12 stage with LCD display",
+  "mrp": 30325,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0572-1GT21",
+  "family": "7UG0 monitoring relays",
+  "description": "APFC relay, 12 stage with LED display",
+  "mrp": 17340,
+  "source_page": 75
+ },
+ {
+  "model": "7UG0480-1IU20",
+  "family": "7UG0 monitoring relays",
+  "description": "Temperature controlling relay, PID/ON-OFF control, PTC/RTD inputs, CO + SSR output",
+  "mrp": 5425,
+  "source_page": 75,
+  "notes": "printed '7UG0 480-1IU20' - spaces collapsed"
+ },
+ {
+  "model": "7UG0881-1BU20",
+  "family": "7UG0 monitoring relays",
+  "description": "Thermistor protection relay, 110-240V AC/DC",
+  "mrp": 3265,
+  "source_page": 75
+ },
+ {
+  "model": "7PV0712-1AD20",
+  "family": "7PV0 timers",
+  "description": "ON delay timer, 230V AC",
+  "mrp": 1985,
+  "source_page": 75
+ },
+ {
+  "model": "7PV0732-1AV20",
+  "family": "7PV0 timers",
+  "description": "Multifunction timer with digital display, 20-240V AC/DC, 15 functions",
+  "mrp": 3895,
+  "source_page": 75
+ },
+ {
+  "model": "7PV0723-1AZ20",
+  "family": "7PV0 timers",
+  "description": "Multifunction timer - analog, 20-240V AC / 12-240V DC, 10 functions",
+  "mrp": 2600,
+  "source_page": 75
+ },
+ {
+  "model": "7RQ0100-0AC00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 1CO 6A 5-pin, mech flag + LED + free wheeling diode, 24V DC",
+  "mrp": 440,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0AD00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 1CO 6A 5-pin, mech flag + LED + free wheeling diode, 48V DC",
+  "mrp": 585,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0AE00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 1CO 6A 5-pin, mech flag + LED + free wheeling diode, 110V DC",
+  "mrp": 790,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0AM10",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 1CO 6A 5-pin, mech flag + LED, 24V AC",
+  "mrp": 555,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0AN10",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 1CO 6A 5-pin, mech flag + LED, 48V AC",
+  "mrp": 790,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0AP10",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 1CO 6A 5-pin, mech flag + LED, 110V AC",
+  "mrp": 825,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0AR10",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 1CO 6A 5-pin, mech flag + LED, 230V AC",
+  "mrp": 845,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0BC00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 6A 8-pin, mech flag + LED + free wheeling diode, 24V DC",
+  "mrp": 605,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0BD00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 6A 8-pin, mech flag + LED + free wheeling diode, 48V DC",
+  "mrp": 725,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0BE00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 6A 8-pin, mech flag + LED + free wheeling diode, 110V DC",
+  "mrp": 780,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0BM10",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 6A 8-pin, mech flag + LED, 24V AC",
+  "mrp": 705,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0BN10",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 6A 8-pin, mech flag + LED, 48V AC",
+  "mrp": 780,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0BP10",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 6A 8-pin, mech flag + LED, 110V AC",
+  "mrp": 800,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0BR10",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 6A 8-pin, mech flag + LED, 230V AC",
+  "mrp": 815,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0110-0BC00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 10A 8-pin, LED indicator, 24V DC",
+  "mrp": 780,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0110-0BD00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 10A 8-pin, LED indicator, 48V DC",
+  "mrp": 955,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0110-0BE00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 10A 8-pin, LED indicator, 110V DC",
+  "mrp": 1035,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0110-0BM00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 10A 8-pin, LED indicator, 24V AC",
+  "mrp": 935,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0110-0BN00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 10A 8-pin, LED indicator, 48V AC",
+  "mrp": 1050,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0110-0BP00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 10A 8-pin, LED indicator, 110V AC",
+  "mrp": 1035,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0110-0BR00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 2CO 10A 8-pin, LED indicator, 230V AC",
+  "mrp": 1075,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0CC00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 3CO 10A 11-pin, LED indicator, 24V DC",
+  "mrp": 1000,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0CD00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 3CO 10A 11-pin, LED indicator, 48V DC",
+  "mrp": 1050,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0CE00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 3CO 10A 11-pin, LED indicator, 110V DC",
+  "mrp": 1220,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0CM00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 3CO 10A 11-pin, LED indicator, 24V AC",
+  "mrp": 1060,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0CN00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 3CO 10A 11-pin, LED indicator, 48V AC",
+  "mrp": 1120,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0CP00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 3CO 10A 11-pin, LED indicator, 110V AC",
+  "mrp": 1200,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0CR00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 3CO 10A 11-pin, LED indicator, 230V AC",
+  "mrp": 1220,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0DC00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 4CO 5A 14-pin, LED indicator, 24V DC",
+  "mrp": 920,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0DD00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 4CO 5A 14-pin, LED indicator, 48V DC",
+  "mrp": 965,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0DE00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 4CO 5A 14-pin, LED indicator, 110V DC",
+  "mrp": 1090,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0DM00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 4CO 5A 14-pin, LED indicator, 24V AC",
+  "mrp": 955,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0DN00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 4CO 5A 14-pin, LED indicator, 48V AC",
+  "mrp": 975,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0DP00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 4CO 5A 14-pin, LED indicator, 110V AC",
+  "mrp": 1060,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0100-0DR00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Plug-in relay 4CO 5A 14-pin, LED indicator, 230V AC",
+  "mrp": 1075,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0202-1AX00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Socket 1CO 10A, PCB mounted",
+  "mrp": 150,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0201-1AX00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Socket 1CO 10A, DIN rail mounting",
+  "mrp": 265,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0202-1BX00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Socket 2CO 6A, PCB mounted",
+  "mrp": 150,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0201-1BX00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Socket 2CO 6A, DIN rail mounting",
+  "mrp": 345,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0212-1BX00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Socket 2CO 10A, PCB mounted",
+  "mrp": 180,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0211-1BX00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Socket 2CO 10A, DIN rail mounting",
+  "mrp": 445,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0201-1CX00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Socket 3CO 10A, DIN rail mounting",
+  "mrp": 605,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0202-1DX00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Socket 4CO 7A, PCB mounted",
+  "mrp": 240,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "7RQ0201-1DX00",
+  "family": "Plug-in relay 7RQ",
+  "description": "Socket 4CO 7A, DIN rail mounting",
+  "mrp": 425,
+  "source_page": 76,
+  "notes": "std pkg 10"
+ },
+ {
+  "model": "3SU1000-0AB_0-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Pushbutton, 22mm, round, plastic, flat, momentary contact type",
+  "mrp": 1175,
+  "source_page": 79,
+  "col_label": "Plastic",
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1050-0AB_0-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Pushbutton, 22mm, round, metal, flat, momentary contact type",
+  "mrp": 1525,
+  "source_page": 79,
+  "col_label": "Metal",
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1001-0AB_0-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Illuminated pushbutton, 22mm, round, plastic, flat, momentary contact type",
+  "mrp": 1640,
+  "source_page": 79,
+  "col_label": "Plastic",
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1051-0AB_0-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Illuminated pushbutton, 22mm, round, metal, flat, momentary contact type",
+  "mrp": 1855,
+  "source_page": 79,
+  "col_label": "Metal",
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1002-2BF_0-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Selector switch, 2 position, illuminable, 22mm, round, plastic, O-I, latching, 90deg",
+  "mrp": 2550,
+  "source_page": 79,
+  "col_label": "Plastic",
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1052-2BF_0-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Selector switch, 2 position, illuminable, 22mm, round, metal, O-I, latching, 90deg",
+  "mrp": 2845,
+  "source_page": 79,
+  "col_label": "Metal",
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1002-2BL_0-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Selector switch, 3 position, illuminable, 22mm, round, plastic, I-O-II, latching, 2x45deg",
+  "mrp": 2550,
+  "source_page": 79,
+  "col_label": "Plastic",
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1052-2BL_0-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Selector switch, 3 position, illuminable, 22mm, round, metal, I-O-II, latching, 2x45deg",
+  "mrp": 2845,
+  "source_page": 79,
+  "col_label": "Metal",
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1000-4BF01-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "RONIS key-operated switch, 2 positions O-I, latching, 90deg, plastic",
+  "mrp": 6215,
+  "source_page": 79,
+  "col_label": "Plastic"
+ },
+ {
+  "model": "3SU1050-4BF01-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "RONIS key-operated switch, 2 positions O-I, latching, 90deg, metal",
+  "mrp": 6755,
+  "source_page": 79,
+  "col_label": "Metal"
+ },
+ {
+  "model": "3SU1000-4BL01-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "RONIS key-operated switch, 3 positions I-O-II, latching, 2x45deg, plastic",
+  "mrp": 6565,
+  "source_page": 79,
+  "col_label": "Plastic"
+ },
+ {
+  "model": "3SU1050-4BL01-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "RONIS key-operated switch, 3 positions I-O-II, latching, 2x45deg, metal",
+  "mrp": 7120,
+  "source_page": 79,
+  "col_label": "Metal"
+ },
+ {
+  "model": "3SU1000-1HB20-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "EMERGENCY STOP mushroom pushbutton, 22mm, red, 40mm, positive latching, rotate-to-unlatch, plastic",
+  "mrp": 4945,
+  "source_page": 79,
+  "col_label": "Plastic"
+ },
+ {
+  "model": "3SU1050-1HB20-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "EMERGENCY STOP mushroom pushbutton, 22mm, red, 40mm, positive latching, rotate-to-unlatch, metal",
+  "mrp": 5430,
+  "source_page": 79,
+  "col_label": "Metal"
+ },
+ {
+  "model": "3SU1001-1HB20-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "EMERGENCY STOP mushroom pushbutton, illuminable, 22mm, red, 40mm, positive latching, rotate-to-unlatch, plastic",
+  "mrp": 5185,
+  "source_page": 79,
+  "col_label": "Plastic"
+ },
+ {
+  "model": "3SU1051-1HB20-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "EMERGENCY STOP mushroom pushbutton, illuminable, 22mm, red, 40mm, positive latching, rotate-to-unlatch, metal",
+  "mrp": 6030,
+  "source_page": 79,
+  "col_label": "Metal"
+ },
+ {
+  "model": "3SU1000-3BB42-0AK0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Twin pushbutton, 22mm, round, green: I, red: O, flat and raised, plastic",
+  "mrp": 2645,
+  "source_page": 79,
+  "col_label": "Plastic"
+ },
+ {
+  "model": "3SU1050-3BB42-0AK0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Twin pushbutton, 22mm, round, green: I, red: O, flat and raised, metal",
+  "mrp": 3215,
+  "source_page": 79,
+  "col_label": "Metal"
+ },
+ {
+  "model": "3SU1001-6AA_0-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Indicator light, 22mm, round, plastic, lens smooth",
+  "mrp": 965,
+  "source_page": 79,
+  "col_label": "Plastic",
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1051-6AA_0-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Indicator light, 22mm, round, metal, lens smooth",
+  "mrp": 1110,
+  "source_page": 79,
+  "col_label": "Metal",
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1500-0AA10-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Plastic holder - to be selected along with individual actuating and signaling elements",
+  "mrp": 520,
+  "source_page": 79,
+  "notes": "MOQ 5; also listed p80 at same price"
+ },
+ {
+  "model": "3SU1550-0AA10-0AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Universal holder (plastic and metal) - to be selected along with actuating and signaling elements",
+  "mrp": 575,
+  "source_page": 79,
+  "notes": "MOQ 5; also listed p80 at same price"
+ },
+ {
+  "model": "3SU1400-1AA10-1BA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Contact module 1NO",
+  "mrp": 1190,
+  "source_page": 79,
+  "notes": "MOQ 5"
+ },
+ {
+  "model": "3SU1400-1AA10-1CA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Contact module 1NC",
+  "mrp": 1190,
+  "source_page": 79,
+  "notes": "MOQ 5"
+ },
+ {
+  "model": "3SU1400-1AA10-1FA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Contact module 1NO+1NC",
+  "mrp": 1990,
+  "source_page": 79
+ },
+ {
+  "model": "3SU1400-1AA10-1DA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Contact module 2NO",
+  "mrp": 2750,
+  "source_page": 79
+ },
+ {
+  "model": "3SU1400-1AA10-1EA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "Contact module 2NC",
+  "mrp": 2750,
+  "source_page": 79
+ },
+ {
+  "model": "3SU1401-1BB_0-1AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "LED module 24V AC/DC",
+  "mrp": 1855,
+  "source_page": 79,
+  "notes": "MOQ 5; colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1401-1BC_0-1AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "LED module 110V AC",
+  "mrp": 3275,
+  "source_page": 79,
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1401-1BF_0-1AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "LED module 230V AC",
+  "mrp": 3275,
+  "source_page": 79,
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1401-1BG_0-1AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "LED module 6-24V AC/DC",
+  "mrp": 2230,
+  "source_page": 79,
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1401-1BH_0-1AA0",
+  "family": "SIRIUS ACT 3SU1 pushbuttons & signaling",
+  "description": "LED module 24-240V AC/DC",
+  "mrp": 3960,
+  "source_page": 79,
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1400-1LK10-1AA1",
+  "family": "SIRIUS ACT with PROFINET",
+  "description": "Profinet interface module, Standard IM, 24V DC, 1-20 terminal modules can be connected",
+  "mrp": 58890,
+  "source_page": 80
+ },
+ {
+  "model": "3SU1400-1LL10-1BA1",
+  "family": "SIRIUS ACT with PROFINET",
+  "description": "Profinet interface module, Fail Safe IM F, 24V DC, 1-20 terminal modules can be connected",
+  "mrp": 91955,
+  "source_page": 80
+ },
+ {
+  "model": "3SU1400-1MA10-1BA1",
+  "family": "SIRIUS ACT with PROFINET",
+  "description": "Profinet terminal module with 2 contacts",
+  "mrp": 9000,
+  "source_page": 80
+ },
+ {
+  "model": "3SU1401-1MC_0-1CA1",
+  "family": "SIRIUS ACT with PROFINET",
+  "description": "Profinet terminal module with 2 contacts and integrated LED",
+  "mrp": 9425,
+  "source_page": 80,
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1401-1ME_0-1DA1",
+  "family": "SIRIUS ACT with PROFINET",
+  "description": "Profinet terminal module with integrated LED",
+  "mrp": 8710,
+  "source_page": 80,
+  "notes": "colour digit replaces the printed '_' placeholder (see printed colour table)"
+ },
+ {
+  "model": "3SU1900-0KQ80-0AA0",
+  "family": "SIRIUS ACT with PROFINET",
+  "description": "Flat ribbon cable, 7-core (accessory for SIRIUS ACT with PROFINET)",
+  "mrp": 1300,
+  "source_page": 80
+ },
+ {
+  "model": "3SU1000-4WS10-0AA0",
+  "family": "SIRIUS ACT ID key-operated switches",
+  "description": "ID key-operated switch, plastic, black, 4 switch positions, key removal possible in all 4 positions",
+  "mrp": 13350,
+  "source_page": 80
+ },
+ {
+  "model": "3SU1400-1GC10-1AA0",
+  "family": "SIRIUS ACT ID key-operated switches",
+  "description": "Electronic module for ID key-operated switches",
+  "mrp": 38575,
+  "source_page": 80
+ },
+ {
+  "model": "3SU1900-0FV40-0AA0",
+  "family": "SIRIUS ACT ID key-operated switches",
+  "description": "ID key Green: ID Group 1",
+  "mrp": 2495,
+  "source_page": 80,
+  "notes": "one printed price (2495) spans all four ID-key rows"
+ },
+ {
+  "model": "3SU1900-0FW30-0AA0",
+  "family": "SIRIUS ACT ID key-operated switches",
+  "description": "ID key Yellow: ID Group 2",
+  "mrp": 2495,
+  "source_page": 80,
+  "notes": "one printed price (2495) spans all four ID-key rows"
+ },
+ {
+  "model": "3SU1900-0FX20-0AA0",
+  "family": "SIRIUS ACT ID key-operated switches",
+  "description": "ID key Red: ID Group 3",
+  "mrp": 2495,
+  "source_page": 80,
+  "notes": "one printed price (2495) spans all four ID-key rows"
+ },
+ {
+  "model": "3SU1900-0FY50-0AA0",
+  "family": "SIRIUS ACT ID key-operated switches",
+  "description": "ID key Blue: ID Group 4",
+  "mrp": 2495,
+  "source_page": 80,
+  "notes": "one printed price (2495) spans all four ID-key rows"
+ },
+ {
+  "model": "3SB5285-6HC01",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Red, 24V AC/DC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HE01",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Green, 24V AC/DC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HL01",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Amber, 24V AC/DC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HF01",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Blue, 24V AC/DC 50/60Hz",
+  "mrp": 1105,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HG01",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, White, 24V AC/DC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HD01",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Yellow, 24V AC/DC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HH01",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Clear, 24V AC/DC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HC13",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Red, 30V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "30V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HE13",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Green, 30V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "30V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HL13",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Amber, 30V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "30V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HF13",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Blue, 30V DC",
+  "mrp": 1265,
+  "source_page": 82,
+  "voltage": "30V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HG13",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, White, 30V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "30V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HD13",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Yellow, 30V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "30V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HH13",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Clear, 30V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "30V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HC02",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Red, 110V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HE02",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Green, 110V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HL02",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Amber, 110V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HF02",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Blue, 110V AC 50/60Hz",
+  "mrp": 1105,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HG02",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, White, 110V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HD02",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Yellow, 110V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HH02",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Clear, 110V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HC04",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Red, 110V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "110V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HE04",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Green, 110V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "110V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HL04",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Amber, 110V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "110V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HF04",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Blue, 110V DC",
+  "mrp": 1265,
+  "source_page": 82,
+  "voltage": "110V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HG04",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, White, 110V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "110V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HD04",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Yellow, 110V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "110V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HH04",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Clear, 110V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "110V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HC03",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Red, 220/240V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "220/240V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HE03",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Green, 220/240V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "220/240V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HL03",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Amber, 220/240V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "220/240V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HF03",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Blue, 220/240V AC 50/60Hz",
+  "mrp": 1105,
+  "source_page": 82,
+  "voltage": "220/240V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HG03",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, White, 220/240V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "220/240V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HD03",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Yellow, 220/240V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "220/240V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HH03",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Clear, 220/240V AC 50/60Hz",
+  "mrp": 440,
+  "source_page": 82,
+  "voltage": "220/240V AC 50/60Hz",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HC05",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Red, 220V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "220V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HE05",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Green, 220V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "220V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HL05",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Amber, 220V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "220V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HF05",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Blue, 220V DC",
+  "mrp": 1265,
+  "source_page": 82,
+  "voltage": "220V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HG05",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, White, 220V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "220V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HD05",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Yellow, 220V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "220V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5285-6HH05",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Compact LED indicating lamp, Clear, 220V DC",
+  "mrp": 490,
+  "source_page": 82,
+  "voltage": "220V DC",
+  "notes": "price cell merged across colour rows as printed"
+ },
+ {
+  "model": "3SB5235-6HC14",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Wide band compact LED indicating lamp, Red, 24-240V AC & 24-220V DC",
+  "mrp": 735,
+  "source_page": 82,
+  "voltage": "24-240V AC / 24-220V DC"
+ },
+ {
+  "model": "3SB5235-6HE14",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Wide band compact LED indicating lamp, Green, 24-240V AC & 24-220V DC",
+  "mrp": 735,
+  "source_page": 82,
+  "voltage": "24-240V AC / 24-220V DC"
+ },
+ {
+  "model": "3SB5235-6HL14",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Wide band compact LED indicating lamp, Amber, 24-240V AC & 24-220V DC",
+  "mrp": 735,
+  "source_page": 82,
+  "voltage": "24-240V AC / 24-220V DC"
+ },
+ {
+  "model": "3SB5235-6HF14",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Wide band compact LED indicating lamp, Blue, 24-240V AC & 24-220V DC",
+  "mrp": 1255,
+  "source_page": 82,
+  "voltage": "24-240V AC / 24-220V DC"
+ },
+ {
+  "model": "3SB5235-6HG14",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Wide band compact LED indicating lamp, White, 24-240V AC & 24-220V DC",
+  "mrp": 735,
+  "source_page": 82,
+  "voltage": "24-240V AC / 24-220V DC"
+ },
+ {
+  "model": "3SB5235-6HD14",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Wide band compact LED indicating lamp, Yellow, 24-240V AC & 24-220V DC",
+  "mrp": 970,
+  "source_page": 82,
+  "voltage": "24-240V AC / 24-220V DC"
+ },
+ {
+  "model": "3SB5235-6HH14",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Wide band compact LED indicating lamp, Clear, 24-240V AC & 24-220V DC",
+  "mrp": 970,
+  "source_page": 82,
+  "voltage": "24-240V AC / 24-220V DC"
+ },
+ {
+  "model": "3SB5201-6BC00",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Modular indicating lamp (plastic front ring) lens assembly, Red",
+  "mrp": 145,
+  "source_page": 82
+ },
+ {
+  "model": "3SB5201-6BE00",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Modular indicating lamp (plastic front ring) lens assembly, Green",
+  "mrp": 145,
+  "source_page": 82
+ },
+ {
+  "model": "3SB5201-6BL00",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Modular indicating lamp (plastic front ring) lens assembly, Amber",
+  "mrp": 145,
+  "source_page": 82
+ },
+ {
+  "model": "3SB5201-6BF00",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Modular indicating lamp (plastic front ring) lens assembly, Blue",
+  "mrp": 145,
+  "source_page": 82
+ },
+ {
+  "model": "3SB5201-6BG00",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Modular indicating lamp (plastic front ring) lens assembly, White",
+  "mrp": 145,
+  "source_page": 82
+ },
+ {
+  "model": "3SB5201-6BD00",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Modular indicating lamp (plastic front ring) lens assembly, Yellow",
+  "mrp": 145,
+  "source_page": 82
+ },
+ {
+  "model": "3SB5201-6BH00",
+  "family": "Indicating Lamps 3SB5",
+  "description": "Modular indicating lamp (plastic front ring) lens assembly, Clear",
+  "mrp": 145,
+  "source_page": 82
+ },
+ {
+  "model": "3SB5400-7CC",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Red, 24V AC/DC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7CE",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Green, 24V AC/DC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7CL",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Amber, 24V AC/DC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7CF",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Blue, 24V AC/DC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 1190,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7CG",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, White, 24V AC/DC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7CD",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Yellow, 24V AC/DC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "24V AC/DC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7EC",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Red, 110V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7EE",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Green, 110V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7EL",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Amber, 110V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7EF",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Blue, 110V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 1190,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7EG",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, White, 110V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7ED",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Yellow, 110V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "110V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7DC",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Red, 110V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "110V DC"
+ },
+ {
+  "model": "3SB5400-7DE",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Green, 110V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "110V DC"
+ },
+ {
+  "model": "3SB5400-7DL",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Amber, 110V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "110V DC"
+ },
+ {
+  "model": "3SB5400-7DF",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Blue, 110V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 1190,
+  "source_page": 82,
+  "voltage": "110V DC"
+ },
+ {
+  "model": "3SB5400-7DG",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, White, 110V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "110V DC"
+ },
+ {
+  "model": "3SB5400-7DD",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Yellow, 110V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "110V DC"
+ },
+ {
+  "model": "3SB5400-7TC",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Red, 230V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "230V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7TE",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Green, 230V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "230V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7TL",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Amber, 230V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "230V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7TF",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Blue, 230V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 1190,
+  "source_page": 82,
+  "voltage": "230V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7TG",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, White, 230V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "230V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7TD",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Yellow, 230V AC 50/60Hz (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "230V AC 50/60Hz"
+ },
+ {
+  "model": "3SB5400-7HC",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Red, 220V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "220V DC"
+ },
+ {
+  "model": "3SB5400-7HE",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Green, 220V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "220V DC"
+ },
+ {
+  "model": "3SB5400-7HL",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Amber, 220V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "220V DC"
+ },
+ {
+  "model": "3SB5400-7HF",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Blue, 220V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 1190,
+  "source_page": 82,
+  "voltage": "220V DC"
+ },
+ {
+  "model": "3SB5400-7HG",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, White, 220V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "220V DC"
+ },
+ {
+  "model": "3SB5400-7HD",
+  "family": "Illumination Module 3SB5400 (for integrated LED lamp)",
+  "description": "Illumination module, Yellow, 220V DC (for lens assembly, illuminated pushbuttons & illuminated selector actuators)",
+  "mrp": 375,
+  "source_page": 82,
+  "voltage": "220V DC"
+ },
+ {
+  "model": "3SB5000-0AC01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, normal, Red (with holder for contact block, plastic front ring)",
+  "mrp": 130,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0AE01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, normal, Green (with holder for contact block, plastic front ring)",
+  "mrp": 130,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0AF01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, normal, Blue (with holder for contact block, plastic front ring)",
+  "mrp": 130,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0AG01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, normal, White (with holder for contact block, plastic front ring)",
+  "mrp": 130,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0AD01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, normal, Yellow (with holder for contact block, plastic front ring)",
+  "mrp": 130,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0AB01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, normal, Black (with holder for contact block, plastic front ring)",
+  "mrp": 130,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0LC01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, raised, Red (with holder for contact block, plastic front ring)",
+  "mrp": 145,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0LE01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, raised, Green (with holder for contact block, plastic front ring)",
+  "mrp": 145,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0LF01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, raised, Blue (with holder for contact block, plastic front ring)",
+  "mrp": 145,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0LG01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, raised, White (with holder for contact block, plastic front ring)",
+  "mrp": 145,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0LD01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, raised, Yellow (with holder for contact block, plastic front ring)",
+  "mrp": 145,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0LB01",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, opaque, raised, Black (with holder for contact block, plastic front ring)",
+  "mrp": 145,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-0AC01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, normal, Red (with holder for contact block, plastic front ring)",
+  "mrp": 165,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-0AE01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, normal, Green (with holder for contact block, plastic front ring)",
+  "mrp": 165,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-0AL01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, normal, Amber (with holder for contact block, plastic front ring)",
+  "mrp": 165,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-0AF01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, normal, Blue (with holder for contact block, plastic front ring)",
+  "mrp": 165,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-0AG01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, normal, White (with holder for contact block, plastic front ring)",
+  "mrp": 165,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-0AD01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, normal, Yellow (with holder for contact block, plastic front ring)",
+  "mrp": 165,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-0AH01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, normal, Clear (with holder for contact block, plastic front ring)",
+  "mrp": 165,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5218-0LC01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, raised, Red (with holder for contact block, plastic front ring)",
+  "mrp": 175,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5218-0LE01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, raised, Green (with holder for contact block, plastic front ring)",
+  "mrp": 175,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5218-0LL01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, raised, Amber (with holder for contact block, plastic front ring)",
+  "mrp": 175,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5218-0LF01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, raised, Blue (with holder for contact block, plastic front ring)",
+  "mrp": 175,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5218-0LG01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, raised, White (with holder for contact block, plastic front ring)",
+  "mrp": 175,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5218-0LD01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, raised, Yellow (with holder for contact block, plastic front ring)",
+  "mrp": 175,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5218-0LH01-0PQ0",
+  "family": "3SB5 Push buttons - modular actuators",
+  "description": "Modular push button actuator, illuminated, raised, Clear (with holder for contact block, plastic front ring)",
+  "mrp": 175,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-2AB01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position opaque selector actuator, maintained, Black (with holder for contact block)",
+  "mrp": 440,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-2AC01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position opaque selector actuator, maintained, Red (with holder for contact block)",
+  "mrp": 440,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-2BB01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position opaque selector actuator, momentary, Black (with holder for contact block)",
+  "mrp": 440,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-2BC01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position opaque selector actuator, momentary, Red (with holder for contact block)",
+  "mrp": 440,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-2DB01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position opaque selector actuator, maintained, Black (with holder for contact block)",
+  "mrp": 450,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-2DC01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position opaque selector actuator, maintained, Red (with holder for contact block)",
+  "mrp": 450,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-2EB01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position opaque selector actuator, momentary, Black (with holder for contact block)",
+  "mrp": 450,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-2EC01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position opaque selector actuator, momentary, Red (with holder for contact block)",
+  "mrp": 450,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2AC01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position illuminated selector actuator, maintained, Red (with holder for contact block)",
+  "mrp": 435,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2AE01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position illuminated selector actuator, maintained, Green (with holder for contact block)",
+  "mrp": 435,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2AF01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position illuminated selector actuator, maintained, Blue (with holder for contact block)",
+  "mrp": 435,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2AD01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position illuminated selector actuator, maintained, Yellow (with holder for contact block)",
+  "mrp": 435,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2AH01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position illuminated selector actuator, maintained, Clear (with holder for contact block)",
+  "mrp": 435,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2BC01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position illuminated selector actuator, momentary, Red (with holder for contact block)",
+  "mrp": 435,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2BE01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position illuminated selector actuator, momentary, Green (with holder for contact block)",
+  "mrp": 435,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2BF01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position illuminated selector actuator, momentary, Blue (with holder for contact block)",
+  "mrp": 435,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2BD01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position illuminated selector actuator, momentary, Yellow (with holder for contact block)",
+  "mrp": 435,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2BH01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "2 position illuminated selector actuator, momentary, Clear (with holder for contact block)",
+  "mrp": 435,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2DC01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position illuminated selector actuator, maintained, Red (with holder for contact block)",
+  "mrp": 455,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2DE01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position illuminated selector actuator, maintained, Green (with holder for contact block)",
+  "mrp": 455,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2DF01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position illuminated selector actuator, maintained, Blue (with holder for contact block)",
+  "mrp": 455,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2DD01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position illuminated selector actuator, maintained, Yellow (with holder for contact block)",
+  "mrp": 455,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2DH01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position illuminated selector actuator, maintained, Clear (with holder for contact block)",
+  "mrp": 455,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2EC01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position illuminated selector actuator, momentary, Red (with holder for contact block)",
+  "mrp": 455,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2EE01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position illuminated selector actuator, momentary, Green (with holder for contact block)",
+  "mrp": 455,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2EF01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position illuminated selector actuator, momentary, Blue (with holder for contact block)",
+  "mrp": 455,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2ED01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position illuminated selector actuator, momentary, Yellow (with holder for contact block)",
+  "mrp": 455,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-2EH01",
+  "family": "3SB5 Modular selector actuators",
+  "description": "3 position illuminated selector actuator, momentary, Clear (with holder for contact block)",
+  "mrp": 455,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5400-0B",
+  "family": "3SB5 Contact blocks",
+  "description": "Contact block for rear mounting (panel mounting), 1NO",
+  "mrp": 155,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5400-0C",
+  "family": "3SB5 Contact blocks",
+  "description": "Contact block for rear mounting (panel mounting), 1NC",
+  "mrp": 155,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5400-0A",
+  "family": "3SB5 Contact blocks",
+  "description": "Contact block for rear mounting (panel mounting), 1NO+1NC",
+  "mrp": 290,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5400-0E",
+  "family": "3SB5 Contact blocks",
+  "description": "Contact block for rear mounting (panel mounting), 2NO",
+  "mrp": 290,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5400-0F",
+  "family": "3SB5 Contact blocks",
+  "description": "Contact block for rear mounting (panel mounting), 2NC",
+  "mrp": 290,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-1NB01",
+  "family": "3SB5 Mushroom actuators",
+  "description": "Mushroom actuator (40mm), momentary, Black (with holder for contact block, plastic front ring)",
+  "mrp": 270,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-1NC01",
+  "family": "3SB5 Mushroom actuators",
+  "description": "Mushroom actuator (40mm), momentary, Red (with holder for contact block, plastic front ring)",
+  "mrp": 270,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-1CB01",
+  "family": "3SB5 Mushroom actuators",
+  "description": "Mushroom actuator (40mm), push to trip, turn to release, Black (with holder for contact block)",
+  "mrp": 310,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5204-0UC01",
+  "family": "3SB5 Mushroom actuators",
+  "description": "Mushroom actuator E-Stop (40mm) with MMCB (1NC), Red - enhanced safety and monitoring",
+  "mrp": 525,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5400-0M",
+  "family": "3SB5 Mushroom actuators",
+  "description": "MMCB (Mounting Monitoring Contact Block, 1NC) - assemble only on middle slot 5-6 of the holder",
+  "mrp": 250,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5203-0UC01",
+  "family": "3SB5 Mushroom actuators",
+  "description": "Mushroom actuator (40mm), push to trip, turn to release, with 1NC, Red",
+  "mrp": 505,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0UC01",
+  "family": "3SB5 Mushroom actuators",
+  "description": "Mushroom actuator (40mm), push to trip, turn to release, Red",
+  "mrp": 365,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-0TC01",
+  "family": "3SB5 Mushroom actuators",
+  "description": "Mushroom actuator (40mm), push to trip, key to release, Red",
+  "mrp": 1925,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-4AC01",
+  "family": "3SB5 Modular key actuators",
+  "description": "2 position key actuator, maintained, L-KR (with holder for contact block; K = key removable position)",
+  "mrp": 720,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-4AA01",
+  "family": "3SB5 Modular key actuators",
+  "description": "2 position key actuator, maintained, KL-R (with holder for contact block; K = key removable position)",
+  "mrp": 720,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-4AB01",
+  "family": "3SB5 Modular key actuators",
+  "description": "2 position key actuator, maintained, KL-KR (with holder for contact block; K = key removable position)",
+  "mrp": 720,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-4TA01",
+  "family": "3SB5 Modular key actuators",
+  "description": "2 position key actuator, momentary, KL<R (with holder for contact block; K = key removable position)",
+  "mrp": 720,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-4TC01",
+  "family": "3SB5 Modular key actuators",
+  "description": "2 position key actuator, momentary, L>KR (with holder for contact block; K = key removable position)",
+  "mrp": 720,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-4HA01",
+  "family": "3SB5 Modular key actuators",
+  "description": "3 position key actuator, maintained, L-KC-R (with holder for contact block; K = key removable position)",
+  "mrp": 755,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-4HC01",
+  "family": "3SB5 Modular key actuators",
+  "description": "3 position key actuator, maintained, KL-C-KR (with holder for contact block; K = key removable position)",
+  "mrp": 755,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-4HB01",
+  "family": "3SB5 Modular key actuators",
+  "description": "3 position key actuator, maintained, KL-KC-KR (with holder for contact block; K = key removable position)",
+  "mrp": 755,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-4JA01",
+  "family": "3SB5 Modular key actuators",
+  "description": "3 position key actuator, momentary, L>KC<R (with holder for contact block; K = key removable position)",
+  "mrp": 755,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5201-7EC01",
+  "family": "3SB5 Twin push button actuators",
+  "description": "Twin push button - complete actuator with holder for contact block, opaque, with 1NO & 1NC",
+  "mrp": 550,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5234-7EC01",
+  "family": "3SB5 Twin push button actuators",
+  "description": "Twin push button - complete actuator with holder for contact block, illuminated, with 1NO & 1NC",
+  "mrp": 580,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5000-7EC01",
+  "family": "3SB5 Twin push button actuators",
+  "description": "Twin push button - modular actuator with holder for contact block, opaque",
+  "mrp": 265,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5001-7EC01",
+  "family": "3SB5 Twin push button actuators",
+  "description": "Twin push button - modular actuator with holder for contact block, illuminated",
+  "mrp": 275,
+  "source_page": 83
+ },
+ {
+  "model": "3SB5801-8AA3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, metal (aluminium die cast), 1 control point: green push button 1NO 'START'",
+  "mrp": 1815,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5801-8AN3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, metal (aluminium die cast), 1 control point: red mushroom momentary actuator 1NC 'STOP'",
+  "mrp": 1955,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5801-8AM3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, metal (aluminium die cast), 1 control point: red maintained mushroom, turn to release, 1NC 'E-STOP'",
+  "mrp": 2575,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5802-8AC3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, metal (aluminium die cast), 2 control points: green 1NO 'START' + red 1NC 'STOP'",
+  "mrp": 2255,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5802-8AE3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, metal (aluminium die cast), 2 control points: green 1NO 'START' + red mushroom-maintained 1NC 'STOP'",
+  "mrp": 2855,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5803-8AH3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, metal (aluminium die cast), 3 control points: green 'START' + red 'STOP' + black 'REVERSE'",
+  "mrp": 3195,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5822-8AC3",
+  "family": "3SB58 Push button stations",
+  "description": "Pendant mounting station, aluminium die cast, 2 control points: green 1NO 'START' + red 1NC 'STOP'",
+  "mrp": 3065,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5823-8AH3",
+  "family": "3SB58 Push button stations",
+  "description": "Pendant mounting station, aluminium die cast, 3 control points: green 'START' + red 'STOP' + black 'REVERSE'",
+  "mrp": 3990,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5801-7AA3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, plastic enclosure, 1 control point: green push button 1NO 'START'",
+  "mrp": 1040,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5801-7AN3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, plastic enclosure, 1 control point: red mushroom momentary actuator 1NC 'STOP'",
+  "mrp": 1040,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5801-7AM3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, plastic enclosure, 1 control point: red maintained mushroom, turn to release, 1NC 'E-STOP'",
+  "mrp": 1135,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5802-7AC3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, plastic enclosure, 2 control points: green 1NO 'START' + red 1NC 'STOP'",
+  "mrp": 1225,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5802-7AE3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, plastic enclosure, 2 control points: green 1NO 'START' + red mushroom-maintained 1NC 'STOP'",
+  "mrp": 1405,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5804-7AG3",
+  "family": "3SB58 Push button stations",
+  "description": "Station, plastic enclosure, 3 control points: green 'START' + red 'STOP' + black 'REVERSE'",
+  "mrp": 1550,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5821-7AA3",
+  "family": "3SB58 Push button stations",
+  "description": "Pendant mounting station, plastic, 1 control point: green push button 1NO 'START'",
+  "mrp": 2245,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5822-7AC3",
+  "family": "3SB58 Push button stations",
+  "description": "Pendant mounting station, plastic, 2 control points: green 1NO 'START' + red 1NC 'STOP'",
+  "mrp": 2745,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5823-7AH3",
+  "family": "3SB58 Push button stations",
+  "description": "Pendant mounting station, plastic, 3 control points: green 'FORWARD' + red 'STOP' + black 'REVERSE'",
+  "mrp": 3590,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5801-0AC3",
+  "family": "Accessories for push button stations",
+  "description": "Plastic enclosure, 1 way, Grey",
+  "mrp": 760,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5802-0AC3",
+  "family": "Accessories for push button stations",
+  "description": "Plastic enclosure, 2 way, Grey",
+  "mrp": 645,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5803-0AC3",
+  "family": "Accessories for push button stations",
+  "description": "Plastic enclosure, 3 way, Grey",
+  "mrp": 660,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5804-0AC3",
+  "family": "Accessories for push button stations",
+  "description": "Plastic enclosure, 4 way, Grey",
+  "mrp": 1445,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5806-0AC3",
+  "family": "Accessories for push button stations",
+  "description": "Plastic enclosure, 6 way, Grey",
+  "mrp": 2015,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5801-0AD3",
+  "family": "Accessories for push button stations",
+  "description": "Plastic enclosure, 1 way, Yellow",
+  "mrp": 760,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5801-4AC3",
+  "family": "Accessories for push button stations",
+  "description": "Metal enclosure, 1 way",
+  "mrp": 1535,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5802-4AC3",
+  "family": "Accessories for push button stations",
+  "description": "Metal enclosure, 2 way",
+  "mrp": 1665,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5803-4AC3",
+  "family": "Accessories for push button stations",
+  "description": "Metal enclosure, 3 way",
+  "mrp": 2315,
+  "source_page": 84
+ },
+ {
+  "model": "3SB54200B",
+  "family": "Accessories for push button stations",
+  "description": "Contact block for base mounting, 1NO",
+  "mrp": 155,
+  "source_page": 84
+ },
+ {
+  "model": "3SB54200C",
+  "family": "Accessories for push button stations",
+  "description": "Contact block for base mounting, 1NC",
+  "mrp": 155,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5901-3EA",
+  "family": "Accessories for push button stations",
+  "description": "Inscription labels - set of 11 labels (Start, Stop, On, OFF, Up, Down, Open, Close, Forward, Reverse, Emergency Off)",
+  "mrp": 295,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5912-0BC",
+  "family": "Accessories for push button stations",
+  "description": "Blanking plug",
+  "mrp": 90,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5901-2EL",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'START'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5901-2EK",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'STOP'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5901-2EB",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'ON'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5901-2EC",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'OFF'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5901-2ED",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'UP'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5901-2EE",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'DOWN'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5901-2EF",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'FORWARD'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5901-2ES",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'SLOW'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5901-2ER",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'FAST'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5901-2EG",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'REVERSE'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5901-2AA",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'BLANK'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5901-2EA",
+  "family": "3SB5 Accessories",
+  "description": "Inscription plate 'TRIP'",
+  "mrp": 65,
+  "source_page": 84,
+  "notes": "one printed price (65) spans all inscription-plate rows"
+ },
+ {
+  "model": "3SB5902-0AA",
+  "family": "3SB5 Accessories",
+  "description": "Thrust cap for push buttons (for actuating middle module)",
+  "mrp": 65,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5912-0AN",
+  "family": "3SB5 Accessories",
+  "description": "Thrust pad for selector actuators (for actuating middle module)",
+  "mrp": 65,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5921-0AE",
+  "family": "3SB5 Accessories",
+  "description": "Adaptor plate for replacing 30mm push button by 22mm",
+  "mrp": 65,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5921-0AB",
+  "family": "3SB5 Accessories",
+  "description": "E-stop yellow dia. 75mm for mushroom - blank (yellow contrast label)",
+  "mrp": 65,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5921-0AD",
+  "family": "3SB5 Accessories",
+  "description": "E-stop yellow dia. 75mm with 'EMERGENCY STOP' printing",
+  "mrp": 65,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5902-0AK",
+  "family": "3SB5 Accessories",
+  "description": "Protective cap (IP-67) for normal push button",
+  "mrp": 85,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5902-0AN",
+  "family": "3SB5 Accessories",
+  "description": "Protective cap (IP-67) for raised push button",
+  "mrp": 85,
+  "source_page": 84
+ },
+ {
+  "model": "3SB5911-1AA",
+  "family": "3SB5 Accessories",
+  "description": "Metallic holder for front connection actuators (when used outside 3SB58 stations)",
+  "mrp": 100,
+  "source_page": 84
+ }
+]

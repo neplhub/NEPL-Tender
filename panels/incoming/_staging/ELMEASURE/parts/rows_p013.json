@@ -1,0 +1,9 @@
+[
+  {"model": "LG0M13D11A00", "description": "LG M13 MFM Single Phase, Cl 1.0, RS485, 100A Direct", "mrp": 3930, "family": "Single Phase MFM (3 Row): 2 DIN", "source_page": 13},
+  {"model": "LG0M30D11A10", "description": "LG M30 MFM, Cl 1.0, RS485, 100A Hanging", "mrp": 6440, "family": "Multifunctional Meters (3 Row): 2 DIN", "source_page": 13},
+  {"model": "LG2510D11A00", "description": "LG 2510D MFM, Cl 1.0, RS485, 100A Direct", "mrp": 6220, "family": "MFM (3 Row): 2 DIN", "source_page": 13},
+  {"model": "LG2510D11000", "description": "LG 2510D MFM, Cl 1.0, RS485", "mrp": 5260, "family": "MFM (3 Row): 2 DIN", "source_page": 13},
+  {"model": "LG2550D31000", "description": "LG 2550D MFM, Cl 0.5S, RS485", "mrp": 7720, "family": "MFM (3 Row): 2 DIN", "source_page": 13},
+  {"model": "LG2550D11A00", "description": "LG 2550D MFM, Cl 1.0, RS485, 100A Direct CT", "mrp": 8920, "family": "MFM (3 Row): 2 DIN", "source_page": 13},
+  {"model": "LG2550D310D7", "description": "LG 2550D MFM, Cl 0.5S, RS485, DM, RTC, DL 512 KB, AUX 48VDC", "mrp": null, "family": "MFM (3 Row): 2 DIN", "source_page": 13, "notes": "Price On Request"}
+]

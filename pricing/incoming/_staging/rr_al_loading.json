@@ -1,0 +1,138 @@
+{
+ "brand": "RR Kabel",
+ "effective_date": "2026-05-02",
+ "rows": [
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "FR-LSH",
+   "loading_value": 15.0,
+   "size_min_mm2": 0,
+   "size_max_mm2": 16,
+   "cores_scope": "1",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [1-core 0-16]",
+   "notes": "15.0 outer only (no inner sheath loading printed) = 15.0%; applies on the base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "LSZH",
+   "loading_value": 37.5,
+   "size_min_mm2": 0,
+   "size_max_mm2": 16,
+   "cores_scope": "1",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [1-core 0-16]",
+   "notes": "37.5 outer only (no inner sheath loading printed) = 37.5%; applies on the base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "FR-LSH",
+   "loading_value": 15.0,
+   "size_min_mm2": 25,
+   "size_max_mm2": 50,
+   "cores_scope": "1",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [1-core 25-50]",
+   "notes": "15.0 outer only (no inner sheath loading printed) = 15.0%; applies on the base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "LSZH",
+   "loading_value": 30.0,
+   "size_min_mm2": 25,
+   "size_max_mm2": 50,
+   "cores_scope": "1",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [1-core 25-50]",
+   "notes": "30.0 outer only (no inner sheath loading printed) = 30.0%; applies on the base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "FR-LSH",
+   "loading_value": 11.5,
+   "size_min_mm2": 70,
+   "size_max_mm2": 9999,
+   "cores_scope": "1",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [1-core 70-9999]",
+   "notes": "11.5 outer only (no inner sheath loading printed) = 11.5%; applies on the base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "LSZH",
+   "loading_value": 26.0,
+   "size_min_mm2": 70,
+   "size_max_mm2": 9999,
+   "cores_scope": "1",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [1-core 70-9999]",
+   "notes": "26.0 outer only (no inner sheath loading printed) = 26.0%; applies on the base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "FR-LSH",
+   "loading_value": 26.5,
+   "size_min_mm2": 0,
+   "size_max_mm2": 16,
+   "cores_scope": "2-9999",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [multicore 0-16]",
+   "notes": "15.0 inner + 11.5 outer = 26.5%; applies on the base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "LSZH",
+   "loading_value": 52.5,
+   "size_min_mm2": 0,
+   "size_max_mm2": 16,
+   "cores_scope": "2-9999",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [multicore 0-16]",
+   "notes": "22.5 inner + 30.0 outer = 52.5%; applies on the base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "FR-LSH",
+   "loading_value": 23.0,
+   "size_min_mm2": 25,
+   "size_max_mm2": 50,
+   "cores_scope": "2-9999",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [multicore 25-50]",
+   "notes": "11.5 inner + 11.5 outer = 23.0%; applies on the base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "LSZH",
+   "loading_value": 40.5,
+   "size_min_mm2": 25,
+   "size_max_mm2": 50,
+   "cores_scope": "2-9999",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [multicore 25-50]",
+   "notes": "18.0 inner + 22.5 outer = 40.5%; applies on the base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "FR-LSH",
+   "loading_value": 15.0,
+   "size_min_mm2": 70,
+   "size_max_mm2": 9999,
+   "cores_scope": "2-9999",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [multicore 70-9999]",
+   "notes": "7.5 inner + 7.5 outer = 15.0%; applies on the base PVC rate"
+  },
+  {
+   "product_type": "LT_POWER",
+   "conductor": "Al",
+   "sheath_family": "LSZH",
+   "loading_value": 40.5,
+   "size_min_mm2": 70,
+   "size_max_mm2": 9999,
+   "cores_scope": "2-9999",
+   "source_ref": "p2 Al H) FR-LSH/LSZH loading (inner/outer) [multicore 70-9999]",
+   "notes": "22.5 inner + 18.0 outer = 40.5%; applies on the base PVC rate"
+  }
+ ]
+}

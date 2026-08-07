@@ -1,0 +1,17 @@
+{
+ "brand": "Polycab",
+ "effective_date": "2026-04-04",
+ "rows": [
+  {
+   "product_type": "HT",
+   "conductor": "Al",
+   "sheath_family": "FRLS",
+   "loading_value": 19.0,
+   "size_min_mm2": 0,
+   "size_max_mm2": 9999,
+   "cores_scope": "1",
+   "source_ref": "p7 HT 1-core EXTRA FOR SPECIAL CONSTRUCTION (11.5 inner + 7.5 outer)",
+   "notes": "1-core HT only; the 3-core table publishes 7.5+7.5 = 15%"
+  }
+ ]
+}

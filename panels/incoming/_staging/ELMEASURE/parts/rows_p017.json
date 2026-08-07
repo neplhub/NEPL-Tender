@@ -1,0 +1,4 @@
+[
+  {"model": "SL0ADCS90760", "description": "SL ADC DC Ammeter, Cl 0.5, FS 75mV Shunt Operated", "mrp": 1500, "family": "SL ADC / VDC DC Voltmeter / Ammeter - DC Ammeter/Voltmeter, 96 x 96 mm", "source_page": 17, "notes": "CAT 3"},
+  {"model": "SL0VDCS90000", "description": "SL VDC DC Voltmeter, Cl 0.5, FS VDC I/P", "mrp": 1500, "family": "SL ADC / VDC DC Voltmeter / Ammeter - DC Ammeter/Voltmeter, 96 x 96 mm", "source_page": 17, "notes": "CAT 3"}
+]

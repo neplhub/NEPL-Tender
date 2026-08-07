@@ -1,0 +1,14 @@
+[
+  {"model": "EN8400P12007", "description": "EN 8400 High Profile MFM (LED), Cl 1.0, DM, Ethernet", "mrp": 17480, "family": "High Profile MFM + Ethernet", "source_page": 9},
+  {"model": "EN8400P32007", "description": "EN 8400 High Profile MFM (LED), Cl 0.5S, DM, Ethernet", "mrp": 19210, "family": "High Profile MFM + Ethernet", "source_page": 9},
+  {"model": "EN8400P52007", "description": "EN 8400 High Profile MFM (LED), Cl 0.2S, DM, Ethernet", "mrp": 22100, "family": "High Profile MFM + Ethernet", "source_page": 9},
+  {"model": "EN8400P33007", "description": "EN 8400 High Profile MFM (LED), Cl 0.5S, DM, WiFi", "mrp": 16470, "family": "High Profile MFM + WiFi", "source_page": 9},
+  {"model": "EN8400P3100K", "description": "EN 8400 High Profile MFM (LED), Cl 0.5S, DM, RS485, 2DO", "mrp": 15220, "family": "High Profile MFM + Add-on I/Os", "source_page": 9},
+  {"model": "EN8400P3100P", "description": "EN 8400 High Profile MFM (LED), Cl 0.5S, DM, RS485, 2AI 2DO", "mrp": 17580, "family": "High Profile MFM + Add-on I/Os", "source_page": 9},
+  {"model": "EN8400P3R0NN", "description": "EN 8400 High Profile MFM, Cl 0.5S, DM, RS485+Ethernet+USB, 256MB DL, 2DI+2DO, Ind Har 31st", "mrp": 32160, "family": "High Profile MFM + Add-on I/Os", "source_page": 9},
+  {"model": "EN8400P310IN", "description": "EN 8400 High Profile MFM (LED), Cl 0.5S, DM, RS485, 2DI 2DO, Ind Har 31st", "mrp": 16800, "family": "High Profile MFM + Add-on I/Os", "source_page": 9},
+  {"model": "PN8700P160TH", "description": "PN 8700 High Profile MFM (LCD), Cl 1.0, DM, RS485+Ethernet, 2DO+2DI, TOD", "mrp": 30650, "family": "High Profile MFM + Add-on I/Os", "source_page": 9},
+  {"model": "EN7520P3100L", "description": "EN 7520 High Profile Dual Source (LCD), DM, Cl 0.5S, RS485, 1DO", "mrp": 14730, "family": "EN 8420 / EN 7520 Dual Source High Profile MFM", "source_page": 9},
+  {"model": "EN8420P11007", "description": "EN 8420 High Profile Dual Source (LED), DM, Cl 1.0, RS485", "mrp": 12080, "family": "EN 8420 / EN 7520 Dual Source High Profile MFM", "source_page": 9},
+  {"model": "EN8420P310I7", "description": "EN 8420 High Profile Dual Source (LED), DM, Cl 0.5S, RS485, Ind.Har 31st", "mrp": 14090, "family": "EN 8420 / EN 7520 Dual Source High Profile MFM", "source_page": 9}
+]

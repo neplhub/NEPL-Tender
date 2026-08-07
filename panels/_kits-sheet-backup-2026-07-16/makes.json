@@ -1,0 +1,62 @@
+[
+ [
+  "item_type",
+  "default_make",
+  "notes"
+ ],
+ [
+  "MCCB / MCB / ACB / CONTACTOR / RELEASE",
+  "SCHNEIDER",
+  "the protection make"
+ ],
+ [
+  "LED INDICATION / PUSH BUTTON / EMG. STOP",
+  "TEKNIC",
+  ""
+ ],
+ [
+  "SELECTOR SWITCH / TNC SWITCH",
+  "SALZER",
+  ""
+ ],
+ [
+  "CT / NEUTRAL LINK / PANEL LIGHT / COOLING FAN",
+  "REPUTED",
+  "REPUTED is a procurement placeholder, not a brand"
+ ],
+ [
+  "CT TERMINAL / POWER TERMINAL / CONTROL TERMINAL / FUSE TB",
+  "ELMEX",
+  ""
+ ],
+ [
+  "LUGS & FERRULING",
+  "BRACO",
+  ""
+ ],
+ [
+  "POWER WIRE / CONTROL WIRE / CT WIRE / EARTHING WIRE",
+  "RR/FINOLEX/HAVELLS-STANDARD",
+  "MODEL is FRLS"
+ ],
+ [
+  "MFM / AMMETER / VOLTMETER",
+  "SECURE/ELMEASURE/REPUTED",
+  ""
+ ],
+ [
+  "TIMER / VMR",
+  "GIC",
+  ""
+ ],
+ [
+  "ENCLOSURE",
+  "NEPL",
+  "the fabricator"
+ ],
+ [
+  "BUSBAR / WIRING / DESIGN / LABOUR / TRANSPORT",
+  "STD",
+  ""
+ ]
+]

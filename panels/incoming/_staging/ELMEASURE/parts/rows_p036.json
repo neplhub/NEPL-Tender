@@ -1,0 +1,9 @@
+[
+  {"model": "SL1330S10000", "description": "SL 1330 Three Phase Ammeter, 3 Row, Cl 1.0, 96x96mm", "mrp": 1870, "family": "3 Row Ammeter / Voltmeter, 96x96mm", "source_page": 36, "notes": "CAT 2; discontinuing soon"},
+  {"model": "SL1340S10000", "description": "SL 1340 Three Phase Voltmeter, 3 Row, Cl 1.0, 96x96mm", "mrp": 1870, "family": "3 Row Ammeter / Voltmeter, 96x96mm", "source_page": 36, "notes": "CAT 2; discontinuing soon"},
+  {"model": "SL00HZP40000", "description": "SL Hz Frequency Meter, Cl 0.2, Aux Supply: 80-300V AC/DC, 96x96mm", "mrp": 1860, "family": "Frequency Meter (1 Row) 96 x 96 mm", "source_page": 36, "notes": "CAT 3; discontinuing soon"},
+  {"model": "SL1300S10000", "description": "SL 1300 VAF Meter +PF, Cl 1.0, 96x96mm", "mrp": 1760, "family": "VAF + Power factor Meter, 96x96mm", "source_page": 36, "notes": "CAT 3; discontinuing soon"},
+  {"model": "SL1300S20000", "description": "SL 1300 VAF Meter +PF, Cl 0.5, 96x96mm", "mrp": 3020, "family": "VAF + Power factor Meter, 96x96mm", "source_page": 36, "notes": "CAT 3; discontinuing soon"},
+  {"model": "SL1300S11000", "description": "SL 1300 VAF Meter +PF, Cl 1.0, RS485, 96x96mm", "mrp": 2920, "family": "VAF + Power factor Meter, 96x96mm", "source_page": 36, "notes": "CAT 3; discontinuing soon"},
+  {"model": "SL1300S11610", "description": "SL 1300 VAF Meter +PF, Cl 1.0, RS485, 60A Hanging, 96x96mm", "mrp": 4610, "family": "VAF + Power factor Meter, 96x96mm", "source_page": 36, "notes": "CAT 3; discontinuing soon"}
+]

@@ -1,0 +1,4430 @@
+[
+ {
+  "model": "UA16-30-10RA",
+  "description": "3P capacitor switching contactor with damping resistors, 12.5 kVAr @415V, 1NO aux | OC 1SBL181024R__10",
+  "mrp": 4440,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA26-30-10RA",
+  "description": "3P capacitor switching contactor with damping resistors, 22 kVAr @415V, 1NO aux | OC 1SBL241024R__10",
+  "mrp": 7530,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA30-30-10RA",
+  "description": "3P capacitor switching contactor with damping resistors, 30 kVAr @415V, 1NO aux | OC 1SBL281024R__10",
+  "mrp": 8640,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA50-30-00RA",
+  "description": "3P capacitor switching contactor with damping resistors, 40 kVAr @415V, no aux | OC 1SBL350024R__00",
+  "mrp": 24320,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA63-30-00RA",
+  "description": "3P capacitor switching contactor with damping resistors, 50 kVAr @415V, no aux | OC 1SBL371024R__00",
+  "mrp": 26150,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA75-30-00RA",
+  "description": "3P capacitor switching contactor with damping resistors, 60 kVAr @415V, no aux | OC 1SBL411024R__00",
+  "mrp": 30280,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA95-30-00RA",
+  "description": "3P capacitor switching contactor with damping resistors, 70 kVAr @415V, no aux | OC 1SFL431024R__00",
+  "mrp": 31670,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA110-30-00RA",
+  "description": "3P capacitor switching contactor with damping resistors, 80 kVAr @415V, no aux | OC 1SFL451024R__00",
+  "mrp": 38600,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA16-30-10",
+  "description": "3P capacitor switching contactor (peak <=100x rms), 12.5 kvar @415V, 1NO aux | OC 1SBL181022R__10",
+  "mrp": 3890,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA26-30-10",
+  "description": "3P capacitor switching contactor (peak <=100x rms), 20 kvar @415V, 1NO aux | OC 1SBL241022R__10",
+  "mrp": 4830,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA30-30-10",
+  "description": "3P capacitor switching contactor (peak <=100x rms), 27.5 kvar @415V, 1NO aux | OC 1SBL281022R__10",
+  "mrp": 8280,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA50-30-00",
+  "description": "3P capacitor switching contactor (peak <=100x rms), 33 kvar @415V, no aux | OC 1SBL351022R__00",
+  "mrp": 18960,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA63-30-00",
+  "description": "3P capacitor switching contactor (peak <=100x rms), 45 kvar @415V, no aux | OC 1SBL371022R__00",
+  "mrp": 19950,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA75-30-00",
+  "description": "3P capacitor switching contactor (peak <=100x rms), 50 kvar @415V, no aux | OC 1SBL411022R__00",
+  "mrp": 23850,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA95-30-11",
+  "description": "3P capacitor switching contactor (peak <=100x rms), 65 kvar @415V, 1NO+1NC aux | OC 1SFL431022R__11",
+  "mrp": 29920,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "UA110-30-11",
+  "description": "3P capacitor switching contactor (peak <=100x rms), 75 kvar @415V, 1NO+1NC aux | OC 1SFL451022R__11",
+  "mrp": 38330,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "A95-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 60 kVAr @415V, 1NO+1NC | OC 1SFL431001R__11",
+  "mrp": 34290,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "A110-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 70 kVAr @415V, 1NO+1NC | OC 1SFL451001R__11",
+  "mrp": 43490,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "A145-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 90 kVAr @415V, 1NO+1NC | OC 1SFL471001R__11",
+  "mrp": 54470,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "A185-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 110 kVAr @415V, 1NO+1NC | OC 1SFL491001R__11",
+  "mrp": 66380,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "AF205-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 130 kVAr @415V, 1NO+1NC | OC 1SFL527002R__11",
+  "mrp": 69230,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "AF265-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 145 kVAr @415V, 1NO+1NC | OC 1SFL547002R__11",
+  "mrp": 83040,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "AF305-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 165 kVAr @415V, 1NO+1NC | OC 1SFL587002R__11",
+  "mrp": 101010,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "AF370-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 200 kVAr @415V, 1NO+1NC | OC 1SFL607002R__11",
+  "mrp": 127720,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "AF400-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 210 kVAr @415V, 1NO+1NC | OC 1SFL577001R__11",
+  "mrp": 131210,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "AF460-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 240 kVAr @415V, 1NO+1NC | OC 1SFL597001R__11",
+  "mrp": 171950,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "AF580-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 285 kVAr @415V, 1NO+1NC | OC 1SFL617001R__11",
+  "mrp": 279200,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "AF750-30-11",
+  "description": "Single-step capacitor switching contactor (peak <=30x rms), 400 kVAr @415V, 1NO+1NC | OC 1SFL637001R__11",
+  "mrp": null,
+  "family": "UA/A capacitor switching contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "source_page": 113,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "CA4-10",
+  "description": "Front mounted 1-pole add-on aux contact block 1NO, for AF09...AF96/NF contactors | OC 1SBN010110R1010",
+  "mrp": 370,
+  "family": "AF contactor accessories",
+  "source_page": 114
+ },
+ {
+  "model": "CA4-01",
+  "description": "Front mounted 1-pole add-on aux contact block 1NC, for AF09...AF96/NF contactors | OC 1SBN010110R1001",
+  "mrp": 370,
+  "family": "AF contactor accessories",
+  "source_page": 114
+ },
+ {
+  "model": "CA4-40E",
+  "description": "Front mounted 4-pole add-on aux contact block 4NO, for AF09...AF80/NF contactors | OC 1SBN010140R1040",
+  "mrp": 1560,
+  "family": "AF contactor accessories",
+  "source_page": 114
+ },
+ {
+  "model": "CA4-31E",
+  "description": "Front mounted 4-pole add-on aux contact block 3NO+1NC, for AF09...AF80/NF contactors | OC 1SBN010140R1031",
+  "mrp": 1560,
+  "family": "AF contactor accessories",
+  "source_page": 114
+ },
+ {
+  "model": "CA4-22E",
+  "description": "Front mounted 4-pole add-on aux contact block 2NO+2NC, for AF09...AF80/NF contactors | OC 1SBN010140R1022",
+  "mrp": 1560,
+  "family": "AF contactor accessories",
+  "source_page": 114
+ },
+ {
+  "model": "CA4-04E",
+  "description": "Front mounted 4-pole add-on aux contact block 4NC, for AF09...AF80/NF contactors | OC 1SBN010140R1004",
+  "mrp": 1560,
+  "family": "AF contactor accessories",
+  "source_page": 114
+ },
+ {
+  "model": "CAL4-11",
+  "description": "Side mounted 2-pole add-on aux contact block 1NO+1NC, for AF09...AF96/NF contactors | OC 1SBN010120R1011",
+  "mrp": 1020,
+  "family": "AF contactor accessories",
+  "source_page": 114
+ },
+ {
+  "model": "CAL19-11",
+  "description": "Side mounted 2-pole add-on aux contact block 1NO+1NC, for AF96...AF370 contactors | OC 1SFN010820R1011",
+  "mrp": 1330,
+  "family": "AF contactor accessories",
+  "source_page": 114,
+  "notes": "price cell merged across CAL19-11 and CAL19-11B"
+ },
+ {
+  "model": "CAL19-11B",
+  "description": "Side mounted 2-pole add-on aux contact block 1NO+1NC, for AF96...AF370 contactors | OC 1SFN010820R3311",
+  "mrp": 1330,
+  "family": "AF contactor accessories",
+  "source_page": 114,
+  "notes": "price cell merged across CAL19-11 and CAL19-11B"
+ },
+ {
+  "model": "VM4",
+  "description": "Horizontal mechanical interlock for AF09...AF38 contactors | OC 1SBN030105T1000",
+  "mrp": 1080,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "VEM4",
+  "description": "Horizontal mechanical & electrical interlock for AF09...AF38 contactors | OC 1SBN030111R1000",
+  "mrp": 1920,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "VM96-4",
+  "description": "Horizontal mechanical interlock for AF40...AF96 contactors | OC 1SBN033405T1000",
+  "mrp": 3920,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "VM140/190",
+  "description": "Horizontal mechanical interlock for AF116...AF146 and AF190, AF205 contactors | OC 1SFN034403R1000",
+  "mrp": 5660,
+  "family": "AF contactor accessories",
+  "source_page": 115,
+  "notes": "same ordering code printed for VM140/190 and VM205/265"
+ },
+ {
+  "model": "VM205/265",
+  "description": "Horizontal mechanical interlock for AF190, AF205 and AF265...AF370 contactors | OC 1SFN034403R1000",
+  "mrp": 5660,
+  "family": "AF contactor accessories",
+  "source_page": 115,
+  "notes": "same ordering code printed for VM140/190 and VM205/265"
+ },
+ {
+  "model": "VM19",
+  "description": "Horizontal mechanical interlock for AF116...AF370 contactors | OC 1SFN030300R1000",
+  "mrp": 5920,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "WA4-10",
+  "description": "Mechanical latching unit for NF(Z),AF(Z)09...38,AF40...65, Uc 24V DC | OC 1SBN040100R1010",
+  "mrp": 4040,
+  "family": "AF contactor accessories",
+  "voltage": "24V DC",
+  "source_page": 115,
+  "notes": "price cell merged across all WA4 rows"
+ },
+ {
+  "model": "WA4-11",
+  "description": "Mechanical latching unit for NF(Z),AF(Z)09...38,AF40...65, Uc 24-60V 50/60Hz-DC | OC 1SBN040100R1011",
+  "mrp": 4040,
+  "family": "AF contactor accessories",
+  "source_page": 115,
+  "notes": "price cell merged across all WA4 rows"
+ },
+ {
+  "model": "WA4-12",
+  "description": "Mechanical latching unit for NF(Z),AF(Z)09...38,AF40...65, Uc 48-130V 50/60Hz-DC | OC 1SBN040100R1012",
+  "mrp": 4040,
+  "family": "AF contactor accessories",
+  "source_page": 115,
+  "notes": "price cell merged across all WA4 rows"
+ },
+ {
+  "model": "WA4-13",
+  "description": "Mechanical latching unit for NF(Z),AF(Z)09...38,AF40...65, Uc 100-250V 50/60Hz-DC | OC 1SBN040100R1013",
+  "mrp": 4040,
+  "family": "AF contactor accessories",
+  "source_page": 115,
+  "notes": "price cell merged across all WA4 rows"
+ },
+ {
+  "model": "WA4-14",
+  "description": "Mechanical latching unit for NF(Z),AF(Z)09...38,AF40...65, Uc 250-500V 50/60Hz-DC | OC 1SBN040100R1014",
+  "mrp": 4040,
+  "family": "AF contactor accessories",
+  "source_page": 115,
+  "notes": "price cell merged across all WA4 rows"
+ },
+ {
+  "model": "WA4-96-11",
+  "description": "Mechanical latching unit for AF80...96, Uc 24-60V 50/60Hz-DC | OC 1SBN040200R1011",
+  "mrp": 4040,
+  "family": "AF contactor accessories",
+  "source_page": 115,
+  "notes": "price cell merged across all WA4 rows"
+ },
+ {
+  "model": "WA4-96-12",
+  "description": "Mechanical latching unit for AF80...96, Uc 48-130V 50/60Hz-DC | OC 1SBN040200R1012",
+  "mrp": 4040,
+  "family": "AF contactor accessories",
+  "source_page": 115,
+  "notes": "price cell merged across all WA4 rows"
+ },
+ {
+  "model": "WA4-96-13",
+  "description": "Mechanical latching unit for AF80...96, Uc 100-250V 50/60Hz-DC | OC 1SBN040200R1013",
+  "mrp": 4040,
+  "family": "AF contactor accessories",
+  "source_page": 115,
+  "notes": "price cell merged across all WA4 rows"
+ },
+ {
+  "model": "WA4-96-14",
+  "description": "Mechanical latching unit for AF80...96, Uc 250-500V 50/60Hz-DC | OC 1SBN040200R1014",
+  "mrp": 4040,
+  "family": "AF contactor accessories",
+  "source_page": 115,
+  "notes": "price cell merged across all WA4 rows"
+ },
+ {
+  "model": "TEF4-ON",
+  "description": "Electronic timer ON-delay, 0.1-1s/1-10s/10-100s switch-selected, 1NO+1NC, for AF09...AF96 | OC 1SBN020112R1000",
+  "mrp": 10550,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "TEF4-OFF",
+  "description": "Electronic timer OFF-delay, 0.1-1s/1-10s/10-100s switch-selected, 1NO+1NC, for AF09...AF96 | OC 1SBN020114R1000",
+  "mrp": 10030,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "BEA16-4",
+  "description": "Connecting link contactor-manual motor starter, AF09...AF16 with MS116-0.16...25 / MS132-0.16...25 | OC 1SBN081306T1000",
+  "mrp": 770,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "BEA26-4",
+  "description": "Connecting link contactor-manual motor starter, AF26...AF30 with MS116-0.16...16 / MS132-0.16...10 | OC 1SBN082306T1000",
+  "mrp": 870,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "BEA38-4",
+  "description": "Connecting link contactor-manual motor starter, AF26...AF30 with MS116-20...32 / MS132-12...32 | OC 1SBN082306T2000",
+  "mrp": 950,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "BER16-4",
+  "description": "Connection set for reversing contactors AF09...AF16 | OC 1SBN081311R1000",
+  "mrp": 1910,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "BER38-4",
+  "description": "Connection set for reversing contactors AF26...AF30 | OC 1SBN082311R1000",
+  "mrp": 2590,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "BER65-4",
+  "description": "Connection set for reversing contactors AF40...AF65 | OC 1SBN083411R1000",
+  "mrp": 3080,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "BER96-4",
+  "description": "Connection set for reversing contactors AF80...AF96 | OC 1SBN083911R1000",
+  "mrp": 5350,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "BEY16-4",
+  "description": "Connection set for star-delta starting AF09...AF16 | OC 1SBN081313R2000",
+  "mrp": 2650,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "BEY38-4",
+  "description": "Connection set for star-delta starting AF26...AF30 | OC 1SBN082713R2000",
+  "mrp": 4040,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "BEY65-4",
+  "description": "Connection set for star-delta starting AF40...AF65 | OC 1SBN083413R2000",
+  "mrp": 5230,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "BEY96-4",
+  "description": "Connection set for star-delta starting AF80...AF96 | OC 1SBN083913R2000",
+  "mrp": 6690,
+  "family": "AF contactor accessories",
+  "source_page": 115
+ },
+ {
+  "model": "AFC09-30-10",
+  "description": "AFC 3P contactor AC operated, 9A AC3/4kW @415V, AC1 25A, 1NO aux | OC 1SBL131001R__10",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 9,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC09-30-01",
+  "description": "AFC 3P contactor AC operated, 9A AC3/4kW @415V, AC1 25A, 1NC aux | OC 1SBL131001R__01",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 9,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC12-30-10",
+  "description": "AFC 3P contactor AC operated, 12A AC3/5.5kW @415V, AC1 28A, 1NO aux | OC 1SBL151001R__10",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 12,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC12-30-01",
+  "description": "AFC 3P contactor AC operated, 12A AC3/5.5kW @415V, AC1 28A, 1NC aux | OC 1SBL151001R__01",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 12,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC16-30-10",
+  "description": "AFC 3P contactor AC operated, 18A AC3/7.5kW @415V, AC1 30A, 1NO aux | OC 1SBL171001R__10",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 18,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC16-30-01",
+  "description": "AFC 3P contactor AC operated, 18A AC3/7.5kW @415V, AC1 30A, 1NC aux | OC 1SBL171001R__01",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 18,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC26-30-00",
+  "description": "AFC 3P contactor AC operated, 26A AC3/11kW @415V, AC1 45A, no aux | OC 1SBL231001R__00",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 26,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC30-30-00",
+  "description": "AFC 3P contactor AC operated, 32A AC3/15kW @415V, AC1 50A, no aux | OC 1SBL271001R__00",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 32,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC38-30-00",
+  "description": "AFC 3P contactor AC operated, 38A AC3/18.5kW @415V, AC1 50A, no aux | OC 1SBL291001R__00",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 38,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC09-40-00",
+  "description": "AFC 4P contactor AC operated, AC1 25A @415V, 4NO main | OC 1SBL131201R__00",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "rating_a": 25,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC16-40-00",
+  "description": "AFC 4P contactor AC operated, AC1 30A @415V, 4NO main | OC 1SBL171201R__00",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "rating_a": 30,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC26-40-00",
+  "description": "AFC 4P contactor AC operated, AC1 45A @415V, 4NO main | OC 1SBL231201R__00",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "rating_a": 45,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC38-40-00",
+  "description": "AFC 4P contactor AC operated, AC1 55A @415V, 4NO main | OC 1SBL291201R__00",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "rating_a": 55,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC09-22-00",
+  "description": "AFC 4P contactor AC operated, AC1 25A @415V, 2NO+2NC main | OC 1SBL131501R__00",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "rating_a": 25,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC16-22-00",
+  "description": "AFC 4P contactor AC operated, AC1 30A @415V, 2NO+2NC main | OC 1SBL171501R__00",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "rating_a": 30,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC26-22-00",
+  "description": "AFC 4P contactor AC operated, AC1 45A @415V, 2NO+2NC main | OC 1SBL231501R__00",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "rating_a": 45,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "AFC38-22-00",
+  "description": "AFC 4P contactor AC operated, AC1 55A @415V, 2NO+2NC main | OC 1SBL291501R__00",
+  "mrp": null,
+  "family": "AFC contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "rating_a": 55,
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "NFC22E",
+  "description": "NFC auxiliary contactor, 4 contacts 2NO+2NC | OC 1SBH131001R__22",
+  "mrp": null,
+  "family": "AFC contactors",
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "NFC31E",
+  "description": "NFC auxiliary contactor, 4 contacts 3NO+1NC | OC 1SBH131001R__31",
+  "mrp": null,
+  "family": "AFC contactors",
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "NFC40E",
+  "description": "NFC auxiliary contactor, 4 contacts 4NO | OC 1SBH131001R__40",
+  "mrp": null,
+  "family": "AFC contactors",
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "NFC44E",
+  "description": "NFC auxiliary contactor, 8 contacts 4NO+4NC | OC 1SBH131001R__44",
+  "mrp": null,
+  "family": "AFC contactors",
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "NFC53E",
+  "description": "NFC auxiliary contactor, 8 contacts 5NO+3NC | OC 1SBH131001R__53",
+  "mrp": null,
+  "family": "AFC contactors",
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "NFC62E",
+  "description": "NFC auxiliary contactor, 8 contacts 6NO+2NC | OC 1SBH131001R__62",
+  "mrp": null,
+  "family": "AFC contactors",
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "NFC71E",
+  "description": "NFC auxiliary contactor, 8 contacts 7NO+1NC | OC 1SBH131001R__71",
+  "mrp": null,
+  "family": "AFC contactors",
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "NFC80E",
+  "description": "NFC auxiliary contactor, 8 contacts 8NO | OC 1SBH131001R__80",
+  "mrp": null,
+  "family": "AFC contactors",
+  "source_page": 117,
+  "notes": "price printed Upon request; coil-voltage code to be appended"
+ },
+ {
+  "model": "ESB16-20N-01",
+  "description": "ESB installation contactor 16A, 2NO main, 1 module, control 24V AC/DC | OC 1SBE111111R0120",
+  "mrp": 4570,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 16,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB16-20N-06",
+  "description": "ESB installation contactor 16A, 2NO main, 1 module, control 230V AC/DC | OC 1SBE111111R0620",
+  "mrp": 4570,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 16,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB16-11N-01",
+  "description": "ESB installation contactor 16A, 1NO+1NC main, 1 module, control 24V AC/DC | OC 1SBE111111R0111",
+  "mrp": 4660,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 16,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB16-11N-06",
+  "description": "ESB installation contactor 16A, 1NO+1NC main, 1 module, control 230V AC/DC | OC 1SBE111111R0611",
+  "mrp": 4660,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 16,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB16-02N-01",
+  "description": "ESB installation contactor 16A, 2NC main, 1 module, control 24V AC/DC | OC 1SBE111111R0102",
+  "mrp": 4800,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 16,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB16-02N-06",
+  "description": "ESB installation contactor 16A, 2NC main, 1 module, control 230V AC/DC | OC 1SBE111111R0602",
+  "mrp": 4800,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 16,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB20-20N-01",
+  "description": "ESB installation contactor 20A, 2NO main, 1 module, control 24V AC/DC | OC 1SBE121111R0120",
+  "mrp": 5070,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 20,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB20-20N-06",
+  "description": "ESB installation contactor 20A, 2NO main, 1 module, control 230V AC/DC | OC 1SBE121111R0620",
+  "mrp": 5070,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB20-11N-01",
+  "description": "ESB installation contactor 20A, 1NO+1NC main, 1 module, control 24V AC/DC | OC 1SBE121111R0111",
+  "mrp": 5120,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 20,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB20-11N-06",
+  "description": "ESB installation contactor 20A, 1NO+1NC main, 1 module, control 230V AC/DC | OC 1SBE121111R0611",
+  "mrp": 5120,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB20-02N-01",
+  "description": "ESB installation contactor 20A, 2NC main, 1 module, control 24V AC/DC | OC 1SBE121111R0102",
+  "mrp": 5290,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 20,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB20-02N-06",
+  "description": "ESB installation contactor 20A, 2NC main, 1 module, control 230V AC/DC | OC 1SBE121111R0602",
+  "mrp": 5290,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB25-40N-01",
+  "description": "ESB installation contactor 25A, 4NO main, 2 modules, control 24V AC/DC | OC 1SAE231111R0140",
+  "mrp": 5160,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB25-40N-06",
+  "description": "ESB installation contactor 25A, 4NO main, 2 modules, control 230...240V AC/DC | OC 1SAE231111R0640",
+  "mrp": 5160,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "230-240V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB25-04N-01",
+  "description": "ESB installation contactor 25A, 4NC main, 2 modules, control 24V AC/DC | OC 1SAE231111R0104",
+  "mrp": 5350,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB25-04N-06",
+  "description": "ESB installation contactor 25A, 4NC main, 2 modules, control 230...240V AC/DC | OC 1SAE231111R0604",
+  "mrp": 5350,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "230-240V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB25-22N-01",
+  "description": "ESB installation contactor 25A, 2NO+2NC main, 2 modules, control 24V AC/DC | OC 1SAE231111R0122",
+  "mrp": 5350,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB25-22N-06",
+  "description": "ESB installation contactor 25A, 2NO+2NC main, 2 modules, control 230...240V AC/DC | OC 1SAE231111R0622",
+  "mrp": 5350,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "230-240V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB25-31N-01",
+  "description": "ESB installation contactor 25A, 3NO+1NC main, 2 modules, control 24V AC/DC | OC 1SAE231111R0131",
+  "mrp": 5350,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB25-31N-06",
+  "description": "ESB installation contactor 25A, 3NO+1NC main, 2 modules, control 230...240V AC/DC | OC 1SAE231111R0631",
+  "mrp": 5350,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "230-240V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB25-13N-01",
+  "description": "ESB installation contactor 25A, 1NO+3NC main, 2 modules, control 24V AC/DC | OC 1SAE231111R0113",
+  "mrp": 5350,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB25-13N-06",
+  "description": "ESB installation contactor 25A, 1NO+3NC main, 2 modules, control 230...240V AC/DC | OC 1SAE231111R0613",
+  "mrp": 5350,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "230-240V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB40-20N-01",
+  "description": "ESB installation contactor 40A, 2NO main, 3 modules, control 24V AC/DC | OC 1SAE341111R0120",
+  "mrp": 9140,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB40-20N-06",
+  "description": "ESB installation contactor 40A, 2NO main, 3 modules, control 230V AC/DC | OC 1SAE341111R0620",
+  "mrp": 9140,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB40-30N-01",
+  "description": "ESB installation contactor 40A, 3NO main, 3 modules, control 24V AC/DC | OC 1SAE341111R0130",
+  "mrp": 9140,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB40-30N-06",
+  "description": "ESB installation contactor 40A, 3NO main, 3 modules, control 230V AC/DC | OC 1SAE341111R0630",
+  "mrp": 9140,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB40-40N-01",
+  "description": "ESB installation contactor 40A, 4NO main, 3 modules, control 24V AC/DC | OC 1SAE341111R0140",
+  "mrp": 9510,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB40-40N-06",
+  "description": "ESB installation contactor 40A, 4NO main, 3 modules, control 230V AC/DC | OC 1SAE341111R0640",
+  "mrp": 9510,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB40-22N-01",
+  "description": "ESB installation contactor 40A, 2NO+2NC main, 3 modules, control 24V AC/DC | OC 1SAE341111R0122",
+  "mrp": 9660,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB40-22N-06",
+  "description": "ESB installation contactor 40A, 2NO+2NC main, 3 modules, control 230V AC/DC | OC 1SAE341111R0622",
+  "mrp": 9660,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB40-31N-01",
+  "description": "ESB installation contactor 40A, 3NO+1NC main, 3 modules, control 24V AC/DC | OC 1SAE341111R0131",
+  "mrp": 9660,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB40-31N-06",
+  "description": "ESB installation contactor 40A, 3NO+1NC main, 3 modules, control 230V AC/DC | OC 1SAE341111R0631",
+  "mrp": 9660,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB63-20N-01",
+  "description": "ESB installation contactor 63A, 2NO main, 3 modules, control 24V AC/DC | OC 1SAE351111R0120",
+  "mrp": 11850,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 63,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB63-20N-06",
+  "description": "ESB installation contactor 63A, 2NO main, 3 modules, control 230V AC/DC | OC 1SAE351111R0620",
+  "mrp": 11850,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 63,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB63-30N-06",
+  "description": "ESB installation contactor 63A, 3NO main, 3 modules, control 230V AC/DC | OC 1SAE351111R0630",
+  "mrp": 12050,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 63,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB63-40N-01",
+  "description": "ESB installation contactor 63A, 4NO main, 3 modules, control 24V AC/DC | OC 1SAE351111R0140",
+  "mrp": 12390,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 63,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB63-40N-06",
+  "description": "ESB installation contactor 63A, 4NO main, 3 modules, control 230V AC/DC | OC 1SAE351111R0640",
+  "mrp": 12390,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 63,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB63-31N-06",
+  "description": "ESB installation contactor 63A, 3NO+1NC main, 3 modules, control 230V AC/DC | OC 1SAE351111R0631",
+  "mrp": 12720,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 63,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB100-20N-01",
+  "description": "ESB installation contactor 100A, 2NO main, 3 modules, control 24V AC/DC | OC 1SAE361111R0120",
+  "mrp": 40530,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 100,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB100-20N-06",
+  "description": "ESB installation contactor 100A, 2NO main, 3 modules, control 230V AC/DC | OC 1SAE361111R0620",
+  "mrp": 40530,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 100,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB100-40N-01",
+  "description": "ESB installation contactor 100A, 4NO main, 6 modules, control 24V AC/DC | OC 1SAE661111R0140",
+  "mrp": 42330,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 100,
+  "voltage": "24V",
+  "source_page": 120
+ },
+ {
+  "model": "ESB100-40N-06",
+  "description": "ESB installation contactor 100A, 4NO main, 6 modules, control 230V AC/DC | OC 1SAE661111R0640",
+  "mrp": 42330,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 100,
+  "voltage": "230V",
+  "source_page": 120
+ },
+ {
+  "model": "EN20-20N-01",
+  "description": "EN installation contactor 20A, 2NO main, 1 module, control 24V AC/DC | OC 1SBE122111R0120",
+  "mrp": 7130,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 20,
+  "voltage": "24V",
+  "source_page": 121,
+  "notes": "price cell merged across EN20-20N-01 and -06"
+ },
+ {
+  "model": "EN20-20N-06",
+  "description": "EN installation contactor 20A, 2NO main, 1 module, control 230V AC/DC | OC 1SBE122111R0620",
+  "mrp": 7130,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 20,
+  "voltage": "230V",
+  "source_page": 121,
+  "notes": "price cell merged across EN20-20N-01 and -06"
+ },
+ {
+  "model": "EN25-30N-06",
+  "description": "EN installation contactor 25A, 3NO main, 2 modules, control 230...240V AC/DC | OC 1SAE232111R0630",
+  "mrp": 18990,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "230-240V",
+  "source_page": 121
+ },
+ {
+  "model": "EN25-40N-01",
+  "description": "EN installation contactor 25A, 4NO main, 2 modules, control 24V AC/DC | OC 1SAE232111R0140",
+  "mrp": 21280,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "24V",
+  "source_page": 121
+ },
+ {
+  "model": "EN25-40N-06",
+  "description": "EN installation contactor 25A, 4NO main, 2 modules, control 230...240V AC/DC | OC 1SAE232111R0640",
+  "mrp": 21710,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "230-240V",
+  "source_page": 121
+ },
+ {
+  "model": "EN25-31N-01",
+  "description": "EN installation contactor 25A, 3NO+1NC main, 2 modules, control 24V AC/DC | OC 1SAE232111R0131",
+  "mrp": 21870,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "24V",
+  "source_page": 121
+ },
+ {
+  "model": "EN25-31N-06",
+  "description": "EN installation contactor 25A, 3NO+1NC main, 2 modules, control 230...240V AC/DC | OC 1SAE232111R0631",
+  "mrp": 21870,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 25,
+  "voltage": "230-240V",
+  "source_page": 121
+ },
+ {
+  "model": "EN40-20N-06",
+  "description": "EN installation contactor 40A, 2NO main, 3 modules, control 230V AC/DC | OC 1SAE342111R0620",
+  "mrp": 18990,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "230V",
+  "source_page": 121
+ },
+ {
+  "model": "EN40-30N-06",
+  "description": "EN installation contactor 40A, 3NO main, 3 modules, control 230V AC/DC | OC 1SAE342111R0630",
+  "mrp": 19500,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "230V",
+  "source_page": 121
+ },
+ {
+  "model": "EN40-40N-01",
+  "description": "EN installation contactor 40A, 4NO main, 3 modules, control 24V AC/DC | OC 1SAE342111R0140",
+  "mrp": 21790,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "24V",
+  "source_page": 121
+ },
+ {
+  "model": "EN40-40N-06",
+  "description": "EN installation contactor 40A, 4NO main, 3 modules, control 230V AC/DC | OC 1SAE342111R0640",
+  "mrp": 21790,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "230V",
+  "source_page": 121
+ },
+ {
+  "model": "EN40-31N-01",
+  "description": "EN installation contactor 40A, 3NO+1NC main, 3 modules, control 24V AC/DC | OC 1SAE342111R0131",
+  "mrp": 21980,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "24V",
+  "source_page": 121
+ },
+ {
+  "model": "EN40-31N-06",
+  "description": "EN installation contactor 40A, 3NO+1NC main, 3 modules, control 230V AC/DC | OC 1SAE342111R0631",
+  "mrp": 21980,
+  "family": "ESB and EN installation contactors",
+  "rating_a": 40,
+  "voltage": "230V",
+  "source_page": 121
+ },
+ {
+  "model": "EH04-11N",
+  "description": "Auxiliary contact block 1NO+1NC for ESB16..N/ESB100..N and EN20..N/EN40..N installation contactors | OC 1SAE901901R1011",
+  "mrp": 1670,
+  "family": "ESB and EN installation contactors",
+  "source_page": 121
+ },
+ {
+  "model": "EH04-20N",
+  "description": "Auxiliary contact block 2NO for ESB16..N/ESB100..N and EN20..N/EN40..N installation contactors | OC 1SAE901901R1020",
+  "mrp": 1670,
+  "family": "ESB and EN installation contactors",
+  "source_page": 121
+ },
+ {
+  "model": "ESB-DIS",
+  "description": "Distant piece for ESB25..N, ESB40..N, ESB63..N, EN25..N, EN40..N, ESB100..N, EN100..N | OC GHE3201902R0001",
+  "mrp": 310,
+  "family": "ESB and EN installation contactors",
+  "source_page": 121
+ },
+ {
+  "model": "B06-30-10",
+  "description": "Mini contactor 3P AC operated, 9A AC3/4kW, AC1 16A, 1NO aux | OC GJL1211001R_10_",
+  "mrp": 2010,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 9,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "B06-30-01",
+  "description": "Mini contactor 3P AC operated, 9A AC3/4kW, AC1 16A, 1NC aux | OC GJL1211001R_01_",
+  "mrp": 2010,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 9,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "B07-30-10",
+  "description": "Mini contactor 3P AC operated, 12A AC3/5.5kW, AC1 20A, 1NO aux | OC GJL1311001R_10_",
+  "mrp": 2190,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 12,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "B07-30-01",
+  "description": "Mini contactor 3P AC operated, 12A AC3/5.5kW, AC1 20A, 1NC aux | OC GJL1311001R_01_",
+  "mrp": 2190,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 12,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "BC6-30-10",
+  "description": "Mini contactor 3P DC operated, 9A AC3/4kW, AC1 16A, 1NO aux | OC GJL1213001R_10_",
+  "mrp": 2760,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 9,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "BC6-30-01",
+  "description": "Mini contactor 3P DC operated, 9A AC3/4kW, AC1 16A, 1NC aux | OC GJL1213001R_01_",
+  "mrp": 2760,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 9,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "BC7-30-10",
+  "description": "Mini contactor 3P DC operated, 12A AC3/5.5kW, AC1 20A, 1NO aux | OC GJL1313001R_10_",
+  "mrp": 2990,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 12,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "BC7-30-01",
+  "description": "Mini contactor 3P DC operated, 12A AC3/5.5kW, AC1 20A, 1NC aux | OC GJL1313001R_01_",
+  "mrp": 2990,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 12,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "VB06-30-10",
+  "description": "Mini reversing contactor 3P AC operated, 9A AC3/4kW, AC1 16A, 1NO aux | OC GJL1211901R_10",
+  "mrp": 5910,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 9,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "VB06-30-01",
+  "description": "Mini reversing contactor 3P AC operated, 9A AC3/4kW, AC1 16A, 1NC aux | OC GJL1211901R_01",
+  "mrp": 5910,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 9,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "VB07-30-10",
+  "description": "Mini reversing contactor 3P AC operated, 12A AC3/5.5kW, AC1 20A, 1NO aux | OC GJL1311901R_10",
+  "mrp": 6230,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 12,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "VB07-30-01",
+  "description": "Mini reversing contactor 3P AC operated, 12A AC3/5.5kW, AC1 20A, 1NC aux | OC GJL1311901R_01",
+  "mrp": 6230,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 12,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "VBC6-30-10",
+  "description": "Mini reversing contactor 3P DC operated, 9A AC3/4kW, AC1 16A, 1NO aux | OC GJL1213901R_10_",
+  "mrp": 6180,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 9,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "VBC6-30-01",
+  "description": "Mini reversing contactor 3P DC operated, 9A AC3/4kW, AC1 16A, 1NC aux | OC GJL1213901R_01_",
+  "mrp": 6180,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 9,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "VBC7-30-10",
+  "description": "Mini reversing contactor 3P DC operated, 12A AC3/5.5kW, AC1 20A, 1NO aux | OC GJL1313901R_10_",
+  "mrp": 6620,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 12,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "VBC7-30-01",
+  "description": "Mini reversing contactor 3P DC operated, 12A AC3/5.5kW, AC1 20A, 1NC aux | OC GJL1313901R_01_",
+  "mrp": 6620,
+  "family": "Mini contactors",
+  "pole_variant": "3P",
+  "poles": 3,
+  "rating_a": 12,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across -10/-01 pair"
+ },
+ {
+  "model": "K6-22Z",
+  "description": "Mini auxiliary contactor 4P AC control, 2NO+2NC | OC GJH1211001R_22_",
+  "mrp": 2190,
+  "family": "Mini contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across K6 group"
+ },
+ {
+  "model": "K6-31Z",
+  "description": "Mini auxiliary contactor 4P AC control, 3NO+1NC | OC GJH1211001R_31_",
+  "mrp": 2190,
+  "family": "Mini contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across K6 group"
+ },
+ {
+  "model": "K6-40E",
+  "description": "Mini auxiliary contactor 4P AC control, 4NO | OC GJH1211001R_40_",
+  "mrp": 2190,
+  "family": "Mini contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across K6 group"
+ },
+ {
+  "model": "KC6-22Z",
+  "description": "Mini auxiliary contactor 4P DC control, 2NO+2NC | OC GJH1213001R_22_",
+  "mrp": 2790,
+  "family": "Mini contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across KC6 group"
+ },
+ {
+  "model": "KC6-31Z",
+  "description": "Mini auxiliary contactor 4P DC control, 3NO+1NC | OC GJH1213001R_31_",
+  "mrp": 2790,
+  "family": "Mini contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across KC6 group"
+ },
+ {
+  "model": "KC6-40E",
+  "description": "Mini auxiliary contactor 4P DC control, 4NO | OC GJH1213001R_40_",
+  "mrp": 2790,
+  "family": "Mini contactors",
+  "pole_variant": "4P",
+  "poles": 4,
+  "source_page": 122,
+  "notes": "coil-voltage code to be appended; price merged across KC6 group"
+ },
+ {
+  "model": "CAF6-11M",
+  "description": "Front mounted instantaneous aux contact block 1NO+1NC for B6-, B7-30-10, BC6-, BC7-30-10 | OC GJL1201330R0003",
+  "mrp": 1170,
+  "family": "Mini contactors",
+  "source_page": 122,
+  "notes": "price merged across CAF6 group"
+ },
+ {
+  "model": "CAF6-20M",
+  "description": "Front mounted instantaneous aux contact block 2NO for VB6, VB7, VBC6, VBC7, VB6A, VB7A | OC GJL1201330R0007",
+  "mrp": 1170,
+  "family": "Mini contactors",
+  "source_page": 122,
+  "notes": "price merged across CAF6 group"
+ },
+ {
+  "model": "CAF6-02M",
+  "description": "Front mounted instantaneous aux contact block 2NC for VBC6A, VBC7A | OC GJL1201330R0011",
+  "mrp": 1170,
+  "family": "Mini contactors",
+  "source_page": 122,
+  "notes": "price merged across CAF6 group"
+ },
+ {
+  "model": "CA6-11M",
+  "description": "Side mounted instantaneous aux contact block 1NO+1NC for B6-, B7-30-10, BC6-, BC7-30-10 | OC GJL1201317R0003",
+  "mrp": 1180,
+  "family": "Mini contactors",
+  "source_page": 122
+ },
+ {
+  "model": "MA-0.25",
+  "description": "Direct on line starter 0.25HP/0.18kW @415V 50Hz, backup fuse 4A | OC 1SYN140318R__25",
+  "mrp": 5260,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "MA-0.50",
+  "description": "Direct on line starter 0.50HP/0.37kW @415V 50Hz, backup fuse 4A | OC 1SYN140318R__05",
+  "mrp": 5260,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "MA-0.75",
+  "description": "Direct on line starter 0.75HP/0.52kW @415V 50Hz, backup fuse 6A | OC 1SYN140318R__75",
+  "mrp": 5260,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "MA-1.00",
+  "description": "Direct on line starter 1.00HP/0.75kW @415V 50Hz, backup fuse 6A | OC 1SYN140318R__10",
+  "mrp": 5260,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "MA-1.50",
+  "description": "Direct on line starter 1.50HP/1.10kW @415V 50Hz, backup fuse 10A | OC 1SYN140318R__15",
+  "mrp": 5260,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "MA-2.00",
+  "description": "Direct on line starter 2.00HP/1.50kW @415V 50Hz, backup fuse 10A | OC 1SYN140318R__20",
+  "mrp": 5260,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "MA-3.00",
+  "description": "Direct on line starter 3.00HP/2.20kW @415V 50Hz, backup fuse 16A | OC 1SYN140318R__30",
+  "mrp": 5260,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "MA-5.00",
+  "description": "Direct on line starter 5.00HP/3.70kW @415V 50Hz, backup fuse 25A | OC 1SYN140318R__50",
+  "mrp": 5260,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "MA-7.50",
+  "description": "Direct on line starter 7.50HP/5.50kW @415V 50Hz, backup fuse 32A | OC 1SYN160318R__75",
+  "mrp": 5260,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "MA-10.00",
+  "description": "Direct on line starter 10.00HP/7.50kW @415V 50Hz, backup fuse 32A | OC 1SYN180318R__10",
+  "mrp": 5690,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "SDA-12.5",
+  "description": "Fully automatic star delta starter 12.5HP / 12.5/9.3kW @415V 50Hz | OC 1SYN184322R__00",
+  "mrp": 20580,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "SDA-15",
+  "description": "Fully automatic star delta starter 15HP / 15/11kW @415V 50Hz | OC 1SYN242322R__00",
+  "mrp": 22380,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "SDA-20",
+  "description": "Fully automatic star delta starter 20HP / 20/15kW @415V 50Hz | OC 1SYN244322R__00",
+  "mrp": 25940,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "SDA-25",
+  "description": "Fully automatic star delta starter 25HP / 25/18.5kW @415V 50Hz | OC 1SYN246322R__00",
+  "mrp": 27020,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "SDA-30",
+  "description": "Fully automatic star delta starter 30HP / 30/22kW @415V 50Hz | OC 1SYN282322R__00",
+  "mrp": 32640,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "SDA-35",
+  "description": "Fully automatic star delta starter 35HP / 35/26kW @415V 50Hz | OC 1SYN284322R__00",
+  "mrp": 36220,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "SDA-40",
+  "description": "Fully automatic star delta starter 40HP / 40/30kW @415V 50Hz | OC 1SYN322322R__00",
+  "mrp": 43950,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "SDA-50",
+  "description": "Fully automatic star delta starter 50HP / 50/37kW @415V 50Hz | OC 1SYN352342R__00",
+  "mrp": 53270,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "SDA-60",
+  "description": "Fully automatic star delta starter 60HP / 60/45kW @415V 50Hz | OC 1SYN372342R__00",
+  "mrp": 68510,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "SDA-75",
+  "description": "Fully automatic star delta starter 75HP / 75/55kW @415V 50Hz | OC 1SYN412342R__00",
+  "mrp": 80290,
+  "family": "DOL and star delta starters",
+  "source_page": 123,
+  "notes": "coil-voltage code to be appended"
+ },
+ {
+  "model": "MS116-0.16",
+  "description": "MS116 manual motor starter, Ie 0.10-0.16A, 0.03kW @415V, Icu 50kA | OC 1SAM250000R1001",
+  "mrp": 5490,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-0.25",
+  "description": "MS116 manual motor starter, Ie 0.16-0.25A, 0.06kW @415V, Icu 50kA | OC 1SAM250000R1002",
+  "mrp": 5490,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-0.4",
+  "description": "MS116 manual motor starter, Ie 0.25-0.40A, 0.09kW @415V, Icu 50kA | OC 1SAM250000R1003",
+  "mrp": 5490,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-0.63",
+  "description": "MS116 manual motor starter, Ie 0.40-0.63A, 0.12kW @415V, Icu 50kA | OC 1SAM250000R1004",
+  "mrp": 6380,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-1.0",
+  "description": "MS116 manual motor starter, Ie 0.63-1.00A, 0.25kW @415V, Icu 50kA | OC 1SAM250000R1005",
+  "mrp": 6380,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-1.6",
+  "description": "MS116 manual motor starter, Ie 1.00-1.60A, 0.55kW @415V, Icu 50kA | OC 1SAM250000R1006",
+  "mrp": 6380,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-2.5",
+  "description": "MS116 manual motor starter, Ie 1.60-2.50A, 0.75kW @415V, Icu 50kA | OC 1SAM250000R1007",
+  "mrp": 6380,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-4.0",
+  "description": "MS116 manual motor starter, Ie 2.50-4.00A, 1.5kW @415V, Icu 50kA | OC 1SAM250000R1008",
+  "mrp": 6630,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-6.3",
+  "description": "MS116 manual motor starter, Ie 4.00-6.30A, 2.2kW @415V, Icu 50kA | OC 1SAM250000R1009",
+  "mrp": 6630,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-10",
+  "description": "MS116 manual motor starter, Ie 6.30-10.0A, 4.0kW @415V, Icu 50kA | OC 1SAM250000R1010",
+  "mrp": 6830,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-12",
+  "description": "MS116 manual motor starter, Ie 8.00-12.0A, 5.5kW @415V, Icu 25kA | OC 1SAM250000R1012",
+  "mrp": 7770,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 25,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-16",
+  "description": "MS116 manual motor starter, Ie 10.0-16.0A, 7.5kW @415V, Icu 16kA | OC 1SAM250000R1011",
+  "mrp": 8230,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 16,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-20",
+  "description": "MS116 manual motor starter, Ie 16.0-20.0A, 9.0kW @415V, Icu 15kA | OC 1SAM250000R1013",
+  "mrp": 8750,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 15,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-25",
+  "description": "MS116 manual motor starter, Ie 20.0-25.0A, 12.5kW @415V, Icu 15kA | OC 1SAM250000R1014",
+  "mrp": 9450,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 15,
+  "source_page": 124
+ },
+ {
+  "model": "MS116-32",
+  "description": "MS116 manual motor starter, Ie 25.0-32.0A, 15.5kW @415V, Icu 10kA | OC 1SAM250000R1015",
+  "mrp": 17560,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 10,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-0.16",
+  "description": "MS132 manual motor starter, Ie 0.10-0.16A, 0.03kW @415V, Icu 100kA | OC 1SAM350000R1001",
+  "mrp": 7320,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-0.25",
+  "description": "MS132 manual motor starter, Ie 0.16-0.25A, 0.06kW @415V, Icu 100kA | OC 1SAM350000R1002",
+  "mrp": 7320,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-0.4",
+  "description": "MS132 manual motor starter, Ie 0.25-0.40A, 0.09kW @415V, Icu 100kA | OC 1SAM350000R1003",
+  "mrp": 7320,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-0.63",
+  "description": "MS132 manual motor starter, Ie 0.40-0.63A, 0.12kW @415V, Icu 100kA | OC 1SAM350000R1004",
+  "mrp": 8440,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-1.0",
+  "description": "MS132 manual motor starter, Ie 0.63-1.00A, 0.25kW @415V, Icu 100kA | OC 1SAM350000R1005",
+  "mrp": 8710,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-1.6",
+  "description": "MS132 manual motor starter, Ie 1.00-1.60A, 0.55kW @415V, Icu 100kA | OC 1SAM350000R1006",
+  "mrp": 8750,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-2.5",
+  "description": "MS132 manual motor starter, Ie 1.60-2.50A, 0.75kW @415V, Icu 100kA | OC 1SAM350000R1007",
+  "mrp": 8750,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-4.0",
+  "description": "MS132 manual motor starter, Ie 2.50-4.00A, 1.5kW @415V, Icu 100kA | OC 1SAM350000R1008",
+  "mrp": 8880,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-6.3",
+  "description": "MS132 manual motor starter, Ie 4.00-6.30A, 2.2kW @415V, Icu 100kA | OC 1SAM350000R1009",
+  "mrp": 9140,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-10",
+  "description": "MS132 manual motor starter, Ie 6.30-10.0A, 4.0kW @415V, Icu 100kA | OC 1SAM350000R1010",
+  "mrp": 9780,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-12",
+  "description": "MS132 manual motor starter, Ie 8.00-12.0A, 5.5kW @415V, Icu 100kA | OC 1SAM350000R1012",
+  "mrp": 10590,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-16",
+  "description": "MS132 manual motor starter, Ie 10.0-16.0A, 7.5kW @415V, Icu 100kA | OC 1SAM350000R1011",
+  "mrp": 12340,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-20",
+  "description": "MS132 manual motor starter, Ie 16.0-20.0A, 9.0kW @415V, Icu 100kA | OC 1SAM350000R1013",
+  "mrp": 13280,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-25",
+  "description": "MS132 manual motor starter, Ie 20.0-25.0A, 12.5kW @415V, Icu 50kA | OC 1SAM350000R1014",
+  "mrp": 13420,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS132-32",
+  "description": "MS132 manual motor starter, Ie 25.0-32.0A, 15.5kW @415V, Icu 50kA | OC 1SAM350000R1015",
+  "mrp": 22340,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS165-16",
+  "description": "MS165 manual motor starter, Ie 10-16A, Icu 100kA | OC 1SAM451000R1011",
+  "mrp": 20430,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS165-20",
+  "description": "MS165 manual motor starter, Ie 14-20A, Icu 100kA | OC 1SAM451000R1012",
+  "mrp": 21360,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS165-25",
+  "description": "MS165 manual motor starter, Ie 18-25A, Icu 100kA | OC 1SAM451000R1013",
+  "mrp": 23840,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS165-32",
+  "description": "MS165 manual motor starter, Ie 23-32A, Icu 100kA | OC 1SAM451000R1014",
+  "mrp": 23880,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 124
+ },
+ {
+  "model": "MS165-42",
+  "description": "MS165 manual motor starter, Ie 30-42A, Icu 50kA | OC 1SAM451000R1015",
+  "mrp": 25720,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS165-54",
+  "description": "MS165 manual motor starter, Ie 40-54A, Icu 50kA | OC 1SAM451000R1016",
+  "mrp": 32410,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS165-65",
+  "description": "MS165 manual motor starter, Ie 52-65A, Icu 50kA | OC 1SAM451000R1017",
+  "mrp": 33550,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 124
+ },
+ {
+  "model": "MS165-73",
+  "description": "MS165 manual motor starter, Ie 62-73A | OC 1SAM451000R1018",
+  "mrp": 35290,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 124
+ },
+ {
+  "model": "MS165-80",
+  "description": "MS165 manual motor starter, Ie 70-80A | OC 1SAM451000R1019",
+  "mrp": 36300,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 124
+ },
+ {
+  "model": "MO132-0.16",
+  "description": "MO132 manual motor starter (short circuit protection only), 0.16A, 0.03kW, Icu 100kA | OC 1SAM360000R1001",
+  "mrp": 7180,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-0.25",
+  "description": "MO132 manual motor starter (short circuit protection only), 0.25A, 0.06kW, Icu 100kA | OC 1SAM360000R1002",
+  "mrp": 7180,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-0.4",
+  "description": "MO132 manual motor starter (short circuit protection only), 0.40A, 0.09kW, Icu 100kA | OC 1SAM360000R1003",
+  "mrp": 7180,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-0.63",
+  "description": "MO132 manual motor starter (short circuit protection only), 0.63A, 0.12kW, Icu 100kA | OC 1SAM360000R1004",
+  "mrp": 8310,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-1.0",
+  "description": "MO132 manual motor starter (short circuit protection only), 1.0A, 0.25kW, Icu 100kA | OC 1SAM360000R1005",
+  "mrp": 8340,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-1.6",
+  "description": "MO132 manual motor starter (short circuit protection only), 1.6A, 0.55kW, Icu 100kA | OC 1SAM360000R1006",
+  "mrp": 8340,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-2.5",
+  "description": "MO132 manual motor starter (short circuit protection only), 2.5A, 0.75kW, Icu 100kA | OC 1SAM360000R1007",
+  "mrp": 8340,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-4.0",
+  "description": "MO132 manual motor starter (short circuit protection only), 4.0A, 1.5kW, Icu 100kA | OC 1SAM360000R1008",
+  "mrp": 8730,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-6.3",
+  "description": "MO132 manual motor starter (short circuit protection only), 6.3A, 2.2kW, Icu 100kA | OC 1SAM360000R1009",
+  "mrp": 8730,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-10",
+  "description": "MO132 manual motor starter (short circuit protection only), 10A, 4.0kW, Icu 100kA | OC 1SAM360000R1010",
+  "mrp": 9120,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-12",
+  "description": "MO132 manual motor starter (short circuit protection only), 12A, 5.5kW, Icu 100kA | OC 1SAM360000R1012",
+  "mrp": 9680,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-16",
+  "description": "MO132 manual motor starter (short circuit protection only), 16A, 7.5kW, Icu 100kA | OC 1SAM360000R1011",
+  "mrp": 10620,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-20",
+  "description": "MO132 manual motor starter (short circuit protection only), 20A, 9.0kW, Icu 100kA | OC 1SAM360000R1013",
+  "mrp": 11840,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-25",
+  "description": "MO132 manual motor starter (short circuit protection only), 25A, 12.5kW, Icu 50kA | OC 1SAM360000R1014",
+  "mrp": 12240,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 125
+ },
+ {
+  "model": "MO132-32",
+  "description": "MO132 manual motor starter (short circuit protection only), 32A, 15.5kW, Icu 50kA | OC 1SAM360000R1015",
+  "mrp": 21610,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 125
+ },
+ {
+  "model": "MO165-16",
+  "description": "MO165 manual motor starter (short circuit protection only), 16A, Icu 100kA | OC 1SAM461000R1011",
+  "mrp": 19650,
+  "family": "Manual motor starters (MS/MO)",
+  "rating_a": 16,
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO165-20",
+  "description": "MO165 manual motor starter (short circuit protection only), 20A, Icu 100kA | OC 1SAM461000R1012",
+  "mrp": 20630,
+  "family": "Manual motor starters (MS/MO)",
+  "rating_a": 20,
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO165-32",
+  "description": "MO165 manual motor starter (short circuit protection only), 32A, Icu 100kA | OC 1SAM461000R1014",
+  "mrp": 21850,
+  "family": "Manual motor starters (MS/MO)",
+  "rating_a": 32,
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MO165-42",
+  "description": "MO165 manual motor starter (short circuit protection only), 42A, Icu 50kA | OC 1SAM461000R1015",
+  "mrp": 22100,
+  "family": "Manual motor starters (MS/MO)",
+  "rating_a": 42,
+  "icu_ka": 50,
+  "source_page": 125
+ },
+ {
+  "model": "MO165-54",
+  "description": "MO165 manual motor starter (short circuit protection only), 54A, Icu 50kA | OC 1SAM461000R1016",
+  "mrp": 26810,
+  "family": "Manual motor starters (MS/MO)",
+  "rating_a": 54,
+  "icu_ka": 50,
+  "source_page": 125
+ },
+ {
+  "model": "MO165-65",
+  "description": "MO165 manual motor starter (short circuit protection only), 65A, Icu 50kA | OC 1SAM461000R1017",
+  "mrp": 27850,
+  "family": "Manual motor starters (MS/MO)",
+  "rating_a": 65,
+  "icu_ka": 50,
+  "source_page": 125
+ },
+ {
+  "model": "MO165-73",
+  "description": "MO165 manual motor starter (short circuit protection only), 73A, Icu 30kA | OC 1SAM461000R1018",
+  "mrp": 32170,
+  "family": "Manual motor starters (MS/MO)",
+  "rating_a": 73,
+  "icu_ka": 30,
+  "source_page": 125
+ },
+ {
+  "model": "MO165-80",
+  "description": "MO165 manual motor starter (short circuit protection only), 80A, Icu 30kA | OC 1SAM461000R1019",
+  "mrp": 33810,
+  "family": "Manual motor starters (MS/MO)",
+  "rating_a": 80,
+  "icu_ka": 30,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-0.16T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 0.10-0.16A, Icu 100kA | OC 1SAM340000R1001",
+  "mrp": 8500,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-0.25T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 0.16-0.25A, Icu 100kA | OC 1SAM340000R1002",
+  "mrp": 8500,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-0.4T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 0.25-0.40A, Icu 100kA | OC 1SAM340000R1003",
+  "mrp": 8500,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-0.63T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 0.40-0.63A, Icu 100kA | OC 1SAM340000R1004",
+  "mrp": 9250,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-1.0T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 0.63-1.00A, Icu 100kA | OC 1SAM340000R1005",
+  "mrp": 9320,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-1.6T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 1.00-1.60A, Icu 100kA | OC 1SAM340000R1006",
+  "mrp": 9750,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-2.5T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 1.60-2.50A, Icu 100kA | OC 1SAM340000R1007",
+  "mrp": 9750,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-4.0T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 2.50-4.00A, Icu 100kA | OC 1SAM340000R1008",
+  "mrp": 9800,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-6.3T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 4.00-6.30A, Icu 100kA | OC 1SAM340000R1009",
+  "mrp": 9950,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-10T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 6.30-10.0A, Icu 100kA | OC 1SAM340000R1010",
+  "mrp": 10610,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-12T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 8.00-12.0A, Icu 100kA | OC 1SAM340000R1012",
+  "mrp": 11720,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-16T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 10.0-16.0A, Icu 100kA | OC 1SAM340000R1011",
+  "mrp": 11720,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-20T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 16.0-20.0A, Icu 100kA | OC 1SAM340000R1013",
+  "mrp": 14150,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 100,
+  "source_page": 125
+ },
+ {
+  "model": "MS132-25T",
+  "description": "MS132-T circuit breaker for transformer protection, Ie 20.0-25.0A, Icu 50kA | OC 1SAM340000R1014",
+  "mrp": 14180,
+  "family": "Manual motor starters (MS/MO)",
+  "icu_ka": 50,
+  "source_page": 125
+ },
+ {
+  "model": "OXS6X130",
+  "description": "Shaft 6mm dia, shaft extension for door coupling driver, for MS116/MS132/MO132/MS165/MO165 | OC 1SCA101655R1001",
+  "mrp": 770,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 126
+ },
+ {
+  "model": "MSHD-LB1",
+  "description": "MSHD door coupling handle for MS116/MS132/MO132/MS165/MO165 | OC 1SAM201920R1001",
+  "mrp": 2250,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 126
+ },
+ {
+  "model": "MSHD-LY2",
+  "description": "MSHD door coupling handle for MS116/MS132/MO132/MS165/MO165 | OC 1SAM201920R1002",
+  "mrp": 2250,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 126
+ },
+ {
+  "model": "MSHD-LTB3",
+  "description": "MSHD door coupling handle for MS116/MS132/MO132/MS165/MO165 | OC 1SAM201920R1011",
+  "mrp": 2250,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 126
+ },
+ {
+  "model": "MSHD-LTY3",
+  "description": "MSHD door coupling handle for MS116/MS132/MO132/MS165/MO165 | OC 1SAM201920R1012",
+  "mrp": 2250,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 126
+ },
+ {
+  "model": "MSMN4",
+  "description": "MSMN driver for door coupling rotary mechanism, MS116/MS132/MO132/MS165/MO165 | OC 1SAM101923R0002",
+  "mrp": 320,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 126
+ },
+ {
+  "model": "MSMNO5",
+  "description": "MSMNO driver for door coupling rotary mechanism, MS116/MS132/MO132/MS165/MO165 | OC 1SAM101923R0012",
+  "mrp": 320,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 126
+ },
+ {
+  "model": "MSH-AR",
+  "description": "MSH-AR shaft alignment ring for MS116/MS132/MO132/MS165/MO165 | OC 1SAM201920R1000",
+  "mrp": 380,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 126
+ },
+ {
+  "model": "MSAH1",
+  "description": "MSAH1 shaft supporter for MS116, MS132 | OC 1SAM201909R1021",
+  "mrp": 1510,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 126
+ },
+ {
+  "model": "AA1-24",
+  "description": "Shunt trip 20-24V for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201910R1001",
+  "mrp": 6000,
+  "family": "Manual motor starters (MS/MO)",
+  "voltage": "20-24V",
+  "source_page": 127
+ },
+ {
+  "model": "AA1-110",
+  "description": "Shunt trip 110V for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201910R1002",
+  "mrp": 6000,
+  "family": "Manual motor starters (MS/MO)",
+  "voltage": "110V",
+  "source_page": 127
+ },
+ {
+  "model": "AA1-230",
+  "description": "Shunt trip 200-240V for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201910R1003",
+  "mrp": 6000,
+  "family": "Manual motor starters (MS/MO)",
+  "voltage": "200-240V",
+  "source_page": 127
+ },
+ {
+  "model": "AA1-400",
+  "description": "Shunt trip 350-415V for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201910R1004",
+  "mrp": 6000,
+  "family": "Manual motor starters (MS/MO)",
+  "voltage": "350-415V",
+  "source_page": 127
+ },
+ {
+  "model": "UA1-24",
+  "description": "Undervoltage release 24V for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201904R1001",
+  "mrp": 4920,
+  "family": "Manual motor starters (MS/MO)",
+  "voltage": "24V",
+  "source_page": 127
+ },
+ {
+  "model": "UA1-110",
+  "description": "Undervoltage release 110V for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201904R1004",
+  "mrp": 4920,
+  "family": "Manual motor starters (MS/MO)",
+  "voltage": "110V",
+  "source_page": 127
+ },
+ {
+  "model": "UA1-230",
+  "description": "Undervoltage release 230V for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201904R1005",
+  "mrp": 4920,
+  "family": "Manual motor starters (MS/MO)",
+  "voltage": "230V",
+  "source_page": 127
+ },
+ {
+  "model": "UA1-415",
+  "description": "Undervoltage release 415V for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201904R1007",
+  "mrp": 4920,
+  "family": "Manual motor starters (MS/MO)",
+  "voltage": "415V",
+  "source_page": 127
+ },
+ {
+  "model": "HKF1-11",
+  "description": "Auxiliary contact front mounted 1NO+1NC for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201901R1001",
+  "mrp": 1170,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "HKF1-20",
+  "description": "Auxiliary contact front mounted 2NO for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201901R1002",
+  "mrp": 1170,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "HKF1-10",
+  "description": "Auxiliary contact front mounted 1NO for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201901R1003",
+  "mrp": 750,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "HKF1-01",
+  "description": "Auxiliary contact front mounted 1NC for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201901R1004",
+  "mrp": 750,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "HK1-11",
+  "description": "Auxiliary contact mountable on the right 1NO+1NC for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201902R1001",
+  "mrp": 1610,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "HK1-20",
+  "description": "Auxiliary contact mountable on the right 2NO for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201902R1002",
+  "mrp": 1610,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "HK1-02",
+  "description": "Auxiliary contact mountable on the right 2NC for MS116/MS132/MO132/MS132-T/MS165/MO165 | OC 1SAM201902R1003",
+  "mrp": 1610,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "SK1-11",
+  "description": "Signalling contact 1NO+1NC (tripped alarm, max 2 pcs) for MS/MO manual motor starters | OC 1SAM201903R1001",
+  "mrp": 2210,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "SK1-20",
+  "description": "Signalling contact 2NO (tripped alarm, max 2 pcs) for MS/MO manual motor starters | OC 1SAM201903R1002",
+  "mrp": 2210,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "SK1-02",
+  "description": "Signalling contact 2NC (tripped alarm, max 2 pcs) for MS/MO manual motor starters | OC 1SAM201903R1003",
+  "mrp": 2210,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "CK1-11",
+  "description": "Short circuit signalling contact 1NO+1NC (max 2 pcs) for MS132/MS132-T/MS165 | OC 1SAM301901R1001",
+  "mrp": 3090,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "CK1-20",
+  "description": "Short circuit signalling contact 2NO (max 2 pcs) for MS132/MS132-T/MS165 | OC 1SAM301901R1002",
+  "mrp": 3090,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "CK1-02",
+  "description": "Short circuit signalling contact 2NC (max 2 pcs) for MS132/MS132-T/MS165 | OC 1SAM301901R1003",
+  "mrp": 3090,
+  "family": "Manual motor starters (MS/MO)",
+  "source_page": 127
+ },
+ {
+  "model": "TA25DU 0.16M",
+  "description": "TA25DU thermal overload relay 0.1-0.16A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2005",
+  "mrp": 2870,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 0.25M",
+  "description": "TA25DU thermal overload relay 0.16-0.25A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2009",
+  "mrp": 2870,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 0.4M",
+  "description": "TA25DU thermal overload relay 0.25-0.4A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2013",
+  "mrp": 2870,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 0.63M",
+  "description": "TA25DU thermal overload relay 0.4-0.63A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2017",
+  "mrp": 2870,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 1.0M",
+  "description": "TA25DU thermal overload relay 0.63-1.0A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2021",
+  "mrp": 2920,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 1.4M",
+  "description": "TA25DU thermal overload relay 1.0-1.4A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2023",
+  "mrp": 2920,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 1.8M",
+  "description": "TA25DU thermal overload relay 1.3-1.8A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2025",
+  "mrp": 2920,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 2.4M",
+  "description": "TA25DU thermal overload relay 1.7-2.4A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2028",
+  "mrp": 2920,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 3.1M",
+  "description": "TA25DU thermal overload relay 2.2-3.1A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2031",
+  "mrp": 2920,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 4.0M",
+  "description": "TA25DU thermal overload relay 2.8-4.0A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2033",
+  "mrp": 2920,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 5.0M",
+  "description": "TA25DU thermal overload relay 3.5-5.0A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2035",
+  "mrp": 2920,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 6.5M",
+  "description": "TA25DU thermal overload relay 4.5-6.5A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2038",
+  "mrp": 2920,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 8.5M",
+  "description": "TA25DU thermal overload relay 6.0-8.5A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2040",
+  "mrp": 2920,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 11M",
+  "description": "TA25DU thermal overload relay 7.5-11A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2043",
+  "mrp": 2960,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 14M",
+  "description": "TA25DU thermal overload relay 10-14A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2045",
+  "mrp": 2960,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 19M",
+  "description": "TA25DU thermal overload relay 13-19A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2047",
+  "mrp": 3360,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 25M",
+  "description": "TA25DU thermal overload relay 18-25A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2051",
+  "mrp": 3540,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA25DU 32M",
+  "description": "TA25DU thermal overload relay 24-32A, for A9...A40/AX/AL/TAL contactors | OC 1SAZ211201R2053",
+  "mrp": 3540,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA42DU 25",
+  "description": "TA42DU thermal overload relay 18-25A, for A30/A40/AX32...AX40/AL30/AL40/TAL30/TAL40 | OC 1SAZ311201R2001",
+  "mrp": 5560,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA42DU 32",
+  "description": "TA42DU thermal overload relay 22-32A, for A30/A40/AX32...AX40/AL30/AL40/TAL30/TAL40 | OC 1SAZ311201R2002",
+  "mrp": 5730,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA42DU 42",
+  "description": "TA42DU thermal overload relay 29-42A, for A30/A40/AX32...AX40/AL30/AL40/TAL30/TAL40 | OC 1SAZ311201R2003",
+  "mrp": 6160,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA75DU 32",
+  "description": "TA75DU thermal overload relay 22-32A, for A50...A75/AX50...AX80 contactors | OC 1SAZ321201R2002",
+  "mrp": 6970,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA75DU 42",
+  "description": "TA75DU thermal overload relay 29-42A, for A50...A75/AX50...AX80 contactors | OC 1SAZ321201R2003",
+  "mrp": 8210,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA75DU 52",
+  "description": "TA75DU thermal overload relay 36-52A, for A50...A75/AX50...AX80 contactors | OC 1SAZ321201R2004",
+  "mrp": 8380,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA75DU 63",
+  "description": "TA75DU thermal overload relay 45-63A, for A50...A75/AX50...AX80 contactors | OC 1SAZ321201R2005",
+  "mrp": 8680,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA75DU 80",
+  "description": "TA75DU thermal overload relay 60-80A, for A50...A75/AX50...AX80 contactors | OC 1SAZ321201R2006",
+  "mrp": 9480,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA80DU-42M",
+  "description": "TA80DU thermal overload relay 29-42A, for A95...A110/AX95...AX150 contactors | OC 1SAZ331201R2003",
+  "mrp": 10480,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA80DU-52M",
+  "description": "TA80DU thermal overload relay 36-52A, for A95...A110/AX95...AX150 contactors | OC 1SAZ331201R2004",
+  "mrp": 10480,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA80DU-63M",
+  "description": "TA80DU thermal overload relay 45-63A, for A95...A110/AX95...AX150 contactors | OC 1SAZ331201R2005",
+  "mrp": 10480,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA80DU-80M",
+  "description": "TA80DU thermal overload relay 60-80A, for A95...A110/AX95...AX150 contactors | OC 1SAZ331201R2006",
+  "mrp": 11280,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA110DU-90M",
+  "description": "TA110DU thermal overload relay 65-90A, for A95...A110/AX95...AX150 contactors | OC 1SAZ411201R2001",
+  "mrp": 16960,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA110DU-110M",
+  "description": "TA110DU thermal overload relay 80-110A, for A95...A110/AX95...AX150 contactors | OC 1SAZ411201R2002",
+  "mrp": 18410,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA200DU-90",
+  "description": "TA200DU thermal overload relay 66-90A, for A145...A185/AX185...AX205/AF190/AF205 | OC 1SAZ421201R1001",
+  "mrp": 19510,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA200DU-110",
+  "description": "TA200DU thermal overload relay 80-110A, for A145...A185/AX185...AX205/AF190/AF205 | OC 1SAZ421201R1002",
+  "mrp": 21130,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA200DU-135",
+  "description": "TA200DU thermal overload relay 100-135A, for A145...A185/AX185...AX205/AF190/AF205 | OC 1SAZ421201R1003",
+  "mrp": 22550,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA200DU-150",
+  "description": "TA200DU thermal overload relay 110-150A, for A145...A185/AX185...AX205/AF190/AF205 | OC 1SAZ421201R1004",
+  "mrp": 24570,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA200DU-175",
+  "description": "TA200DU thermal overload relay 130-175A, for A145...A185/AX185...AX205/AF190/AF205 | OC 1SAZ421201R1005",
+  "mrp": 25560,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "TA200DU-200",
+  "description": "TA200DU thermal overload relay 150-200A, for A145...A185/AX185...AX205/AF190/AF205 | OC 1SAZ421201R1006",
+  "mrp": 26730,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "DB25/25",
+  "description": "Independent mounting kit for TA25DU 0.16-25A | OC 1SAZ201108R0001",
+  "mrp": 640,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "DB25/32",
+  "description": "Independent mounting kit for TA25DU32 | OC 1SAZ201108R0002",
+  "mrp": 1400,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "DB80",
+  "description": "Independent mounting kit for TA42DU, TA75DU, TA80DU | OC 1SAZ301110R0001",
+  "mrp": 6140,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "DB200",
+  "description": "Independent mounting kit for TA110DU, TA200DU | OC 1SAZ401110R0001",
+  "mrp": 6350,
+  "family": "Thermal overload relays",
+  "source_page": 128
+ },
+ {
+  "model": "T16-0.13",
+  "description": "T16 thermal overload relay 0.10-0.13A, for B6/BC6/B7/BC7/VB6/VBC6/VB7/VBC7/AS/ASL | OC 1SAZ711201R1005",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-0.17",
+  "description": "T16 thermal overload relay 0.13-0.17A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1008",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-0.23",
+  "description": "T16 thermal overload relay 0.17-0.23A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1009",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-0.31",
+  "description": "T16 thermal overload relay 0.23-0.31A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1013",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-0.41",
+  "description": "T16 thermal overload relay 0.31-0.41A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1014",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-0.55",
+  "description": "T16 thermal overload relay 0.41-0.55A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1017",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-0.74",
+  "description": "T16 thermal overload relay 0.55-0.74A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1021",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-1.0",
+  "description": "T16 thermal overload relay 0.74-1.00A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1023",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-1.3",
+  "description": "T16 thermal overload relay 1.00-1.30A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1025",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-1.7",
+  "description": "T16 thermal overload relay 1.30-1.70A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1028",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-2.3",
+  "description": "T16 thermal overload relay 1.70-2.30A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1031",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-3.1",
+  "description": "T16 thermal overload relay 2.30-3.10A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1033",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-4.2",
+  "description": "T16 thermal overload relay 3.10-4.20A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1035",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-5.7",
+  "description": "T16 thermal overload relay 4.20-5.70A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1038",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-7.6",
+  "description": "T16 thermal overload relay 5.70-7.60A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1040",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-10",
+  "description": "T16 thermal overload relay 7.60-10.0A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1043",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-13",
+  "description": "T16 thermal overload relay 10.0-13.0A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1045",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "T16-16",
+  "description": "T16 thermal overload relay 13.0-16.0A, for B6/BC6/B7/BC7 mini contactors | OC 1SAZ711201R1047",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-0.13",
+  "description": "TF42 thermal overload relay 0.10-0.13A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1005",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-0.17",
+  "description": "TF42 thermal overload relay 0.13-0.17A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1008",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-0.23",
+  "description": "TF42 thermal overload relay 0.17-0.23A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1009",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-0.31",
+  "description": "TF42 thermal overload relay 0.23-0.31A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1013",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-0.41",
+  "description": "TF42 thermal overload relay 0.31-0.41A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1014",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-0.55",
+  "description": "TF42 thermal overload relay 0.41-0.55A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1017",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-0.74",
+  "description": "TF42 thermal overload relay 0.55-0.74A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1021",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-1.0",
+  "description": "TF42 thermal overload relay 0.74-1.00A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1023",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-1.3",
+  "description": "TF42 thermal overload relay 1.00-1.30A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1025",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-1.7",
+  "description": "TF42 thermal overload relay 1.30-1.70A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1028",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-2.3",
+  "description": "TF42 thermal overload relay 1.70-2.30A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1031",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-3.1",
+  "description": "TF42 thermal overload relay 2.30-3.10A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1033",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-4.2",
+  "description": "TF42 thermal overload relay 3.10-4.20A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1035",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-5.7",
+  "description": "TF42 thermal overload relay 4.20-5.70A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1038",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-7.6",
+  "description": "TF42 thermal overload relay 5.70-7.60A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1040",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-10",
+  "description": "TF42 thermal overload relay 7.60-10.0A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1043",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-13",
+  "description": "TF42 thermal overload relay 10.0-13.0A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1045",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-16",
+  "description": "TF42 thermal overload relay 13.0-16.0A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1047",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-20",
+  "description": "TF42 thermal overload relay 16.0-20.0A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1049",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-24",
+  "description": "TF42 thermal overload relay 20.0-24.0A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1051",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-29",
+  "description": "TF42 thermal overload relay 24.0-29.0A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1052",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-35",
+  "description": "TF42 thermal overload relay 29.0-35.0A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1053",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF42-38",
+  "description": "TF42 thermal overload relay 35.0-38.0/40.0A, for AF09...AF38/AFC09...AFC38 | OC 1SAZ721201R1055",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 129,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF65-28",
+  "description": "TF65 thermal overload relay 22.0-28.0A, for AF40/AF52/AF65/AFC40 | OC 1SAZ811201R1001",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF65-33",
+  "description": "TF65 thermal overload relay 25.0-33.0A, for AF40/AF52/AF65/AFC40 | OC 1SAZ811201R1002",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF65-40",
+  "description": "TF65 thermal overload relay 30.0-40.0A, for AF40/AF52/AF65/AFC40 | OC 1SAZ811201R1003",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF65-47",
+  "description": "TF65 thermal overload relay 36.0-47.0A, for AF40/AF52/AF65/AFC40 | OC 1SAZ811201R1004",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF65-53",
+  "description": "TF65 thermal overload relay 44.0-53.0A, for AF40/AF52/AF65/AFC40 | OC 1SAZ811201R1005",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF65-60",
+  "description": "TF65 thermal overload relay 50.0-60.0A, for AF40/AF52/AF65/AFC40 | OC 1SAZ811201R1006",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF65-67",
+  "description": "TF65 thermal overload relay 57.0-67.0A, for AF40/AF52/AF65/AFC40 | OC 1SAZ811201R1007",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF96-51",
+  "description": "TF96 thermal overload relay 40.0-51.0A, for AF80/AF96 | OC 1SAZ911201R1001",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF96-60",
+  "description": "TF96 thermal overload relay 48.0-60.0A, for AF80/AF96 | OC 1SAZ911201R1002",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF96-68",
+  "description": "TF96 thermal overload relay 57.0-68.0A, for AF80/AF96 | OC 1SAZ911201R1003",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF96-78",
+  "description": "TF96 thermal overload relay 65.0-78.0A, for AF80/AF96 | OC 1SAZ911201R1004",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF96-87",
+  "description": "TF96 thermal overload relay 75.0-87.0A, for AF80/AF96 | OC 1SAZ911201R1005",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF96-96",
+  "description": "TF96 thermal overload relay 84.0-96.0A, for AF80/AF96 | OC 1SAZ911201R1006",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF140DU-90",
+  "description": "TF140DU thermal overload relay 66-90A, for AF116/AF140 | OC 1SAZ431201R1001",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF140DU-110",
+  "description": "TF140DU thermal overload relay 80-110A, for AF116/AF140 | OC 1SAZ431201R1002",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF140DU-135",
+  "description": "TF140DU thermal overload relay 100-135A, for AF116/AF140 | OC 1SAZ431201R1003",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "TF140DU-142",
+  "description": "TF140DU thermal overload relay 110-142A, for AF116/AF140 | OC 1SAZ431201R1004",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "DB42",
+  "description": "Separate mounting kit for thermal overload relay | OC 1SAZ701902R0001",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "DB65",
+  "description": "Separate mounting kit for TF65 | OC 1SAZ801901R1001",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "DB96",
+  "description": "Separate mounting kit for TF96 | OC 1SAZ901901R1001",
+  "mrp": null,
+  "family": "Thermal overload relays",
+  "source_page": 130,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "E16DU 0.32",
+  "description": "Electronic overload relay 0.1-0.32A, trip class 10E/20E/30E selectable | OC 1SAX111001R1101",
+  "mrp": 15140,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "E16DU 1.0",
+  "description": "Electronic overload relay 0.3-1.0A, trip class 10E/20E/30E selectable | OC 1SAX111001R1102",
+  "mrp": 15140,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "E16DU 2.7",
+  "description": "Electronic overload relay 0.8-2.7A, trip class 10E/20E/30E selectable | OC 1SAX111001R1103",
+  "mrp": 15140,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "E16DU 6.3",
+  "description": "Electronic overload relay 1.9-6.3A, trip class 10E/20E/30E selectable | OC 1SAX111001R1104",
+  "mrp": 15740,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "E16DU 18.9",
+  "description": "Electronic overload relay 5.7-18.9A, trip class 10E/20E/30E selectable | OC 1SAX111001R1105",
+  "mrp": 16890,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "E45DU 30",
+  "description": "Electronic overload relay 9-30A, trip class 10E/20E/30E selectable | OC 1SAX211001R1101",
+  "mrp": 19530,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "E45DU 45",
+  "description": "Electronic overload relay 15-45A, trip class 10E/20E/30E selectable | OC 1SAX211001R1102",
+  "mrp": 21270,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "E80DU 80",
+  "description": "Electronic overload relay 27-80A, trip class 10E/20E/30E selectable | OC 1SAX311001R1101",
+  "mrp": 27930,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "E140DU 140",
+  "description": "Electronic overload relay 50-140A, trip class 10E/20E/30E selectable | OC 1SAX321001R1101",
+  "mrp": 33620,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "EF205-210",
+  "description": "Electronic overload relay 63-210A, trip class 10E/20E/30E selectable | OC 1SAX531001R1101",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF370-380",
+  "description": "Electronic overload relay 115-380A, trip class 10E/20E/30E selectable | OC 1SAX611001R1101",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF460",
+  "description": "Electronic overload relay 150-500A, trip class 10E/20E/30E selectable | OC 1SAX721001R1101",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF750",
+  "description": "Electronic overload relay 250-800A, trip class 10E/20E/30E selectable | OC 1SAX821001R1101",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "E1250DU 375-1250",
+  "description": "Electronic overload relay 375-1250A, trip class 10E/20E/30E selectable | OC 1SFA739001R1000",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF19-0.32",
+  "description": "EF19 electronic overload relay 0.10-0.32A, trip class 10E/20E/30E selectable | OC 1SAX121001R1101",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF19-1.0",
+  "description": "EF19 electronic overload relay 0.30-1.00A, trip class 10E/20E/30E selectable | OC 1SAX121001R1102",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF19-2.7",
+  "description": "EF19 electronic overload relay 0.80-2.70A, trip class 10E/20E/30E selectable | OC 1SAX121001R1103",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF19-6.3",
+  "description": "EF19 electronic overload relay 1.90-6.30A, trip class 10E/20E/30E selectable | OC 1SAX121001R1104",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF19-18.9",
+  "description": "EF19 electronic overload relay 5.70-18.9A, trip class 10E/20E/30E selectable | OC 1SAX121001R1105",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF45-30",
+  "description": "EF45 electronic overload relay 9.00-30.0A, trip class 10E/20E/30E selectable | OC 1SAX221001R1101",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF45-45",
+  "description": "EF45 electronic overload relay 15.0-45.0A, trip class 10E/20E/30E selectable | OC 1SAX221001R1102",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF65-70",
+  "description": "EF65 electronic overload relay 25-70A, trip class 10E/20E/30E selectable | OC 1SAX331001R1101",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF96-100",
+  "description": "EF96 electronic overload relay 36-100A, trip class 10E/20E/30E selectable | OC 1SAX341001R1101",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "EF146-150",
+  "description": "EF146 electronic overload relay 54-150A, trip class 10E/20E/30E selectable | OC 1SAX351001R1101",
+  "mrp": null,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "DB16E",
+  "description": "Separate mounting kit for electronic overload relay | OC 1SAX101110R0001",
+  "mrp": 4770,
+  "family": "Electronic overload relays",
+  "source_page": 131,
+  "notes": "same part listed Upon request on page 130; page 131 priced value used"
+ },
+ {
+  "model": "DB19EF",
+  "description": "Separate mounting kit for EF19 | OC 1SAX101910R1001",
+  "mrp": 4820,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "DB45EF",
+  "description": "Separate mounting kit for EF45 | OC 1SAX201910R0001",
+  "mrp": 7710,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "DB45E",
+  "description": "Separate mounting kit for E45DU | OC 1SAX201110R1001",
+  "mrp": 7710,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "DB80E",
+  "description": "Separate mounting kit for E80DU | OC 1SAX301110R1001",
+  "mrp": 9590,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "DB140E",
+  "description": "Separate mounting kit for E140DU | OC 1SAX301110R1002",
+  "mrp": 13860,
+  "family": "Electronic overload relays",
+  "source_page": 131
+ },
+ {
+  "model": "PSR3-600-70",
+  "description": "PSR compact softstarter 1.5kW/3.9A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896103R7000",
+  "mrp": 23150,
+  "family": "Softstarters",
+  "rating_a": 3.9,
+  "source_page": 137
+ },
+ {
+  "model": "PSR6-600-70",
+  "description": "PSR compact softstarter 3kW/6.8A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896104R7000",
+  "mrp": 26450,
+  "family": "Softstarters",
+  "rating_a": 6.8,
+  "source_page": 137
+ },
+ {
+  "model": "PSR9-600-70",
+  "description": "PSR compact softstarter 4kW/9A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896105R7000",
+  "mrp": 30090,
+  "family": "Softstarters",
+  "rating_a": 9,
+  "source_page": 137
+ },
+ {
+  "model": "PSR12-600-70",
+  "description": "PSR compact softstarter 5.5kW/12A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896106R7000",
+  "mrp": 35720,
+  "family": "Softstarters",
+  "rating_a": 12,
+  "source_page": 137
+ },
+ {
+  "model": "PSR16-600-70",
+  "description": "PSR compact softstarter 7.5kW/16A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896107R7000",
+  "mrp": 43650,
+  "family": "Softstarters",
+  "rating_a": 16,
+  "source_page": 137
+ },
+ {
+  "model": "PSR25-600-70",
+  "description": "PSR compact softstarter 11kW/25A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896108R7000",
+  "mrp": 48220,
+  "family": "Softstarters",
+  "rating_a": 25,
+  "source_page": 137
+ },
+ {
+  "model": "PSR30-600-70",
+  "description": "PSR compact softstarter 15kW/30A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896109R7000",
+  "mrp": 62890,
+  "family": "Softstarters",
+  "rating_a": 30,
+  "source_page": 137
+ },
+ {
+  "model": "PSR37-600-70",
+  "description": "PSR compact softstarter 18.5kW/37A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896110R7000",
+  "mrp": 79040,
+  "family": "Softstarters",
+  "rating_a": 37,
+  "source_page": 137
+ },
+ {
+  "model": "PSR45-600-70",
+  "description": "PSR compact softstarter 22kW/45A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896111R7000",
+  "mrp": 86580,
+  "family": "Softstarters",
+  "rating_a": 45,
+  "source_page": 137
+ },
+ {
+  "model": "PSR60-600-70",
+  "description": "PSR compact softstarter 30kW/60A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896112R7000",
+  "mrp": 114780,
+  "family": "Softstarters",
+  "rating_a": 60,
+  "source_page": 137
+ },
+ {
+  "model": "PSR72-600-70",
+  "description": "PSR compact softstarter 37kW/72A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896113R7000",
+  "mrp": 142570,
+  "family": "Softstarters",
+  "rating_a": 72,
+  "source_page": 137
+ },
+ {
+  "model": "PSR85-600-70",
+  "description": "PSR compact softstarter 45kW/85A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896114R7000",
+  "mrp": 160930,
+  "family": "Softstarters",
+  "rating_a": 85,
+  "source_page": 137
+ },
+ {
+  "model": "PSR105-600-70",
+  "description": "PSR compact softstarter 55kW/105A @415V, Ue 208-600V AC, Us 100-240V AC | OC 1SFA896115R7000",
+  "mrp": 175490,
+  "family": "Softstarters",
+  "rating_a": 105,
+  "source_page": 137
+ },
+ {
+  "model": "PSR3-600-11",
+  "description": "PSR compact softstarter 1.5kW/3.9A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896103R1100",
+  "mrp": 23150,
+  "family": "Softstarters",
+  "rating_a": 3.9,
+  "source_page": 137
+ },
+ {
+  "model": "PSR6-600-11",
+  "description": "PSR compact softstarter 3kW/6.8A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896104R1100",
+  "mrp": 26450,
+  "family": "Softstarters",
+  "rating_a": 6.8,
+  "source_page": 137
+ },
+ {
+  "model": "PSR9-600-11",
+  "description": "PSR compact softstarter 4kW/9A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896105R1100",
+  "mrp": 30090,
+  "family": "Softstarters",
+  "rating_a": 9,
+  "source_page": 137
+ },
+ {
+  "model": "PSR12-600-11",
+  "description": "PSR compact softstarter 5.5kW/12A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896106R1100",
+  "mrp": 35720,
+  "family": "Softstarters",
+  "rating_a": 12,
+  "source_page": 137
+ },
+ {
+  "model": "PSR16-600-11",
+  "description": "PSR compact softstarter 7.5kW/16A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896107R1100",
+  "mrp": 43650,
+  "family": "Softstarters",
+  "rating_a": 16,
+  "source_page": 137
+ },
+ {
+  "model": "PSR25-600-11",
+  "description": "PSR compact softstarter 11kW/25A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896108R1100",
+  "mrp": 48220,
+  "family": "Softstarters",
+  "rating_a": 25,
+  "source_page": 137
+ },
+ {
+  "model": "PSR30-600-11",
+  "description": "PSR compact softstarter 15kW/30A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896109R1100",
+  "mrp": 62890,
+  "family": "Softstarters",
+  "rating_a": 30,
+  "source_page": 137
+ },
+ {
+  "model": "PSR37-600-11",
+  "description": "PSR compact softstarter 18.5kW/37A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896110R1100",
+  "mrp": 79040,
+  "family": "Softstarters",
+  "rating_a": 37,
+  "source_page": 137
+ },
+ {
+  "model": "PSR45-600-11",
+  "description": "PSR compact softstarter 22kW/45A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896111R1100",
+  "mrp": 86580,
+  "family": "Softstarters",
+  "rating_a": 45,
+  "source_page": 137
+ },
+ {
+  "model": "PSR60-600-11",
+  "description": "PSR compact softstarter 30kW/60A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896112R1100",
+  "mrp": 114780,
+  "family": "Softstarters",
+  "rating_a": 60,
+  "source_page": 137
+ },
+ {
+  "model": "PSR72-600-11",
+  "description": "PSR compact softstarter 37kW/72A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896113R1100",
+  "mrp": 142570,
+  "family": "Softstarters",
+  "rating_a": 72,
+  "source_page": 137
+ },
+ {
+  "model": "PSR85-600-11",
+  "description": "PSR compact softstarter 45kW/85A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896114R1100",
+  "mrp": 160930,
+  "family": "Softstarters",
+  "rating_a": 85,
+  "source_page": 137
+ },
+ {
+  "model": "PSR105-600-11",
+  "description": "PSR compact softstarter 55kW/105A @415V, Ue 208-600V AC, Us 24V AC/DC | OC 1SFA896115R1100",
+  "mrp": 175490,
+  "family": "Softstarters",
+  "rating_a": 105,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC3-600-70",
+  "description": "PSRC softstarter for scroll compressor, 1.5kW/3.9A @415V | OC 1SFA896203R7000",
+  "mrp": 25070,
+  "family": "Softstarters",
+  "rating_a": 3.9,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC6-600-70",
+  "description": "PSRC softstarter for scroll compressor, 3kW/6.8A @415V | OC 1SFA896204R7000",
+  "mrp": 25820,
+  "family": "Softstarters",
+  "rating_a": 6.8,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC9-600-70",
+  "description": "PSRC softstarter for scroll compressor, 4kW/9A @415V | OC 1SFA896205R7000",
+  "mrp": 29500,
+  "family": "Softstarters",
+  "rating_a": 9,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC12-600-70",
+  "description": "PSRC softstarter for scroll compressor, 5.5kW/12A @415V | OC 1SFA896206R7000",
+  "mrp": 33190,
+  "family": "Softstarters",
+  "rating_a": 12,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC16-600-70",
+  "description": "PSRC softstarter for scroll compressor, 7.5kW/16A @415V | OC 1SFA896207R7000",
+  "mrp": 44240,
+  "family": "Softstarters",
+  "rating_a": 16,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC25-600-70",
+  "description": "PSRC softstarter for scroll compressor, 11kW/25A @415V | OC 1SFA896208R7000",
+  "mrp": 49400,
+  "family": "Softstarters",
+  "rating_a": 25,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC30-600-70",
+  "description": "PSRC softstarter for scroll compressor, 15kW/30A @415V | OC 1SFA896209R7000",
+  "mrp": 66350,
+  "family": "Softstarters",
+  "rating_a": 30,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC37-600-70",
+  "description": "PSRC softstarter for scroll compressor, 18.5kW/37A @415V | OC 1SFA896210R7000",
+  "mrp": 85740,
+  "family": "Softstarters",
+  "rating_a": 37,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC45-600-70",
+  "description": "PSRC softstarter for scroll compressor, 22kW/45A @415V | OC 1SFA896211R7000",
+  "mrp": 79020,
+  "family": "Softstarters",
+  "rating_a": 45,
+  "source_page": 137,
+  "notes": "printed price 79,020 is lower than PSRC37 (85,740) - as printed"
+ },
+ {
+  "model": "PSRC60-600-70",
+  "description": "PSRC softstarter for scroll compressor, 30kW/60A @415V | OC 1SFA896212R7000",
+  "mrp": 104780,
+  "family": "Softstarters",
+  "rating_a": 60,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC72-600-70",
+  "description": "PSRC softstarter for scroll compressor, 37kW/72A @415V | OC 1SFA896213R7000",
+  "mrp": 143090,
+  "family": "Softstarters",
+  "rating_a": 72,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC85-600-70",
+  "description": "PSRC softstarter for scroll compressor, 45kW/85A @415V | OC 1SFA896214R7000",
+  "mrp": 164870,
+  "family": "Softstarters",
+  "rating_a": 85,
+  "source_page": 137
+ },
+ {
+  "model": "PSRC105-600-70",
+  "description": "PSRC softstarter for scroll compressor, 55kW/105A @415V | OC 1SFA896215R7000",
+  "mrp": 172590,
+  "family": "Softstarters",
+  "rating_a": 105,
+  "source_page": 137
+ },
+ {
+  "model": "PSE18-600-70",
+  "description": "PSE efficient softstarter 7.5kW/18A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897101R7000",
+  "mrp": 86250,
+  "family": "Softstarters",
+  "rating_a": 18,
+  "source_page": 138
+ },
+ {
+  "model": "PSE25-600-70",
+  "description": "PSE efficient softstarter 11kW/25A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897102R7000",
+  "mrp": 87520,
+  "family": "Softstarters",
+  "rating_a": 25,
+  "source_page": 138
+ },
+ {
+  "model": "PSE30-600-70",
+  "description": "PSE efficient softstarter 15kW/30A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897103R7000",
+  "mrp": 100760,
+  "family": "Softstarters",
+  "rating_a": 30,
+  "source_page": 138
+ },
+ {
+  "model": "PSE37-600-70",
+  "description": "PSE efficient softstarter 18.5kW/37A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897104R7000",
+  "mrp": 121650,
+  "family": "Softstarters",
+  "rating_a": 37,
+  "source_page": 138
+ },
+ {
+  "model": "PSE45-600-70",
+  "description": "PSE efficient softstarter 22kW/45A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897105R7000",
+  "mrp": 138090,
+  "family": "Softstarters",
+  "rating_a": 45,
+  "source_page": 138
+ },
+ {
+  "model": "PSE60-600-70",
+  "description": "PSE efficient softstarter 30kW/60A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897106R7000",
+  "mrp": 151430,
+  "family": "Softstarters",
+  "rating_a": 60,
+  "source_page": 138
+ },
+ {
+  "model": "PSE72-600-70",
+  "description": "PSE efficient softstarter 37kW/72A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897107R7000",
+  "mrp": 182230,
+  "family": "Softstarters",
+  "rating_a": 72,
+  "source_page": 138
+ },
+ {
+  "model": "PSE85-600-70",
+  "description": "PSE efficient softstarter 45kW/85A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897108R7000",
+  "mrp": 205390,
+  "family": "Softstarters",
+  "rating_a": 85,
+  "source_page": 138
+ },
+ {
+  "model": "PSE105-600-70",
+  "description": "PSE efficient softstarter 55kW/106A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897109R7000",
+  "mrp": 226290,
+  "family": "Softstarters",
+  "rating_a": 106,
+  "source_page": 138
+ },
+ {
+  "model": "PSE142-600-70",
+  "description": "PSE efficient softstarter 75kW/143A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897110R7000",
+  "mrp": 265190,
+  "family": "Softstarters",
+  "rating_a": 143,
+  "source_page": 138
+ },
+ {
+  "model": "PSE170-600-70",
+  "description": "PSE efficient softstarter 90kW/171A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897111R7000",
+  "mrp": 325990,
+  "family": "Softstarters",
+  "rating_a": 171,
+  "source_page": 138
+ },
+ {
+  "model": "PSE210-600-70-1",
+  "description": "PSE efficient softstarter 110kW/210A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897112R7001",
+  "mrp": 363030,
+  "family": "Softstarters",
+  "rating_a": 210,
+  "source_page": 138
+ },
+ {
+  "model": "PSE250-600-70-1",
+  "description": "PSE efficient softstarter 132kW/250A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897113R7001",
+  "mrp": 374280,
+  "family": "Softstarters",
+  "rating_a": 250,
+  "source_page": 138
+ },
+ {
+  "model": "PSE300-600-70-1",
+  "description": "PSE efficient softstarter 160kW/300A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897114R7001",
+  "mrp": 448700,
+  "family": "Softstarters",
+  "rating_a": 300,
+  "source_page": 138
+ },
+ {
+  "model": "PSE370-600-70-1",
+  "description": "PSE efficient softstarter 200kW/370A @415V, class 10 in-line, Us 100-240V AC | OC 1SFA897115R7001",
+  "mrp": 494170,
+  "family": "Softstarters",
+  "rating_a": 370,
+  "source_page": 138
+ },
+ {
+  "model": "PSTX30-600-70",
+  "description": "PSTX advanced softstarter 15kW/30A @415V, Ue 208-600V | OC 1SFA898103R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 30,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX37-600-70",
+  "description": "PSTX advanced softstarter 18.5kW/37A @415V, Ue 208-600V | OC 1SFA898104R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 37,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX45-600-70",
+  "description": "PSTX advanced softstarter 22kW/45A @415V, Ue 208-600V | OC 1SFA898105R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 45,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX60-600-70",
+  "description": "PSTX advanced softstarter 30kW/60A @415V, Ue 208-600V | OC 1SFA898106R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 60,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX72-600-70",
+  "description": "PSTX advanced softstarter 37kW/72A @415V, Ue 208-600V | OC 1SFA898107R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 72,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX85-600-70",
+  "description": "PSTX advanced softstarter 45kW/85A @415V, Ue 208-600V | OC 1SFA898108R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 85,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX105-600-70",
+  "description": "PSTX advanced softstarter 55kW/106A @415V, Ue 208-600V | OC 1SFA898109R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 106,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX142-600-70",
+  "description": "PSTX advanced softstarter 75kW/143A @415V, Ue 208-600V | OC 1SFA898110R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 143,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX170-600-70",
+  "description": "PSTX advanced softstarter 90kW/171A @415V, Ue 208-600V | OC 1SFA898111R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 171,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX210-600-70",
+  "description": "PSTX advanced softstarter 110kW/210A @415V, Ue 208-600V | OC 1SFA898112R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 210,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX250-600-70",
+  "description": "PSTX advanced softstarter 132kW/250A @415V, Ue 208-600V | OC 1SFA898113R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 250,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX300-600-70",
+  "description": "PSTX advanced softstarter 160kW/300A @415V, Ue 208-600V | OC 1SFA898114R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 300,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX370-600-70",
+  "description": "PSTX advanced softstarter 200kW/370A @415V, Ue 208-600V | OC 1SFA898115R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 370,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX470-600-70",
+  "description": "PSTX advanced softstarter 250kW/470A @415V, Ue 208-600V | OC 1SFA898116R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 470,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX570-600-70",
+  "description": "PSTX advanced softstarter 315kW/570A @415V, Ue 208-600V | OC 1SFA898117R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 570,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX720-600-70",
+  "description": "PSTX advanced softstarter 400kW/720A @415V, Ue 208-600V | OC 1SFA898118R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 720,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX840-600-70",
+  "description": "PSTX advanced softstarter 450kW/840A @415V, Ue 208-600V | OC 1SFA898119R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 840,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX1050-600-70",
+  "description": "PSTX advanced softstarter 560kW/1050A @415V, Ue 208-600V | OC 1SFA898120R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 1050,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX1250-600-70",
+  "description": "PSTX advanced softstarter 710kW/1250A @415V, Ue 208-600V | OC 1SFA898121R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 1250,
+  "source_page": 138,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX30-690-70",
+  "description": "PSTX advanced softstarter 15kW/30A @415V, Ue 208-690V | OC 1SFA898203R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 30,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX37-690-70",
+  "description": "PSTX advanced softstarter 18.5kW/37A @415V, Ue 208-690V | OC 1SFA898204R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 37,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX45-690-70",
+  "description": "PSTX advanced softstarter 22kW/45A @415V, Ue 208-690V | OC 1SFA898205R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 45,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX60-690-70",
+  "description": "PSTX advanced softstarter 30kW/60A @415V, Ue 208-690V | OC 1SFA898206R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 60,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX72-690-70",
+  "description": "PSTX advanced softstarter 37kW/72A @415V, Ue 208-690V | OC 1SFA898207R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 72,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX85-690-70",
+  "description": "PSTX advanced softstarter 45kW/85A @415V, Ue 208-690V | OC 1SFA898208R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 85,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX105-690-70",
+  "description": "PSTX advanced softstarter 55kW/106A @415V, Ue 208-690V | OC 1SFA898209R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 106,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX142-690-70",
+  "description": "PSTX advanced softstarter 75kW/143A @415V, Ue 208-690V | OC 1SFA898210R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 143,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX170-690-70",
+  "description": "PSTX advanced softstarter 90kW/171A @415V, Ue 208-690V | OC 1SFA898211R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 171,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX210-690-70",
+  "description": "PSTX advanced softstarter 110kW/210A @415V, Ue 208-690V | OC 1SFA898212R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 210,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX250-690-70",
+  "description": "PSTX advanced softstarter 132kW/250A @415V, Ue 208-690V | OC 1SFA898213R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 250,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX300-690-70",
+  "description": "PSTX advanced softstarter 160kW/300A @415V, Ue 208-690V | OC 1SFA898214R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 300,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX370-690-70",
+  "description": "PSTX advanced softstarter 200kW/370A @415V, Ue 208-690V | OC 1SFA898215R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 370,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX470-690-70",
+  "description": "PSTX advanced softstarter 250kW/470A @415V, Ue 208-690V | OC 1SFA898216R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 470,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX570-690-70",
+  "description": "PSTX advanced softstarter 315kW/570A @415V, Ue 208-690V | OC 1SFA898217R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 570,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX720-690-70",
+  "description": "PSTX advanced softstarter 400kW/720A @415V, Ue 208-690V | OC 1SFA898218R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 720,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX840-690-70",
+  "description": "PSTX advanced softstarter 450kW/840A @415V, Ue 208-690V | OC 1SFA898219R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 840,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX1050-690-70",
+  "description": "PSTX advanced softstarter 560kW/1050A @415V, Ue 208-690V | OC 1SFA898220R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 1050,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "PSTX1250-690-70",
+  "description": "PSTX advanced softstarter 710kW/1250A @415V, Ue 208-690V | OC 1SFA898221R7000",
+  "mrp": null,
+  "family": "Softstarters",
+  "rating_a": 1250,
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "AB-PROFIBUS-1",
+  "description": "Softstarter communication accessory, Profibus fieldbus plug | OC 1SFA899300R1001",
+  "mrp": null,
+  "family": "Softstarters",
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "AB-DEVICENET-1",
+  "description": "Softstarter communication accessory, Devicenet fieldbus plug | OC 1SFA899300R1002",
+  "mrp": null,
+  "family": "Softstarters",
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "AB-MODBUS-RTU-1",
+  "description": "Softstarter communication accessory, Modbus-RTU fieldbus plug | OC 1SFA899300R1003",
+  "mrp": null,
+  "family": "Softstarters",
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "AB-ETHERNET-IP-1",
+  "description": "Softstarter communication accessory, EtherNet/IP 1-port | OC 1SFA899300R1005",
+  "mrp": null,
+  "family": "Softstarters",
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "AB-ETHERNET-IP-2",
+  "description": "Softstarter communication accessory, EtherNet/IP 2-port | OC 1SFA899300R1006",
+  "mrp": null,
+  "family": "Softstarters",
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "AB-MODBUS-TCP-1",
+  "description": "Softstarter communication accessory, Modbus TCP 1-port | OC 1SFA899300R1007",
+  "mrp": null,
+  "family": "Softstarters",
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "AB-MODBUS-TCP-2",
+  "description": "Softstarter communication accessory, Modbus TCP 2-port | OC 1SFA899300R1008",
+  "mrp": null,
+  "family": "Softstarters",
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ },
+ {
+  "model": "AB-PROFINET-2",
+  "description": "Softstarter communication accessory, Profinet 2-port | OC 1SFA899300R1010",
+  "mrp": null,
+  "family": "Softstarters",
+  "source_page": 139,
+  "notes": "price printed Upon request"
+ }
+]

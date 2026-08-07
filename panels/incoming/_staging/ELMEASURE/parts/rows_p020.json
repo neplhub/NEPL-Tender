@@ -1,0 +1,7 @@
+[
+  {"model": "LD2310D11800", "description": "LD 2310D Time Switch + Load Disconnector, Single Phase, Cl 1.0, RS485, 80A Inbuilt, RTC", "mrp": 12000, "family": "Protection and Control - Single Phase Load Disconnector (4 DIN)", "source_page": 20, "notes": "CAT 3"},
+  {"model": "LD2310D13800", "description": "LD 2310D Time Switch + Load Disconnector, Single Phase Cl 1.0, WiFi, 80A Inbuilt, RTC", "mrp": 14000, "family": "Protection and Control - Single Phase Load Disconnector (4 DIN)", "source_page": 20, "notes": "CAT 3"},
+  {"model": "LD2510D11800", "description": "LD 2510D Time Switch + Load Disconnector, Cl 1.0, RS485, 80A Inbuilt, RTC", "mrp": 14500, "family": "Protection and Control - Three Phase Load Disconnector (7 DIN)", "source_page": 20, "notes": "CAT 3"},
+  {"model": "LD2510D13800", "description": "LD 2510D Time Switch + Load Disconnector, Cl 1.0, WIFI, 80A Inbuilt, RTC", "mrp": 16500, "family": "Protection and Control - Three Phase Load Disconnector (7 DIN)", "source_page": 20, "notes": "CAT 3"},
+  {"model": "GMD010DX1XX0087", "description": "GMD 10 Ground Monitoring Device, Cl 2 FS, RS485, 1 Phase", "mrp": null, "family": "GMD 10 Ground Monitoring Device (2 DIN)", "source_page": 20, "notes": "Price On Request; CAT 2"}
+]

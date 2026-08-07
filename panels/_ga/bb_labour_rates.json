@@ -1,0 +1,5022 @@
+[
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "PCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "APFC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "APFC",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "APFC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "APFC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "APFC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "APFC",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "ALL PANEL REFERENCE - SCHNEIDER_08.07.2026.xlsx",
+  "tab": "MCC-GA",
+  "estimator": "DS",
+  "date": "2026-07-08",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DC-COSTING_CHILLER PDB PANEL_CTX LIFESCIENCES PVT.LTD_R1_23.06.2026.xlsx",
+  "tab": "GA-PDB",
+  "estimator": "DS",
+  "date": "2026-06-23",
+  "orphan": false,
+  "cls": "PDB",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DC-COSTING_CHILLER PDB PANEL_CTX LIFESCIENCES PVT.LTD_R1_23.06.2026.xlsx",
+  "tab": "GA-PDB",
+  "estimator": "DS",
+  "date": "2026-06-23",
+  "orphan": false,
+  "cls": "PDB",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DC-COSTING_CHILLER PDB PANEL_CTX LIFESCIENCES PVT.LTD_R1_23.06.2026.xlsx",
+  "tab": "GA-PDB",
+  "estimator": "DS",
+  "date": "2026-06-23",
+  "orphan": false,
+  "cls": "PDB",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DC-COSTING_CHILLER PDB PANEL_CTX LIFESCIENCES PVT.LTD_R1_23.06.2026.xlsx",
+  "tab": "GA-PDB",
+  "estimator": "DS",
+  "date": "2026-06-23",
+  "orphan": false,
+  "cls": "PDB",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DC-COSTING_CHILLER PDB PANEL_CTX LIFESCIENCES PVT.LTD_R1_23.06.2026.xlsx",
+  "tab": "GA-PDB",
+  "estimator": "DS",
+  "date": "2026-06-23",
+  "orphan": false,
+  "cls": "PDB",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "tab": "GA-IMCC(MCCB) ",
+  "estimator": "DS",
+  "date": "2026-03-03",
+  "orphan": false,
+  "cls": "IMCC",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "tab": "GA-IMCC(MCCB) ",
+  "estimator": "DS",
+  "date": "2026-03-03",
+  "orphan": false,
+  "cls": "IMCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "tab": "GA-IMCC(MCCB) ",
+  "estimator": "DS",
+  "date": "2026-03-03",
+  "orphan": false,
+  "cls": "IMCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "tab": "GA-IMCC(MCCB) ",
+  "estimator": "DS",
+  "date": "2026-03-03",
+  "orphan": false,
+  "cls": "IMCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "tab": "GA-IMCC",
+  "estimator": "DS",
+  "date": "2026-03-03",
+  "orphan": false,
+  "cls": "IMCC",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "tab": "GA-IMCC",
+  "estimator": "DS",
+  "date": "2026-03-03",
+  "orphan": false,
+  "cls": "IMCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "tab": "GA-IMCC",
+  "estimator": "DS",
+  "date": "2026-03-03",
+  "orphan": false,
+  "cls": "IMCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "AS PER DESIGN TEAM_COSTING_IMCC PANELS_ACUTAAS CHEMICAL_RF_03.03.2026.xlsx",
+  "tab": "GA-IMCC",
+  "estimator": "DS",
+  "date": "2026-03-03",
+  "orphan": false,
+  "cls": "IMCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-MPDB",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "MPDB",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-MPDB",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "MPDB",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-IMCC",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "IMCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_LT PANEL_YASH CHEMICALS_R2_22.06.2026.xlsx",
+  "tab": "GA-IMCC",
+  "estimator": "DS",
+  "date": "2026-06-22",
+  "orphan": false,
+  "cls": "IMCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-1",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-1",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-1",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-1",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-2",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-2",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-2",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-2",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-3",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-3",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-3",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-MCC-3",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-SCREW MCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-SCREW MCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-SCREW MCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-SCREW MCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-SCREW MCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-SCREW MCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-SCREW MCC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "MCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-LIGHTING",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "LIGHTING",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-LIGHTING",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "LIGHTING",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-LIGHTING",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "LIGHTING",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-APFC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "APFC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_VIPAN V02-PCC & MCC PANELS_COLOURTEX_R1_26.03.2026.xlsx",
+  "tab": "GA-APFC",
+  "estimator": "DS",
+  "date": "2026-03-26",
+  "orphan": false,
+  "cls": "APFC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "SP_COSTING_SWINTOO MAVANI_R0_02.04.2026.xlsx",
+  "tab": "GA-PDB ",
+  "estimator": "DS",
+  "date": "2026-04-02",
+  "orphan": false,
+  "cls": "PDB",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "SP_COSTING_SWINTOO MAVANI_R0_02.04.2026.xlsx",
+  "tab": "GA-PDB ",
+  "estimator": "DS",
+  "date": "2026-04-02",
+  "orphan": false,
+  "cls": "PDB",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DC_COSTING_PLUG-SOCKET PANEL_DHIPL_R0_01.07.26.xlsx",
+  "tab": "GA-ELEC PANEL",
+  "estimator": "DS",
+  "date": "2026-07-01",
+  "orphan": false,
+  "cls": "ELEC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DC_COSTING_PLUG-SOCKET PANEL_DHIPL_R0_01.07.26.xlsx",
+  "tab": "GA-ELEC PANEL",
+  "estimator": "DS",
+  "date": "2026-07-01",
+  "orphan": false,
+  "cls": "ELEC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C1",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C1",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C1",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C1",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C1",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C1",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C2",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C2",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C2",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C2",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C2",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS-COSTING_DISTRIBUTION PANEL_DHIPL-VASAI SITE IT PANEL._R0_15.05.2026.xlsx",
+  "tab": "GA-C2",
+  "estimator": "DS",
+  "date": "2026-05-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-APFC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "APFC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-APFC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "APFC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-APFC",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "APFC",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-APFC (2)",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": true,
+  "cls": "APFC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-APFC (2)",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": true,
+  "cls": "APFC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING-SCHNEIDER_LT PANELS_SHESH ENVIRO_R0_30.04.2026.xlsx",
+  "tab": "GA-APFC (2)",
+  "estimator": "DS",
+  "date": "2026-04-30",
+  "orphan": true,
+  "cls": "APFC",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.1,2,3,4,5,6,7,8,10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.1,2,3,4,5,6,7,8,10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.1,2,3,4,5,6,7,8,10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.1,2,3,4,5,6,7,8,10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.1,2,3,4,5,6,7,8,10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.1,2,3,4,5,6,7,8,10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.1,2,3,4,5,6,7,8,10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.1,2,3,4,5,6,7,8,10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.11,1.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-1.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-2.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.7",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.7",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.7",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.7",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.8",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.8",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.8",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.8",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-3.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.1",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.2",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.3",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.4",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.5",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.6",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.7",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.7",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.7",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.7",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.8",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.8",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.8",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.8",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.9",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.10",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.11",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.12",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.13",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.14",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.15",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.16",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.17",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.18",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.19",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.20",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.21",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.22",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.22",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.22",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.22",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.23,24",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.23,24",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.23,24",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.23,24",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.25",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.25",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.25",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.25",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.26",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.26",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.26",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "JP_COSTING_LT PANELS_RAYZON SOLAR_R2_30-06-2026.xlsx",
+  "tab": "GA-4.26",
+  "estimator": "JP",
+  "date": "2026-06-30",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-MAIN",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-MAIN",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-MAIN",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-MAIN",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-SUB-1",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-SUB-1",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-SUB-1",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-SUB-2",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-SUB-2",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANEL_VGROWN TECH PVT LTD_R0_18.05.2026.xlsx",
+  "tab": "GA-SUB-2",
+  "estimator": "DS",
+  "date": "2026-05-18",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_amp",
+  "rate": 2.5
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-PCC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "PCC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-APFC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "APFC",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-APFC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "APFC",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-APFC",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "APFC",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS_COSTING_LT PANELS_SACHIN INFRA_R1_15.04.2026.xlsx",
+  "tab": "GA-MLDB",
+  "estimator": "DS",
+  "date": "2026-04-15",
+  "orphan": false,
+  "cls": "MLDB",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 3.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-HOSTEL LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 60.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_amp",
+  "rate": 2.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ },
+ {
+  "workbook": "DS-COSTING_LT PANELS_AUTISM CARE CENTER_R0_15.12.2025.xlsx",
+  "tab": "GA-ADMIN SUB LT PANEL",
+  "estimator": "DS",
+  "date": "2025-12-15",
+  "orphan": false,
+  "cls": "OTHER",
+  "kind": "per_kg",
+  "rate": 50.0
+ }
+]

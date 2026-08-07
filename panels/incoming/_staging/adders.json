@@ -1,0 +1,50 @@
+{
+ "effective_date": "2026-06-10",
+ "rows": [
+  {
+   "family": "EasyPact NW",
+   "base_suffix": "6S",
+   "target_suffix": "0D",
+   "operation": "REDUCE",
+   "amount": 27290.0,
+   "source_page": 60,
+   "notes": "trip-unit variant: replace 6S by 0D"
+  },
+  {
+   "family": "EasyPact NW",
+   "base_suffix": "6S",
+   "target_suffix": "6A",
+   "operation": "ADD",
+   "amount": 13930.0,
+   "source_page": 60,
+   "notes": "trip-unit variant: replace 6S by 6A"
+  },
+  {
+   "family": "EasyPact NW",
+   "base_suffix": "6S",
+   "target_suffix": "6E",
+   "operation": "ADD",
+   "amount": 32120.0,
+   "source_page": 60,
+   "notes": "trip-unit variant: replace 6S by 6E"
+  },
+  {
+   "family": "EasyPact NW",
+   "base_suffix": "2S",
+   "target_suffix": "2A",
+   "operation": "ADD",
+   "amount": 6440.0,
+   "source_page": 61,
+   "notes": "trip-unit variant: replace 2S by 2A"
+  },
+  {
+   "family": "EasyPact NW",
+   "base_suffix": "2S",
+   "target_suffix": "2E",
+   "operation": "ADD",
+   "amount": 20090.0,
+   "source_page": 61,
+   "notes": "trip-unit variant: replace 2S by 2E"
+  }
+ ]
+}

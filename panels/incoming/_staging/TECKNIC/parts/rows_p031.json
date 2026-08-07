@@ -1,0 +1,6 @@
+[
+  {"model": "P2ATLR5LF3P4 (IO)", "description": "Twin Illuminated 1 Flush 1 Projecting (IO) Mark, Integral LED, Green/Red/Amber lens", "mrp": 340, "family": "TWIN ILLUMINATED ACTUATORS WITH LED", "source_page": 31},
+  {"model": "P2ATL5LBF3P4 (IO)", "description": "Twin Illuminated 1 Flush 1 Projecting (IO) Mark, LED Bulb BA9S, Green/Red/Amber lens", "mrp": 361, "family": "TWIN ILLUMINATED ACTUATORS WITH LED", "source_page": 31},
+  {"model": "P2ATLR5LF3F4 (IO)", "description": "Twin Illuminated Double Flush (IO) Mark, Integral LED, Green/Red/Amber lens", "mrp": 340, "family": "TWIN ILLUMINATED ACTUATORS WITH LED", "source_page": 31},
+  {"model": "P2ATL5LBF3F4 (IO)", "description": "Twin Illuminated Double Flush (IO) Mark, LED Bulb BA9S, Green/Red/Amber lens", "mrp": 361, "family": "TWIN ILLUMINATED ACTUATORS WITH LED", "source_page": 31}
+]

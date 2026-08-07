@@ -1,0 +1,50 @@
+{
+  "project": "KIRAN GEMS - MACHINE PDB",
+  "source": "CLIENT DETAILS/SHB BOQ Electrical Panels.pdf, LAST PAGE ONLY (per user, 2026-07-21 - other panels in this PDF deliberately NOT considered yet). MACHINE PDB, header 'Total Qty: 100 Nos.' (panel quantity - flagged as an open question, costing is per-panel). Incomer: 630A 4P MCCB, TH.MG (thermal-magnetic release); client wrote 35 kA -> snapped to nearest standard 36 kA (house rule: incomer MCCB fault level uses 25/36/50/70 kA standards). Incomer indication drawn at note 'a': R/Y/B phase (red/yellow/blue) + Trip (amber) + ON (green) + OFF (red). Busbar: Copper, current density 1.4 A/mm2. Outgoing F-1..F-25: 25 x 'MCB GROWING MACHINE' 32A 4P 10 kA C-curve, qty 1 each. Make NOT stated on this page -> house defaults applied and flagged.",
+  "panels": [
+    {
+      "name": "MACHINE PDB",
+      "archetype": "distribution-plain",
+      "params": {
+        "fault_level_ka": [
+          {"role": "incomer", "ka": 36},
+          {"role": "outgoing", "ka": 10}
+        ],
+        "release_type": "TM (TH.MG - thermal-magnetic)",
+        "busbar_material": "CU (CD-1.4)",
+        "mounting": "Floor Mounting",
+        "cable_entry": "BOTTOM"
+      },
+      "feeders": [
+        {
+          "role": "incomer",
+          "device": "MCCB",
+          "rating_a": 630,
+          "poles": 4,
+          "qty": 1,
+          "names": ["MAIN MCCB"],
+          "device_conf": "100%",
+          "device_basis": "client stated 630A FP MCCB, TH.MG; kA snapped to nearest standard 36 kA (house rule: incomer MCCB uses 25/36/50/70 kA standards) from the client's 35 kA",
+          "client_items": [
+            {"item": "LED INDICATION - R PHASE", "desc": "RED, 230V AC", "make": "TEKNIC", "qty": 1, "unit": "NOS.", "conf": "100%", "basis": "client stated: R phase indication - red"},
+            {"item": "LED INDICATION - Y PHASE", "desc": "YELLOW, 230V AC", "make": "TEKNIC", "qty": 1, "unit": "NOS.", "conf": "100%", "basis": "client stated: Y phase indication - yellow"},
+            {"item": "LED INDICATION - B PHASE", "desc": "BLUE, 230V AC", "make": "TEKNIC", "qty": 1, "unit": "NOS.", "conf": "100%", "basis": "client stated: B phase indication - blue"},
+            {"item": "LED INDICATION - ON", "desc": "GREEN, 230V AC", "make": "TEKNIC", "qty": 1, "unit": "NOS.", "conf": "100%", "basis": "client stated: ON - green"},
+            {"item": "LED INDICATION - OFF", "desc": "RED, 230V AC", "make": "TEKNIC", "qty": 1, "unit": "NOS.", "conf": "100%", "basis": "client stated: OFF - red"},
+            {"item": "LED INDICATION - TRIP", "desc": "AMBER, 230V AC", "make": "TEKNIC", "qty": 1, "unit": "NOS.", "conf": "100%", "basis": "client stated: Trip - amber"}
+          ]
+        },
+        {
+          "role": "outgoing",
+          "device": "MCB",
+          "rating_a": 32,
+          "poles": 4,
+          "qty": 25,
+          "names": ["GROWING MACHINE (F-1 to F-25)"],
+          "device_conf": "100%",
+          "device_basis": "client stated: F-1..F-25 MCB GROWING MACHINE, 32A, FP, 10 kA, C-curve"
+        }
+      ]
+    }
+  ]
+}
