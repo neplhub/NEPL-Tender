@@ -26,6 +26,65 @@ formatting. **Claude runs this script; the user only eyeballs the amber rows.**
 
 ---
 
+## Where this job lives
+
+Every new client job lives in one folder, and this skill only ever writes inside
+it:
+
+```
+clients/<CLIENT>/<TENDER OR JOB>/
+  Input/             what the client sent, verbatim. Nothing writes here.
+  Working/<kind>/    where this skill runs, and re-runs. `_backups/` lands here.
+  Output/<kind>/     what we send. Written by promote.py and by nothing else.
+```
+
+This skill's folder is **`Categorization`**, and it is step 1 — everything else
+starts from what it produces.
+
+No job folder yet? Set it up first (safe to run again):
+
+```bash
+# from .claude/skills/client-workspace/scripts/
+python new_job.py "<abs>/clients" "<CLIENT>" "<TENDER OR JOB>"
+```
+
+Three rules:
+
+1. **Read the BOQ from `Input/`, write the categorized sheet into
+   `Working/Categorization/`** — never back into `Input/`, never into `Output/`.
+2. **A file in Working carries no version number.** Version numbers exist only in
+   Output.
+3. **To send it, promote it — never copy by hand:**
+   ```bash
+   python promote.py "<abs>/clients/<CLIENT>/<JOB>" categorization
+   ```
+
+Termination and earthing each take their **own copy** of the categorized sheet
+into their own Working folder before adding their columns. So re-running this
+step can no longer wipe out their blocks — a trap those skills used to warn about
+in terms of running order, now closed by the folder layout.
+
+**This can run entirely on local files — no Google needed.** It takes two
+settings, not one: the input and output workbooks, plus the exported rulebook.
+
+```bash
+python categorize_tender.py \
+    --local "<job>/Input/<boq>.xlsx" \
+            "<job>/Working/Categorization/<boq>_CATEGORIZED.xlsx" \
+    --master-local "<abs>/config/tender-category-master.xlsx" --append-cols
+```
+
+`--append-cols` copies the whole workbook and adds the columns beside each BOQ
+tab, which is what the Sheets route does and what the downstream skills expect.
+Without it you get a standalone table instead. The Google Sheets route below is
+unchanged and still available.
+
+Jobs made before 2026-08-07 stay exactly where they are — `tenders/categorized/`,
+`cables/Categorized/`, `panels/jobs/`, `Point Wiring/jobs/`. Do not migrate them;
+several are reference files the accuracy checks point straight at.
+
+---
+
 ## One-time setup (already done for this deployment)
 
 - Service-account JSON: `config/service-account.json`

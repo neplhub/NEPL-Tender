@@ -20,10 +20,55 @@ against `pricing/cable-price-master.xlsx` — no guessing of prices.
 
 ## Paths (this project)
 - Price master: `pricing/cable-price-master.xlsx`
-- Tender drop-box: `tenders/incoming/`  →  output: `tenders/priced/`
+- The job: `clients/<CLIENT>/<JOB>/` — see below. (Tenders from before
+  2026-08-07: `tenders/incoming/` → `tenders/priced/`.)
 - Approved makes: `config/make-list.xlsx`
 - Scripts: `.claude/skills/tender-cable-pricing/scripts/` (run from here so
   `import pricelib` / `import price_tender` work).
+
+## Where this job lives
+
+Every new client job lives in one folder, and this skill only ever writes inside
+it:
+
+```
+clients/<CLIENT>/<TENDER OR JOB>/
+  Input/             what the client sent, verbatim. Nothing writes here.
+  Working/<kind>/    where this skill runs, and re-runs. `_backups/` lands here.
+  Output/<kind>/     what we send. Written by promote.py and by nothing else.
+```
+
+This skill's folder is **`Cables`**.
+
+No job folder yet? Set it up first (safe to run again):
+
+```bash
+# from .claude/skills/client-workspace/scripts/
+python new_job.py "<abs>/clients" "<CLIENT>" "<TENDER OR JOB>"
+```
+
+Three rules:
+
+1. **Run every command below against the copy in `Working/Cables/`** — never
+   `Input/`, never `Output/`.
+2. **A file in Working carries no version number.** Version numbers exist only in
+   Output.
+3. **To send it, promote it — never copy by hand:**
+   ```bash
+   python promote.py "<abs>/clients/<CLIENT>/<JOB>" cables
+   ```
+   It picks the next R number, copies the sheet **and its report** under one name,
+   and records it in `workspace.json`. A revised version is: run the pricing again
+   on the same Working file, then promote again.
+
+`price_tender.py`'s third argument is the output folder, and it must be
+`Working/Cables/` — **never `Output/`**. It writes both the priced sheet and its
+report there, and it has no flag to move or suppress the report: the file name is
+always `<BOQ name>_pricing_report.md`.
+
+Jobs made before 2026-08-07 stay exactly where they are — `tenders/priced/`,
+`cables/Categorized/`, `panels/jobs/`, `Point Wiring/jobs/`. Do not migrate them;
+several are reference files the accuracy checks point straight at.
 
 ## Before you start
 Read `references/section-detection.md`, `references/normalization.md`, and
@@ -31,7 +76,8 @@ Read `references/section-detection.md`, `references/normalization.md`, and
 match the price master.
 
 ## Procedure
-1. **Find the BOQ**: newest `.xlsx` in `tenders/incoming/` (ask if several).
+1. **Find the BOQ**: the client's own file in `clients/<CLIENT>/<JOB>/Input/`
+   (ask if several).
 2. **Dry-run first** (recommended) to show the user what was detected before
    writing anything:
    `python detect_cable_items.py "<boq.xlsx>" "<...>/pricing/cable-price-master.xlsx"`
@@ -39,10 +85,10 @@ match the price master.
 3. **Price it**:
    ```
    python price_tender.py "<boq.xlsx>" "<...>/pricing/cable-price-master.xlsx" \
-       "<...>/tenders/priced" --make-list "<...>/config/make-list.xlsx"
+       "<job>/Working/Cables" --make-list "<...>/config/make-list.xlsx"
    ```
-   This writes `tenders/priced/<name>_PRICED.xlsx` (original untouched) and
-   `<name>_pricing_report.md`.
+   This writes `Working/Cables/<name>_PRICED.xlsx` (the client's file untouched)
+   and `<name>_pricing_report.md` beside it. Promote when it is ready to go out.
 4. **Report back** to the user: items priced, N/A count + reasons, items needing
    review (confidence < 100%), and approved makes (MAKE LIST) that still have no
    price list. Mention rates are ex-GST and loaded rates use published FRLS

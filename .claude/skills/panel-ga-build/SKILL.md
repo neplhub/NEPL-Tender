@@ -20,10 +20,36 @@ is no thumb rule for a GA.
 
 | What | Where |
 |---|---|
+| **The job** | **`clients/<CLIENT>/<JOB>/Working/Panels/`** — see below |
 | GA knowledge library | `panels/_ga/` (JSON, learned + team-maintained rates) |
 | Scripts | `.claude/skills/panel-ga-build/scripts/` |
 | Shared libs | `galib.py`, `gafmt.py` — **copied verbatim into `panel-costing-build/scripts/`; keep the copies identical** |
 | Reference corpus | `Documents/Darshna Shah/` (92 GA tabs across 14 workbooks) |
+
+## Where this job lives
+
+Every new client job lives in one folder, and this skill only ever writes inside
+it:
+
+```
+clients/<CLIENT>/<TENDER OR JOB>/
+  Input/             what the client sent, verbatim. Nothing writes here.
+  Working/Panels/    DS-COSTING_<JOB>.xlsx  <- the costing workbook. This skill
+                                               adds the GA-<panel> tabs to it.
+  Output/Panels/     what we send. Written by promote.py and by nothing else.
+```
+
+**There is nothing separate to send.** The GA tabs go into the same workbook the
+costing build produced and `panel-boq-pricing` then prices, so that one workbook
+is promoted once, at the end, by whoever finishes it.
+
+Run against the workbook in `Working/Panels/` — never one in `Input/` or
+`Output/`. `panels/_ga/` is a shared library and stays where it is; it is not
+per-client.
+
+Jobs made before 2026-08-07 are in `panels/jobs/<JOB>/COSTING/` (or `output/`) and
+**stay exactly where they are** — do not migrate them; several are reference files
+the accuracy checks point straight at.
 
 ## Two ways it runs
 

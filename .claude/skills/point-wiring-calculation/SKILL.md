@@ -79,6 +79,64 @@ at calculation time. Asking it for "fan regulator" returns 14 candidates across
 finishes and module sizes. Cutting that to one is `partpicker.py`'s job, and
 confirming the cut is the user's.
 
+## Where this job lives
+
+Every new client job lives in one folder, and this skill only ever writes inside
+it:
+
+```
+clients/<CLIENT>/<TENDER OR JOB>/
+  Input/                  the client's BOQ, verbatim. Nothing writes here.
+  Working/Point Wiring/   job.json                        <- the pricing answers
+                          <JOB> - MASTER PRICE LIST.xlsx  <- step 1 writes it,
+                                                             the user approves it,
+                                                             step 2 fills the MRP
+                                                             into it. Stays here.
+                          master-sheet-proposal.json      <- what was approved
+                          point-wiring-calculation.xlsx
+                          proposal.md / report.md
+  Output/Point Wiring/    what we send. Written by promote.py and nothing else.
+```
+
+The folder is `Point Wiring` — space, capitals — matching the repo's own
+`Point Wiring/`. The skill is hyphenated; the folder is not.
+
+No job folder yet? Set it up first (safe to run again):
+
+```bash
+# from .claude/skills/client-workspace/scripts/
+python new_job.py "<abs>/clients" "<CLIENT>" "<TENDER OR JOB>"
+```
+
+Three rules:
+
+1. **Both steps run inside `Working/Point Wiring/`** — never `Input/`, never
+   `Output/`.
+2. **The step-1 master price list stays in Working for its whole life.** The user
+   approves it there and step 2 writes the MRP into that same file. **Do not
+   promote it at approval time** — that would make a script write into `Output/`,
+   which breaks the one rule everything else rests on. What was approved is
+   already frozen in `master-sheet-proposal.json`.
+3. **Promote `point-wiring-calculation.xlsx` after step 2:**
+   ```bash
+   python promote.py "<abs>/clients/<CLIENT>/<JOB>" point-wiring
+   ```
+   A revised version is: build again on the same Working files, then promote
+   again — it becomes the next R number.
+
+`job.json` is the **pricing answers** file (which pipe, the lumpsum, the vendor
+rates, and why each was decided) and is still passed with `--profile`. It is a
+**different file** from the job's `workspace.json`, which records where things
+live and what was sent. They sit side by side on purpose; do not merge them.
+
+`Point Wiring/Inputs/` remains the user's own folder — read, never write. The
+price book `pricing/point-wiring-master.xlsx` is shared and stays where it is.
+
+Jobs made before 2026-08-07 stay exactly where they are — `Point Wiring/jobs/`,
+`cables/Categorized/`, `panels/jobs/`, `tenders/priced/`. Do not migrate them;
+several are reference files the accuracy checks point straight at, and one was
+still being worked on.
+
 ## Commands
 
 ```bash

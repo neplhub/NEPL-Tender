@@ -13,7 +13,7 @@ Given a panel sheet with only `ITEM DESCRIPTION` and `DESCRIPTION`, derive
 
 | What | Where |
 |---|---|
-| **The job** | **`panels/jobs/<JOB NAME>/COSTING/DS-COSTING_<JOB>_R0.xlsx`** (older jobs: `output/`) |
+| **The job** | **`clients/<CLIENT>/<JOB>/Working/Panels/DS-COSTING_<JOB>.xlsx`** — see below (jobs before 2026-08-07: `panels/jobs/<JOB>/COSTING/`, or `output/`) |
 | Master | `panels/panel-master.xlsx` (built by `panel-price-ingest`) |
 | Scripts | `.claude/skills/panel-boq-pricing/scripts/` |
 | Reports | `panels/_validation/` |
@@ -22,6 +22,41 @@ Given a panel sheet with only `ITEM DESCRIPTION` and `DESCRIPTION`, derive
 This is **step 2**. `panel-costing-build` wrote that workbook with `MODEL` and `MRP` left
 blank; this skill fills them **in place** (see *Where the answers land*). Point it at the file
 `panel-costing-build` produced and there is nothing else to wire up.
+
+## Where this job lives
+
+Every new client job lives in one folder, and this skill only ever writes inside
+it:
+
+```
+clients/<CLIENT>/<TENDER OR JOB>/
+  Input/             what the client sent, verbatim. Nothing writes here.
+  Working/Panels/    DS-COSTING_<JOB>.xlsx  <- the SAME workbook the costing
+                                               build produced. Filled in place.
+                     `_backups/` lands here on its own
+  Output/Panels/     what we send. Written by promote.py and by nothing else.
+```
+
+Three rules:
+
+1. **Fill the workbook in `Working/Panels/`** — never one in `Input/`, never one
+   in `Output/`. Filling in place is correct; Working is the only place to do it.
+2. **A file in Working carries no version number.** The R number is added when it
+   is sent, so the Working file is `DS-COSTING_<JOB>.xlsx` with no `_R0`.
+3. **Promote once MODEL and MRP are filled** — that is the point at which the
+   costing sheet becomes a deliverable:
+   ```bash
+   # from .claude/skills/client-workspace/scripts/
+   python promote.py "<abs>/clients/<CLIENT>/<JOB>" panels
+   ```
+   A revised version is: fill it again on the same Working file, then promote
+   again — it becomes the next R number.
+
+`panels/panel-master.xlsx` is shared across every client and stays where it is.
+
+Jobs made before 2026-08-07 stay exactly where they are — `panels/jobs/`,
+`cables/Categorized/`, `Point Wiring/jobs/`, `tenders/priced/`. Do not migrate
+them; several are reference files the accuracy checks point straight at.
 
 Google Sheets I/O goes through **gspread + the service account**
 `tender-categorize-sa@ne-electrical.iam.gserviceaccount.com` (the same one the

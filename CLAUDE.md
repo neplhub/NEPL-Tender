@@ -42,6 +42,96 @@ in one place. Their *working* folders stay apart — cables use
 `Point Wiring/…` (the user's own folder, space and title case kept). Four masters in one folder,
 four separate categories: never write one category's rows into another's master.
 
+**Price books are per-company, not per-client.** `pricing/`, `panels/panel-master.xlsx`, every
+`*/price-lists/` and every `*/incoming/` are shared across every client and never appear inside
+`clients/`. The four `*-price-ingest` skills touch only these, and therefore carry **no**
+`## Where this job lives` section — do not add one, it would suggest price lists are per-client.
+
+---
+
+# Client workspace
+
+Every new client job lives in **one folder** (adopted 2026-08-07, user's layout). Before this,
+one client's tender was spread across `tenders/priced/`, `panels/jobs/`, `Point Wiring/jobs/` and
+`cables/Categorized/`, and there was no single place to answer *what did we send this client, and
+when*.
+
+```
+clients/<CLIENT>/<TENDER OR JOB>/
+  workspace.json          client, job, the short name used in file names, and the
+                          ledger of every version sent
+  Input/                  the client's own bytes, VERBATIM. Nothing writes here.
+    Vendor Quotes/        quotes we asked a vendor for during the job
+  Working/<Category>/     where every calculation runs, and re-runs. `_backups/`
+                          lands here on its own, which is correct.
+  Output/<Category>/      what we send. One file per version, R0, R1, R2...
+```
+
+`<Category>` is one of six, spelled exactly: `Categorization`, `Cables`, `Termination`,
+`Earthing`, `Panels`, `Point Wiring`. The skill **`client-workspace`** owns the layout —
+`new_job.py` scaffolds a job (safe to re-run), `promote.py` sends a finished sheet.
+
+## The rules
+
+- **Every calculation runs on the copy in `Working/<Category>/`.** Never `Input/`, never
+  `Output/`. The gland, earthing and panel fill scripts edit a sheet in place and rewrite their own
+  block each run — that is correct, and Working is where it belongs.
+- **`Output/` is written by `promote.py` and by NOTHING else.** A file in Working carries no
+  version number; version numbers exist only in Output. A revised version is: run the calculation
+  again on the same Working file, then promote again → the next `R<n>`.
+- **Each category takes its OWN copy of the categorized BOQ** into its own Working folder. Costs
+  two file copies and closes the old "run categorization FIRST, glands SECOND" trap — a
+  re-categorize can no longer wipe the gland block, because they are different files.
+- **Naming in Output is `<ARTEFACT>_<SLUG>_R<n>.xlsx`**, and the report takes the workbook's
+  **exact stem** so it can never be matched to the wrong version. Artefacts: `CATEGORIZED`,
+  `CABLE-PRICING`, `GLAND-PRICING`, `EARTHING`, `DS-COSTING`, `POINT-WIRING`.
+- **The short name is fixed ONCE** when the job is created and stored in `workspace.json`. Deriving
+  it per run is how one panel job became `DHIPL-VASAI SITE IT PANEL` in R1 and `DHIPL-VASAI` in R2.
+  And **no tags on a version number** — `R2`, never `R2-GA`; what is in a sheet is visible from its
+  tabs.
+- **`workspace.json` is NOT point wiring's `job.json`.** That one records pricing answers (which
+  pipe, the lumpsum, vendor rates) and keeps its own name in `Working/Point Wiring/`, passed with
+  `--profile`. This one records where things live and what was sent. Side by side, never merged.
+- **The scripts stay layout-agnostic.** Every pricing script takes its paths as arguments and does
+  not know where a job sits — which is why this whole layout cost **zero engine changes**.
+  `workspacelib.py` lives in one skill and is imported only by `new_job.py`/`promote.py`; it is
+  deliberately **not** a copied-verbatim library like `pricelib`/`panellib`/`termlib`/`pwlib`.
+  Teaching the engines the layout would break the frozen fixtures below and the jobs that stay put.
+
+## Frozen fixtures — never reorganize, never migrate into `clients/`, never delete
+
+`cables/Input Files/` · `tenders/incoming/` · `tenders/categorized/` · `cables/Categorized/` ·
+`panels/_kits/` · `panels/jobs/` · `Point Wiring/Inputs/` · `Point Wiring/jobs/` ·
+`tenders/priced/` · `Documents/Darshna Shah/`
+
+Accuracy gates in four skills point at files in there **by absolute path** — termination's
+`--validate` reference, earthing's `check_traps.py` BOQ, point wiring's rev02 comparison, the panel
+hold-out corpus. "Centralize the client work" means *new work goes to `clients/`*; it does **not**
+mean move the old work in. Moving any of these fails four gates with what looks like a path bug
+rather than a rule being broken. `Point Wiring/jobs/100TPM/job.json` also stores a root-relative
+path into `tenders/categorized/Cables/`, and several reports there store absolute paths.
+
+## Commands
+
+```bash
+# from .claude/skills/client-workspace/scripts/
+python workspacelib.py                                        # self-test, 45 checks
+python new_job.py "<abs>/clients" "<CLIENT>" "<TENDER OR JOB>" \
+    [--slug SHORT] [--categories cables,panels] [--input "<file|dir>" ...] [--dry-run]
+python promote.py "<abs>/clients/<CLIENT>/<JOB>" <kind> [--file] [--report] [--note]
+```
+
+`new_job.py` creates all six Working and Output folders every time. At the start nobody yet knows
+which categories a tender needs, an empty folder costs nothing, and a missing one gets a file filed
+wrong — and it means the report folders exist before anything runs. That last part matters:
+`fill_gland_columns.py`, `build_point_calc.py` and `propose_master_sheet.py` write their report
+with a plain `open()` and do not create the parent, and `build_costing.py:1379` raises outright on
+a report path with no directory component. **Always pass an absolute report path.**
+
+`promote.py` refuses rather than guessing: a sheet open in Excel (`shutil.copy2` succeeds against
+Excel's share-read lock and would freeze the last *saved* state into a quote), a source inside
+`_backups/`, an unknown category, or two sheets in one Working folder with no `--file`.
+
 ---
 
 # Cable pricing
@@ -89,7 +179,7 @@ python archive_pdf.py    "<master>" "<incoming.pdf>" "<abs>/pricing/price-lists"
 
 # Price a tender (from tender-cable-pricing/scripts/)
 python detect_cable_items.py "<boq.xlsx>" "<master>"          # dry-run, writes nothing
-python price_tender.py "<boq.xlsx>" "<master>" "<abs>/tenders/priced" --make-list "<abs>/config/make-list.xlsx"
+python price_tender.py "<boq.xlsx>" "<master>" "<job>/Working/Cables" --make-list "<abs>/config/make-list.xlsx"
 
 # Regenerate the team SOP (lives in SOPs/)
 python build_sop.py "<abs>/SOPs/Cable Pricing System - SOP.docx"
@@ -110,7 +200,10 @@ There is no formal test suite; **verification is the golden run**: price `tender
 - **Numeric keys must use `norm_num`** so `4` and `4.0` compare equal — this was a real idempotency bug. Use `PL.variant_sig`, never raw `str()`, for variant keys.
 - **`append_rates.py` is idempotent** (dedupes on variant key + effective_date); **`append_loading.py` is NOT** — re-running it duplicates loading rules. When confirming a duplicate ingest, run only `append_rates.py`, and skip `archive_pdf.py` (it would create `_v2` archives).
 - **Never hand-edit `cable-price-master.xlsx`**; go through ingestion so versioning/backups stay correct. Always `backup_master.py` first.
-- **Pricing never modifies the incoming BOQ** — it writes a `_PRICED` copy to `tenders/priced/`.
+- **Pricing never modifies the incoming BOQ** — it writes a `_PRICED` copy into the job's
+  `Working/Cables/` (`tenders/priced/` for tenders from before 2026-08-07). `price_tender.py`'s
+  third positional is that folder, and it writes the report beside the sheet under a fixed name —
+  there is no `--report` flag. **Never point it at `Output/`.**
 - Detection **never hardcodes row numbers** — future BOQs differ. It finds the header row by labels and infers cable items from the `cores × size` pattern + length unit.
 - Excel must be closed during writes (file-lock errors otherwise).
 - Approved cable makes (`config/make-list.xlsx`): KEI, Polycab, KEC, HAVELLS, RR Kabel. Output columns appear only for brands with an ingested list; the rest are reported as pending. Loaded so far: **RR Kabel, Polycab**.
@@ -234,10 +327,21 @@ a costing sheet with `ITEM DESCRIPTION`, `DESCRIPTION`, `MAKE`, `UNIT`, `QTY` + 
 **Confidence** and a **Basis** (a one-liner on *why* each row exists) on every row. It never
 fills MODEL/MRP/discounts — `panel-boq-pricing` does.
 
-## One job, one folder (the standard layout)
+## One job, one folder
 
-**`panels/jobs/<JOB NAME>/`** — this is where a client enquiry lives, and the two panel
-skills chain through it without being told any paths:
+New panel work goes in **`clients/<CLIENT>/<JOB>/`** — see [Client workspace](#client-workspace).
+The client's photo / BOM / SLD go in `Input/`; `feeder-schedule.json` and the costing workbook are
+built in `Working/Panels/`; the priced sheet is promoted to `Output/Panels/`.
+
+Two things move relative to the old layout, both deliberate:
+
+- **`feeder-schedule.json` lives in `Working/Panels/`, not beside the client's files.** We write it
+  and a human checks it — a person typing into a file we generated does not make it client data.
+- **The Working workbook is `DS-COSTING_<JOB>.xlsx`, with no `_R0`.** The revision is added by
+  `promote.py` when it is sent, which is what stops one job being `DHIPL-VASAI SITE IT PANEL` in R1
+  and `DHIPL-VASAI` in R2.
+
+### The old layout (panels, before 2026-08-07) — kept as history
 
 ```
 panels/jobs/<JOB NAME>/
@@ -247,11 +351,13 @@ panels/jobs/<JOB NAME>/
                    build-report.md
 ```
 
-(Adopted 2026-07-16 to mirror the reference-corpus layout — the user creates every new
-enquiry this way. The first two jobs used `input/`/`output/` and are kept as-is.)
+(Adopted 2026-07-16 to mirror the reference-corpus layout. The first two jobs used
+`input/`/`output/`.) **The jobs already in `panels/jobs/` stay exactly where they are** — several
+are hold-out fixtures for the panel accuracy gates. See the frozen-fixtures list above.
 
 Do **not** put client enquiries in `panels/incoming/` — that is reserved for the
 manufacturer price-list PDFs `panel-price-ingest` consumes. Two different things.
+`panels/_kits/` and `panels/_ga/` are shared libraries and are not per-client either.
 
 The deliverable is a **local `.xlsx`**, not a Google Sheet: it needs no folder sharing and no
 hand-created Sheet (a service account has no Drive storage and cannot create one). Both skills
@@ -260,13 +366,24 @@ still accept a Sheet URL if a job ever wants one.
 The two steps, run from each skill's `scripts/`:
 
 ```bash
-# 1. build the costing sheet          (panel-costing-build)
-python build_costing.py "<job>/CLIENT DETAIL/feeder-schedule.json" "<abs>/panels/_kits" \
-    --out-xlsx "<job>/COSTING/DS-COSTING_<JOB>_R0.xlsx" --report "<job>/COSTING/build-report.md"
+# W = "<abs>/clients/<CLIENT>/<JOB>/Working/Panels"
 
-# 2. fill MODEL + MRP into that same file   (panel-boq-pricing)
-python fill_panel_sheet.py "<job>/COSTING/DS-COSTING_<JOB>_R0.xlsx" "<abs>/panels/panel-master.xlsx"
+# 1. build the costing sheet          (panel-costing-build)
+python build_costing.py "<W>/feeder-schedule.json" "<abs>/panels/_kits" \
+    --out-xlsx "<W>/DS-COSTING_<JOB>.xlsx" --report "<W>/build-report.md"
+
+# 2. add the GA tabs to that same file      (panel-ga-build)
+python build_ga.py "<W>/DS-COSTING_<JOB>.xlsx" "<abs>/panels/_ga"
+
+# 3. fill MODEL + MRP into that same file   (panel-boq-pricing)
+python fill_panel_sheet.py "<W>/DS-COSTING_<JOB>.xlsx" "<abs>/panels/panel-master.xlsx"
+
+# 4. send it -- becomes Output/Panels/DS-COSTING_<SLUG>_R0.xlsx + its report
+python promote.py "<abs>/clients/<CLIENT>/<JOB>" panels
 ```
+
+The report path must be **absolute** (or at least carry a folder): `build_costing.py` raises on a
+bare filename because it calls `os.makedirs(os.path.dirname(report))`.
 
 ## The core idea
 

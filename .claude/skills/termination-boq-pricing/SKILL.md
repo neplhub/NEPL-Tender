@@ -34,8 +34,9 @@ see *What this does not do*.
 ## Paths (this project)
 
 - Master (read-only here): **`pricing/termination-master.xlsx`**
-- Job sheets: wherever the user keeps them — for the first job,
-  `cables/Categorized/*_CATEGORIZED.xlsx`. Do not relocate the user's files.
+- Job sheets: **`clients/<CLIENT>/<JOB>/Working/Termination/`** — see below.
+  Jobs from before 2026-08-07 are in `cables/Categorized/*_CATEGORIZED.xlsx`;
+  do not relocate the user's files.
 - Backups of the edited sheet: `<sheet folder>/_backups/`
 - Scripts: `.claude/skills/termination-boq-pricing/scripts/`
 - Run from `scripts/` (so `import glandlib` resolves), passing absolute paths.
@@ -43,6 +44,55 @@ see *What this does not do*.
 **`termlib.py` is a verbatim copy of the one in `termination-price-ingest/scripts/`.
 Keep the two identical** — if you change one, copy it across and re-run both
 self-tests.
+
+## Where this job lives
+
+Every new client job lives in one folder, and this skill only ever writes inside
+it:
+
+```
+clients/<CLIENT>/<TENDER OR JOB>/
+  Input/             what the client sent, verbatim. Nothing writes here.
+  Working/<kind>/    where this skill runs, and re-runs. `_backups/` lands here.
+  Output/<kind>/     what we send. Written by promote.py and by nothing else.
+```
+
+This skill's folder is **`Termination`**.
+
+No job folder yet? Set it up first (safe to run again):
+
+```bash
+# from .claude/skills/client-workspace/scripts/
+python new_job.py "<abs>/clients" "<CLIENT>" "<TENDER OR JOB>"
+```
+
+Three rules:
+
+1. **Run every command below against the copy in `Working/Termination/`** — never
+   `Input/`, never `Output/`. This skill edits its target in place; that is
+   correct, and Working is the only place it may do it.
+2. **A file in Working carries no version number.** Version numbers exist only in
+   Output.
+3. **To send it, promote it — never copy by hand:**
+   ```bash
+   python promote.py "<abs>/clients/<CLIENT>/<JOB>" termination
+   ```
+   It picks the next R number, copies the sheet **and its report** under one name,
+   and records it in `workspace.json`. A revised version is: run the pricing again
+   on the same Working file, then promote again.
+
+**Start from a copy** of `Working/Categorization/*_CATEGORIZED.xlsx` into
+`Working/Termination/`. Earthing takes its own copy too — which is why re-running
+the categorization step can no longer wipe this block out. That trap is closed by
+the folder layout now, not by the running order.
+
+`--validate` still points at the team's own reference sheet,
+`cables/Input Files/U1-PP-Gland-Lot-1 - Working.xlsx`. That is an accuracy check,
+not a job, and it does not move.
+
+Jobs made before 2026-08-07 stay exactly where they are — `cables/Categorized/`,
+`tenders/priced/`, `panels/jobs/`, `Point Wiring/jobs/`. Do not migrate them;
+several are reference files the accuracy checks point straight at.
 
 ## Before you start
 

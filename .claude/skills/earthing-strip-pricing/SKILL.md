@@ -32,9 +32,58 @@ golden anchors, propose-don't-assert — and **no shared code**. Do not merge it
 | | |
 |---|---|
 | price book | `pricing/earthing-master.xlsx` |
-| backups | `earthing/_backups/` |
+| the job | **`clients/<CLIENT>/<JOB>/Working/Earthing/`** — see below |
+| backups of the price book | `earthing/_backups/` |
 | the team's source sheet | `cables/Input Files/Earthing Strip Calculation Method.xlsx` |
 | golden BOQ | `tenders/incoming/BOQ of electrical.xlsx` (tabs `10.1 NON-CR ELECTRICAL`, `10.2 CR ELECTRICAL`) |
+
+## Where this job lives
+
+Every new client job lives in one folder, and this skill only ever writes inside
+it:
+
+```
+clients/<CLIENT>/<TENDER OR JOB>/
+  Input/             what the client sent, verbatim. Nothing writes here.
+  Working/<kind>/    where this skill runs, and re-runs. `_backups/` lands here.
+  Output/<kind>/     what we send. Written by promote.py and by nothing else.
+```
+
+This skill's folder is **`Earthing`**.
+
+No job folder yet? Set it up first (safe to run again):
+
+```bash
+# from .claude/skills/client-workspace/scripts/
+python new_job.py "<abs>/clients" "<CLIENT>" "<TENDER OR JOB>"
+```
+
+Three rules:
+
+1. **Run every command below against the copy in `Working/Earthing/`** — never
+   `Input/`, never `Output/`. This skill adds its columns in place; that is
+   correct, and Working is the only place it may do it.
+2. **A file in Working carries no version number.** Version numbers exist only in
+   Output.
+3. **To send it, promote it — never copy by hand:**
+   ```bash
+   python promote.py "<abs>/clients/<CLIENT>/<JOB>" earthing
+   ```
+   It picks the next R number, copies the sheet **and its report** under one name,
+   and records it in `workspace.json`. A revised version is: run the calculation
+   again on the same Working file, then promote again.
+
+**Start from a copy** of `Working/Categorization/*_CATEGORIZED.xlsx` into
+`Working/Earthing/`. `--report` goes into `Working/Earthing/` too — not into the
+loose `earthing/` folder, where four reports are currently sitting on their own
+with no sheets beside them.
+
+`rates_update.py` and `check_traps.py` are unaffected by any of this: the price
+book and the golden BOQ are shared and do not move.
+
+Jobs made before 2026-08-07 stay exactly where they are — `cables/Categorized/`,
+`tenders/priced/`, `panels/jobs/`, `Point Wiring/jobs/`. Do not migrate them;
+several are reference files the accuracy checks point straight at.
 
 ## The sum
 

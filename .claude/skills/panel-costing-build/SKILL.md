@@ -21,29 +21,69 @@ as empty headers so `panel-boq-pricing` chains straight on.
 
 | What | Where |
 |---|---|
-| **The job** | **`panels/jobs/<JOB NAME>/`** — `CLIENT DETAIL/` and `COSTING/`, see below |
+| **The job** | **`clients/<CLIENT>/<JOB>/`** — `Input/`, `Working/Panels/`, `Output/Panels/`, see below |
 | Kit master | Google Sheet **`Panel Kit Master`** in the *Master Sheets* Drive folder |
 | Learned payloads | `panels/_kits/` |
 | Scripts | `.claude/skills/panel-costing-build/scripts/` |
 | Reports | `panels/_validation/` |
 | Credentials | `config/service-account.json` |
 
-## One job, one folder
+## Where this job lives
+
+Every new client job lives in one folder, and this skill only ever writes inside
+it:
 
 ```
-panels/jobs/<JOB NAME>/
-  CLIENT DETAIL/   the client's photo / BOM / SLD, verbatim
-                   + feeder-schedule.json  <- you write it; THE HUMAN CHECKS IT
-  COSTING/         DS-COSTING_<JOB>_R0.xlsx  <- this skill writes it,
-                                                panel-boq-pricing then fills MODEL/MRP in place
-                   build-report.md
+clients/<CLIENT>/<TENDER OR JOB>/
+  Input/            the client's photo / BOM / SLD, verbatim. Nothing writes here.
+    Vendor Quotes/  quotes we asked a vendor for during the job
+  Working/Panels/   feeder-schedule.json   <- you write it; THE HUMAN CHECKS IT
+                    DS-COSTING_<JOB>.xlsx  <- this skill writes it, then
+                                              panel-ga-build adds the GA tabs and
+                                              panel-boq-pricing fills MODEL/MRP,
+                                              all in the same workbook
+                    build-report.md
+                    `_backups/` lands here on its own
+  Output/Panels/    DS-COSTING_<JOB>_R0.xlsx + its report -- what we send.
+                    Written by promote.py and by nothing else.
 ```
 
-This mirrors the reference corpus layout in `Documents/Darshna Shah/` — the user
-files every enquiry this way (adopted 2026-07-16; the first two jobs used
-`input/`/`output/`, kept as-is). The client's enquiry does **not** go in
-`panels/incoming/` — that is the manufacturer price-list drop for
+No job folder yet? Set it up first (safe to run again):
+
+```bash
+# from .claude/skills/client-workspace/scripts/
+python new_job.py "<abs>/clients" "<CLIENT>" "<TENDER OR JOB>" \
+    --input "<the client's enquiry files>"
+```
+
+Three rules:
+
+1. **Everything is built in `Working/Panels/`** — never in `Input/`, never in
+   `Output/`.
+2. **`--out-xlsx` has NO `_R0` in it.** A file in Working carries no version
+   number; the R number is added when it is sent. This is what stopped the same
+   job being called `DHIPL-VASAI SITE IT PANEL` in one version and `DHIPL-VASAI`
+   in the next.
+3. **Promote only after `panel-boq-pricing` has filled MODEL and MRP** — the
+   costing sheet is not a deliverable until it is priced:
+   ```bash
+   python promote.py "<abs>/clients/<CLIENT>/<JOB>" panels
+   ```
+
+`feeder-schedule.json` goes in `Working/Panels/`, not `Input/`. **We** write it
+and a human checks it; a person typing in a file we generated does not make it
+client data. `Input/` means bytes the client sent.
+
+`panels/_kits/` and `panels/_ga/` are shared libraries and stay where they are —
+they are not per-client. Nor is the client's enquiry ever put in
+`panels/incoming/`, which is the manufacturer price-list drop for
 `panel-price-ingest`. Different thing entirely.
+
+Jobs made before 2026-08-07 are in `panels/jobs/<JOB NAME>/` with `CLIENT DETAIL/`
+and `COSTING/` sub-folders (adopted 2026-07-16, mirroring the reference corpus in
+`Documents/Darshna Shah/`; the first two used `input/`/`output/`). **They stay
+exactly where they are** — do not migrate them; several are reference files the
+accuracy checks point straight at.
 
 The default deliverable is a **local `.xlsx`** (`--out-xlsx`): no folder to share, no Sheet to
 hand-create. Use `--folder`/`--sheet` only when a job actually wants a live Google Sheet — and
