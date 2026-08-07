@@ -32,39 +32,39 @@ the empty cell so typing a figure completes them.
 | row 15 | - | | N/A | | | |
 | row 16 | - | | N/A | | | |
 | 8.2.1 | - | | N/A | | | |
-| 8.2.1.1 | MULTI_GANG | board only | OK | 80% | 0.00 | 386.64 |
-| 8.2.1.2 | MULTI_GANG | board only | OK | 80% | 0.00 | 644.76 |
-| 8.2.1.3 | MULTI_GANG | board only | OK | 80% | 0.00 | 905.04 |
-| 8.2.1.4 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,175.04 |
-| 8.2.1.5 | MULTI_GANG | board only | OK | 80% | 0.00 | 459.00 |
-| 8.2.1.6 | MULTI_GANG | board only | OK | 80% | 0.00 | 803.52 |
-| 8.2.1.7 | MULTI_GANG | board only | OK | 80% | 0.00 | 719.28 |
-| 8.2.1.8 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,176.12 |
-| 8.2.1.9 | MULTI_GANG | board only | OK | 80% | 0.00 | 989.28 |
-| 8.2.1.10 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,428.84 |
-| 8.2.1.11 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,123.20 |
-| 8.2.1.17 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,393.20 |
-| 8.2.1.18 | MULTI_GANG | board only | OK | 80% | 0.00 | 2,516.40 |
+| 8.2.1.1 | MULTI_GANG | board only | OK | 80% |  | 386.64 |
+| 8.2.1.2 | MULTI_GANG | board only | OK | 80% |  | 644.76 |
+| 8.2.1.3 | MULTI_GANG | board only | OK | 80% |  | 905.04 |
+| 8.2.1.4 | MULTI_GANG | board only | OK | 80% |  | 1,175.04 |
+| 8.2.1.5 | MULTI_GANG | board only | OK | 80% |  | 459.00 |
+| 8.2.1.6 | MULTI_GANG | board only | OK | 80% |  | 803.52 |
+| 8.2.1.7 | MULTI_GANG | board only | OK | 80% |  | 719.28 |
+| 8.2.1.8 | MULTI_GANG | board only | OK | 80% |  | 1,176.12 |
+| 8.2.1.9 | MULTI_GANG | board only | OK | 80% |  | 989.28 |
+| 8.2.1.10 | MULTI_GANG | board only | OK | 80% |  | 1,428.84 |
+| 8.2.1.11 | MULTI_GANG | board only | OK | 80% |  | 1,123.20 |
+| 8.2.1.17 | MULTI_GANG | board only | OK | 80% |  | 1,393.20 |
+| 8.2.1.18 | MULTI_GANG | board only | OK | 80% |  | 2,516.40 |
 | 8.2.2 | - | | N/A | | | |
-| 8.2.2.1 | MULTI_GANG | board only | OK | 80% | 0.00 | 386.64 |
-| 8.2.2.2 | MULTI_GANG | board only | OK | 80% | 0.00 | 644.76 |
-| 8.2.2.3 | MULTI_GANG | board only | OK | 80% | 0.00 | 905.04 |
-| 8.2.2.4 | MULTI_GANG | board only | OK | 80% | 0.00 | 459.00 |
-| 8.2.2.5 | MULTI_GANG | board only | OK | 80% | 0.00 | 803.52 |
-| 8.2.2.6 | MULTI_GANG | board only | OK | 80% | 0.00 | 719.28 |
-| 8.2.2.7 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,176.12 |
-| 8.2.2.8 | MULTI_GANG | board only | OK | 80% | 0.00 | 989.28 |
-| 8.2.2.9 | MULTI_GANG | board only | OK | 80% | 0.00 | 1,428.84 |
-| 8.2.2.10 | MULTI_GANG | board only | REVIEW | 80% | 0.00 |  |
-| 8.2.2.11 | MULTI_GANG | board only | REVIEW | 80% | 0.00 |  |
-| 8.2.2.12 | MULTI_GANG | board only | REVIEW | 80% | 0.00 |  |
-| 8.2.2.13 | MULTI_GANG | board only | OK | 80% | 0.00 | 629.64 |
+| 8.2.2.1 | MULTI_GANG | board only | OK | 80% |  | 386.64 |
+| 8.2.2.2 | MULTI_GANG | board only | OK | 80% |  | 644.76 |
+| 8.2.2.3 | MULTI_GANG | board only | OK | 80% |  | 905.04 |
+| 8.2.2.4 | MULTI_GANG | board only | OK | 80% |  | 459.00 |
+| 8.2.2.5 | MULTI_GANG | board only | OK | 80% |  | 803.52 |
+| 8.2.2.6 | MULTI_GANG | board only | OK | 80% |  | 719.28 |
+| 8.2.2.7 | MULTI_GANG | board only | OK | 80% |  | 1,176.12 |
+| 8.2.2.8 | MULTI_GANG | board only | OK | 80% |  | 989.28 |
+| 8.2.2.9 | MULTI_GANG | board only | OK | 80% |  | 1,428.84 |
+| 8.2.2.10 | MULTI_GANG | board only | REVIEW | 80% |  |  |
+| 8.2.2.11 | MULTI_GANG | board only | REVIEW | 80% |  |  |
+| 8.2.2.12 | MULTI_GANG | board only | REVIEW | 80% |  |  |
+| 8.2.2.13 | MULTI_GANG | board only | OK | 80% |  | 629.64 |
 | 8.2.3 | - | | N/A | | | |
 | row 48 | - | | N/A | | | |
-| 8.2.3.1 | MATERIAL_BOX | board only | OK | 90% | 0.00 | 91.80 |
-| 8.2.3.2 | MATERIAL_BOX | board only | OK | 90% | 0.00 | 91.80 |
-| 8.2.3.3 | MATERIAL_BOX | board only | OK | 90% | 0.00 | 122.04 |
-| 8.2.3.4 | MATERIAL_BOX | board only | OK | 90% | 0.00 | 193.32 |
+| 8.2.3.1 | MATERIAL_BOX | board only | OK | 90% |  | 91.80 |
+| 8.2.3.2 | MATERIAL_BOX | board only | OK | 90% |  | 91.80 |
+| 8.2.3.3 | MATERIAL_BOX | board only | OK | 90% |  | 122.04 |
+| 8.2.3.4 | MATERIAL_BOX | board only | OK | 90% |  | 193.32 |
 | 8.3 | - | | N/A | | | |
 | row 55 | - | | N/A | | | |
 | row 56 | - | | N/A | | | |
@@ -76,7 +76,7 @@ the empty cell so typing a figure completes them.
 | 8.4.1 | MATERIAL_PIPE | 1 m | REVIEW | 90% | 71.36 |  |
 | 8.4.2 | MATERIAL_PIPE | 1 m | OK | 90% | 503.36 |  |
 | 8.5 | - | | N/A | | | |
-| 8.5.1 | MATERIAL_PIPE | 1 m | REVIEW | 90% | 15.00 |  |
+| 8.5.1 | MATERIAL_PIPE | 1 m | REVIEW | 90% |  |  |
 | 8.5.2 | MATERIAL_PIPE | 1 m | OK | 90% | 159.11 |  |
 | 8.6 | - | | N/A | | | |
 | row 71 | - | | N/A | | | |
@@ -85,7 +85,7 @@ the empty cell so typing a figure completes them.
 | 8.6.2 | MATERIAL_PIPE | 1 m | OK | 90% | 134.14 |  |
 | 8.7 | - | | N/A | | | |
 | row 77 | - | | N/A | | | |
-| 8.7.1 | MATERIAL_PIPE | 1 m | REVIEW | 90% | 15.00 |  |
+| 8.7.1 | MATERIAL_PIPE | 1 m | REVIEW | 90% |  |  |
 | 8.7.2 | MATERIAL_PIPE | 1 m | OK | 90% | 50.10 |  |
 
 ## Basis, line by line
@@ -146,7 +146,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x SWITCH_16A; 1 module(s) -> plate 1m + box 1m; the section states the board is supplied WITHOUT its back box, so no BOX_1M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 679211 @ 468, 1x 679501 @ 248
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -159,7 +159,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 2x SWITCH_16A; 2 module(s) -> plate 2m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 2x 679211 @ 468, 1x 679502 @ 258
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -172,7 +172,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 3x SWITCH_16A; 3 module(s) -> plate 3m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 3x 679211 @ 468, 1x 679503 @ 272
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -185,7 +185,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 4x SWITCH_16A; 4 module(s) -> plate 4m + box 4m; the section states the board is supplied WITHOUT its back box, so no BOX_4M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 4x 679211 @ 468, 1x 679504 @ 304
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -198,7 +198,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x SOCKET_16A; 2 module(s) -> plate 2m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 679230 @ 592, 1x 679502 @ 258
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -211,7 +211,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 2x SOCKET_16A; 4 module(s) -> plate 4m + box 4m; the section states the board is supplied WITHOUT its back box, so no BOX_4M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 2x 679230 @ 592, 1x 679504 @ 304
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -224,7 +224,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x SWITCH_16A, 1x SOCKET_16A; 3 module(s) -> plate 3m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 679211 @ 468, 1x 679230 @ 592, 1x 679503 @ 272
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -237,7 +237,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x SWITCH_16A, 2x SOCKET_16A; 5 module(s) -> plate 6m + box 6m; the section states the board is supplied WITHOUT its back box, so no BOX_6M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 679211 @ 468, 2x 679230 @ 592, 1x 679506 @ 526
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -250,7 +250,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 2x SWITCH_16A, 1x SOCKET_16A; 4 module(s) -> plate 4m + box 4m; the section states the board is supplied WITHOUT its back box, so no BOX_4M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 2x 679211 @ 468, 1x 679230 @ 592, 1x 679504 @ 304
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -263,7 +263,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 2x SWITCH_16A, 2x SOCKET_16A; 6 module(s) -> plate 6m + box 6m; the section states the board is supplied WITHOUT its back box, so no BOX_6M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 2x 679211 @ 468, 2x 679230 @ 592, 1x 679506 @ 526
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -276,7 +276,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x SWITCH_16A, 1x FAN_REGULATOR; 3 module(s) -> plate 3m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 679211 @ 468, 1x 679240 @ 1340, 1x 679503 @ 272
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -289,7 +289,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 2x SWITCH_16A, 1x FAN_REGULATOR; 4 module(s) -> plate 4m + box 4m; the section states the board is supplied WITHOUT its back box, so no BOX_4M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 2x 679211 @ 468, 1x 679240 @ 1340, 1x 679504 @ 304
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -302,7 +302,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 3x SWITCH_16A, 2x FAN_REGULATOR; 7 module(s) -> plate 8m + box 8m; the section states the board is supplied WITHOUT its back box, so no BOX_8M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 3x 679211 @ 468, 2x 679240 @ 1340, 1x 679508 @ 576
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -315,7 +315,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x SWITCH_16A; 1 module(s) -> plate 1m + box 1m; the section states the board is supplied WITHOUT its back box, so no BOX_1M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 679211 @ 468, 1x 679501 @ 248
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -329,7 +329,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 2x SWITCH_16A; 2 module(s) -> plate 2m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 2x 679211 @ 468, 1x 679502 @ 258
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -343,7 +343,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 3x SWITCH_16A; 3 module(s) -> plate 3m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 3x 679211 @ 468, 1x 679503 @ 272
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -357,7 +357,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x SOCKET_16A; 2 module(s) -> plate 2m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 679230 @ 592, 1x 679502 @ 258
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -371,7 +371,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 2x SOCKET_16A; 4 module(s) -> plate 4m + box 4m; the section states the board is supplied WITHOUT its back box, so no BOX_4M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 2x 679230 @ 592, 1x 679504 @ 304
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -385,7 +385,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x SWITCH_16A, 1x SOCKET_16A; 3 module(s) -> plate 3m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 679211 @ 468, 1x 679230 @ 592, 1x 679503 @ 272
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -399,7 +399,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x SWITCH_16A, 2x SOCKET_16A; 5 module(s) -> plate 6m + box 6m; the section states the board is supplied WITHOUT its back box, so no BOX_6M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 679211 @ 468, 2x 679230 @ 592, 1x 679506 @ 526
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -413,7 +413,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 2x SWITCH_16A, 1x SOCKET_16A; 4 module(s) -> plate 4m + box 4m; the section states the board is supplied WITHOUT its back box, so no BOX_4M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 2x 679211 @ 468, 1x 679230 @ 592, 1x 679504 @ 304
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -427,7 +427,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 2x SWITCH_16A, 2x SOCKET_16A; 6 module(s) -> plate 6m + box 6m; the section states the board is supplied WITHOUT its back box, so no BOX_6M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 2x 679211 @ 468, 2x 679230 @ 592, 1x 679506 @ 526
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -441,7 +441,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x MCB_DP_25A; 2 module(s) -> plate 2m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
 - the BOQ asks for a SS front plate and the price book carries only the standard white one; priced on the standard plate -- CONFIRM, a SS plate is a different part at a different price
@@ -455,7 +455,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x MCB_DP_25A, 1x SOCKET_25A; 5 module(s) -> plate 6m + box 6m; the section states the board is supplied WITHOUT its back box, so no BOX_6M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
 - the BOQ asks for a SS front plate and the price book carries only the standard white one; priced on the standard plate -- CONFIRM, a SS plate is a different part at a different price
@@ -470,7 +470,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x SOCKET_25A; 3 module(s) -> plate 3m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
 - the BOQ asks for a SS front plate and the price book carries only the standard white one; priced on the standard plate -- CONFIRM, a SS plate is a different part at a different price
@@ -484,7 +484,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - devices read from the line: 1x SWITCH_16A, 1x SWITCH_16A_2WAY; 2 module(s) -> plate 2m + box 3m; the section states the board is supplied WITHOUT its back box, so no BOX_3M is priced here -- the boxes are their own lines
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 679211 @ 468, 1x 679210 @ 440, 1x 679502 @ 258
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -498,7 +498,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - 2 module back box; the range has no 2M box, so the 3M one is quoted -- the same snap-up a board's box uses
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 689008 @ 170
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -511,7 +511,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - 3 module back box
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 689008 @ 170
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -524,7 +524,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - 4 module back box
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 689009 @ 226
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -537,7 +537,7 @@ the empty cell so typing a figure completes them.
 - no conduit on this line -- a board buys no pipe, so none is asked for
 - 6 module back box
 - board only -- the line states no run length, so no wire, conduit or fittings are priced
-- fittings: 
+- no conduit fittings on this line
 - labour left blank for the project -- AD/AV are wired to it
 - switches: 1x 689010 @ 358
 - the BOQ asks for WIPRO NORTH WEST and there is no price list for it; priced on LEGRAND instead -- CONFIRM the make is acceptable
@@ -553,7 +553,7 @@ the empty cell so typing a figure completes them.
 - wire only -- the conduit and its fittings are priced on their own lines
 - wire by the metre: ONE conductor, not three -- the BOQ's quantity is already the total metres of single-core wire
 - wire WSFFFN…L11X57 @ 48.0556/m x 1 m x 3 (HAVELLS, LIST_INCL_GST)
-- fittings: 
+- no conduit fittings on this line
 - khilli/patti/tape lumpsum 15 for a point -- house default, not stated for this job; CONFIRM
 - labour left blank for the project -- AD/AV are wired to it
 - the BOQ asks for POLYCAB / AVOCAB / KEI and there is no price list for it; priced on HAVELLS instead -- CONFIRM the make is acceptable
@@ -569,7 +569,7 @@ the empty cell so typing a figure completes them.
 - wire only -- the conduit and its fittings are priced on their own lines
 - wire by the metre: ONE conductor, not three -- the BOQ's quantity is already the total metres of single-core wire
 - wire WSFFFN…L12X57 @ 76.0833/m x 1 m x 3 (HAVELLS, LIST_INCL_GST)
-- fittings: 
+- no conduit fittings on this line
 - khilli/patti/tape lumpsum 15 for a point -- house default, not stated for this job; CONFIRM
 - labour left blank for the project -- AD/AV are wired to it
 - the BOQ asks for POLYCAB / AVOCAB / KEI and there is no price list for it; priced on HAVELLS instead -- CONFIRM the make is acceptable
@@ -585,7 +585,7 @@ the empty cell so typing a figure completes them.
 - wire only -- the conduit and its fittings are priced on their own lines
 - wire by the metre: ONE conductor, not three -- the BOQ's quantity is already the total metres of single-core wire
 - wire WSFFFN…L14X07 @ 117.2500/m x 1 m x 3 (HAVELLS, LIST_INCL_GST)
-- fittings: 
+- no conduit fittings on this line
 - khilli/patti/tape lumpsum 15 for a point -- house default, not stated for this job; CONFIRM
 - labour left blank for the project -- AD/AV are wired to it
 - the BOQ asks for POLYCAB / AVOCAB / KEI and there is no price list for it; priced on HAVELLS instead -- CONFIRM the make is acceptable
@@ -634,7 +634,7 @@ the empty cell so typing a figure completes them.
 - this line names no pipe; FLEX_GI used as stated for this job
 - flexible conduit by the metre -- no saddles or junction boxes; the BOQ lists conduit accessories for its rigid sections only
 - section heading states GI flexible conduit
-- fittings: 
+- no conduit fittings on this line
 - khilli/patti/tape lumpsum 15 for a mains run -- house default, not stated for this job; CONFIRM
 - labour left blank for the project -- AD/AV are wired to it
 - **REVIEW:** conduit: PIPE_FLEX_GI_19 has no price list and no vendor rate was supplied -- raise a vendor inquiry
@@ -652,7 +652,7 @@ the empty cell so typing a figure completes them.
 - flexible conduit by the metre -- no saddles or junction boxes; the BOQ lists conduit accessories for its rigid sections only
 - section heading states GI flexible conduit
 - conduit PGIFC 25 @ 106.75/m x 1 m (PRECISION)
-- fittings: 
+- no conduit fittings on this line
 - khilli/patti/tape lumpsum 15 for a mains run -- house default, not stated for this job; CONFIRM
 - labour left blank for the project -- AD/AV are wired to it
 
@@ -700,7 +700,7 @@ the empty cell so typing a figure completes them.
 - this line names no pipe; FLEX_PVC used as stated for this job
 - flexible conduit by the metre -- no saddles or junction boxes; the BOQ lists conduit accessories for its rigid sections only
 - section heading states PVC flexible conduit
-- fittings: 
+- no conduit fittings on this line
 - khilli/patti/tape lumpsum 15 for a mains run -- house default, not stated for this job; CONFIRM
 - labour left blank for the project -- AD/AV are wired to it
 - **REVIEW:** conduit: PIPE_FLEX_PVC_19 has no price list and no vendor rate was supplied -- raise a vendor inquiry
@@ -718,7 +718,7 @@ the empty cell so typing a figure completes them.
 - flexible conduit by the metre -- no saddles or junction boxes; the BOQ lists conduit accessories for its rigid sections only
 - section heading states PVC flexible conduit
 - conduit PCCL 25 @ 26/m x 1 m (PRECISION)
-- fittings: 
+- no conduit fittings on this line
 - khilli/patti/tape lumpsum 15 for a mains run -- house default, not stated for this job; CONFIRM
 - labour left blank for the project -- AD/AV are wired to it
 
