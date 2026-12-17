@@ -28,7 +28,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
    this tender only unless made a rule). Step files stay in `Working/<step>/` as background files.
 7. **After ANY change to this project's code, rules or masters, ASK the user whether to push it to
    GitHub (user, 2026-12-17).** Never push without that yes; never skip the question. Repo:
-   github.com/neplhub/NEPL-Tendor (use the `neplhub` gh account).
+   github.com/neplhub/NEPL-Tender (use the `neplhub` gh account).
 
 ## What this is
 
