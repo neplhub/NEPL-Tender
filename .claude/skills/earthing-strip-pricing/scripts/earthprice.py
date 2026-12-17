@@ -45,11 +45,18 @@ ANCHOR_HEADER = "Earthing Material"
 LEGACY_HEADERS = []
 ALL_OUR_HEADERS = OUT_HEADERS + LEGACY_HEADERS
 
-_DESC_LABELS = {"DESCRIPTION", "MATERIAL DESCRIPTION", "ITEM DESCRIPTION",
-                "PARTICULARS", "ITEM", "DESCRIPTION OF ITEM",
-                "DESCRIPTION OF WORK"}
-_UOM_LABELS = {"UOM", "UNIT", "UNITS", "U.O.M", "U.O.M."}
-_QTY_LABELS = {"QTY", "QTY.", "QUANTITY", "QNTY"}
+# ORDERED, most specific first: `find_header` takes the first label present.
+# These were sets until 2026-12-04, so on a header carrying both `ITEM` (the
+# item-number column) and `DESCRIPTION` the winner was set-iteration order --
+# DISTRIBUTION BOQ-R2 read its item numbers as the description and found no
+# strip at all. `ITEM` stays, but last.
+_DESC_LABELS = ("DESCRIPTION", "ITEM DESCRIPTION", "MATERIAL DESCRIPTION",
+                "DESCRIPTION OF ITEM", "DESCRIPTION OF WORK", "PARTICULARS",
+                "ITEM")
+_UOM_LABELS = ("UOM", "UNIT", "UNITS", "U.O.M", "U.O.M.")
+# a multi-area BOQ (PILOT QTY | UTILITY QTY | ... | Total Qty.): the total wins
+_QTY_LABELS = ("TOTAL QTY.", "TOTAL QTY", "TOTAL QUANTITY", "QTY", "QTY.",
+               "QUANTITY", "QNTY")
 _SR_LABELS = {"SR NO", "SR. NO.", "SR.NO", "SR NO.", "S.NO", "S NO", "SNO",
               "SL NO", "SL. NO.", "SR", "S. NO.", "ITEM NO", "ITEM NO."}
 
@@ -69,7 +76,7 @@ _REVIEW_KINDS = {"STRIP_ASSEMBLY", "STRIP_MULTI_RUN", "NOT_A_STRIP",
                  "ROUND_CONDUCTOR"}
 
 _UOM_MTR = re.compile(r"^(MTR|MTRS|MTR\.|METER|METERS|METRE|METRES|M|RMT|RM|"
-                      r"MT|MTS)$")
+                      r"RMT\.|RMTR|RMTR\.|RM\.|MT|MTS)$")
 _UOM_KG = re.compile(r"^(KG|KGS|KG\.|KGS\.|KILO|KILOS|KILOGRAM|KILOGRAMS|MT\.)$")
 _UOM_PIECE = re.compile(r"^(NOS|NOS\.|NO|NO\.|EACH|EA|SET|SETS|PCS|PC|JOB|LS|"
                         r"L\.S|LOT|PAIR)$")

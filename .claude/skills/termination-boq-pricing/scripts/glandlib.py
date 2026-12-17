@@ -43,11 +43,13 @@ _AREA = r"(?:SQ\.?\s*MM|MM\s*2|MM)"
 
 # "3.5C X 95 SQ.MM AL CABLE ..." / "3C X 1.5 SQ.MM CU ..." / "12C X 1.5 SQ.MM"
 _SPEC_CORES_FIRST = re.compile(
-    r"(?P<cores>" + _NUM + r")\s*C(?:ORE)?S?\s*[X*]\s*(?P<size>" + _NUM +
+    r"(?P<cores>" + _NUM + r")\s*C(?:ORE)?S?\s*[X*×]\s*(?P<size>" + _NUM +
     r")\s*" + _AREA, re.I)
 # "95Sqmm X 3.5C ..." -- the diameter reference sheet's word order
+# The typographic multiplication sign (U+00D7, "3C × 2.5") counts as X: Ketul's
+# BOQ writes every line that way and all 14 termination sets read "not a cable".
 _SPEC_SIZE_FIRST = re.compile(
-    r"(?P<size>" + _NUM + r")\s*" + _AREA + r"\s*[X*]\s*(?P<cores>" + _NUM +
+    r"(?P<size>" + _NUM + r")\s*" + _AREA + r"\s*[X*×]\s*(?P<cores>" + _NUM +
     r")\s*C(?:ORE)?S?\b", re.I)
 
 _CONDUCTOR = [("AL", r"\bAL\b|\bALU|\bALLUMIN|\bALUMIN"),
@@ -115,10 +117,20 @@ def parse_cable_spec(desc):
 _KIND_RULES = [
     # (kind, label, description pattern, gas_group)
     ("flameproof-IIC", "flameproof IIC", r"\bIIC\b", "IIC"),
-    ("flameproof", "flameproof", r"\bFLP\b|\bFP\b|\bFLAME\s*PROOF\b", "IIA-IIB"),
+    # "EXPLOSION PROOF" is how a tender heading says flameproof (DOC-EL-57,
+    # "... LT CABLE TERMINATION - EXPLOSION PROOF", 2026-12-17).
+    ("flameproof", "flameproof",
+     r"\bFLP\b|\bFP\b|\bFLAME\s*PROOF\b|\bEXPLOSION[\s-]*PROOF\b", "IIA-IIB"),
     ("weatherproof", "weatherproof", r"\bWP\b|\bWEATHER\s*PROOF\b", "NA"),
-    ("dc-medium", "double compression", r"\bDC\b|\bDOUBLE\s*COMP", "NA"),
-    ("sc-medium", "single compression", r"\bSC\b|\bSINGLE\s*COMP", "NA"),
+    # "HEAVY DUTY double compression" names no range in either book. The team
+    # buys weatherproof for it (user decision, 2026-12-17), so it is priced from
+    # the weatherproof range - armoured or unarmoured by the cable, as always.
+    # Must sit ABOVE dc-medium, or the bare DC token routes it to medium duty.
+    ("weatherproof", "weatherproof",
+     r"\bHEAVY[\s-]*DUTY\b[\s,]*(?:\w+[\s,]+){0,2}?(?:DC\b|DOUBLE[\s-]*COMP)", "NA"),
+    # [\s-]*: "double-compression" (hyphenated) is as common as the spaced form
+    ("dc-medium", "double compression", r"\bDC\b|\bDOUBLE[\s-]*COMP", "NA"),
+    ("sc-medium", "single compression", r"\bSC\b|\bSINGLE[\s-]*COMP", "NA"),
 ]
 
 # Which product_family each brand actually calls that kind. The master now
@@ -167,8 +179,10 @@ DEFAULT_BRAND = "METAL CRAFT"
 # as the insulated lug.
 _UNARMOURED_RE = re.compile(r"\bUNARMOUR|\bUN-?ARMOUR", re.I)
 _FLEX_CABLE_RE = re.compile(
-    r"\bFLEXIBLE\b[\s,/-]*(?:\w+[\s,/-]+){0,2}?(?:CABLE|CORE|CONDUCTOR)"
-    r"|(?:CABLE|CORE|CONDUCTOR)S?[\s,/-]*(?:\w+[\s,/-]+){0,2}?\bFLEXIBLE\b",
+    # FLEX is the short form a heading uses: "1.1KV, HR, PVC, CU, FLEX, FR,
+    # CABLE (Y)" and "CU, FLEX cable- GREEN YELLOW" (DOC-EL-57, 2026-12-17).
+    r"\bFLEX(?:IBLE)?\b[\s,/-]*(?:\w+[\s,/-]+){0,2}?(?:CABLE|CORE|CONDUCTOR)"
+    r"|(?:CABLE|CORE|CONDUCTOR)S?[\s,/-]*(?:\w+[\s,/-]+){0,2}?\bFLEX(?:IBLE)?\b",
     re.I)
 
 
@@ -772,6 +786,10 @@ def _selftest():
     eq(classify_gland("PVC WIRE TAPE"), None, "not a gland at all")
     eq(is_gland_line("3C X 1.5 CABLE GLAND DC FLP"), True, "gland token")
     eq(is_gland_line("COPPER RING LUGS, 16MM"), False, "lug is not a gland line")
+    eq(parse_cable_spec("3C × 2.5 sq.mm Cu"),
+       {"cores": 3, "size_mm2": 2.5, "conductor": "CU"}, "multiplication sign = X")
+    eq((classify_gland("set (double-compression gland + lugs)") or {}).get("label"),
+       "double compression", "hyphenated double-compression")
 
     # --- the same description resolves to different families per brand ----
     # The master holds two gland brands whose family names have nothing in

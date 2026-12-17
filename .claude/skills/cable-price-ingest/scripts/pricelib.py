@@ -162,14 +162,24 @@ def next_seq(existing_ids, prefix):
 # --------------------------------------------------------------------------
 # Normalization  (THE shared parsing logic)
 # --------------------------------------------------------------------------
-_CORES_RE = re.compile(r"(\d+(?:\.\d+)?)\s*C\b", re.I)
-_SIZE_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:sq\.?\s*mm|sqmm|mm2|mm\^2)", re.I)
+# `C` may run straight into the `x` ("4cx2.5 mm2", "1cx300sqmm"), where `\b`
+# alone never matches -- 2026-12-04 BOQ, 4c x 2.5 silently dropped.
+_CORES_RE = re.compile(r"(\d+(?:\.\d+)?)\s*C(?:\b|(?=\s*[x×*]))", re.I)
+# `mm²` (superscript two) is how most consultant BOQs print it -- 2026-12-04
+# DISTRIBUTION BOQ: every one of its ~40 cable lines was invisible without it.
+_SIZE_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:sq\.?\s*mm|sqmm|mm2|mm²|mm\^2)", re.I)
+# Fallback when no `C` is written: "3.5 x 25 mm2", "1 x 50 mm2". The size unit
+# is REQUIRED, so a strip dimension ("50 x 6 mm GI strip") never reads as cores.
+_CORES_BARE_RE = re.compile(
+    r"(?<![\d.])(\d+(?:\.\d+)?)\s*[x×*]\s*\d+(?:\.\d+)?\s*(?:sq\.?\s*mm|sqmm|mm2|mm²|mm\^2)", re.I)
 # composite/building-wire marker: "2R x 1C x 2.5 + 1R x 1C x 1.5", "2C x 4 + 1C x 4"
 _COMPOSITE_RE = re.compile(r"\+|(?<!\w)\dR\b", re.I)
 
 
 def normalize_cores(text):
     m = _CORES_RE.search(text or "")
+    if not m and not _COMPOSITE_RE.search(text or ""):
+        m = _CORES_BARE_RE.search(text or "")
     if not m:
         return None
     val = float(m.group(1))
@@ -195,7 +205,9 @@ def normalize_conductor(text):
 
 def normalize_armour(text):
     t = (text or "").lower()
-    if re.search(r"\bunarm", t):
+    # "un armoured" / "un-armoured" / "non armoured" -- the space variant read
+    # as ARMOURED until 2026-12-04
+    if re.search(r"\bunarm|\b(un|non)[\s-]+armou?r", t):
         return "unarmoured"
     if re.search(r"\b(ar|arm|armd|armoured|armored)\b", t) or "armour" in t:
         return "armoured"

@@ -122,6 +122,8 @@ python fill_gland_columns.py "<sheet.xlsx>" "<master>" \
 ```
 
 Flags: `--sheet <tab>` · `--brand "<gland make>"` (default METAL CRAFT) ·
+`--gland-body METAL|PG` (the user's per-tender answer when the tender ties the gland body to the
+enclosure type; see the gland-body rules in `references/gland-selection-rules.md`) ·
 `--thread ET|METRIC|NPT` (default **ET**) · `--no-format` · `--no-backup`.
 
 **`--thread` is for a thread the client stated somewhere the sheet does not

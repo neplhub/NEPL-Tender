@@ -33,7 +33,21 @@ EXCLUSIONS = [  # (regex, reason)  -- first match wins
 # "flexible WIRE ... for equipment earthing" stays excluded above - that is an
 # earthing conductor the team sources separately, and the exclusion is listed
 # first so it still wins.
-FLEXIBLE_RE = re.compile(r"flexible\s+cable|\bflex\.?\s+cable", re.I)
+# "flexible un armoured cable" (2026-12-04 DISTRIBUTION BOQ row 937) puts the
+# armour word between the two -- still this product, never XLPE armoured.
+FLEXIBLE_RE = re.compile(
+    r"flexible\s+(?:(?:un|non)[\s-]*armou?red\s+)?cable|\bflex\.?\s+cable", re.I)
+# A section header writes the spec as a comma list, so "flex" and "cable" are
+# not adjacent: "1.1KV, HR, PVC, CU, FLEX, FR, CABLE (Y)" (DOC-EL-57 row 338).
+# Used on HEADERS only - an item line still needs FLEXIBLE_RE's tighter form.
+HEADER_FLEX_RE = re.compile(r"\bflex(?:ible)?\b[^.;]*\bcable\b", re.I)
+# "(Scope Includes Termination)" on a cable line means the rate must cover the
+# termination too; the line is still a length of cable (DOC-EL-57 row 341,
+# 30,630 m). The cable is priced here and the termination by the gland step.
+# Wire COMBINATIONS ("wire + earth wire") never reach this: the composite check
+# runs first. A single multi-core FR wire is a cable (user, 2026-12-17).
+UNEARTHED_RE = re.compile(r"\bun[\s-]*earthed\b|\(\s*UE\s*\)|\d\s*UE\b|\bUE\s+grade\b", re.I)
+SCOPE_TERM_RE = re.compile(r"\(\s*scope\s+includes?\s+terminations?\s*\)", re.I)
 # The FRLS range is a SEPARATE product at its own price, not a loading on the
 # plain one (3C x 2.5 is 302.00 against 298.00 Rs/m).
 FRLS_RE = re.compile(r"\bFRLS\b|\bFR-?LSH\b|\bFRLSH\b", re.I)
@@ -105,7 +119,11 @@ def find_header_row(ws, scan=20):
                 labels["desc"] = c
             elif s == "unit" or s.startswith("unit") or s == "uom" or s.startswith("uom"):
                 labels.setdefault("unit", c)
-            elif s.startswith("quantity") or s == "qty":
+            elif re.fullmatch(r"total\s+(qty\.?|quantity)", s):
+                # a multi-area BOQ (PILOT QTY | UTILITY QTY | ... | Total Qty.)
+                # -- the total wins over any per-area column (2026-12-04)
+                labels["qty"] = c
+            elif s.startswith("quantity") or s in ("qty", "qty."):
                 labels.setdefault("qty", c)
         if {"desc", "unit", "qty"} <= labels.keys():
             return r, labels
@@ -290,6 +308,12 @@ def detect_items(ws):
 
     current_spec = {}
     current_category = None
+    # A section header that names flex cable ("1.1kV, CU, FLEX cable- GREEN
+    # YELLOW COLOUR FOR EARTHING", DOC-EL-57 row 342) makes every bare
+    # "1CX10 Sq.mm" under it a flexible cable. Checking the item text alone
+    # priced 1C 16-150 there as XLPE power cable and left 1C 2.5-10 unpriced.
+    header_flex = None          # None, or the header text that said flex
+    header_ue = False           # the header asks for the UNEARTHED HT grade
     items = []
     for r in range(walk_from, ws.max_row + 1):
         desc = ws.cell(row=r, column=dC).value
@@ -306,6 +330,9 @@ def detect_items(ws):
             sp = parse_spec(desc)
             if any(sp.values()):              # spec-bearing header -> reset spec
                 current_spec = sp
+                header_flex = (desc if (FLEXIBLE_RE.search(desc)
+                                        or HEADER_FLEX_RE.search(desc)) else None)
+                header_ue = bool(UNEARTHED_RE.search(desc))
             if CATEGORY_WORDS.search(desc) and len(desc) < 60:
                 current_category = desc
             continue
@@ -334,8 +361,9 @@ def detect_items(ws):
         # at Rs 9,595 - a confident wrong answer. Class-5 flexible is
         # PVC-insulated and is never armoured, so both are asserted, not
         # inherited.
-        if FLEXIBLE_RE.search(desc):
-            merged["product_type"] = ("FLEXIBLE_FRLS" if FRLS_RE.search(desc)
+        flex_text = desc if FLEXIBLE_RE.search(desc) else header_flex
+        if flex_text:
+            merged["product_type"] = ("FLEXIBLE_FRLS" if FRLS_RE.search(flex_text)
                                       else "FLEXIBLE")
             merged["armour"] = "unarmoured"
             merged["armour_type"] = "NA"
@@ -344,7 +372,8 @@ def detect_items(ws):
 
         item = {"row": r, "desc": desc, "unit": unit, "qty": qty,
                 "category": current_category, "norm": merged,
-                "status": None, "reason": "", "prices": {}}
+                "status": None, "reason": "", "prices": {},
+                "unearthed": header_ue or bool(UNEARTHED_RE.search(desc))}
         _classify_status(item)
         items.append(item)
     return hrow, last_col, items
@@ -355,6 +384,7 @@ def _classify_status(item):
     if item["norm"]["composite"]:
         item["status"], item["reason"] = "na", "composite/building wire - not a standard power cable"
         return
+    desc = SCOPE_TERM_RE.sub("", desc)
     for rx, reason in EXCLUSIONS:
         if re.search(rx, desc, re.I):
             item["status"], item["reason"] = "na", reason
@@ -534,8 +564,20 @@ def lookup(item, rates, rules, brand, today):
         load_note += "; size listed only in the control table - priced as control cable"
 
     # confidence: base-match certainty (mirrors the agreed manual rubric)
+    # RULES (user, 2026-12-17, all tenders):
+    #  * HT cable is priced at the EARTHED grade (e.g. 6.6UE/11E for 11kV) and that
+    #    is exact, unless the tender asks for the UNEARTHED grade - then it is checked.
+    #  * 2.5 / 1.5 sq mm Cu multi-core that exists only in the control table is
+    #    priced as control cable, and that is exact.
     if eff_pt == "HT":
-        conf = 60   # earthed/unearthed grade interpretation
+        if item.get("unearthed"):
+            conf = 60
+            load_note += "; tender asks for UNEARTHED grade - priced at earthed grade, check"
+        else:
+            conf = 100
+            load_note += "; earthed grade"
+    elif reclassified:
+        conf = 100
     elif eff_pt == "CONTROL":
         conf = 90   # 0.6kV<->1.1kV class + LSHF loading interpretation
     else:

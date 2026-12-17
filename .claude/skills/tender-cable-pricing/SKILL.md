@@ -110,3 +110,11 @@ match the price master.
   tell the user (loadings differ a lot) before relying on the loaded column.
 - If a brand in the MAKE LIST has no price list yet, its columns are omitted and
   it's named in the report — ingest its list first with `cable-price-ingest`.
+
+## Confidence rules added 2026-12-17 (user, all tenders)
+
+- **HT cable at the earthed grade is exact.** An 11kV line is priced at the earthed grade
+  (6.6UE/11E) at 100%. Only when the tender asks for the UNEARTHED grade ("UE grade",
+  "unearthed", "(UE)") does it stay at 60% with a note to check.
+- **2.5 / 1.5 sq mm Cu multi-core priced from the control table is exact.** Such sizes exist only
+  in the control-cable table, so the line is priced as control cable at 100%.

@@ -120,7 +120,8 @@ LEGACY_HEADERS = [
 ALL_OUR_HEADERS = list(LEGACY_HEADERS)
 
 # Column labels we accept for the inputs, matched on normalized text.
-_DESC_LABELS = {"MATERIAL DESCRIPTION", "DESCRIPTION", "ITEM DESCRIPTION"}
+_DESC_LABELS = {"MATERIAL DESCRIPTION", "DESCRIPTION", "ITEM DESCRIPTION",
+                "DESCRIPTION OF ITEM", "DESCRIPTION OF ITEMS"}
 _CABLE_LABELS = {"CABLE DETAILS", "CABLE DETAIL"}
 _SUBCAT_LABELS = {"SUB-CATEGORY", "SUBCATEGORY", "SUB CATEGORY"}
 _SR_LABELS = {"SR NO", "SR. NO.", "SR.NO", "S.NO", "SNO", "SR NO."}
@@ -140,6 +141,35 @@ _CODE_LABELS = {"MATERIAL CODE", "ITEM CODE", "CODE"}
 _NOT_OURS = {
     "FERRULE": "ferrule -- in the Braco book; selection rule not given yet",
 }
+
+
+_REF_RE = re.compile(r"^=\+?\$?([A-Z]{1,3})\$?(\d+)$")
+
+
+def resolve_refs(values, formulas):
+    """Fill cells whose cached value is missing but whose formula is a plain
+    same-sheet reference (`=B451`, `=+B451`, `=$B$451`).
+
+    A workbook last saved by openpyxl carries NO cached values -- so a
+    termination line written `=+B451` (pointing at the cable line above it)
+    reads as blank, and the whole 8.2 block of DISTRIBUTION BOQ-R2 came back
+    "not a gland" after the cable step had re-saved the file (2026-12-04).
+    Only bare references are followed; anything with arithmetic stays blank.
+    """
+    from openpyxl.utils import column_index_from_string
+
+    def val(r, c, depth=0):
+        v = values[r][c] if r < len(values) and c < len(values[r]) else None
+        if v is not None or depth > 10:
+            return v
+        f = formulas[r][c] if r < len(formulas) and c < len(formulas[r]) else None
+        m = _REF_RE.match(f) if isinstance(f, str) else None
+        if not m:
+            return None
+        return val(int(m.group(2)) - 1, column_index_from_string(m.group(1)) - 1,
+                   depth + 1)
+
+    return [[val(r, c) for c in range(len(row))] for r, row in enumerate(values)]
 
 
 def find_block(grid, hdr_row):
@@ -274,11 +304,29 @@ def _infer_header(grid):
     }
 
 
+def _compact(s):
+    """Letters/digits only: "D E S C R I P T I O N" -> "DESCRIPTION",
+    "Sr. No" -> "SRNO". Tender BOQs letter-space their headers."""
+    return "".join(ch for ch in TL.norm_text(s) if ch.isalnum())
+
+
 def find_header(grid):
     """Locate the header row and the columns we need, by label not by number."""
     for r, row in enumerate(grid[:15]):
-        labels = {TL.norm_text(v): c for c, v in enumerate(row)}
-        desc = next((labels[k] for k in _DESC_LABELS if k in labels), None)
+        labels = {}
+        for c, v in enumerate(row):
+            if v in (None, ""):
+                continue
+            labels.setdefault(TL.norm_text(v), c)
+            labels.setdefault(_compact(v), c)
+        # match each label set on its compact form too
+        def _find(keys):
+            for k in keys:
+                for kk in (k, _compact(k)):
+                    if kk in labels:
+                        return labels[kk]
+            return None
+        desc = _find(_DESC_LABELS)
         if desc is None:
             continue
         # Columns WE wrote on an earlier run, identified by POSITION from the
@@ -296,10 +344,10 @@ def find_header(grid):
         return {
             "row": r,
             "desc": desc,
-            "cable": next((labels[k] for k in _CABLE_LABELS if k in labels), None),
-            "subcat": next((labels[k] for k in _SUBCAT_LABELS if k in labels), None),
-            "sr": next((labels[k] for k in _SR_LABELS if k in labels), None),
-            "code": next((labels[k] for k in _CODE_LABELS if k in labels), None),
+            "cable": _find(_CABLE_LABELS),
+            "subcat": _find(_SUBCAT_LABELS),
+            "sr": _find(_SR_LABELS),
+            "code": _find(_CODE_LABELS),
             "ours": ours,
             "block": start,
             "width": max((c for c, v in enumerate(row)
@@ -386,6 +434,9 @@ def _blank(reason):
 # that describes no cable. The earthing skill caps a heading at 120 characters
 # because it carries heading TEXT down as context; here the paragraph is parsed
 # once into two fields and never re-read per row, so its length is irrelevant.
+_LUG_NOUN_RE = re.compile(r"\bLUGS?\b|\bSOCKETS?\b")
+
+
 def section_scope(desc, brand=GL.DEFAULT_BRAND, prev=None):
     """Is this row a scope note? -> the scope it declares, or None.
 
@@ -407,6 +458,17 @@ def section_scope(desc, brand=GL.DEFAULT_BRAND, prev=None):
         # own rulebook does -- "The material of Lugs vary according to the
         # material of cable" -- so the conductor answers it, as a HOUSE rule at
         # a lower confidence than the client spelling it out.
+        rule = LL.HOUSE_METAL_RULE
+    if (rule is None and kind is None and (prev or {}).get("kind")
+            and _LUG_NOUN_RE.search(TL.norm_text(desc) or "")
+            and LL.asks_for_lugs(desc)):
+        # A scope note split into bullets, one per row: "> Double compression
+        # brass cable glands..." then "> Crimping-type bimetallic lugs/sockets
+        # suitable for aluminium/Copper conductors..." (DISTRIBUTION BOQ-R2
+        # 8.2, 2026-12-04). The lug bullet names no gland, so it was dropped and
+        # 42 termination lines got no lug. Under a gland scope already in force,
+        # a bullet that explicitly asks for lugs/sockets sets the same house
+        # rule -- metal from each row's own conductor, type from this text.
         rule = LL.HOUSE_METAL_RULE
     # The lug wording is kept only when the metal is settled by a RULE. A line
     # that merely happens to contain "ring" or a metal ("Copper wire earthing
@@ -668,8 +730,12 @@ def resolve_thread(row_text, job_thread=None):
 # over brass glands, and matching a bare "PVC" would flag the whole tender.
 _NONMETAL = r"(?:PVC|NYLON|PLASTIC|POLYAMIDE|POLYMER)"
 # ... qualifying GLAND, within four words, and NOT qualifying a shroud/hood.
+# Nor qualifying the BOX: "PG gland for FRP/PVC ENCLOSURE and metallic gland
+# for CRCA/metallic enclosure" (DOC-EL-57 10.5) names the enclosure, and a BOQ
+# line that never says which box it goes into is priced METAL (user decision,
+# 2026-12-17: "metal gland for all").
 _BODY_RE = re.compile(
-    rf"\b{_NONMETAL}\b(?!\s+(?:SHROUD|SHROUDING|HOOD|SLEEV))"
+    rf"\b{_NONMETAL}\b(?!\s+(?:SHROUD|SHROUDING|HOOD|SLEEV|ENCLOSURE|BOX|PANEL|JB\b|HOUSING))"
     r"(?:\s+\S+){0,4}?\s+GLANDS?\b")
 # "PG type" is unmistakable on its own: PG is a gland/thread standard, and no
 # brass DC range in either book is ordered by a PG size.
@@ -702,9 +768,55 @@ for _f in [
         "PROOF BRASS NICKEL PLEATED CABLE GLAND WITH ALL NECESSARY HARD WEARS "
         "LIKE LUGS & PVC HOOD.",
         "3.5C X 300 SQ.MM AL, XLPE FRLS",
+        # the box, not the gland (DOC-EL-57 10.5)
+        "THE PG GLAND TO BE CONSIDERED FOR FRP/PVC ENCLOSURE NAD METALLIC GLAND "
+        "TO BE CONSIDERED FOR CRCA/METALLIC ENCLOSURE.",
         "DC WP GLAND WITH PVC SHROUD"]:
     assert not asks_nonmetallic_gland(_f), f"should NOT flag: {_f}"
 del _t, _f
+
+
+# ---------------------------------------------------------------------------
+# Gland BODY: metal or plastic (user rules, 2026-12-17)
+#   1. Nothing said about plastic/metal            -> METAL, no question.
+#   2. The line asks for a PG / PVC gland          -> plastic, on an
+#      unarmoured / flexible / PVC cable.
+#   3. ... but the cable is ARMOURED               -> ASK the user first.
+#   4. The tender sets a CONDITION the line cannot settle ("PG gland for PVC
+#      enclosure, metallic gland for metallic enclosure", no box named on the
+#      line)                                       -> ASK the user first.
+#      Their answer is for THAT tender only, passed as --gland-body METAL|PG.
+# "ASK" rows stay red until answered; nothing is silently guessed.
+# ---------------------------------------------------------------------------
+GLAND_BODY = None        # per-tender answer to rule 4: None, "METAL" or "PG"
+
+_PLASTIC_BOX_RE = re.compile(
+    r"\b(?:PVC|FRP|PLASTIC|NYLON|POLYCARBONATE|GRP)\b[^.;]{0,20}?\bENCLOSURES?\b")
+_METAL_BOX_RE = re.compile(
+    r"\b(?:METAL|METALLIC|CRCA|MS|SS|STEEL)\b[^.;]{0,20}?\bENCLOSURES?\b")
+
+
+def enclosure_condition(text):
+    """True when the text makes the gland body depend on the enclosure type."""
+    t = TL.norm_text(text or "")
+    return bool(_PLASTIC_BOX_RE.search(t) and _METAL_BOX_RE.search(t))
+
+
+assert enclosure_condition(
+    "The PG gland to be considered for FRP/PVC enclosure nad Metallic gland to "
+    "be considered for CRCA/metallic enclosure.")
+assert not enclosure_condition("DC WP GLAND WITH PVC SHROUD")
+
+
+def _ask(out, why, conf=60):
+    whys = list(out.get("_whys") or []) + [why]
+    out["_whys"] = whys
+    out["confidence"] = f"{conf}%" if isinstance(conf, int) else conf
+    if conf == "REVIEW":
+        out["status"] = "REVIEW"
+    out["basis"] = join_pointers(list(out.get("_bits") or []), whys,
+                                 conf if isinstance(conf, int) else None)
+    return out
 
 
 def _flag_gland_body(out, req_text, primary, od, book, brand):
@@ -718,7 +830,25 @@ def _flag_gland_body(out, req_text, primary, od, book, brand):
         return out
     phrase = asks_nonmetallic_gland(req_text)
     if not phrase:
-        return out
+        if not enclosure_condition(req_text):
+            return out                                    # rule 1: metal
+        if GLAND_BODY == "METAL":
+            bits = list(out.get("_bits") or []) + [
+                "Metal gland: the tender's plastic-or-metal-by-enclosure "
+                "condition was answered METAL for this tender"]
+            out["_bits"] = bits
+            out["basis"] = join_pointers(bits, out.get("_whys") or [],
+                                         conf_pct(out))
+            return out
+        return _ask(out, "ASK USER: the tender says plastic (PG) gland for a "
+                         "PVC/FRP enclosure and metal for a metal enclosure, "
+                         "and this line does not say which enclosure. Priced "
+                         "as metal until answered (--gland-body METAL|PG).")
+    if "| armoured" in str(out.get("type") or "").lower():
+        out.update(code="", rate="", shroud_code="", shroud_rate="")  # no guess
+        return _ask(out, f"ASK USER: the line asks for a {phrase.lower()}, but "
+                         "the cable is ARMOURED - a plastic gland cannot clamp "
+                         "armour. Which gland?", conf="REVIEW")
     fam = TL.norm_text(primary.get("product_family"))
     mat = TL.norm_text(primary.get("material"))
     if "NYLON" in mat or "PG THREAD" in fam:
@@ -740,19 +870,16 @@ def _flag_gland_body(out, req_text, primary, od, book, brand):
         cands.sort(key=lambda g: (g.get("rate"), g.get("od_min_mm") or 0))
         alt = cands[0] if cands else None
 
-    why = (f"Enquiry asks for a {phrase.lower()}; priced from the "
-           f"{primary.get('product_family')} range")
-    why += (f". The book also has {alt.get('product_code')} "
-            f"({alt.get('product_family')}) at Rs "
-            f"{TL.norm_num(alt.get('rate'))} - CONFIRM which."
-            if alt else " - no PG range in the book fits this diameter. CONFIRM.")
-
-    conf = min(conf_pct(out) or 100, 60)
-    whys = list(out.get("_whys") or []) + [why]
-    out["_whys"] = whys
-    out["confidence"] = f"{conf}%"
-    out["basis"] = join_pointers(list(out.get("_bits") or []), whys, conf)
-    return out
+    # Rule 2 (user, 2026-12-17): a PLASTIC gland is never auto-priced. It goes
+    # to VENDOR QUOTATION. The brass gland is taken OFF the row so no list
+    # price stands in for it; the PG size is named so the enquiry can be sent.
+    # Lugs on the row are unaffected.
+    why = (f"VENDOR QUOTATION: the line asks for a {phrase.lower()}; plastic "
+           "glands are not auto-priced")
+    why += (f". Size to ask for: about {alt.get('product_code')} "
+            f"(cable OD {TL.norm_num(dia)} mm)." if alt else ".")
+    out.update(code="", rate="", shroud_code="", shroud_rate="")
+    return _ask(out, why, conf="REVIEW")
 
 
 def price_row(desc, cable_cell, subcat, book,
@@ -794,7 +921,11 @@ def price_row(desc, cable_cell, subcat, book,
 
     kind = GL.classify_gland(desc, brand=brand)
     scoped = False
-    if (kind is None or kind.get("undecidable")) and inherited_kind is not None:
+    # Only a line that names NO gland borrows the section's. A line whose own
+    # words ask for something the book cannot supply (flameproof on an
+    # unarmoured cable) stays REVIEW: falling back put an ARMOURED weatherproof
+    # gland on unarmoured explosion-proof cables (DOC-EL-57, 2026-12-17).
+    if kind is None and inherited_kind is not None:
         kind, scoped = inherited_kind, True
     if kind is None:
         out = _merge_lug(_blank(""), lug)
@@ -838,9 +969,16 @@ def price_row(desc, cable_cell, subcat, book,
     if mapped is not None:
         primary = GL.mapped_catalog_row(mapped, glands, thread=thread)
         if primary is not None:
+            fam = TL.norm_text(primary.get("product_family"))
+            mins = [g.get("od_min_mm") for g in glands
+                    if TL.norm_text(g.get("brand")) == TL.norm_text(primary.get("brand"))
+                    and TL.norm_text(g.get("product_family")) == fam
+                    and g.get("od_min_mm") is not None]
+            smallest = bool(mins) and primary.get("od_min_mm") is not None \
+                and float(primary["od_min_mm"]) <= min(float(m) for m in mins)
             v = _verdict(primary, None, [], od, kind, thread, thread_why,
                          type_label, shrouds, brand, mapped=mapped,
-                         scoped=scoped)
+                         scoped=scoped, smallest=smallest)
             v = _flag_gland_body(v, req_text, primary, od, book, brand)
             return _restate(_merge_lug(v, lug), lug)
 
@@ -872,7 +1010,7 @@ def price_row(desc, cable_cell, subcat, book,
 
 
 def _verdict(primary, alternate, notes, od, kind, thread, thread_why,
-             type_label, shrouds, brand, mapped=None, scoped=False):
+             type_label, shrouds, brand, mapped=None, scoped=False, smallest=False):
     """Build the answer for a chosen gland, whichever path chose it.
 
     One place, so the looked-up and the derived answer can never drift into
@@ -900,7 +1038,17 @@ def _verdict(primary, alternate, notes, od, kind, thread, thread_why,
                         f"{kind['label']} -- the price list prints no part "
                         "number for this range, so order by size")
         bits.append(f"Thread: {GL.thread_label(primary)} -- {thread_why}")
-        if mapped.get("notes"):
+        thin = re.search(r"([\d.]+)\s*mm sits outside this part's ([\d.]+)-([\d.]+) band",
+                         str(mapped.get("notes") or ""))
+        if thin and smallest and float(thin.group(1)) < float(thin.group(2)):
+            # RULE (user, 2026-12-17, all tenders): a cable a little thinner than
+            # the SMALLEST gland of its kind takes that smallest gland, and the
+            # price counts as exact. Only when the team's own master already picked
+            # that smallest gland - a thinner cable with no team pick stays REVIEW,
+            # and a cable too THICK for its band still asks.
+            bits.append(f"Cable ({thin.group(1)} mm) is a little thinner than the smallest "
+                        f"gland ({thin.group(2)}-{thin.group(3)} mm) - smallest gland used")
+        elif mapped.get("notes"):
             conf = min(conf, 60)
             whys.append(str(mapped["notes"]).lstrip("; ")
                         + " -- please confirm")
@@ -1081,6 +1229,34 @@ def _map_kind(kind):
             "unarmoured weatherproof": "unarmoured"}.get(kind.get("label"))
 
 
+# A full tender BOQ lists each cable TWICE: once to supply it (in metres) and
+# once to terminate it (in numbers), often with the termination's description
+# a formula pointing back at the cable line. Without a unit check the gland
+# landed on the metre line and the termination line stayed empty -- caught by
+# the user on DISTRIBUTION BOQ-R2, 2026-12-04 (13.2.x priced, 13.3.x blank).
+_UOM_HEADERS = {"UNIT", "UNITS", "UOM", "U.O.M", "U.O.M."}
+_LENGTH_UNITS = {"M", "MTR", "MTRS", "MT", "MTS", "METER", "METERS", "METRE",
+                 "METRES", "RM", "RMT", "RMTR", "R.M", "RUNNING METER", "KM"}
+
+
+def _uom_column(grid, hdr):
+    """The unit column by label, or None. Only a LABELLED header row counts:
+    on an inferred header there is no label to trust, and without a unit
+    column the rule above simply does not apply (behaviour unchanged)."""
+    if hdr.get("inferred"):
+        return None
+    row = grid[hdr["row"]] if hdr["row"] < len(grid) else []
+    for c, v in enumerate(row):
+        if (TL.norm_text(v) or "") in _UOM_HEADERS:
+            return c
+    return None
+
+
+_HEADING_METAL_RE = re.compile(r"\b(?:AL|CU|ALUMINIUM|ALUMINUM|COPPER)\b", re.I)
+_HEADING_CABLE_RE = re.compile(r"\bCABLE\b", re.I)
+_PART_END_RE = re.compile(r"^\s*(?:END\s+OF\b|PART[\s-]*[A-Z]{1,3}\s*:)", re.I)
+
+
 def price_sheet(grid, book, brand=GL.DEFAULT_BRAND, job_thread=None, hdr=None):
     """-> (header_info, [(row_index, verdict, context), ...]).
 
@@ -1094,6 +1270,8 @@ def price_sheet(grid, book, brand=GL.DEFAULT_BRAND, job_thread=None, hdr=None):
         return None, []
     out = []
     scope = None
+    block_head = None   # the cable heading in force, e.g. "1.1kV, CU, XLPE, UNARMOURED ..."
+    uom_col = _uom_column(grid, hdr)
     # An inferred header has no label row to skip: its first line is the
     # client's own, and on this tender that first line IS the scope note.
     for r in range(hdr.get("walk_from", hdr["row"] + 1), len(grid)):
@@ -1109,6 +1287,22 @@ def price_sheet(grid, book, brand=GL.DEFAULT_BRAND, job_thread=None, hdr=None):
         # A scope note updates what is in force and is not itself priced. It
         # cannot swallow a cable line: section_scope() returns None for any row
         # that describes one.
+        # A cable HEADING (no unit, names a conductor, describes no single
+        # cable) states the metal, the armour and "EXPLOSION PROOF" once for
+        # the bare "4CX10 Sq.mm" lines under it. Read alone those lines lost
+        # all three: unarmoured cables took armoured glands, explosion-proof
+        # blocks took ordinary ones, and copper lines got no lug (DOC-EL-57,
+        # 2026-12-17). The heading names ONE metal and ONE armour, so unlike a
+        # scope note it is safe to read alongside the line.
+        unit_here = (TL.norm_text(row[uom_col]) if uom_col is not None
+                     and uom_col < len(row) else None)
+        dtxt = str(desc).strip()
+        if (not unit_here and GL.parse_cable_spec(dtxt) is None
+                and _HEADING_METAL_RE.search(dtxt) and _HEADING_CABLE_RE.search(dtxt)
+                and not GL.is_gland_line(dtxt)):
+            block_head = dtxt
+        elif _PART_END_RE.search(dtxt):
+            block_head = None
         declared = section_scope(desc, brand=brand, prev=scope)
         if declared is not None:
             scope = declared
@@ -1118,10 +1312,23 @@ def price_sheet(grid, book, brand=GL.DEFAULT_BRAND, job_thread=None, hdr=None):
                 "desc": str(desc).strip(),
             }))
             continue
+        if block_head and GL.parse_cable_spec(dtxt) is not None:
+            desc = f"{dtxt} | {block_head}"
         verdict = price_row(desc, cell("cable"), cell("subcat"),
                             book, brand=brand,
                             row_text=row_inputs(row, hdr),
                             job_thread=job_thread, scope=scope)
+        if uom_col is not None and verdict.get("status") != "N/A":
+            u = TL.norm_text(row[uom_col] if uom_col < len(row) else None)
+            u = (u or "").rstrip(".")
+            if u in _LENGTH_UNITS:
+                verdict = _blank(
+                    f"Cable supply line (unit {row[uom_col]}) - its gland and "
+                    "lugs belong on the cable end termination line for the "
+                    "same cable, not here.")
+            elif not u:
+                verdict = _blank("No unit on this line - a description or "
+                                 "sub-line, not an orderable termination.")
         out.append((r, verdict, {
             "sr": cell("sr"), "code": cell("code"),
             "desc": str(desc).strip(),

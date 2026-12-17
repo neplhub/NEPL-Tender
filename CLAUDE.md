@@ -2,6 +2,34 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Master rules (user, 2026-12-17) - these come before everything below
+
+1. **When unsure, ask first, then act.** Whenever two rules conflict, a line fits more than one
+   pattern, or there is more than one sensible way to go, stop and ask the user ONE simple question
+   before writing anything. Never pick a direction silently: a wrong answer that looks finished is
+   worse than a question.
+2. **Every rule must be generic.** A fix for one tender must work for every tender. Before adding
+   a rule to a master (e.g. the Keywords tab), test it against lines it could clash with and ask
+   about any clash first.
+3. **Do not ask about per-tender commercial figures.** Discount and margin change every tender and
+   the team fills them in. Make routine decisions yourself and state them in one line.
+4. **Final deliverable:** one sheet holding the tender's own columns plus the supply columns
+   (LP, Disc, Net Rate, Amount, Margin, Net Rate, Amount; N-T on DOC-EL-57), auto-filled from every
+   category's working file. Exact prices get a very light green fill; rough or missing ones are red
+   for the team to check; everything else is left as it is.
+5. The user may write in Hindi; always reply in short, simple English.
+6. **ONE WORKBOOK PER TENDER, ONE TAB PER CATEGORY - the standard for every tender (user,
+   2026-12-17).** The team never opens per-step files. Each tender gets one workbook
+   (`Working/<tender> - PRICING WORKBOOK.xlsx`, built by `tender-workbook/scripts/build_workbook.py`)
+   with: Status (running done/pending counter), Final (tender columns + supply N-T, green/red),
+   Summary, Categorization (designed), one tab per category holding only its lines in the raw
+   layout with their headings, and Unsorted. Every line carries a Route tag (Price List / Vendor
+   Quotation / Calculation); the team can ask to re-tag a line (`tab_overrides` in workspace.json,
+   this tender only unless made a rule). Step files stay in `Working/<step>/` as background files.
+7. **After ANY change to this project's code, rules or masters, ASK the user whether to push it to
+   GitHub (user, 2026-12-17).** Never push without that yes; never skip the question. Repo:
+   github.com/neplhub/NEPL-Tendor (use the `neplhub` gh account).
+
 ## What this is
 
 A **tender-estimation pricing system**, not a conventional app. It has **five independent pricing categories** that share a philosophy but no code:

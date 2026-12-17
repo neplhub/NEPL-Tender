@@ -183,7 +183,11 @@ _NOT_STRIP_RULES = [
     ("LIGHTNING",
      "lightning protection -- a separate category (LA/LPS) on the tender master",
      r"\bLIGHTNING\b|\bAIR\s*TERMINAL\b|\bDOWN\s*CONDUCTOR\b|"
-     r"\bROOF\s*CONDUCTOR\b|\bSURGE\s*COUNTER\b|\bEQUIPOTENTIAL\b|"
+     # "...GI Strip - Grid & its riser UP TO equipotential bar" is an earthing
+     # conductor that ENDS at the bar (DISTRIBUTION BOQ-R2, 2026-12-04, two
+     # strip lines worth ~4,200 m refused). The bar itself still trips this.
+     r"\bROOF\s*CONDUCTOR\b|\bSURGE\s*COUNTER\b|"
+     r"(?<!\bTO\s)(?<!\bUPTO\s)\bEQUIPOTENTIAL\b|"
      r"\b62305\b|\b62561\b|\bVDE\s*0185\b|\bLPS\b"),
     ("PROTECTION_DEVICE",
      "an earth-fault protection device, not earthing material",
@@ -745,6 +749,11 @@ def _selftest():
        "NO_SIZE", "a lighting pole is not an earthing strip")
     ok(kind("Lightning down conductor 25x3 GI") == "LIGHTNING",
        "lightning IS caught")
+    eq(kind("75mm x 12mm Hot dipped (Min. 86 micron Zinc thickness) GI Strip - "
+            "Grid & its riser up to equipotential bar"),
+       "STRIP", "a strip that runs UP TO the equipotential bar is earthing")
+    eq(kind("75 x 12mm GI Equipotential bar of 500 mm length."),
+       "LIGHTNING", "...the equipotential bar itself is still refused")
 
     # --- and the ones that ARE strips -------------------------------------
     for good in [

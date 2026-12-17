@@ -424,15 +424,15 @@ def _hole_ladder(rows):
         return rows, "this range is not listed by hole size"
     at = [h for h in holes if h in PREFER_HOLE_ALIASES]
     if at:
-        return ([r for r in rows if float(r["hole_dia_mm"]) == at[0]],
+        return ([r for r in rows if r.get("hole_dia_mm") is not None and float(r["hole_dia_mm"]) == at[0]],
                 "hole 10 mm (what we normally buy for copper)")
     below = [h for h in holes if h < PREFER_HOLE]
     if below:
         h = max(below)
-        return ([r for r in rows if float(r["hole_dia_mm"]) == h],
+        return ([r for r in rows if r.get("hole_dia_mm") is not None and float(r["hole_dia_mm"]) == h],
                 f"no 10 mm hole at this size, so took the next biggest ({h} mm)")
     h = min(h for h in holes if h > PREFER_HOLE)
-    return ([r for r in rows if float(r["hole_dia_mm"]) == h],
+    return ([r for r in rows if r.get("hole_dia_mm") is not None and float(r["hole_dia_mm"]) == h],
             f"this size starts at {h} mm hole, so took that")
 
 

@@ -1,0 +1,1353 @@
+# Gland pricing — DOC-EL-57_R1_BOQ FOR ELECTRIFICATION WORKS_12.01.2026_CATEGORIZED.xlsx
+
+Generated 2026-12-17 16:41  
+Gland make: **METAL CRAFT**
+
+- **36** lines priced
+- **71** REVIEW (no gland, no rate)
+- **642** not a gland line
+
+All figures are printed list prices, ex-works. Taxes and packing extra. **No discount applied.**
+
+## Priced
+
+| Sr | Item | Gland | Rate | Conf | Reason |
+|---|---|---|---|---|---|
+| 10.51 | 3.5CX300 Sq.mm | 1.1kV, AL, XLPE, ARMOURED,  | **MCW 012** | 4197 | 100% | - Gland: from our End Termination Kit master sheet (row 196)
+- Cable outer dia: 61 mm
+- Thread: ET 3" -- our standard, as nobody asked for a thread
+- Gland type (weatherproof, armoured) comes from the note at the top of the sheet -- this line does not say it
+- Shroud: MCW 012 Rs 144
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-259
+- Lug size: 300 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.52 | 3.5CX240 Sq.mm | 1.1kV, AL, XLPE, ARMOURED,  | **MCW 011** | 3530 | 100% | - Gland: from our End Termination Kit master sheet (row 194)
+- Cable outer dia: 56 mm
+- Thread: ET 2 1/2" -- our standard, as nobody asked for a thread
+- Gland type (weatherproof, armoured) comes from the note at the top of the sheet -- this line does not say it
+- Shroud: MCW 011 Rs 119
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-236
+- Lug size: 240 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.53 | 3.5CX185 Sq.mm | 1.1kV, AL, XLPE, ARMOURED,  | **MCW 010** | 2396 | 100% | - Gland: from our End Termination Kit master sheet (row 192)
+- Cable outer dia: 50 mm
+- Thread: ET 2" -- our standard, as nobody asked for a thread
+- Gland type (weatherproof, armoured) comes from the note at the top of the sheet -- this line does not say it
+- Shroud: MCW 010 Rs 70
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-234
+- Lug size: 185 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.54 | 3.5CX150 Sq.mm | 1.1kV, AL, XLPE, ARMOURED,  | **MCW 09** | 2184 | 100% | - Gland: from our End Termination Kit master sheet (row 190)
+- Cable outer dia: 45 mm
+- Thread: ET 2" -- our standard, as nobody asked for a thread
+- Gland type (weatherproof, armoured) comes from the note at the top of the sheet -- this line does not say it
+- Shroud: MCW 09 Rs 70
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-232
+- Lug size: 150 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.55 | 3.5CX120 Sq.mm | 1.1kV, AL, XLPE, ARMOURED,  | **MCW 09** | 2184 | 100% | - Gland: from our End Termination Kit master sheet (row 188)
+- Cable outer dia: 41 mm
+- Thread: ET 2" -- our standard, as nobody asked for a thread
+- Gland type (weatherproof, armoured) comes from the note at the top of the sheet -- this line does not say it
+- Shroud: MCW 09 Rs 70
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-230
+- Lug size: 120 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.56 | 3.5CX95 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, F | **MCW 08** | 1866 | 100% | - Gland: from our End Termination Kit master sheet (row 186)
+- Cable outer dia: 37.2 mm
+- Thread: ET 2" -- our standard, as nobody asked for a thread
+- Gland type (weatherproof, armoured) comes from the note at the top of the sheet -- this line does not say it
+- Shroud: MCW 08 Rs 70
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-227
+- Lug size: 95 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.57 | 3.5CX70 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, F | **MCW 07** | 1546 | 100% | - Gland: from our End Termination Kit master sheet (row 184)
+- Cable outer dia: 34 mm
+- Thread: ET 1 1/2" -- our standard, as nobody asked for a thread
+- Gland type (weatherproof, armoured) comes from the note at the top of the sheet -- this line does not say it
+- Shroud: MCW 07 Rs 58
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-225
+- Lug size: 70 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.58 | 3.5CX50 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, F | **MCW 05** | 921 | 100% | - Gland: from our End Termination Kit master sheet (row 182)
+- Cable outer dia: 29.5 mm
+- Thread: ET 1 1/4" -- our standard, as nobody asked for a thread
+- Gland type (weatherproof, armoured) comes from the note at the top of the sheet -- this line does not say it
+- Shroud: MCW 05 Rs 30
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-224
+- Lug size: 50 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.59 | 3.5CX35 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, F | **MCW 04** | 732 | 100% | - Gland: from our End Termination Kit master sheet (row 180)
+- Cable outer dia: 25.8 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gland type (weatherproof, armoured) comes from the note at the top of the sheet -- this line does not say it
+- Shroud: MCW 04 Rs 25
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-221
+- Lug size: 35 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.6 | 4CX25 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, | **MCW 04** | 732 | 100% | - Gland: from our End Termination Kit master sheet (row 230)
+- Cable outer dia: 25 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gland type (weatherproof, armoured) comes from the note at the top of the sheet -- this line does not say it
+- Shroud: MCW 04 Rs 25
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-253
+- Lug size: 25 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- rates differ slightly by hole at this size (Rs 9.2, Rs 9.65); took the lowest
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.61 | 3.5CX150 Sq.mm | 1.1kV, AL, XLPE, ARMOURED,  | **MCF 09** | 2445 | 100% | - Gland: from our End Termination Kit master sheet (row 190)
+- Cable outer dia: 45 mm
+- Thread: ET 2" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCF 09 Rs 70
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-232
+- Lug size: 150 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.62 | 4CX25 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, | **MCF 04** | 908 | 100% | - Gland: from our End Termination Kit master sheet (row 230)
+- Cable outer dia: 25 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCF 04 Rs 25
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: aluminium ring type
+- Lug part no: AT-253
+- Lug size: 25 sq.mm -- for aluminium the hole size does not change the rate
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- rates differ slightly by hole at this size (Rs 9.2, Rs 9.65); took the lowest
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: AL, matching the cable's conductor |
+| 10.63 | 4CX16 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, F | **MCW 01A UN** | 413 | 100% | - Gland: from our End Termination Kit master sheet (row 257)
+- Cable outer dia: 17.8 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01A UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-657
+- Lug size: 16 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.64 | 4CX10 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, F | **MCW 01A UN** | 413 | 100% | - Gland: from our End Termination Kit master sheet (row 255)
+- Cable outer dia: 17.5 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01A UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-855
+- Lug size: 10 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.65 | 4CX06 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, F | **MCW 01A UN** | 413 | 100% | - Gland: from our End Termination Kit master sheet (row 253)
+- Cable outer dia: 15.5 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01A UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-545
+- Lug size: 6 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.66 | 4CX04 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, F | **MCW 01S UN** | 340 | 100% | - Gland: from our End Termination Kit master sheet (row 251)
+- Cable outer dia: 14.2 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01S UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-763
+- Lug size: 4 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.67 | 4CX2.5 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED,  | **MCW 01SS UN** | 285 | 100% | - Gland: from our End Termination Kit master sheet (row 329)
+- Cable outer dia: 12.2 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01SS UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-762
+- Lug size: 2.5 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.68 | 12CX2.5 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, | **MCW 01A UN** | 413 | 100% | - Gland: from our End Termination Kit master sheet (row 343)
+- Cable outer dia: 17.7 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01A UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-762
+- Lug size: 2.5 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 12 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.69 | 3CX25 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, F | **MCW 02 UN** | 492 | 100% | - Gland: from our End Termination Kit master sheet (row 155)
+- Cable outer dia: 19.5 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 02 UN Rs 18
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-552
+- Lug size: 25 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 3 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.7 | 3CX10 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, F | **MCW 01A UN** | 413 | 100% | - Gland: from our End Termination Kit master sheet (row 151)
+- Cable outer dia: 16.2 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01A UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-855
+- Lug size: 10 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 3 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.71 | 3CX06 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, F | **MCW 01A UN** | 413 | 100% | - Gland: from our End Termination Kit master sheet (row 149)
+- Cable outer dia: 15 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01A UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-545
+- Lug size: 6 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 3 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.72 | 3CX04 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, F | **MCW 01S UN** | 340 | 100% | - Gland: from our End Termination Kit master sheet (row 147)
+- Cable outer dia: 13.5 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01S UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-763
+- Lug size: 4 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 3 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.73 | 3CX2.5 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED,  | **MCW 01SS UN** | 285 | 100% | - Gland: from our End Termination Kit master sheet (row 327)
+- Cable outer dia: 11.4 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01SS UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-762
+- Lug size: 2.5 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 3 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.8 | 4CX120 Sq.mm | 1.1KV, HR, PVC, CU, FLEX, FR, | **MCW 08 UN** | 1710 | 100% | - Gland: from our End Termination Kit master sheet (row 269)
+- Cable outer dia: 37.5 mm
+- Thread: ET 2" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 08 UN Rs 58
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-700
+- Lug size: 120 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.81 | 3CX4 Sq.mm | 1.1KV, HR, PVC, CU, FLEX, FR, C | **MCW 01S UN** | 340 | 100% | - Gland: from our End Termination Kit master sheet (row 147)
+- Cable outer dia: 13.5 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01S UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-763
+- Lug size: 4 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 3 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.83 | 1CX150 Sq.mm | 1.1kV, CU, FLEX cable- GREEN  | **MCW 03 UN** | 534 | 100% | - Gland: from our End Termination Kit master sheet (row 47)
+- Cable outer dia: 21.5 mm
+- Thread: METRIC M28 -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 03 UN Rs 18
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-676
+- Lug size: 150 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.84 | 1CX120 Sq.mm | 1.1kV, CU, FLEX cable- GREEN  | **MCW 02 UN** | 492 | 100% | - Gland: from our End Termination Kit master sheet (row 45)
+- Cable outer dia: 19 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 02 UN Rs 18
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-700
+- Lug size: 120 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.85 | 1CX95 Sq.mm | 1.1kV, CU, FLEX cable- GREEN Y | **MCW 01A UN** | 413 | 100% | - Gland: from our End Termination Kit master sheet (row 43)
+- Cable outer dia: 17.5 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01A UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-359
+- Lug size: 95 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.86 | 1CX70 Sq.mm | 1.1kV, CU, FLEX cable- GREEN Y | **MCW 01A UN** | 413 | 100% | - Gland: from our End Termination Kit master sheet (row 41)
+- Cable outer dia: 16 mm
+- Thread: ET 1" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01A UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-358
+- Lug size: 70 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.87 | 1CX50 Sq.mm | 1.1kV, CU, FLEX cable- GREEN Y | **MCW 01S UN** | 340 | 100% | - Gland: from our End Termination Kit master sheet (row 39)
+- Cable outer dia: 14 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01S UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-556
+- Lug size: 50 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.88 | 1CX35 Sq.mm | 1.1kV, CU, FLEX cable- GREEN Y | **MCW 01S UN** | 340 | 100% | - Gland: from our End Termination Kit master sheet (row 37)
+- Cable outer dia: 13 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01S UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-554
+- Lug size: 35 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.89 | 1CX25 Sq.mm | 1.1kV, CU, FLEX cable- GREEN Y | **MCW 01SS UN** | 285 | 100% | - Gland: from our End Termination Kit master sheet (row 35)
+- Cable outer dia: 12 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01SS UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-552
+- Lug size: 25 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.9 | 1CX16 Sq.mm | 1.1kV, CU, FLEX cable- GREEN Y | **MCW 01SS UN** | 285 | 100% | - Gland: from our End Termination Kit master sheet (row 33)
+- Cable outer dia: 10 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01SS UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-657
+- Lug size: 16 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.91 | 1CX10 Sq.mm | 1.1kV, CU, FLEX cable- GREEN Y | **MCW 01SS UN** | 285 | 100% | - Gland: from our End Termination Kit master sheet (row 31)
+- Cable outer dia: 9.5 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01SS UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-855
+- Lug size: 10 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.92 | 1CX06 Sq.mm | 1.1kV, CU, FLEX cable- GREEN Y | **MCW 01SS UN** | 285 | 60% | Why 60%:
+- team's choice: 8.5mm sits outside this part's 9-13 band -- please confirm
+
+Details:
+- Gland: from our End Termination Kit master sheet (row 30)
+- Cable outer dia: 8.5 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01SS UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-545
+- Lug size: 6 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+| 10.93 | 1CX04 Sq.mm | 1.1kV, CU, FLEX cable- GREEN Y | **MCW 01SS UN** | 285 | 60% | Why 60%:
+- team's choice: 8mm sits outside this part's 9-13 band -- please confirm
+
+Details:
+- Gland: from our End Termination Kit master sheet (row 29)
+- Cable outer dia: 8 mm
+- Thread: ET 3/4" -- our standard, as nobody asked for a thread
+- Gas group not stated -- priced as IIA/IIB (IIC is a different approval and costs more)
+- Shroud: MCW 01SS UN Rs 11
+- Metal gland: the tender's plastic-or-metal-by-enclosure condition was answered METAL for this tender
+- Lug: copper tube heavy type
+- Lug part no: CT-763
+- Lug size: 4 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor |
+
+## REVIEW — no gland proposed
+
+- **Sr None** SOCKET PANELS-NORMAL  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 4.96** • Supply, Installation,Testing and Commissioning of 1-MACDB1  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 4.97** • Supply, Installation,Testing and Commissioning of 1-MACDB2  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.01** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.02** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.03** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.04** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.05** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.06** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.07** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.08** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.09** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.1** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.11** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.12** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.13** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.14** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.15** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.16** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.17** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.18** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.19** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.2** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.21** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.22** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.23** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.24** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.25** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.26** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.27** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.28** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr None** SOCKET DISTRIBUTION BOARDS-NORMAL  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.29** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.3** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.31** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.32** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.33** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.34** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.35** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.36** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr None** SOCKET DISTRIBUTION BOARDS-EMERGENCY  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.37** • Supply, Installation, Testing, and Commissioning (SITC) of  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.38** • Supply, Installation,Testing and Commissioning (SITC) of U  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.39** • Supply, Installation,Testing and Commissioning (SITC) of U  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.4** • Supply, Installation,Testing and Commissioning (SITC) of U  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.41** • Supply, Installation,Testing and Commissioning (SITC) of U  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.42** • Supply, Installation,Testing and Commissioning (SITC) of U  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.43** • Supply, Installation,Testing and Commissioning (SITC) of U  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.44** • Supply, Installation,Testing and Commissioning (SITC) of U  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.45** • Supply, Installation,Testing and Commissioning (SITC) of U  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.46** • Supply, Installation,Testing and Commissioning (SITC) of U  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 5.47** • Supply, Installation,Testing and Commissioning (SITC) of U  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 10.04** • Supply, installation, testing and termination of H.T cable  
+  lug line, but no rate: cannot read a size for the lug from this line
+- **Sr 10.74** 4CX10 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CABLE (2XY-FR  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-855
+- Lug size: 10 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.75** 4CX06 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CABLE (2XY-FR  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-545
+- Lug size: 6 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.76** 4CX04 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CABLE (2XY-FR  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-763
+- Lug size: 4 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.77** 4CX2.5 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CABLE (2XY-F  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-762
+- Lug size: 2.5 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 4 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.78** 3CX10 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CABLE (2XY-FR  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-855
+- Lug size: 10 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 3 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.79** 3CX2.5 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CABLE (2XY-F  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-762
+- Lug size: 2.5 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 3 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.82** 3CX4 Sq.mm | 1.1KV, HR, PVC, CU, FLEX, FR, CABLE (Y) - LT CA  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-763
+- Lug size: 4 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 3 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.94** 1CX2.5 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW COLOUR FO  
+  - no cable diameter available -- not in the diameter reference table, and the client's note gives none either
+- Lug: copper tube heavy type
+- Lug part no: CT-762
+- Lug size: 2.5 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.95** 1CX70 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW COLOUR FOR  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-358
+- Lug size: 70 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.96** 1CX16 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW COLOUR FOR  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-657
+- Lug size: 16 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.97** 1CX10 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW COLOUR FOR  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-855
+- Lug size: 10 sq.mm, hole 10 mm (what we normally buy for copper) -- 10 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.98** 1CX06 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW COLOUR FOR  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-545
+- Lug size: 6 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 10.99** 1CX04 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW COLOUR FOR  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-763
+- Lug size: 4 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 11** 1CX2.5 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW COLOUR FO  
+  - description asks for a flameproof gland on an unarmoured/flexible cable; the book has no unarmoured flameproof range
+- Lug: copper tube heavy type
+- Lug part no: CT-762
+- Lug size: 2.5 sq.mm, no 10 mm hole at this size, so took the next biggest (8.0 mm) -- 8 mm
+- Lug qty: 1 nos (1 per core, part cores rounded up)
+- The sheet does not say which lug type, so priced as ring type
+- Lug metal: CU, matching the cable's conductor
+- **Sr 11.03** Installation, Testing and Commissioning (ITC) of IP65 & IK08  
+  lug line, but no rate: cannot read a size for the lug from this line
+- **Sr 11.24** • Supply, Installation, Testing and Commissioning (S.I.T.C)   
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 13.24** 100x100 mm with 4 way 10A, terminals and dual cable entry pr  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+- **Sr 18.03** 10 Dia Stainless steel Air Terminal- 3 Mtrs Long;Special Fix  
+  lug line, but no rate: the line does not say whether the lug is aluminium or copper
+
+## Not a gland line
+
+- Sr None Part-A: H.T EQUIPMENTS (F.I.I) — Not a gland line.
+- Sr 1 • Un-loading, shifting, Installation, Testing and  — Not a gland line.
+- Sr 1.01 • Installation,Testing and Commissioning of Main 1 — Not a gland line.
+- Sr 1.02 • Installation,Testing and Commissioning of Of 11  — Not a gland line.
+- Sr 1.03 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr 1.04 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr 1.05 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr 1.06 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr 1.07 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr 1.08 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr 1.09 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr 1.1 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr 1.11 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr 1.12 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr 1.13 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr 1.14 • Installation,Testing and Commissioning Of 11 KV  — Not a gland line.
+- Sr None End of Part-A:  H.T EQUIPMENTS (F.I.I) — Not a gland line.
+- Sr None Part-B: DRY TYPE TRANSFORMERS (F.I.I) — Not a gland line.
+- Sr 2 • Un-loading, shifting, Installation, Alignment, T — Not a gland line.
+- Sr 2.01 • Installation, Testing and Commissioning of one 3 — Not a gland line.
+- Sr 2.02 • Installation, Testing and Commissioning of one 2 — Not a gland line.
+- Sr 2.03 • Installation, Testing and Commissioning of one 1 — Not a gland line.
+- Sr None End of Part-B:  DRY TYPE TRANSFORMERS (F.I.I) — Not a gland line.
+- Sr None Part-C: LT PANEL (INCOMER RATING > 1000A) (F.I.I) — Not a gland line.
+- Sr 3 • Un-loading, shifting, Installation, Testing and  — Not a gland line.
+- Sr 3.01 • Installation,Testing and Commissioning of Main D — Not a gland line.
+- Sr 3.02 • Installation,Testing and Commissioning of Main D — Not a gland line.
+- Sr 3.03 • Installation,Testing and Commissioning of Main D — Not a gland line.
+- Sr 3.04 • Installation,Testing and Commissioning of Main D — Not a gland line.
+- Sr 3.05 • Installation,Testing and Commissioning of Emerge — Not a gland line.
+- Sr 3.06 • Installation,Testing and Commissioning of Main D — Not a gland line.
+- Sr None End of Part-C:  LT PANEL (INCOMER RATING > 1000A)  — Not a gland line.
+- Sr None Part-D: LT PANEL (INCOMER RATING < 1000A) — Not a gland line.
+- Sr 4 • Supply, Un-loading, shifting, Installation, Test — Not a gland line.
+- Sr None UPS PANELS — Not a gland line.
+- Sr 4.01 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.02 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr None EMERGENCY MAIN DISTRIBUTION PANEL — Not a gland line.
+- Sr 4.03 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr None PROCESS PANELS-NORMAL — Not a gland line.
+- Sr 4.04 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.05 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.06 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.07 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.08 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.09 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.1 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.11 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.12 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.13 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.14 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.15 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.16 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.17 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.18 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.19 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.2 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.21 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr None PROCESS PANELS-EMERGENCY — Not a gland line.
+- Sr 4.22 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.23 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.24 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.25 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.26 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.27 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.28 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.29 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr None UTILITY PANELS-NORMAL — Not a gland line.
+- Sr 4.3 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.31 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.32 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.33 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.34 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.35 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.36 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.37 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.38 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.39 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.4 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.41 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.42 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.43 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.44 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.45 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.46 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.47 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.48 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.49 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.5 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.51 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.52 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.53 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.54 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.55 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.56 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.57 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.58 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.59 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.6 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.61 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.62 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.63 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.64 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.65 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.66 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.67 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.68 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.69 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.7 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.71 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.72 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.73 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.74 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.75 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr None UTILITY PANELS-EMERGENCY — Not a gland line.
+- Sr 4.76 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.77 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.78 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.79 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.8 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.81 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.82 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.83 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.84 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.85 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.86 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.87 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.88 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.89 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.9 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr None LIGHTING PANELS-NORMAL — Not a gland line.
+- Sr 4.91 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.92 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr None LIGHTING PANELS-EMERGENCY — Not a gland line.
+- Sr 4.93 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.94 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr 4.95 • Supply, Installation,Testing and Commissioning o — Not a gland line.
+- Sr None ACTIVE HARMONIC PANEL — Not a gland line.
+- Sr 4.98 • Installation,Testing and Commissioning of of 150 — Not a gland line.
+- Sr 4.99 • Installation,Testing and Commissioning of of 200 — Not a gland line.
+- Sr 4.1 • Installation,Testing and Commissioning of of 300 — Not a gland line.
+- Sr None STATIC VAR GENRATION PANEL — Not a gland line.
+- Sr 4.101 • Installation,Testing and Commissioning of of 300 — Not a gland line.
+- Sr 4.102 • Installation,Testing and Commissioning of of 475 — Not a gland line.
+- Sr 4.103 • Installation,Testing and Commissioning of of 600 — Not a gland line.
+- Sr None End of Part-D:  LT PANEL (INCOMER RATING < 1000A) — Not a gland line.
+- Sr None Part-E: DISTRIBUTION BOARDS — Not a gland line.
+- Sr 5 • Supply, Installation, Testing, and Commissioning — Not a gland line.
+- Sr None LIGHTING DISTRIBUTION BOARDS-NORMAL — Not a gland line.
+- Sr None LIGHTING DISTRIBUTION BOARDS-EMERGENCY — Not a gland line.
+- Sr None IT DISTRIBUTION BOARDS-EMERGENCY (OUTGOING CABLE & — Not a gland line.
+- Sr None CONTROL DISTRIBUTION BOARDS-EMERGENCY (OUTGOING CA — Not a gland line.
+- Sr None End of Part-E:  DISTRIBUTION BOARDS — Not a gland line.
+- Sr None Part-F: BATTERY & BATTERY CHARGER (F.I.I) — Not a gland line.
+- Sr 6 • Installation, Alignment, Testing, and Commission — Not a gland line.
+- Sr None End of Part-F: BATTERY & BATTERY CHARGER (F.I.I) — Not a gland line.
+- Sr None Part-G: UNINTERRUPTIBLE POWER SUPPLY (F.I.I) — Not a gland line.
+- Sr 7 UNINTERRUPTIBLE POWER SUPPLY (UPS) — Not a gland line.
+- Sr 7.01 • Installation, Alignment, Unloading, Shifting, Te — Not a gland line.
+- Sr 7.02 • Installation, Alignment, Unloading, Shifting, Te — Not a gland line.
+- Sr 7.03 • Installation, Alignment, Unloading, Shifting, Te — Not a gland line.
+- Sr 7.04 • Installation, Alignment, Unloading, Shifting, Te — Not a gland line.
+- Sr 7.05 • Installation, Alignment, Unloading, Shifting, Te — Not a gland line.
+- Sr 7.06 • Installation, Alignment, Unloading, Shifting, Te — Not a gland line.
+- Sr 7.07 • Installation, Alignment, Unloading, Shifting, Te — Not a gland line.
+- Sr 7.08 • Installation, Alignment, Unloading, Shifting, Te — Not a gland line.
+- Sr 7.09 • Installation, Alignment, Unloading, Shifting, Te — Not a gland line.
+- Sr None End of Part-G: UNINTERRUPTIBLE POWER SUPPLY (F.I.I — Not a gland line.
+- Sr None Part-H: LT BUSDUCT-PROCESS BBT WITH INTERMIDEATE T — Not a gland line.
+- Sr 8 • SITC (Supply, installation, testing and commissi — Not a gland line.
+- Sr None Distribution type -BBT (with intermediate tap of b — Not a gland line.
+- Sr 8.01 2000A ,75KA bus duct — Not a gland line.
+- Sr 8.02 Straight length feeder type - in door — Not a gland line.
+- Sr 8.03 90 degree bend/Elbow - in door — Not a gland line.
+- Sr 8.04 TPN copper flexible at PCC end — Not a gland line.
+- Sr 8.05 Flange end with bi-metallic strip at PCC and SLT e — Not a gland line.
+- Sr None Distribution type -BBT (with intermediate tap of b — Not a gland line.
+- Sr 8.06 2500A ,75KA bus duct — Not a gland line.
+- Sr 8.07 Straight length feeder type - in door — Not a gland line.
+- Sr 8.08 90 degree bend/Elbow - in door — Not a gland line.
+- Sr 8.09 TPN copper flexible at PCC and SLT end — Not a gland line.
+- Sr 8.1 Flange end with bi-metallic strip at PCC and SLT e — Not a gland line.
+- Sr None Metallic Tap off boxes/plugs for machines, Light w — Not a gland line.
+- Sr 8.11 40A, TP+N, 75KA, TH., MCCB (o/c, s/c, e/f) — Not a gland line.
+- Sr 8.12 50A, TP+N, 75KA, TH., MCCB (o/c, s/c, e/f) — Not a gland line.
+- Sr 8.13 80A, TP+N, 75KA, TH., MCCB (o/c, s/c, e/f) — Not a gland line.
+- Sr 8.14 140A, TP+N, 75KA, MP., MCCB (o/c, s/c, e/f) — Not a gland line.
+- Sr 8.15 180A, TP+N, 75KA, MP., MCCB (o/c, s/c, e/f) — Not a gland line.
+- Sr 8.16 315A, TP+N, 75KA, MP., MCCB (o/c, s/c, e/f) — Not a gland line.
+- Sr 8.17 350A, TP+N, 75KA, MP., MCCB (o/c, s/c, e/f) — Not a gland line.
+- Sr 8.18 400A, TP+N, 75KA, MP., MCCB (o/c, s/c, e/f) — Not a gland line.
+- Sr 8.19 500A, TP+N, 75KA, MP., MCCB (o/c, s/c, e/f) — Not a gland line.
+- Sr 8.2 630A, TP+N, 75KA, MP., MCCB (o/c, s/c, e/f) — Not a gland line.
+- Sr 8.21 800A, TP+N, 75KA, MP., MCCB (o/c, s/c, e/f) — Not a gland line.
+- Sr None End Cap — Not a gland line.
+- Sr 8.22 2000A — Not a gland line.
+- Sr 8.23 2500A — Not a gland line.
+- Sr None Accessories — Not a gland line.
+- Sr 8.24 Hanger Clamps — Not a gland line.
+- Sr 8.25 Hanger Rods 10/12mm — Not a gland line.
+- Sr 8.26 Anchor fasteners 10/12mm — Not a gland line.
+- Sr 8.27 G.I prefabricated Steel Structure support/wire rop — Not a gland line.
+- Sr None End of Part-H: LT BUSDUCT-PROCESS BBT WITH INTERMI — Not a gland line.
+- Sr None Part-I: LOCAL PUSH BUTTON STATION — Not a gland line.
+- Sr 9.01 S.I.T.C of indoor type ON/OFF push button station  — Not a gland line.
+- Sr 9.02 S.I.T.C of Outdoor type (IP-65) ON/OFF push button — Not a gland line.
+- Sr 9.03 S.I.T.C of Outdoor type (IP-65) ON/OFF push button — Not a gland line.
+- Sr 9.04 S.I.T.C of Outdoor type (IP-65) ON/OFF push button — Not a gland line.
+- Sr 9.05 S.I.T.C of Outdoor type (IP-65) ON/OFF push button — Not a gland line.
+- Sr 9.06 S.I.T.C of Outdoor type (IP-65) ON/OFF push button — Not a gland line.
+- Sr None End of Part-I: LOCAL PUSH BUTTON STATION — Not a gland line.
+- Sr None Part-J: HT-LT CABLE WITH TERMINATION — Not a gland line.
+- Sr 10 • Supply,Unloading, shifting, testing, laying,  cl — Not a gland line.
+- Sr None 11kV, AL, XLPE, ARMOURED, FR, CABLE (A2XFY-FR) — Not a gland line.
+- Sr 10.01 3CX400 Sq.mm | 11kV, AL, XLPE, ARMOURED, FR, CABLE — Not a gland line.
+- Sr 10.02 3CX300 Sq.mm | 11kV, AL, XLPE, ARMOURED, FR, CABLE — Not a gland line.
+- Sr 10.03 3CX240 Sq.mm | 11kV, AL, XLPE, ARMOURED, FR, CABLE — Not a gland line.
+- Sr None 11kV, AL, XLPE, ARMOURED, FR, CABLE (A2XFY-FR) - H — Not a gland line.
+- Sr 10.05 3CX400 Sq.mm | 11kV, AL, XLPE, ARMOURED, FR, CABLE — Not a gland line.
+- Sr 10.06 3CX300 Sq.mm | 11kV, AL, XLPE, ARMOURED, FR, CABLE — Not a gland line.
+- Sr 10.07 3CX240 Sq.mm | 11kV, AL, XLPE, ARMOURED, FR, CABLE — Not a gland line.
+- Sr 10.08 • Supply,Installation,Unloading, shifting, testing — Not a gland line.
+- Sr None 1.1kV, AL, XLPE, ARMOURED, FR, CABLE (A2XFY-FR) (R — Not a gland line.
+- Sr 10.09 3.5CX300 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, CA — Not a gland line.
+- Sr 10.1 3.5CX240 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, CA — Not a gland line.
+- Sr 10.11 3.5CX185 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, CA — Not a gland line.
+- Sr 10.12 3.5CX150 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, CA — Not a gland line.
+- Sr 10.13 3.5CX120 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, CA — Not a gland line.
+- Sr 10.14 3.5CX95 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, CAB — Not a gland line.
+- Sr 10.15 3.5CX70 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, CAB — Not a gland line.
+- Sr 10.16 3.5CX50 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, CAB — Not a gland line.
+- Sr 10.17 3.5CX35 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, CAB — Not a gland line.
+- Sr 10.18 4CX25 Sq.mm | 1.1kV, AL, XLPE, ARMOURED, FR, CABLE — Not a gland line.
+- Sr None 1.1kV, CU, XLPE, UNARMOURED, FR, CABLE (2XY-FR) (R — Not a gland line.
+- Sr 10.19 4CX16 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CAB — Not a gland line.
+- Sr 10.2 4CX10 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CAB — Not a gland line.
+- Sr 10.21 4CX06 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CAB — Not a gland line.
+- Sr 10.22 4CX04 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CAB — Not a gland line.
+- Sr 10.23 4CX2.5 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CA — Not a gland line.
+- Sr 10.24 12CX2.5 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, C — Not a gland line.
+- Sr 10.25 3CX25 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CAB — Not a gland line.
+- Sr 10.26 3CX10 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CAB — Not a gland line.
+- Sr 10.27 3CX06 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CAB — Not a gland line.
+- Sr 10.28 3CX04 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CAB — Not a gland line.
+- Sr 10.29 3CX2.5 Sq.mm | 1.1kV, CU, XLPE, UNARMOURED, FR, CA — Not a gland line.
+- Sr None 1.1KV, HR, PVC, CU, FLEX, FR, CABLE (Y) (Refer- AN — Not a gland line.
+- Sr 10.3 4CX120 Sq.mm | 1.1KV, HR, PVC, CU, FLEX, FR, CABLE — Not a gland line.
+- Sr 10.31 3CX4 Sq.mm | 1.1KV, HR, PVC, CU, FLEX, FR, CABLE ( — Not a gland line.
+- Sr 10.32 3CX2.5 Sq.mm (Scope Includes Termination) | 1.1KV, — Not a gland line.
+- Sr None 1.1kV, CU, FLEX cable- GREEN YELLOW COLOUR FOR EAR — Not a gland line.
+- Sr 10.33 1CX150 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW — Not a gland line.
+- Sr 10.34 1CX120 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW — Not a gland line.
+- Sr 10.35 1CX95 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW  — Not a gland line.
+- Sr 10.36 1CX70 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW  — Not a gland line.
+- Sr 10.37 1CX50 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW  — Not a gland line.
+- Sr 10.38 1CX35 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW  — Not a gland line.
+- Sr 10.39 1CX25 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW  — Not a gland line.
+- Sr 10.4 1CX16 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW  — Not a gland line.
+- Sr 10.41 1CX10 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW  — Not a gland line.
+- Sr 10.42 1CX06 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW  — Not a gland line.
+- Sr 10.43 1CX04 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW  — Not a gland line.
+- Sr 10.44 1CX2.5 Sq.mm | 1.1kV, CU, FLEX cable- GREEN YELLOW — Not a gland line.
+- Sr None 1.1kV, CU, FR WIRE (IT DISTRIBUTION) — Not a gland line.
+- Sr 10.45 2Cx2.5 sqmm CU/XLPE/PVC/FR WIRE + 1Cx2.5 sqmm CU/X — Not a gland line.
+- Sr 10.46 2Cx4 sqmm CU/XLPE/PVC/FR WIRE + 1Cx4 sqmm CU/XLPE/ — Not a gland line.
+- Sr 10.47 2Rx1Cx2.5 sqmm CU/XLPE/PVC/FR WIRE + 1Cx6 sqmm CU/ — Not a gland line.
+- Sr 10.48 5Cx6 sqmm CU/XLPE/PVC/FR WIRE (Scope Includes Term — Not a gland line.
+- Sr None 1.1kV, CU, FR WIRE (CONTROL DISTRIBUTION) — Not a gland line.
+- Sr 10.49 2Cx4 sqmm CU/XLPE/PVC/FR WIRE + 1Cx4 sqmm CU/XLPE/ — Not a gland line.
+- Sr 10.5 • Supply, installation, testing, glanding and temi — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr None 1.1kV, AL, XLPE, ARMOURED, FR, CABLE (A2XFY-FR) -  — Not a gland line.
+- Sr None 1.1kV, AL, XLPE, ARMOURED, FR, CABLE (A2XFY-FR) -  — Not a gland line.
+- Sr None 1.1kV, CU, XLPE, UNARMOURED, FR, CABLE (2XY-FR) -  — Not a gland line.
+- Sr None 1.1kV, CU, XLPE, UNARMOURED, FR, CABLE (2XY-FR) -  — Not a gland line.
+- Sr None 1.1KV, HR, PVC, CU, FLEX, FR, CABLE (Y) - LT CABLE — Not a gland line.
+- Sr None 1.1KV, HR, PVC, CU, FLEX, FR, CABLE (Y) - LT CABLE — Not a gland line.
+- Sr None 1.1kV, CU, FLEX cable- GREEN YELLOW COLOUR FOR EAR — Not a gland line.
+- Sr None 1.1kV, CU, FLEX cable- GREEN YELLOW COLOUR FOR EAR — Not a gland line.
+- Sr None End of Part-J: HT-LT CABLE WITH TERMINATION — Not a gland line.
+- Sr None Part-K: LIGHT FIXTURE (F.I.I) — Not a gland line.
+- Sr 11 • Installation, Testing and Commissioning (ITC) of — Instruction line - no cable on it to size a gland on.
+- Sr 11.01 Installation, Testing and Commissioning (ITC) of L — Not a gland line.
+- Sr 11.02 Installation, Testing and Commissioning (ITC) of E — Not a gland line.
+- Sr 11.04 Installation, Testing and Commissioning (ITC) of E — Not a gland line.
+- Sr 11.05 Installation, Testing and Commissioning (ITC) of L — Not a gland line.
+- Sr 11.06 Installation, Testing and Commissioning (ITC) of E — Not a gland line.
+- Sr 11.07 Installation, Testing and Commissioning (ITC) of 4 — Not a gland line.
+- Sr 11.08 Installation, Testing and Commissioning (ITC) of u — Not a gland line.
+- Sr 11.09 Installation, Testing and Commissioning (ITC) of u — Not a gland line.
+- Sr 11.1 Installation, Testing and Commissioning (ITC) of r — Not a gland line.
+- Sr 11.11 Installation, Testing and Commissioning (ITC) of r — Not a gland line.
+- Sr 11.12 Installation, Testing and Commissioning (ITC) of R — Not a gland line.
+- Sr 11.13 Installation, Testing and Commissioning (ITC) of E — Not a gland line.
+- Sr 11.14 Installation, Testing and Commissioning (ITC) of r — Not a gland line.
+- Sr 11.15 Installation, Testing and Commissioning (ITC) of R — Not a gland line.
+- Sr 11.16 Installation, Testing and Commissioning (ITC) of E — Not a gland line.
+- Sr 11.17 Installation, Testing and Commissioning (ITC) of e — Not a gland line.
+- Sr 11.18 Installation, Testing and Commissioning (ITC) of E — Not a gland line.
+- Sr 11.19 Installation, Testing and Commissioning (ITC) of I — Not a gland line.
+- Sr 11.2 Installation, Testing and Commissioning (ITC) of E — Not a gland line.
+- Sr 11.21 Installation, Testing and Commissioning (ITC) of 4 — Not a gland line.
+- Sr 11.22 Installation, Testing and Commissioning (ITC) of 1 — Not a gland line.
+- Sr 11.23 Installation, Testing and Commissioning (ITC) of E — Not a gland line.
+- Sr 11.25 • Supply, Installation, Testing and Commissioning  — Not a gland line.
+- Sr 11.26 S.I.T.C of 2X12W Emergency industrial exit light w — Not a gland line.
+- Sr 11.27 S.I.T.C of 2X12W Emergency industrial exit light ( — Not a gland line.
+- Sr 11.28 S.I.T.C of 2X12W Emergency industrial exit light ( — Not a gland line.
+- Sr 11.29 S.I.T.C of 2X12W Emergency industrial exit light ( — Not a gland line.
+- Sr 11.3 S.I.T.C of Exit Signages with 2 hrs. battery back  — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr None End of Part-K: LIGHT FIXTURE (F.I.I) — Not a gland line.
+- Sr None Part-L: CABLE TRAY — Not a gland line.
+- Sr 12 • Supply, Unloading, Lifting, shifting and install — Not a gland line.
+- Sr None Electro galvanized Cable Tray straight Length. — Not a gland line.
+- Sr 12.01 1000 X 150 X 2.5 mm wide ladder type — Not a gland line.
+- Sr 12.02 750 X 150 X 2.0 mm wide ladder type — Not a gland line.
+- Sr 12.03 600 X 150 X 2.0 mm wide ladder type — Not a gland line.
+- Sr 12.04 450 X 100 X 2.0 mm wide ladder type — Not a gland line.
+- Sr 12.05 300 X 100 X 1.5 mm wide ladder type — Not a gland line.
+- Sr 12.06 300 X 100 X 1.5 mm wide perforated type — Not a gland line.
+- Sr 12.07 200 X 100 X 1.5 mm wide perforated type — Not a gland line.
+- Sr 12.08 150 X 100 X 1.5 mm wide perforated type — Not a gland line.
+- Sr 12.09 100 X 50 X 1.5 mm wide perforated type — Not a gland line.
+- Sr None Electro galvanized cable tray cover of minimum hei — Not a gland line.
+- Sr 12.1 1000mm wide ladder type(thickness - 1.5MM) with fi — Not a gland line.
+- Sr 12.11 750mm wide ladder type(thickness - 1.5MM) with fix — Not a gland line.
+- Sr 12.12 600mm wide ladder type(thickness - 1.5MM) with fix — Not a gland line.
+- Sr 12.13 450mm wide ladder type(thickness - 1.5MM) with fix — Not a gland line.
+- Sr 12.14 300mm wide ladder type(thickness - 1.5MM) with fix — Not a gland line.
+- Sr 12.15 300mm wide perforated type(thickness - 1.5MM) with — Not a gland line.
+- Sr 12.16 200mm wide perforated type(thickness - 1.5MM) with — Not a gland line.
+- Sr 12.17 150mm wide perforated type(thickness - 1.5MM) with — Not a gland line.
+- Sr 12.18 100mm wide ladder type(thickness - 1.5MM) with fix — Not a gland line.
+- Sr None Electro galvanized Cable Tray straight Length. (IT — Not a gland line.
+- Sr 12.19 300 X 100 X 1.5 mm wide perforated type — Not a gland line.
+- Sr 12.2 100 X 50 X 1.5 mm wide perforated type — Not a gland line.
+- Sr None Electro galvanized Cable Tray straight Length. (CO — Not a gland line.
+- Sr 12.21 300 X 100 X 1.5 mm wide perforated type — Not a gland line.
+- Sr 12.22 100 X 50 X 1.5 mm wide perforated type — Not a gland line.
+- Sr 12.23 • Supply, Unloading, Lifting, shifting and install — Not a gland line.
+- Sr None Hot dip galvanized Cable Tray straight Length. — Not a gland line.
+- Sr 12.24 1000 X 150 X 2.5 mm wide ladder type — Not a gland line.
+- Sr 12.25 750 X 150 X 2.0 mm wide ladder type — Not a gland line.
+- Sr 12.26 600 X 150 X 2.0 mm wide ladder type — Not a gland line.
+- Sr 12.27 450 X 100 X 2.0 mm wide ladder type — Not a gland line.
+- Sr 12.28 300 X 100 X 1.5 mm wide ladder type — Not a gland line.
+- Sr 12.29 150 X 100 X 1.5 mm wide perforated type — Not a gland line.
+- Sr 12.3 100 X 50 X 1.5 mm wide perforated type — Not a gland line.
+- Sr None Hot dip galvanized  cable tray cover of minimum he — Not a gland line.
+- Sr 12.31 1000mm wide ladder type(thickness - 1.5MM) with fi — Not a gland line.
+- Sr 12.32 750mm wide ladder type(thickness - 1.5MM) with fix — Not a gland line.
+- Sr 12.33 600mm wide ladder type(thickness - 1.5MM) with fix — Not a gland line.
+- Sr 12.34 450mm wide ladder type(thickness - 1.5MM) with fix — Not a gland line.
+- Sr 12.35 300mm wide ladder type(thickness - 1.5MM) with fix — Not a gland line.
+- Sr 12.36 150mm wide perforated type(thickness - 1.5MM) with — Not a gland line.
+- Sr 12.37 100mm wide ladder type(thickness - 1.5MM) with fix — Not a gland line.
+- Sr None Hot dip galvanized Cable Tray straight Length. (CO — Not a gland line.
+- Sr 12.38 450 X 100 X 2.0 mm wide ladder type — Not a gland line.
+- Sr 12.39 300 X 100 X 1.5 mm wide ladder type — Not a gland line.
+- Sr 12.4 150 X 100 X 1.5 mm wide perforated type — Not a gland line.
+- Sr 12.41 • Supply, Unloading, Lifting, shifting and install — Not a gland line.
+- Sr None FRP Cable Tray straight Length. — Not a gland line.
+- Sr 12.42 800 X 150 X 4.0 mm wide ladder type — Not a gland line.
+- Sr 12.43 450 X 100 X 4.0 mm wide ladder type — Not a gland line.
+- Sr 12.44 300 X 100 X 4.0 mm wide ladder type — Not a gland line.
+- Sr 12.45 300 X 100 X 4.0 mm wide perforated type
+→ Quoted f — Not a gland line.
+- Sr 12.46 200 X 50 X 4.0 mm wide ladder type
+→ Quoted for 20 — Not a gland line.
+- Sr 12.47 150 X 50 X 4.0 mm wide ladder type
+→ Quoted for 15 — Not a gland line.
+- Sr None FRP cable tray cover of minimum height of 25mm — Not a gland line.
+- Sr 12.48 600mm wide ladder type(thickness - 3.0MM) with fix — Not a gland line.
+- Sr 12.49 300mm wide ladder type(thickness - 3.0MM) with fix — Not a gland line.
+- Sr 12.5 300 X 100 X 4.0 mm wide perforated type(thickness  — Not a gland line.
+- Sr 12.51 200mm wide ladder type(thickness - 3.0MM) with fix — Not a gland line.
+- Sr 12.52 150mm wide ladder type(thickness - 3.0MM) with fix — Not a gland line.
+- Sr None FRP Cable Tray straight Length. (IT DISTRBUTION) — Not a gland line.
+- Sr 12.53 100 X 50 X 4.0 mm wide ladder type
+→Thickness: 3mm — Not a gland line.
+- Sr None FRP Cable Tray straight Length. (CONTROL DISTRBUTI — Not a gland line.
+- Sr 12.54 100 X 50 X 4.0 mm wide ladder type
+→Thickness: 3mm — Not a gland line.
+- Sr None Light point wiring in FRP conduit alongwith all ac — Not a gland line.
+- Sr 12.55 20mm FRP conduit — Not a gland line.
+- Sr 12.56 25mm FRP conduit
+→Quoted for 24mm dia. 3mm thick F — Not a gland line.
+- Sr 12.57 32mm FRP conduit
+→Quoted for 30.5mm dia. 3mm thick — Not a gland line.
+- Sr None End of Part-L: CABLE TRAY — Not a gland line.
+- Sr None Part-M: POINT WIRING — Not a gland line.
+- Sr 13 S.I.T.C of Light point wiring as details below — Not a gland line.
+- Sr None Light point wiring in PVC conduit alongwith all ac — Not a gland line.
+- Sr 13.01 20mm PVC conduit — Not a gland line.
+- Sr 13.02 25mm PVC conduit — Not a gland line.
+- Sr 13.03 32mm PVC conduit — Not a gland line.
+- Sr None Light point wiring in Heavy Duty GI conduit alongw — Not a gland line.
+- Sr 13.04 20mm Heavy Duty GI  PVC conduit (LMS) — Not a gland line.
+- Sr 13.04a 20mm Heavy Duty GI  conduit — Not a gland line.
+- Sr 13.05 25mm Heavy Duty GI  PVC conduit (LMS) — Not a gland line.
+- Sr 13.05a 25mm Heavy Duty GI  conduit — Not a gland line.
+- Sr 13.06 32mm Heavy Duty GI  PVC conduit (LMS) — Not a gland line.
+- Sr 13.07 40mm Heavy Duty GI PVC conduit (LMS) — Not a gland line.
+- Sr 13.08 50mm Heavy Duty GI PVC conduit (LMS) — Not a gland line.
+- Sr 13.09 65mm Heavy Duty GI conduit — Not a gland line.
+- Sr 13.1 80mm Heavy Duty GI conduit — Not a gland line.
+- Sr 13.11 100mm Heavy Duty GI conduit — Not a gland line.
+- Sr 13.12 125mm Heavy Duty GI conduit — Not a gland line.
+- Sr 13.13 150mm Heavy Duty GI conduit — Not a gland line.
+- Sr None Light point wiring in Corrugated Flexible GI condu — Not a gland line.
+- Sr 13.14 20mm Corrugated Flexible GI conduit — Not a gland line.
+- Sr 13.15 25mm Corrugated Flexible GI conduit — Not a gland line.
+- Sr 13.16 32mm Corrugated Flexible GI conduit — Not a gland line.
+- Sr 13.17 Junction box with cover and out lets for GI condui — Not a gland line.
+- Sr None Light point wiring in HDPE conduit alongwith all a — Not a gland line.
+- Sr 13.18 20mm HDPE conduit — Not a gland line.
+- Sr 13.19 25mm HDPE conduit — Not a gland line.
+- Sr 13.2 32mm HDPE conduit — Not a gland line.
+- Sr 13.21 Supply and Installation of Casing and caping of 25 — Not a gland line.
+- Sr 13.22 Supply and Installation of Casing and caping of 50 — Not a gland line.
+- Sr 13.23 S.I.T.C of square tube of size (25 mm x 25 mm x 3  — Not a gland line.
+- Sr None S.I.T.C of polycobonate junction boxes (Concealed/ — Not a gland line.
+- Sr None S.I.T.C of pipe for under ground cable laying / ea — Not a gland line.
+- Sr 13.25 S.I.T.C. OF 50 MM Dia HOT Dip gi pipe for under gr — Not a gland line.
+- Sr 13.26 S.I.T.C. OF 100 MM Dia HOT Dip gi pipe for under g — Not a gland line.
+- Sr 13.27 S.I.T.C. OF 150 MM Dia HOT Dip gi pipe for under g — Not a gland line.
+- Sr 13.28 S.I.T.C. OF 50 MM Dia uPVC pipe for under ground c — Not a gland line.
+- Sr 13.29 S.I.T.C. OF 100 MM Dia uPVC pipe for under ground  — Not a gland line.
+- Sr 13.3 S.I.T.C. OF 150 MM Dia  uPVC  pipe for under groun — Not a gland line.
+- Sr None End of Part-M: POINT WIRING — Not a gland line.
+- Sr None Part-N: DISTRIBUTION BOARDS AND POWER SOCKETS — Not a gland line.
+- Sr 14 S.I.T.C of Distribution boards and power sockets.  — Not a gland line.
+- Sr None Industrial type with double door arrangement for D — Not a gland line.
+- Sr 14.01 1-Phase MCB DB (IP-55) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.02 1-Phase MCB DB (IP-55) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.03 1-Phase MCB DB (IP-65) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.04 1-Phase MCB DB (IP-55) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.05 1-Phase MCB DB (IP-55) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.06 1-Phase MCB DB (IP-55) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.07 1-Phase MCB DB (IP-65) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.08 1-Phase MCB DB (IP-65) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.09 1-Phase MCB DB (IP-55) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.1 1-Phase MCB DB (IP-65) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.11 1-Phase MCB DB (IP-55) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.12 1-Phase MCB DB (IP-65) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.13 1-Phase MCB DB (IP-55) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.14 1-Phase MCB DB (IP-65) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.15 1-Phase MCB DB (IP-55) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.16 1-Phase MCB DB (IP-65) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.17 1-Phase MCB DB (IP-55) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.18 1-Phase MCB DB (IP-65) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.19 1-Phase MCB DB (IP-55) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.2 1-Phase MCB DB (IP-65) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.21 1-Phase MCB DB (IP-65) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.22 1-Phase MCB DB (IP-65) along with 16A DP RCBO (30m — Not a gland line.
+- Sr 14.23 Maintenance Socket Box (IP-65) With (MCB-D-32A/3P+ — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.24 Maintenance Socket Box (IP-65) With (MCB-D-32A/3P+ — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.25 Maintenance Socket Box (IP-65) With (MCB-D-32A/3P+ — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.26 Maintenance Socket Box (IP-65) With (MCB-D-32A/3P+ — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.27 Maintenance Socket Box (IP-65) With (MCB-D-32A/3P+ — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.28 Multi receptacle system (IP65) with 1x63A FP ELMCB — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.29 S.I.T.C of Plug & Socket shall conforms to IEC 603 — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.3 Industrial Type, 1 X 16A, 1 Phase, 240V, 2P+E, Pow — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.31 Industrial Type, 1 X 16A, 1 Phase, 240V, 2P+E, Pow — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.32 Industrial Type, 1 X 16A, 1 Phase, 240V, 2P+E, Pow — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.33 Industrial Type, 1 X 16A, 1 Phase, 240V, 2P+E, Pow — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.34 Industrial Type, 1 X 16A, 1 Phase, 240V, 2P+E, Pow — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.35 Industrial Type, 1 X 16A, 3 Phase, 415V, 3P+E, Pow — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.36 Waterproof Disconnect Switch Box (IP65)  K1, Inter — Not a gland line.
+- Sr 14.37 Explosion-Proof Disconnect Switch Box  K5, Interna — Not a gland line.
+- Sr 14.38 Waterproof Disconnect Switch Box (IP65)  anti-corr — Not a gland line.
+- Sr 14.39 Explosion-Proof Disconnect Switch Box  anti-corros — Not a gland line.
+- Sr 14.4 Waterproof Disconnect Switch Box (IP65)  K2, Inter — Not a gland line.
+- Sr 14.41 Disconnect switch box, Isolating Switch Box: 250V  — Not a gland line.
+- Sr 14.42 Disconnect switch box, Disconnect switch box:250V  — Not a gland line.
+- Sr 14.43 Modular switches, including all acessories such as — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.44 Modular Universal Type - 6/10 A -5 pin for 250 V A — Not a gland line.
+- Sr 14.45 Modular Universal Type - 6/10 A -5 pin for 250 V A — Not a gland line.
+- Sr 14.46 Modular Universal Type - 6/10 A -5 pin for 250 V A — Not a gland line.
+- Sr 14.47 Modular Universal Type - 6/10 A -5 pin for 250 V A — Not a gland line.
+- Sr 14.48 Modular Universal Type - 6/10 A -5 pin for 250 V A — Not a gland line.
+- Sr 14.49 Modular Universal Type - 6/10 A -5 pin for 250 V A — Not a gland line.
+- Sr 14.5 Modular Universal Type Power Socket Of 20A Capacit — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 14.51 6A, 230V, 1 switch module — Not a gland line.
+- Sr 14.52 6A, 230V, 1 switch module (IP-65) — Not a gland line.
+- Sr 14.53 6A, 230V, 2 switch module — Not a gland line.
+- Sr 14.54 6A, 230V, 2 switch module (IP-65) — Not a gland line.
+- Sr 14.55 6A, 230V, 3 switch module — Not a gland line.
+- Sr 14.56 6A, 230V, 3 switch module (IP-65) — Not a gland line.
+- Sr 14.57 6A, 230V, 4 switch module — Not a gland line.
+- Sr 14.58 6A, 230V, 2 way switch module — Not a gland line.
+- Sr 14.59 Acousto-Optic Control Switch — Not a gland line.
+- Sr 14.6 Acousto-Optic Control Switch (IP-65) — Not a gland line.
+- Sr 14.61 Additional of one module of switch/socket. — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr None End of Part-N: DISTRIBUTION BOARDS AND POWER SOCKE — Not a gland line.
+- Sr None Part-O: STRUCTURAL STEEL — Not a gland line.
+- Sr 15 S.I of Fabricated supports for cable trays, panels — Not a gland line.
+- Sr 15.01 Fabrication of base/mounting frames for installati — Not a gland line.
+- Sr 15.02 Fabrication of base/mounting frames for installati — Not a gland line.
+- Sr None End of Part-O: STRUCTURAL STEEL — Not a gland line.
+- Sr None Part-P: EXCAVATION AND BACK FILLING — Not a gland line.
+- Sr 16 S.I. and excavation and back filling for laying un — Not a gland line.
+- Sr 16.01 Excavation and back filling for single layer of bu — Not a gland line.
+- Sr 16.02 S.I.T.C of G.I Cable Route Marker at every 50M and — Not a gland line.
+- Sr None End of Part-P: EXCAVATION AND BACK FILLING — Not a gland line.
+- Sr None Part-Q: SAFETY DEVICES — Not a gland line.
+- Sr 17 Supply and installation of Sub station safety devi — Not a gland line.
+- Sr 17.01 1.1 KV voltage withstanding capacity electrical in — Not a gland line.
+- Sr 17.02 11 KV voltage withstanding capacity electrical ins — Not a gland line.
+- Sr 17.03 Danger boards HT — Not a gland line.
+- Sr 17.04 Danger boards LT — Not a gland line.
+- Sr 17.05 Shock treatment charts,fire bucket dully filled wi — Not a gland line.
+- Sr 17.06 First aid box — Not a gland line.
+- Sr 17.07 11KV Air Discharge Rod — Not a gland line.
+- Sr 17.08 Discharge rod for 66kV switchyard — Not a gland line.
+- Sr 17.09 Rescue hook and arc flash suit & HT voltage detect — Not a gland line.
+- Sr 17.1 Hand Gloves Suitable for 11KV — Not a gland line.
+- Sr None End of Part-Q: SAFETY DEVICES — Not a gland line.
+- Sr None Part-R: LIGHTNING PROTECTION SYSTEM — Not a gland line.
+- Sr 18 Supplying, Erection, Installation, Testing & commi — Not a gland line.
+- Sr 18.01 AT Solid aluminium blunt tip with base- 10 mm dia  — Not a gland line.
+- Sr 18.02 10 Dia Stainless steel Air termination- 3 Mtrs Lon — Not a gland line.
+- Sr 18.04 Aluminium solid conductor  8 mm dia — Not a gland line.
+- Sr 18.05 Holder -Aluminium for fixing 8 mm dia Conductor — Not a gland line.
+- Sr 18.06 Standing seam Holder-SS- for fixing conductor Hold — Not a gland line.
+- Sr 18.07 Expansion Piece -Aluminium WITHOUT connectors — Not a gland line.
+- Sr 18.08 Straight Splicer -SS - for 8 & 10 dia conductor — Not a gland line.
+- Sr 18.09 Universal cross and T Connector -SS - for 8mm dia  — Not a gland line.
+- Sr 18.1 Straight Splicer -SS - for 8 & 10 dia conductor — Not a gland line.
+- Sr 18.11 Holder -SS-Round for fixing conductor on pipe;Hold — Not a gland line.
+- Sr 18.12 Aluminium solid conductor  8 mm dia — Not a gland line.
+- Sr 18.13 Holder -Aluminium for fixing 8 mm dia Conductor — Not a gland line.
+- Sr 18.14 I Beam Holder-SS-  for Fixing  Al conductor with I — Not a gland line.
+- Sr 18.15 Test link- SS for Round to Flat conductor for 8-10 — Not a gland line.
+- Sr None End of Part-R: LIGHTNING PROTECTION SYSTEM — Not a gland line.
+- Sr None Part-S: ETAP ANALYSIS — Not a gland line.
+- Sr 19 • The scope of work also include ETAP Study of ent — Not a gland line.
+- Sr None End of Part-S: ETAP ANALYSIS — Not a gland line.
+- Sr None Part-T: 3D MODELING — Not a gland line.
+- Sr 20 • The scope of work also include preparation of 3D — Not a gland line.
+- Sr None End of Part-T: 3D MODELING — Not a gland line.
+- Sr None Part-U: PRE FABRICATED SUPPORT — Not a gland line.
+- Sr 21 Supply & Installation of Modular Support Channel S — Not a gland line.
+- Sr 21.01 Modular Support Channel - Hot dip Galvanised - Cha — Not a gland line.
+- Sr 21.02 Modular Support Channel - Hot dip Galvanised - Cha — Not a gland line.
+- Sr 21.03 Modular Support Channel - Hot dip Galvanised - Cha — Not a gland line.
+- Sr 21.04 Galvanized Threaded Rod of Suitable Size based on  — Not a gland line.
+- Sr 21.05 S.I.T.C. of Pipe / Cable Hangers & Supports – Wire — Not a gland line.
+- Sr 21.06 Kit including 1mt wire and accessories — Not a gland line.
+- Sr 21.07 Kit No.2 (Safe Working Load-45kgs) with accessorie — Not a gland line.
+- Sr 21.08 Kit No.3 (Safe Working Load-90kgs)  with accessori — Not a gland line.
+- Sr 21.09 Kit  No.4 (Safe Working Load-225kgs)  with accesso — Not a gland line.
+- Sr 21.1 Kit No.5 (Safe Working Load-325kgs)  with accessor — Not a gland line.
+- Sr 21.11 Precrimpted Wire rope to be used along with Kit — Not a gland line.
+- Sr 21.12 Wire No.2 (Safe Working Load-45kgs) — Not a gland line.
+- Sr 21.13 Wire No.3 (Safe Working Load-90kgs) — Not a gland line.
+- Sr 21.14 Wire No.4 (Safe Working Load-225kgs) — Not a gland line.
+- Sr 21.15 Wire No.5 (Safe Working Load-325kgs) — Not a gland line.
+- Sr None End of Part-U: PRE FABRICATED SUPPORT — Not a gland line.
+- Sr None Part-V: FLOOR RACEWAY AND DLP TRUNKING — Not a gland line.
+- Sr 22 S.I.T.C. of gi raceway 1.6 mm thick made of pregal — Not a gland line.
+- Sr 22.01 Joggled Raceways 300x38x1.6  mm thk Base & Cover w — Not a gland line.
+- Sr 22.02 Joggled Raceways 150x38x1.6 mm thk Base & Cover wi — Not a gland line.
+- Sr 22.03 Flush floor junction box  372x372x58x1.6 mm thick  — Not a gland line.
+- Sr 22.04 Flush floor junction box  222x222x58x1.6 mm thk Ba — Not a gland line.
+- Sr 22.05 Overhead Raceways 300x75x1.6 mm thk Base & Cover , — Not a gland line.
+- Sr 22.06 Overhead Raceways 100x75x1.6 mm thk Base & Cover , — Not a gland line.
+- Sr 22.07 S.I.T.C. of DLP trunking with all accessories — Not a gland line.
+- Sr 22.08 DLP plastic trunking with cover, partition plate o — Not a gland line.
+- Sr 22.09 DLP plastic trunking accessories -end cap — Not a gland line.
+- Sr 22.1 DLP plastic trunking accessories - 90 degree band  — Not a gland line.
+- Sr 22.11 DLP plastic trunking accessories - T joint (flat j — Not a gland line.
+- Sr 22.12 Power socket 16A , 3 pin , duly mounted on DLP tru — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr None End of Part-V: FLOOR RACEWAY AND DLP TRUNKING — Not a gland line.
+- Sr None Part-W: MAINTENANCE TOOL,TACKLES & SPARE PARTS — Not a gland line.
+- Sr 23 Supply of Maintenance Tool,Tackles & Spare Parts ( — Not a gland line.
+- Sr None End of Part-W: MAINTENANCE TOOL,TACKLES & SPARE PA — Not a gland line.
+- Sr None Part-X: FIRESTOP SEALANT — Not a gland line.
+- Sr 24 Supply and installation of following items require — Not a gland line.
+- Sr 24.01 Providing Fire stop mortar system Hilti CP 636 , w — Not a gland line.
+- Sr 24.02 Provide rodent and termite proof Fire Barriers Hil — Not a gland line.
+- Sr 24.03 Provide expanding firestop foam Hilti CP 620, with — Not a gland line.
+- Sr 24.04 Provide high performance intumescent firestop seal — Not a gland line.
+- Sr 24.05 Provide Firestop Factory-assembled cable device Hi — Not a gland line.
+- Sr 24.06 Firestop sleeve 4" diameter — Not a gland line.
+- Sr 24.07 Provide intumescent based coating Hilti CP 678 on  — Not a gland line.
+- Sr None End of Part-X: FIRESTOP SEALANT — Not a gland line.
+- Sr None Part-Y: EARTHING SYSTEM — Not a gland line.
+- Sr 25 Supply, unloading, shifting, installation, testing — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr 25.01 Maintenance free chemical type earthing electrode  — Not a gland line.
+- Sr 25.02 Earthing electrode of copper plate of size 600x600 — Not a gland line.
+- Sr 25.03 S.I.T.C of 50x10 mm Hot dip GI strip GI coating th — Not a gland line.
+- Sr 25.04 S.I.T.C of 50x10 mm Hot dip GI strip GI coating th — Not a gland line.
+- Sr 25.05 S.I.T.C of 25x6 mm Hot dip GI strip GI coating thi — Not a gland line.
+- Sr 25.06 50X6 mm electrolytic copper strip (insulated) — Not a gland line.
+- Sr 25.07 S.I.T.C of Earthing bus of size 50x10 hot dip gi s — Not a gland line.
+- Sr 25.08 S.I.T.C of Earth Termination Box Made Out Of 2mm T — Not a gland line.
+- Sr None End of Part-Y: EARTHING SYSTEM — Not a gland line.
+- Sr None Part-Z: ENERGY MANAGEMENT SYSTEM — Not a gland line.
+- Sr 26 Supply, installation, testing and commissioning of — Not a gland line.
+- Sr None End of Part-Z: ENERGY MANAGEMENT SYSTEM — Not a gland line.
+- Sr None Part-AA: EV CHARGER — Not a gland line.
+- Sr 27 Supply, installation, testing and commissioning of — Not a gland line.
+- Sr 27.01 • Supply, delivery, installation, testing, and com — Not a gland line.
+- Sr 27.02 • Supply, delivery, installation, testing, and com — Not a gland line.
+- Sr None End of Part-AA: EV CHARGER — Not a gland line.
+- Sr None Part-AB: SHOP DRAWINGS — Not a gland line.
+- Sr 28 Preparation and submission of fully coordinated sh — Not a gland line.
+- Sr None End of Part-AB: SHOP DRAWINGS — Not a gland line.
+- Sr None Part-AC: JUNCTION BOX FOR COMPERSSOR — Not a gland line.
+- Sr 29 • Supply, installation, and commissioning of a Hea — Scope note - its gland/lug instruction is applied to the rows below.
+- Sr None End of Part-AC: JUNCTION BOX FOR COMPERSSOR — Not a gland line.
+- Sr None Part-AD: STATUTORY APPROVALS — Not a gland line.
+- Sr 30 • The Contractor shall obtain all statutory approv — Not a gland line.
+- Sr None End of Part-AD: STATUTORY APPROVALS — Not a gland line.
+- Sr None Part-AE: LT BUSDUCT-POWER DISTRIBUTION BBT WITHOUT — Not a gland line.
+- Sr 31 • SITC (Supply, installation, testing and commissi — Not a gland line.
+- Sr None Feeder trunking -BBT for power distrinution withou — Not a gland line.
+- Sr None 5000A, 75kA bus duct — Not a gland line.
+- Sr 31.01 Straight Length -  Indoor — Not a gland line.
+- Sr 31.02 90 Degree Bend - Indoor — Not a gland line.
+- Sr 31.03 Adopter box at Transformer or MDB panel end — Not a gland line.
+- Sr 31.04 TPN Copper Flexibles along with extended busbar co — Not a gland line.
+- Sr 31.05 Wall Crossover Chamber (Alongwith FR Rated Sealent — Not a gland line.
+- Sr None Feeder trunking -BBT for power distrinution withou — Not a gland line.
+- Sr None 4000A, 75kA bus duct — Not a gland line.
+- Sr 31.06 Straight Length -  Indoor — Not a gland line.
+- Sr 31.07 90 Degree Bend - Indoor — Not a gland line.
+- Sr 31.08 Adopter box at Transformer or MDB panel end — Not a gland line.
+- Sr 31.09 TPN Copper Flexibles along with extended busbar co — Not a gland line.
+- Sr 31.1 Wall Crossover Chamber (Alongwith FR Rated Sealent — Not a gland line.
+- Sr None Feeder trunking -BBT for power distrinution withou — Not a gland line.
+- Sr None 2500A, 75kA bus duct — Not a gland line.
+- Sr 31.11 Straight Length -  Indoor — Not a gland line.
+- Sr 31.12 Straight Length -  Outdoor — Not a gland line.
+- Sr 31.13 90 Degree Bend - Indoor — Not a gland line.
+- Sr 31.14 90 Degree Bend - Outdoor — Not a gland line.
+- Sr 31.15 Adopter box at (DG Synch Panel or EMDB panel end)  — Not a gland line.
+- Sr 31.16 TPN Copper Flexibles along with extended busbar co — Not a gland line.
+- Sr 31.17 Wall Crossover Chamber (Alongwith FR Rated Sealent — Not a gland line.
+- Sr None End of Part-AE: LT BUSDUCT-POWER DISTRIBUTION BBT  — Not a gland line.
+- Sr 32 End Total (Part A to AE) — Not a gland line.
+- Sr 33 Total of Supply & Installation (Basic Cost) — Not a gland line.
+- Sr 34 Taxes & Duties — Not a gland line.
+- Sr 35 Grand Total of Supply & Installation (Including Ta — Not a gland line.
+- Sr 1 The above quantity may vary as per GFC drawing. Co — Not a gland line.
+- Sr 2 The electrification quantities for the following b — Not a gland line.
+- Sr 3 Electrification works for the 66kV Switchyard, Adm — Not a gland line.
+- Sr 4 Workshop tool supply shall be part of the scope. — Not a gland line.
+- Sr 5 Scarp material shifting is part of the scope. The  — Not a gland line.
+
+## Gate 2 — golden anchors
+
+**0/11 passed**
+- FAIL: 3C X 1.5 SQ.MM CU: no such row on the sheet
+- FAIL: 3C X 2.5 SQ.MM: no such row on the sheet
+- FAIL: 3C X 4 SQ.MM: no such row on the sheet
+- FAIL: 4C X 2.5 SQ.MM: no such row on the sheet
+- FAIL: 4C X 4 SQ.MM: no such row on the sheet
+- FAIL: 4C X 6 SQ.MM: no such row on the sheet
+- FAIL: 4C X 16 SQ.MM CU: no such row on the sheet
+- FAIL: 6C X 1.5 SQ.MM CU: no such row on the sheet
+- FAIL: 12C X 1.5 SQ.MM CU: no such row on the sheet
+- FAIL: 3.5C X 95 SQ.MM AL: no such row on the sheet
+- FAIL: 3.5C X 240SQ.MM: no such row on the sheet

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "client": "SOSYO HAJOORI",
+  "job": "Blue Spring Phase-1 Extension",
+  "slug": "BLUE-SPRING-PHASE-1",
+  "kind": "TENDER",
+  "created": "2026-12-16",
+  "categories": [
+    "Cables",
+    "Termination",
+    "Earthing",
+    "Categorization"
+  ],
+  "profiles": {},
+  "revisions": [
+    {
+      "category": "Cables",
+      "artefact": "CABLE-PRICING",
+      "rev": 0,
+      "date": "2026-12-16T11:27:25",
+      "source": "Working/Cables/Blue Spring Phase-1 Extension BOQ Working 231126_PRICED.xlsx",
+      "file": "Output/Cables/CABLE-PRICING_BLUE-SPRING-PHASE-1_R0.xlsx",
+      "report": "Output/Cables/CABLE-PRICING_BLUE-SPRING-PHASE-1_R0.md",
+      "note": "Polycab base (non-FRLS) rates used; FRLS loaded column also on sheet"
+    },
+    {
+      "category": "Termination",
+      "artefact": "GLAND-PRICING",
+      "rev": 0,
+      "date": "2026-12-16T11:27:26",
+      "source": "Working/Termination/Blue Spring Phase-1 Extension BOQ Working 231126_CATEGORIZED.xlsx",
+      "file": "Output/Termination/GLAND-PRICING_BLUE-SPRING-PHASE-1_R0.xlsx",
+      "report": "Output/Termination/GLAND-PRICING_BLUE-SPRING-PHASE-1_R0.md",
+      "note": "Metal Craft WP DC glands, list price; Al lugs on Al cables (BOQ says tinned Cu); B.01.14-25 desc formulas resolved to text in working copy"
+    },
+    {
+      "category": "Earthing",
+      "artefact": "EARTHING",
+      "rev": 0,
+      "date": "2026-12-16T11:27:26",
+      "source": "Working/Earthing/Blue Spring Phase-1 Extension BOQ Working 231126_CATEGORIZED.xlsx",
+      "file": "Output/Earthing/EARTHING_BLUE-SPRING-PHASE-1_R0.xlsx",
+      "report": "Output/Earthing/EARTHING_BLUE-SPRING-PHASE-1_R0.md",
+      "note": "GI strip material only @ Rs85/kg; green wire, Al flex earthing cable, pits, terminations not priced"
+    }
+  ]
+}

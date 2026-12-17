@@ -272,7 +272,10 @@ def build(pdf):
                     rec["hole_dia_mm"] = second
             rows.append(rec)
 
-    rows += _tools()
+    if EFF == "2025-12-21":
+        # TOOLS is a hand transcription of the Dec-2025 p19 -- never re-stamp
+        # it with a later list's date (2026-12-04, Sep-2026 re-issue)
+        rows += _tools()
     return rows, unknown
 
 
@@ -349,7 +352,12 @@ def _tools():
     } for group, model, rng, rate in TOOLS]
 
 
-def main(pdf, out_dir):
+def main(pdf, out_dir, eff=None):
+    """`eff` (YYYY-MM-DD) re-runs the same extractor on a later issue of the
+    list with the same page layout; output goes to braco_catalog_<eff>.json."""
+    global EFF, SRC
+    if eff:
+        EFF, SRC = eff, f"termination/price-lists/BRACO/BRACO_{eff}.pdf"
     os.makedirs(out_dir, exist_ok=True)
     rows, unknown = build(pdf)
 
@@ -369,11 +377,12 @@ def main(pdf, out_dir):
         "effective_date": EFF,
         "source_pdf": SRC,
         "ex_gst": True,
-        "notes": "Braco National Price List, W.E.F. 21.12.2025. Rates per "
+        "notes": f"Braco National Price List, W.E.F. {EFF}. Rates per "
                  "piece; taxes extra.",
         "rows": keep,
     }
-    dest = os.path.join(out_dir, "braco_catalog.json")
+    dest = os.path.join(out_dir, "braco_catalog.json" if EFF == "2025-12-21"
+                        else f"braco_catalog_{EFF}.json")
     with open(dest, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=1)
 
@@ -392,7 +401,7 @@ def main(pdf, out_dir):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3:
+    if len(sys.argv) not in (3, 4):
         print(__doc__)
         raise SystemExit(2)
     raise SystemExit(main(*sys.argv[1:]))

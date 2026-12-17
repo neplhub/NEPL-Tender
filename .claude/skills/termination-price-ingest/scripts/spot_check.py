@@ -39,14 +39,17 @@ ANCHORS = [
     ("METAL CRAFT", "MCW 07", "ET", "BRASS", 1546.0, 33, 37, 8, "NA"),
     ("METAL CRAFT", "MCW 07 UN", "METRIC", "BRASS", 1364.0, 33, 36, 8, "NA"),
     ("METAL CRAFT", "FL 5", "NA", "BRASS", 189.0, 13.0, 16.5, 72, "NA"),
-    # --- Braco, W.E.F. 21-12-2025 -----------------------------------------
-    ("BRACO", "CT - 16", "NA", "CU", 82.60, None, None, None, "NA"),
-    ("BRACO", "BMT-95", "NA", "BIMETAL", 383.00, None, None, None, "NA"),
-    ("BRACO", "AT-218", "NA", "AL", 7.30, None, None, None, "NA"),
+    # --- Braco, W.E.F. 29-09-2026 -----------------------------------------
+    # Re-pinned 2026-12-04 to the Sep-2026 list, each value re-read off the
+    # printed page (p11/p17/p15/p6/p3). Dec-2025 values were 82.60 / 383 /
+    # 7.30 / 539 / 693 / 245 -- still in the master as superseded rows.
+    ("BRACO", "CT - 16", "NA", "CU", 120.00, None, None, None, "NA"),
+    ("BRACO", "BMT-95", "NA", "BIMETAL", 478.00, None, None, None, "NA"),
+    ("BRACO", "AT-218", "NA", "AL", 9.65, None, None, None, "NA"),
     # one line, two stainless grades, two parts
-    ("BRACO", "SSW 001S", "ET", "SS304", 539.00, 8, 14, None, "NA"),
-    ("BRACO", "SSW 001S", "ET", "SS316", 693.00, 8, 14, None, "NA"),
-    ("BRACO", "BPW 3/8\"", "ET", "BRASS_NICKEL", 245.00, 8, 12, None, "NA"),
+    ("BRACO", "SSW 001S", "ET", "SS304", 640.00, 8, 14, None, "NA"),
+    ("BRACO", "SSW 001S", "ET", "SS316", 830.00, 8, 14, None, "NA"),
+    ("BRACO", "BPW 3/8\"", "ET", "BRASS_NICKEL", 354.00, 8, 12, None, "NA"),
 ]
 
 

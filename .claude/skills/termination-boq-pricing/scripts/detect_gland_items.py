@@ -20,7 +20,10 @@ import termlib as TL  # noqa: E402
 def read_grid(path, sheet=None):
     wb = openpyxl.load_workbook(path, data_only=True)
     ws = wb[sheet] if sheet else wb.worksheets[0]
-    return ws.title, [list(r) for r in ws.iter_rows(values_only=True)]
+    values = [list(r) for r in ws.iter_rows(values_only=True)]
+    wf = openpyxl.load_workbook(path)[ws.title]
+    formulas = [list(r) for r in wf.iter_rows(values_only=True)]
+    return ws.title, GP.resolve_refs(values, formulas)
 
 
 def main(target, master, sheet=None, brand=GL.DEFAULT_BRAND, thread=None):
@@ -90,6 +93,9 @@ if __name__ == "__main__":
     if len(argv) < 2:
         print(__doc__)
         raise SystemExit(2)
+    _gb = _arg(argv, "--gland-body")
+    if _gb:
+        GP.GLAND_BODY = _gb.strip().upper()
     raise SystemExit(main(argv[0], argv[1], sheet=_arg(argv, "--sheet"),
                           brand=_arg(argv, "--brand", GL.DEFAULT_BRAND),
                           thread=_arg(argv, "--thread")))

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "client": "SAMPLE PARTY",
+  "job": "Sample Tender",
+  "slug": "SAMPLE-TENDER",
+  "kind": "TENDER",
+  "created": "2026-12-17",
+  "categories": [
+    "Categorization",
+    "Cables",
+    "Termination",
+    "Earthing",
+    "Panels",
+    "Point Wiring"
+  ],
+  "profiles": {
+    "termination": {
+      "gland_body": "METAL",
+      "why": "User 2026-12-17: tender ties PG/metal to enclosure type but names no enclosure per line - metal gland for all, this tender only."
+    }
+  },
+  "revisions": [],
+  "tab_overrides": [
+    {
+      "tab": "Cables",
+      "sno": [
+        "10.33",
+        "10.34",
+        "10.35",
+        "10.36",
+        "10.37",
+        "10.38",
+        "10.39",
+        "10.4",
+        "10.41",
+        "10.42",
+        "10.43",
+        "10.44"
+      ],
+      "why": "User 2026-12-17: green-yellow FLEX earthing cables are priced from the cable price list - keep them on the Cables tab (this tender only)."
+    }
+  ],
+  "route_overrides": [
+    {
+      "route": "Vendor Quotation",
+      "sno": [
+        "10.74",
+        "10.75",
+        "10.76",
+        "10.77",
+        "10.78",
+        "10.79",
+        "10.82",
+        "10.95",
+        "10.96",
+        "10.97",
+        "10.98",
+        "10.99",
+        "11"
+      ],
+      "why": "User 2026-12-17: explosion-proof unarmoured/flex lines - no flameproof gland for unarmoured cable in our price list, so get a vendor quote (this tender only)."
+    }
+  ]
+}

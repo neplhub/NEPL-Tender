@@ -23,7 +23,9 @@ _DESC_SYNS = {
     # when it is a 210-item one.  Same silent-zero as the UOM/UNIT case.
     "descriptions", "items", "particular",
 }
-_UNIT_SYNS  = {"unit", "uom", "units"}
+# "Unit." with a full stop heads the DOC-EL-57 BOQ (SAMPLE PARTY, 2026-12-17);
+# without it the whole 856-row tab was skipped as "no header row".
+_UNIT_SYNS  = {"unit", "uom", "units", "unit.", "uom.", "units."}
 _QTY_SYNS   = {"qty", "quantity", "quantities", "nos", "no.", "no"}
 _TOTAL_MARK = {"total", "sum", "grand"}     # token that marks the aggregate qty column
 _SNO_SYNS   = {

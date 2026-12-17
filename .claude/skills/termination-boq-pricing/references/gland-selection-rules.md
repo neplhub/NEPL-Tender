@@ -227,3 +227,45 @@ Re-deriving all 18 gland lines of `U1-PP-Gland-Lot-1 - Working.xlsx`:
 - **"Pick the cheapest gland whose band fits."** Agrees with "plain beats A" on
   every row of this book, so it is used only as the last tie-break — never as
   the rule, because a cheaper *neighbouring* range is not the same product.
+
+## Gland body: metal or plastic (user rules, 2026-12-17)
+
+1. **Nothing said about plastic or metal → metal gland.** No question.
+2. **The line asks for a PG / PVC / nylon gland on an unarmoured, flexible or PVC cable → VENDOR
+   QUOTATION.** Plastic glands are never auto-priced (user, 2026-12-17: Braco is not used for them).
+   The row carries no gland price, is REVIEW, and names the PG size to ask the vendor for. Lugs on
+   the row are still priced.
+3. **The line asks for a PG / PVC gland but the cable is ARMOURED → ASK the user** (row is REVIEW,
+   no gland price on it).
+   A plastic gland cannot clamp armour.
+4. **The tender sets a condition the line cannot settle**, e.g. "PG gland for FRP/PVC enclosure, metallic
+   gland for CRCA/metallic enclosure" with no enclosure named on the line → **ASK the user.** The rows
+   are priced metal but stay 60% "ASK USER" until answered. The answer is for that tender only:
+   run with `--gland-body METAL` (or `PG`) and record it in the job's `workspace.json` under
+   `profiles.termination.gland_body`. DOC-EL-57 (SAMPLE PARTY) was answered METAL.
+
+Words that describe the BOX ("PVC enclosure", "PVC box", "PVC panel") or the SHROUD ("PVC shroud",
+"PVC hood") never ask for a plastic gland.
+
+## Headings carry the cable's details (2026-12-17)
+
+A cable heading with no unit ("1.1kV, CU, XLPE, UNARMOURED, FR, CABLE (2XY-FR) - LT CABLE TERMINATION
+- EXPLOSION PROOF") states the metal, the armour, FLEX and EXPLOSION PROOF once for the bare
+"4CX10 Sq.mm" lines below it. Each line is read together with its heading. "EXPLOSION PROOF" =
+flameproof. "HEAVY DUTY double compression" = weatherproof range (user decision). A flameproof
+request on an unarmoured or flex cable has no range in either book and stays REVIEW; it never falls
+back to an armoured weatherproof gland.
+
+## Cable a little thinner than the smallest gland (user, 2026-12-17, all tenders)
+
+When the team's own End Termination Kit master already maps a cable to the SMALLEST gland of its
+kind, and the cable's outer diameter is a little below that gland's band (e.g. 1C x 6 at 8.5 mm,
+1C x 4 at 8 mm, smallest weatherproof gland 9-13 mm), use that smallest gland and count the price
+as exact (100%, green). The reason column says so in one line.
+
+It does NOT apply when:
+- the mapped gland is not the smallest of its kind (e.g. a 36 mm cable put in a 38-42 mm gland -
+  there may be a closer size): still 60%, please confirm;
+- the cable is THICKER than the band: still asks;
+- there is no team mapping at all and the cable is below every band: still REVIEW, because how far
+  below is "a little" has not been decided.
