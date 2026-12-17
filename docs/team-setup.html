@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEPL Tender team setup</title>
+<meta name="claude:search" content="A one-page setup guide for the NEPL Tender pricing project. It shows the GitHub link, what to install, a copy-paste prompt that downloads the project into VS Code with Claude Code, and the steps to price a tender. Laid out like a timetable with large step numbers and copy buttons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--grey:light-dark(#6b6b6b,#a3a3a3);--line:light-dark(#111,#f2f2f2);--soft:light-dark(#f3f3f3,#1c1c1c);--red:#e4002b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{border-top:10px solid var(--line)}
+h1{font-stretch:112%;font-weight:800;font-size:clamp(34px,5.4vw,52px);line-height:1.05;margin:0 0 14px;text-wrap:balance}
+h2{font-stretch:112%;font-weight:800;font-size:clamp(22px,3vw,30px);line-height:1.1;margin:0 0 18px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch;text-wrap:pretty}
+.lead{font-size:18px;color:var(--grey)}
+.link{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px;padding:14px 16px;border:2px solid var(--line)}
+.link a{color:var(--red);font-weight:800;font-size:clamp(17px,2.4vw,22px);text-decoration:none;overflow-wrap:anywhere;flex:1 1 260px}
+.link a:hover{text-decoration:underline}
+button{font:600 15px Archivo,sans-serif;min-height:44px;padding:0 18px;border:2px solid var(--line);background:var(--ink);color:var(--bg);cursor:pointer}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.need{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0;border-top:2px solid var(--line);margin-top:8px}
+.need div{padding:14px 14px 14px 0;border-bottom:1px solid var(--grey)}
+.need b{display:block;font-size:17px}
+.need span{color:var(--grey);font-size:15px}
+.steps{border-top:2px solid var(--line)}
+.step{display:grid;grid-template-columns:clamp(64px,11vw,130px) minmax(0,1fr);gap:clamp(12px,2vw,28px);padding:20px 0;border-bottom:1px solid var(--grey)}
+.n{font-stretch:112%;font-weight:800;font-size:clamp(44px,8vw,92px);line-height:.9;color:var(--red)}
+.step h3{margin:4px 0 8px;font-size:20px;line-height:1.25;text-wrap:balance}
+.prompt{position:relative;margin:12px 0 4px;background:var(--soft);border-left:6px solid var(--red);padding:14px 16px 14px 16px}
+.prompt pre{margin:0 0 12px;white-space:pre-wrap;font:15px/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.done{font-size:14px;color:var(--grey);margin:6px 0 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(20px,4vw,56px)}
+ul{margin:0;padding-left:20px}li{margin:0 0 10px;max-width:68ch}
+.tabs{display:grid;gap:0;border-top:2px solid var(--line)}
+.tabs div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--grey)}
+.tabs b{font-weight:800}
+.red{color:var(--red);font-weight:700}
+footer{border-top:10px solid var(--line);color:var(--grey);font-size:14px}
+@media(max-width:600px){.tabs div{grid-template-columns:1fr;gap:2px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <h1>NEPL Tender: get the project running in VS&nbsp;Code</h1>
+  <p class="lead">One link, one prompt, then you price tenders the same way the whole team does.</p>
+  <div class="link">
+   <a id="repo" href="https://github.com/neplhub/NEPL-Tender">https://github.com/neplhub/NEPL-Tender</a>
+   <button id="copyLink" type="button">Copy link</button>
+  </div>
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Install these once</h2>
+  <div class="need">
+   <div><b>VS Code</b><span>code.visualstudio.com</span></div>
+   <div><b>Claude Code extension</b><span>Install it in VS Code and sign in</span></div>
+   <div><b>Git</b><span>git-scm.com - used to download the project</span></div>
+   <div><b>Python 3.12</b><span>python.org - tick "Add to PATH"</span></div>
+   <div><b>GitHub access</b><span>Ask the admin to add you, then accept the email invite</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Download the project</h2>
+  <div class="steps">
+   <div class="step"><div class="n">1</div><div>
+    <h3>Make an empty folder</h3>
+    <p>For example <b>D:\NEPL-Tender</b>. Keep it empty: the project downloads into it.</p>
+   </div></div>
+   <div class="step"><div class="n">2</div><div>
+    <h3>Open it in VS Code</h3>
+    <p>File, then Open Folder, then pick the empty folder.</p>
+   </div></div>
+   <div class="step"><div class="n">3</div><div>
+    <h3>Open Claude Code and paste this prompt</h3>
+    <p>Click the Claude icon in VS Code, paste, press Enter. Approve when Claude asks to run commands.</p>
+    <div class="prompt">
+     <pre id="p1">Download the project from https://github.com/neplhub/NEPL-Tender into this folder (clone it into the current folder itself, not a sub-folder). Then install the Python packages its scripts need: openpyxl, python-docx, pymupdf, pdfplumber, gspread, google-auth. Then read CLAUDE.md and tell me in 5 short points what this project does and how we price a tender. Do not change any file.</pre>
+     <button type="button" data-copy="p1">Copy prompt</button>
+    </div>
+    <p class="done">Done when Claude answers with 5 points and the folder shows clients, config, pricing and the other project folders.</p>
+   </div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Price a tender</h2>
+  <div class="steps">
+   <div class="step"><div class="n">4</div><div>
+    <h3>Start the job</h3>
+    <div class="prompt">
+     <pre id="p2">Start a new tender job for client CLIENT NAME, tender TENDER NAME, and open the Input folder for me.</pre>
+     <button type="button" data-copy="p2">Copy prompt</button>
+    </div>
+    <p>Change the two names, then paste the client's BOQ Excel into the <b>Input</b> folder that opens.</p>
+   </div></div>
+   <div class="step"><div class="n">5</div><div>
+    <h3>Let Claude sort and price it</h3>
+    <div class="prompt">
+     <pre id="p3">The BOQ is in Input. Make a blank copy, sort every item, price the cables and glands, and build the pricing workbook. Ask me whenever you are not sure.</pre>
+     <button type="button" data-copy="p3">Copy prompt</button>
+    </div>
+    <p>Claude asks a short question whenever two answers are possible. Answer it; it never guesses a price.</p>
+   </div></div>
+   <div class="step"><div class="n">6</div><div>
+    <h3>Open the pricing workbook</h3>
+    <p>It is in the job's <b>Working</b> folder, named <b>... - PRICING WORKBOOK.xlsx</b>. One file holds everything:</p>
+    <div class="tabs">
+     <div><b>Status</b><span>Running counter: exact, check, no price, vendor quote, not started</span></div>
+     <div><b>Final</b><span>What goes to the client. Type <b>Disc</b> and <b>Margin</b> in the working columns; the Supply Rate rounds itself to the rupee</span></div>
+     <div><b>Vendor Quotes</b><span>Every line waiting for a vendor. Type the quoted rate in the yellow column; Final picks it up</span></div>
+     <div><b>Category tabs</b><span>Cables, Glands &amp; Lugs, Earthing and the rest, each in the tender's own layout</span></div>
+    </div>
+    <p class="done"><span class="red">Red</span> = the team must check. Very light green = exact price, good to go.</p>
+   </div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+ <div class="wrap two">
+  <div>
+   <h2>Every day</h2>
+   <ul>
+    <li>Before you start, ask Claude: <b>"Get the latest from GitHub."</b></li>
+    <li>After any change, Claude asks <b>"Push to GitHub?"</b>. Say yes once the work is right, so the team gets it.</li>
+    <li>Close the workbook in Excel before asking Claude to rebuild it.</li>
+    <li>If two people change the same file, tell Claude; it will sort it out before pushing.</li>
+   </ul>
+  </div>
+  <div>
+   <h2>Keep safe</h2>
+   <ul>
+    <li>Never put passwords or keys in the project folder's files or in chat.</li>
+    <li>The Google Sheets key is not on GitHub on purpose. If you need it, get it from the admin privately; it goes in <b>config\service-account.json</b> and is never pushed.</li>
+    <li>Rules that apply to every tender live in the project. If you want a new rule, tell Claude "make this a rule for all tenders".</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p>Project: NUTANVIJ ELECTRICALS PRIVATE LIMITED tender pricing. Repository: github.com/neplhub/NEPL-Tender</p>
+ </div>
+</footer>
+
+<script>
+{
+ const say=(b,t)=>{const o=b.textContent;b.textContent=t;setTimeout(()=>{b.textContent=o},1600)};
+ const copy=async(b,text)=>{try{await navigator.clipboard.writeText(text);say(b,'Copied')}catch(e){say(b,'Select and copy')}};
+ document.getElementById('copyLink').addEventListener('click',e=>copy(e.currentTarget,document.getElementById('repo').textContent));
+ document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b,document.getElementById(b.dataset.copy).textContent)));
+}
+</script>
+</body>
+</html>
