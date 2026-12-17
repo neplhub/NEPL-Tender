@@ -641,37 +641,91 @@ def main(job):
     cz.freeze_panes = cz.cell(lay.top + 1, lay.desc + 1)
     cz.auto_filter.ref = f"A{lay.hdr}:{L(c0 + len(heads) - 1)}{lay.top + len(rows)}"
 
-    # 4. Final: the tender sheet itself, cut to A..Amount, LP filled
-    fin = tender
-    fin.title = "Final"
+    # 4. Final (user layout, 2026-12-17):
+    #      A..Total Qty | Supply Rate, Supply Amount | Installation Rate, Installation Amount
+    #      | (gap) | LP, Disc, Net Rate, Amount, Margin, Net Rate, Amount
+    #    Supply Rate = the net rate after discount + margin, rounded to the rupee - the
+    #    tender's own "Sell Rate" (=ROUND(S,0)) column; Supply Amount = rate x qty.
+    #    Installation is left blank. Built by MAPPING the tender's own columns, so its own
+    #    formulas, subtotals and grand totals keep working.
+    src = tender
     amt = lay.amount
-    for r in range(lay.top + 1, fin.max_row + 1):          # totals that lived beyond Amount
-        if fin.cell(r, amt).value not in (None, "") or lay.is_item(r):
-            continue
-        beyond = [c for c in range(fin.max_column, amt, -1)
-                  if str(fin.cell(r, c).value or "").startswith("=")]
-        if not beyond:
-            continue
-        f = re.sub(r"(\$?)([A-Z]{1,3})(\$?)(\d+)",
-                   lambda m: (L(amt) if openpyxl.utils.column_index_from_string(m.group(2)) > amt
-                              else m.group(2)) + m.group(4), fin.cell(r, beyond[0]).value)
-        m = re.fullmatch(r"=([A-Z]+\d+(?:\+[A-Z]+\d+)+)", f)
-        if m:
-            f = "=" + "+".join(dict.fromkeys(m.group(1).split("+")))
-        copy_cell(fin.cell(r, beyond[0]), fin.cell(r, amt))
-        fin.cell(r, amt).value = f
-    for m in list(fin.merged_cells.ranges):
-        if m.max_col > amt:
-            fin.unmerge_cells(str(m))
-    fin.delete_cols(amt + 1, fin.max_column - amt)
-    for k in [k for k in fin.column_dimensions if openpyxl.utils.column_index_from_string(k) > amt]:
-        del fin.column_dimensions[k]
-    # the sheet's own supply formulas (P, Q, S, T...), learnt from its item rows, for priced
-    # lines where the tender left them out - otherwise a price would not reach the totals
+    hdr_row = {c: norm(src.cell(lay.hdr, c).value) for c in range(1, lay.cat_col)}
+    groups = sorted(c for c, v in hdr_row.items() if v and c >= lay.lp)
+    inst = next((c for c in groups if "install" in hdr_row[c]), None)
+    inst_end = (next((c for c in groups if c > inst), lay.cat_col) - 1) if inst else None
+    sell_rate, sell_amt = (lay.supply_end - 1, lay.supply_end) if lay.supply_end >= amt + 2 \
+        else (None, None)
+    N0 = lay.qty + 1
+    colmap = {c: c for c in range(1, lay.qty + 1)}
+    if sell_rate:
+        colmap[sell_rate], colmap[sell_amt] = N0, N0 + 1
+    if inst:
+        colmap[inst_end - 1], colmap[inst_end] = N0 + 2, N0 + 3
+    work0 = N0 + 5                                   # one empty column as a gap
+    for i in range(amt - lay.lp + 1):
+        colmap[lay.lp + i] = work0 + i
+    wl = {k: work0 + (k - lay.lp) for k in range(lay.lp, amt + 1)}
+    rate_c, amt_c, irate_c, iamt_c = N0, N0 + 1, N0 + 2, N0 + 3
+    ci = openpyxl.utils.column_index_from_string
+
+    def move(f):
+        bad = []
+
+        def one_ref(m):
+            c = ci(m.group(2))
+            if c not in colmap:
+                bad.append(c)
+                return m.group(0)
+            return f"{m.group(1)}{L(colmap[c])}{m.group(3)}{m.group(4)}"
+        out = re.sub(r"(?<![A-Za-z_'!])(\$?)([A-Z]{1,3})(\$?)(\d+)(?![\d(])", one_ref, f)
+        return None if bad else out
+
+    fin = wb.create_sheet("Final")
+    for r in range(1, src.max_row + 1):
+        for c, d in colmap.items():
+            sc, dc = src.cell(r, c), fin.cell(r, d)
+            if sc.has_style:
+                dc._style = copy.copy(sc._style)
+            v = sc.value
+            dc.value = move(v) if isinstance(v, str) and v.startswith("=") else v
+        if src.row_dimensions[r].height:
+            fin.row_dimensions[r].height = src.row_dimensions[r].height
+    for c, d in colmap.items():
+        sd = src.column_dimensions[L(c)]
+        fin.column_dimensions[L(d)].width = sd.width
+        fin.column_dimensions[L(d)].hidden = sd.hidden
+    fin.column_dimensions[L(work0 - 1)].width = 3
+    for m in src.merged_cells.ranges:
+        if m.max_col <= lay.qty:
+            fin.merge_cells(str(m))
+    # headers of the four final columns, styled like the tender's own "Supply" heading
+    hs, ss = src.cell(lay.hdr, lay.lp), src.cell(lay.top, lay.lp)
+    for c0, title in ((rate_c, "Supply"), (irate_c, "Installation"), (work0, "Supply working")):
+        span = 7 if c0 == work0 else 2
+        for c in range(c0, c0 + span):
+            fin.cell(lay.hdr, c)._style = copy.copy(hs._style)
+        fin.cell(lay.hdr, c0).value = title
+        fin.cell(lay.hdr, c0).alignment = CENTER
+        fin.merge_cells(start_row=lay.hdr, start_column=c0, end_row=lay.hdr,
+                        end_column=c0 + span - 1)
+    for c, t in ((rate_c, "Rate"), (amt_c, "Amount"), (irate_c, "Rate"), (iamt_c, "Amount")):
+        fin.cell(lay.top, c)._style = copy.copy(ss._style)
+        fin.cell(lay.top, c).value = t
+        fin.cell(lay.top, c).alignment = CENTER
+        if fin.column_dimensions[L(c)].width in (None, 0):
+            fin.column_dimensions[L(c)].width = 15
+    # installation is left blank on every line (user); its subtotals stay, so it can be filled
+    for r in lines:
+        fin.cell(r, irate_c).value = None
+        fin.cell(r, iamt_c).value = None
+    # the sheet's own formulas, learnt from its item rows, for priced lines where the tender
+    # left them out - otherwise a price would not reach the totals
     def shape(f, r):
         return re.sub(r"(?<![A-Z$])(\$?[A-Z]{1,3})" + str(r) + r"(?!\d)", r"\1{r}", f)
+    learn = [rate_c, amt_c] + [wl[k] for k in range(lay.lp + 1, amt + 1)]
     pattern = {}
-    for c in range(lay.lp + 1, amt + 1):
+    for c in learn:
         seen = {}
         for r in lines:
             v = fin.cell(r, c).value
@@ -680,6 +734,9 @@ def main(job):
                 seen[k] = seen.get(k, 0) + 1
         if seen:
             pattern[c] = max(seen, key=seen.get)
+    if rate_c not in pattern:                        # tender has no sell-rate column of its own
+        pattern[rate_c] = f"=ROUND({L(wl[amt - 1])}{{r}},0)"
+        pattern[amt_c] = f"={L(rate_c)}{{r}}*{L(lay.qty)}{{r}}"
     qty_ref = re.compile(r"(?<![A-Z$])\$?" + L(lay.qty) + r"\{r\}")
     for r, rec in lines.items():
         if rec.get("final"):
@@ -690,38 +747,36 @@ def main(job):
                 if not isinstance(q, (int, float)) and qty_ref.search(f):
                     continue                    # "RO" (rate only) / "-": no amount, as the tender
                 fin.cell(r, c).value = f.replace("{r}", str(r))
+    lp_c = wl[lay.lp]
     for r, rec in lines.items():
         fill = result_fill(rec["result"])
         if rec.get("final") and not isinstance(values.cell(r, lay.lp).value, str):
-            fin.cell(r, lay.lp).value = rec["final"]
+            fin.cell(r, lp_c).value = rec["final"]
         if fill:
-            for c in range(lay.lp, amt + 1):
+            for c in [rate_c, amt_c] + list(range(lp_c, wl[amt] + 1)):
                 fin.cell(r, c).fill = fill
-            fin.cell(r, lay.lp).comment = Comment(
+            fin.cell(r, lp_c).comment = Comment(
                 f"{rec['result']}: {rec['why'] or ''}".strip()[:300], "Pricing")
-    fin.auto_filter.ref = f"A{lay.hdr}:{L(amt)}{lay.last}"
-    # the tender's own view (old frozen pane, selection in deleted columns) can lock
-    # scrolling once columns are cut - start Final from a clean view
-    fin.views.sheetView[0] = SheetView(zoomScale=85)
+    fin.auto_filter.ref = f"A{lay.hdr}:{L(wl[amt])}{lay.last}"
+    fin.sheet_view.zoomScale = 85
     fin.freeze_panes = fin.cell(lay.top + 1, lay.desc + 1)
 
-    # 5. the tender's Summary sheet: supply now comes from Final, installation is not priced here
+    # 5. the tender's Summary sheet now reads Final (same rows, mapped columns)
     for s in wb.worksheets:
-        if s in (fin, cz) or s.title in tabs or s.title == "Categorization Summary":
+        if s in (fin, cz, src) or s.title in tabs or s.title == "Categorization Summary":
             continue
         for row in s.iter_rows():
             for cell in row:
                 v = cell.value
                 if isinstance(v, str) and re.search(r"'?Table 1'?!", v):
                     def fix(m):
-                        col = openpyxl.utils.column_index_from_string(m.group(1))
-                        if lay.lp <= col <= lay.supply_end:
-                            return f"'Final'!{L(amt)}{m.group(2)}"
-                        return "#INSTALL#"
+                        c = ci(m.group(1))
+                        return f"'Final'!{L(colmap[c])}{m.group(2)}" if c in colmap else "#GONE#"
                     nv = re.sub(r"'?Table 1'?!\$?([A-Z]{1,3})\$?(\d+)", fix, v)
-                    cell.value = None if "#INSTALL#" in nv else nv
+                    cell.value = None if "#GONE#" in nv else nv
     if "Categorization Summary" in wb.sheetnames:
         del wb["Categorization Summary"]
+    wb.remove(src)
 
     # 6. Status
     st = wb.create_sheet("Status", 0)

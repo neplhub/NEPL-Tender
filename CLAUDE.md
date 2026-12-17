@@ -13,9 +13,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
    about any clash first.
 3. **Do not ask about per-tender commercial figures.** Discount and margin change every tender and
    the team fills them in. Make routine decisions yourself and state them in one line.
-4. **Final deliverable:** one sheet holding the tender's own columns plus the supply columns
-   (LP, Disc, Net Rate, Amount, Margin, Net Rate, Amount; N-T on DOC-EL-57), auto-filled from every
-   category's working file. Exact prices get a very light green fill; rough or missing ones are red
+4. **Final deliverable (layout fixed by the user, 2026-12-17):** the tender's own columns
+   (A..Total Qty), then 4 final columns - Supply Rate, Supply Amount, Installation Rate,
+   Installation Amount (installation left blank) - then ONE empty gap column, then the 7 working
+   columns (LP, Disc, Net Rate, Amount, Margin, Net Rate, Amount). Supply Rate = the net rate after
+   discount + margin ROUNDED TO THE RUPEE (=ROUND(net,0), the tender's own Sell Rate), Supply
+   Amount = rate x qty; totals and the Summary read Supply Amount. LP is auto-filled from every
+   category's tab. Exact prices get a very light green fill; rough or missing ones are red
    for the team to check; everything else is left as it is.
 5. The user may write in Hindi; always reply in short, simple English.
 6. **ONE WORKBOOK PER TENDER, ONE TAB PER CATEGORY - the standard for every tender (user,
